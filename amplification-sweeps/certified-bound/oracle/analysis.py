@@ -58,7 +58,14 @@ def main():
             d = data[(b, x, n)][m]
             sc = scale(d, met)
             t = abs(d["t"]) * sc
-            h = (d["C"] + d["eps"]) * sc if mode != "oracle" else abs(d["r"]) * sc
+            if mode == "oracle":
+                h = abs(d["r"]) * sc
+            elif mode == "magmin":
+                # smallest radius for the magnitude interval: it must contain |e|,
+                # not the signed e, so the distance is ||e|-|Delta||.
+                h = abs(abs(d["e"]) * sc - t)
+            else:
+                h = (d["C"] + d["eps"]) * sc
             if mode == "sign":
                 same = (d["r"] >= 0) == (d["t"] >= 0)
                 if same:
@@ -98,6 +105,9 @@ def main():
                 if ts == tp:
                     stats["trunc_tie"] += 1
                     struct = True
+                    if all(data[(b, x, n)]["ship"]["mode"] == "same-fit"
+                           for x in points(b, n)):
+                        stats["same_fit_tie"] += 1
                 elif (measured == "ship" and ts > tp) or (
                         measured == "product" and tp > ts):
                     stats["trunc_reversal"] += 1
@@ -111,6 +121,18 @@ def main():
                     stats["oracle_sep"] += 1
                 elif sep(b, n, met, "oracle") is not None:
                     stats["oracle_wrong"] += 1
+                if sep(b, n, met, "magmin") == measured:
+                    stats["magmin_sep"] += 1
+                elif sep(b, n, met, "magmin") is not None:
+                    stats["magmin_wrong"] += 1
+                if measured == "ship":
+                    _, wu = band(b, n, met, "ship", "cert")
+                    loser = measured_max(b, n, met, "product")
+                else:
+                    _, wu = band(b, n, met, "product", "cert")
+                    loser = measured_max(b, n, met, "ship")
+                if wu < loser:
+                    stats["hybrid_126"] += 1
                 key = (b, met, n)
                 if key in decisions:
                     stats["decisions"] += 1
@@ -136,6 +158,12 @@ def main():
                             stats["oracle_51_sep"] += 1
                         else:
                             stats["oracle_51_not"] += 1
+                        if sep(b, n, met, "magmin") == measured:
+                            stats["magmin_51_sep"] += 1
+                        elif sep(b, n, met, "magmin") is None:
+                            stats["magmin_51_not"] += 1
+                        else:
+                            stats["magmin_51_wrong"] += 1
 
     # B1 orders 17-32 measured ordering, absolute and relative.
     b1 = {}
@@ -176,13 +204,20 @@ def main():
         "certified_separations": stats["certified_sep"],
         "oracle_separations": stats["oracle_sep"],
         "oracle_wrong_direction": stats["oracle_wrong"],
+        "magnitude_min_separations": stats["magmin_sep"],
+        "magnitude_min_wrong_direction": stats["magmin_wrong"],
+        "same_fit_truncation_ties": stats["same_fit_tie"],
         "decisions": stats["decisions"],
         "structural": stats["structural"],
         "width_blocked": stats["width_blocked"],
         "oracle_51_separations": stats["oracle_51_sep"],
         "oracle_51_not_separated": stats["oracle_51_not"],
+        "magnitude_min_51_separations": stats["magmin_51_sep"],
+        "magnitude_min_51_not_separated": stats["magmin_51_not"],
+        "magnitude_min_51_wrong_direction": stats["magmin_51_wrong"],
         "sign_separations_65": stats["sign_sep"],
         "hybrid_separations_65": stats["hybrid_sep"],
+        "hybrid_separations_126": stats["hybrid_126"],
         "loser_lower_endpoint_zero_65": stats["loser_lower_zero"],
         "baseline": {"product": stats["measured_product"], "recursed": stats["measured_ship"], "tie": stats["measured_tie"]},
         "b1_orders_17_32": b1,
