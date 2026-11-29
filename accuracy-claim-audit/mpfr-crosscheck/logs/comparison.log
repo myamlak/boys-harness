@@ -1,0 +1,85 @@
+﻿
+=== gate: C:\Users\myaml\dev\_boys-library\tests\data\boys_accuracy_gate_reference.csv
+    250/1797 arguments, 1750 cells, 0.6s
+    500/1797 arguments, 3500 cells, 1.0s
+    750/1797 arguments, 5250 cells, 1.7s
+    1000/1797 arguments, 7000 cells, 2.0s
+    1250/1797 arguments, 8750 cells, 2.8s
+    1500/1797 arguments, 10500 cells, 3.3s
+    1750/1797 arguments, 12250 cells, 3.5s
+  cells=12579 max_rel=4.939053e-25 (20, x=8384.6429163002886) over half=0 over one=0 runtime=3.6s
+
+=== far: C:\Users\myaml\dev\_boys-library\tests\data\boys_far_gate_reference.csv
+    250/2302 arguments, 1750 cells, 1.6s
+    500/2302 arguments, 3500 cells, 2.5s
+    750/2302 arguments, 5250 cells, 3.7s
+    1000/2302 arguments, 7000 cells, 5.5s
+    1250/2302 arguments, 8750 cells, 7.3s
+    1500/2302 arguments, 10500 cells, 7.5s
+    1750/2302 arguments, 12250 cells, 8.5s
+    2000/2302 arguments, 14000 cells, 8.6s
+    2250/2302 arguments, 15750 cells, 8.7s
+  cells=16114 max_rel=4.939053e-25 (20, x=8384.6429163002886) over half=0 over one=0 runtime=8.8s
+
+=== boys45: C:\Users\myaml\dev\_boys-library\tests\data\boys_reference.csv
+  cells=2904 max_rel=4.650726e-45 (8, x=10.655106119385133) over half=0 over one=0 runtime=0.5s
+
+=== amplification: C:\Users\myaml\dev\papers-harness-repo\amplification-sweeps\amplification-form\data\reference.csv
+    250/836 arguments, 8250 cells, 1.7s
+    500/836 arguments, 16500 cells, 3.2s
+    750/836 arguments, 24750 cells, 4.7s
+  cells=27588 max_rel=4.973022e-60 (14, x=8.924886114081364) over half=0 over one=0 runtime=5.1s
+
+=== product: C:\Users\myaml\dev\papers-harness-repo\amplification-sweeps\product-amplification\first-sweep-9353\sweeps\product_amplification\data\reference.csv
+    250/9353 arguments, 8250 cells, 1.4s
+    500/9353 arguments, 16500 cells, 2.4s
+    750/9353 arguments, 24750 cells, 3.7s
+    1000/9353 arguments, 33000 cells, 5.1s
+    1250/9353 arguments, 41250 cells, 6.3s
+    1500/9353 arguments, 49500 cells, 7.5s
+    1750/9353 arguments, 57750 cells, 9.0s
+    2000/9353 arguments, 66000 cells, 10.2s
+    2250/9353 arguments, 74250 cells, 11.5s
+    2500/9353 arguments, 82500 cells, 12.9s
+    2750/9353 arguments, 90750 cells, 14.3s
+    3000/9353 arguments, 99000 cells, 15.6s
+    3250/9353 arguments, 107250 cells, 16.8s
+    3500/9353 arguments, 115500 cells, 18.1s
+    3750/9353 arguments, 123750 cells, 19.5s
+    4000/9353 arguments, 132000 cells, 20.9s
+    4250/9353 arguments, 140250 cells, 22.5s
+    4500/9353 arguments, 148500 cells, 23.9s
+    4750/9353 arguments, 156750 cells, 25.4s
+    5000/9353 arguments, 165000 cells, 26.8s
+    5250/9353 arguments, 173250 cells, 28.3s
+    5500/9353 arguments, 181500 cells, 29.9s
+    5750/9353 arguments, 189750 cells, 31.3s
+    6000/9353 arguments, 198000 cells, 32.7s
+    6250/9353 arguments, 206250 cells, 34.3s
+    6500/9353 arguments, 214500 cells, 35.7s
+    6750/9353 arguments, 222750 cells, 37.1s
+    7000/9353 arguments, 231000 cells, 38.5s
+    7250/9353 arguments, 239250 cells, 40.1s
+    7500/9353 arguments, 247500 cells, 41.6s
+    7750/9353 arguments, 255750 cells, 43.0s
+    8000/9353 arguments, 264000 cells, 44.8s
+    8250/9353 arguments, 272250 cells, 46.4s
+    8500/9353 arguments, 280500 cells, 47.9s
+    8750/9353 arguments, 288750 cells, 49.3s
+    9000/9353 arguments, 297000 cells, 51.2s
+    9250/9353 arguments, 305250 cells, 53.1s
+  cells=308649 max_rel=5.025976e-60 (31, x=2.8495020539109395) over half=3 over one=0 runtime=53.7s
+
+=== heldout: C:\Users\myaml\dev\papers-harness-repo\amplification-sweeps\held-out\data\reference.csv
+    250/1300 arguments, 8250 cells, 1.3s
+    500/1300 arguments, 16500 cells, 2.8s
+    750/1300 arguments, 24750 cells, 4.5s
+    1000/1300 arguments, 33000 cells, 6.4s
+    1250/1300 arguments, 41250 cells, 8.1s
+  cells=42900 max_rel=4.923594e-60 (21, x=0.8754445580652725) over half=0 over one=0 runtime=8.5s
+
+=== r4: C:\Users\myaml\dev\papers-harness-repo\boys-crossover\r4-and-9353\r4-cells.csv
+  cells=2409 max_rel=4.650726e-45 (8, x=10.655106119385133) over half=0 over one=0 runtime=0.5s
+  cells=20 max_rel=2.908349e-25 (1, x=43.899848152108487) over half=0 over one=0 runtime=0.0s
+
+wrote C:\Users\myaml\dev\_mpfr-crosscheck\results\comparison_summary.json  total 81.2s

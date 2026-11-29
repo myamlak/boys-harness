@@ -1,0 +1,56 @@
+﻿C:\Users\myaml\dev\_boys-library\tests\data\boys_reference.csv
+  sha256: e25cf343be108c21842f5590aa98cf73d32faa6bf772862cd8afcf39772f17e8
+  header: ['n', 'x', 'value']
+  rows: 2904
+  distinct n: 33 range: (0, 32)
+  distinct x: 88 range: (0.0, 100.0)
+  value fields: ['value'] 
+  sample row: {'x': '1e-12', 'n': '0', 'value': '0.999999999999666666666666766673371117433101248'}
+C:\Users\myaml\dev\_boys-library\tests\data\boys_accuracy_gate_reference.csv
+  sha256: a2a667ce4d8bfdba12bd902d76e1e1bc1ee607965ca74d7da6a49aaf2ddcd678
+  header: ['n', 'x', 'value', 'log10abs', 'xf', 'valuef', 'log10_f', 'x16', 'value16', 'log10_16', 'xb', 'valueb', 'log10_b']
+  rows: 59301
+  distinct n: 33 range: (0, 32)
+  distinct x: 1797 range: (0.0, 3.4028234663852886e+38)
+  value fields: ['value'] 
+  sample row: {'x': '4.9406564584124654e-324', 'n': '0', 'value': '1.000000000000000000000000'}
+C:\Users\myaml\dev\_boys-library\tests\data\boys_far_gate_reference.csv
+  sha256: 3ab4f11ebb44f062b484ecd9e065ea4bdb1b20b7ee73bc6b14309f277f6469d7
+  header: ['n', 'x', 'value', 'log10abs', 'xf', 'valuef', 'log10_f', 'x16', 'value16', 'log10_16', 'xb', 'valueb', 'log10_b']
+  rows: 75966
+  distinct n: 33 range: (0, 32)
+  distinct x: 2302 range: (28.989337738820684, 3.4028234663852886e+38)
+  value fields: ['value'] 
+  sample row: {'x': '28.989337738820687', 'n': '0', 'value': '0.1645984698859201882425814'}
+C:\Users\myaml\dev\papers-harness-repo\amplification-sweeps\amplification-form\data\reference.csv
+  sha256: 514411570e902bc2320932a8ae6200d46e11d950471994c80c2775871f9a528d
+  header: ['band', 'x', 'f0', 'f1', 'f2', 'f3', 'f4', 'f5', 'f6', 'f7', 'f8', 'f9', 'f10', 'f11', 'f12', 'f13', 'f14', 'f15', 'f16', 'f17', 'f18', 'f19', 'f20', 'f21', 'f22', 'f23', 'f24', 'f25', 'f26', 'f27', 'f28', 'f29', 'f30', 'f31', 'f32']
+  rows: 836
+  distinct n: 0 range: None
+  distinct x: 836 range: (0.0, 11.899848152108483)
+  value fields: ['f0', 'f1', 'f2', 'f3'] ...
+  sample row: {'band': 'A1', 'x': '5e-324', 'f0': '1.00000000000000000000000000000000000000000000000000000000000', 'f1': '0.333333333333333333333333333333333333333333333333333333333333'}
+C:\Users\myaml\dev\papers-harness-repo\amplification-sweeps\product-amplification\data\reference.csv.xz
+  sha256: 8eaff09875d7cc3b7e4ff4605a2260b21415c87af015c75f2f0b7935a7f1789e
+  header: ['band', 'x', 'f0', 'f1', 'f2', 'f3', 'f4', 'f5', 'f6', 'f7', 'f8', 'f9', 'f10', 'f11', 'f12', 'f13', 'f14', 'f15', 'f16', 'f17', 'f18', 'f19', 'f20', 'f21', 'f22', 'f23', 'f24', 'f25', 'f26', 'f27', 'f28', 'f29', 'f30', 'f31', 'f32']
+  rows: 9352
+  distinct n: 0 range: None
+  distinct x: 9352 range: (0.0, 11.899848152108483)
+  value fields: ['f0', 'f1', 'f2', 'f3'] ...
+  sample row: {'band': 'A1', 'x': '5e-324', 'f0': '1.00000000000000000000000000000000000000000000000000000000000', 'f1': '0.333333333333333333333333333333333333333333333333333333333333'}
+C:\Users\myaml\dev\papers-harness-repo\amplification-sweeps\held-out\data\reference.csv
+  sha256: cd8e16761db6e47563550d3f375d0747c1474d10d160ce77388656d097e7c09d
+  header: ['band', 'x', 'f0', 'f1', 'f2', 'f3', 'f4', 'f5', 'f6', 'f7', 'f8', 'f9', 'f10', 'f11', 'f12', 'f13', 'f14', 'f15', 'f16', 'f17', 'f18', 'f19', 'f20', 'f21', 'f22', 'f23', 'f24', 'f25', 'f26', 'f27', 'f28', 'f29', 'f30', 'f31', 'f32']
+  rows: 1300
+  distinct n: 0 range: None
+  distinct x: 1300 range: (2.1645697692490075e-11, 11.89984815208684)
+  value fields: ['f0', 'f1', 'f2', 'f3'] ...
+  sample row: {'band': 'A1', 'x': '4.329139538498015e-11', 'f0': '0.999999999985569534871860698153529986137623589083757262516642', 'f1': '0.333333333324675054256471171024472452224887267690209798800549'}
+C:\Users\myaml\dev\papers-harness-repo\amplification-sweeps\seed-spliced\data\reference.csv
+  sha256: 514411570e902bc2320932a8ae6200d46e11d950471994c80c2775871f9a528d
+  header: ['band', 'x', 'f0', 'f1', 'f2', 'f3', 'f4', 'f5', 'f6', 'f7', 'f8', 'f9', 'f10', 'f11', 'f12', 'f13', 'f14', 'f15', 'f16', 'f17', 'f18', 'f19', 'f20', 'f21', 'f22', 'f23', 'f24', 'f25', 'f26', 'f27', 'f28', 'f29', 'f30', 'f31', 'f32']
+  rows: 836
+  distinct n: 0 range: None
+  distinct x: 836 range: (0.0, 11.899848152108483)
+  value fields: ['f0', 'f1', 'f2', 'f3'] ...
+  sample row: {'band': 'A1', 'x': '5e-324', 'f0': '1.00000000000000000000000000000000000000000000000000000000000', 'f1': '0.333333333333333333333333333333333333333333333333333333333333'}
