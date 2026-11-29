@@ -1,0 +1,42 @@
+{
+ "record": "836-grid comparison classification and tighter-radius rescoring",
+ "theta0": 1.0855252345349333,
+ "comparisons": 132,
+ "measured_ties": 6,
+ "strict": 126,
+ "truncation_reversals": 24,
+ "truncation_ties": 34,
+ "truncation_agreeing": 68,
+ "certified_separations": 0,
+ "oracle_separations": 46,
+ "oracle_wrong_direction": 0,
+ "decisions": 65,
+ "structural": 14,
+ "width_blocked": 51,
+ "oracle_51_separations": 35,
+ "oracle_51_not_separated": 16,
+ "sign_separations_65": 24,
+ "hybrid_separations_65": 39,
+ "loser_lower_endpoint_zero_65": 42,
+ "baseline": {
+  "product": 97,
+  "recursed": 29,
+  "tie": 6
+ },
+ "b1_orders_17_32": {
+  "absolute": {
+   "product": 10,
+   "ship": 3,
+   "tie": 3
+  },
+  "relative": {
+   "product": 14,
+   "ship": 2,
+   "tie": 0
+  }
+ },
+ "shared_fit": {
+  "cells": 9676,
+  "different": 7006
+ }
+}
