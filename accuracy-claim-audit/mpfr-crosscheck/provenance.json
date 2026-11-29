@@ -1,0 +1,464 @@
+{
+  "record": "MPFR/Arb cross-check of the Boys reference values behind Papers A and C",
+  "purpose": "Independent check of the reference route. Not a new accuracy claim. No deposited value was adjusted.",
+  "created_local": "2026-11-10T16:16:38",
+  "environment": {
+    "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "gmpy2": "2.3.1",
+    "mpfr": "MPFR 4.2.2",
+    "mpc": "MPC 1.4.0",
+    "python_flint": "0.9.0",
+    "arb_prec_bits": 500,
+    "arb_prec_decimal_digits": 150.5149978319906
+  },
+  "repositories": {
+    "boys": {
+      "path": "C:\\Users\\myaml\\dev\\_boys-library",
+      "head": "dd8cd1a456b1c526351f5dfc2ea96ea9cefffe76",
+      "describe": "v5.3.0-1-gdd8cd1a-dirty",
+      "tag_v5_3_1": "d1e63f71c6f2501aecc6340e31216a42c2a390b9",
+      "dirty_entries": 40,
+      "note": "The dirty state is pre-existing. The three input files are byte-identical to their v5.3.1 blobs."
+    },
+    "papers_harness": {
+      "path": "C:\\Users\\myaml\\dev\\papers-harness-repo",
+      "head": "ce81388caf68628d96901a4d2f9f343bb018b55a",
+      "describe": "v1.0.35-1-gce81388-dirty",
+      "input_files_clean_at_head": {
+        "amplification-sweeps/amplification-form/data/reference.csv": true,
+        "amplification-sweeps/product-amplification/first-sweep-9353/sweeps/product_amplification/data/reference.csv": true,
+        "amplification-sweeps/held-out/data/reference.csv": true,
+        "boys-crossover/r4-and-9353/r4-cells.csv": true,
+        "coefficient-count-sweep/results-second-instance-f1/f1_validation.json": true,
+        "amplification-sweeps/product-amplification/data/reference.csv.xz": true
+      },
+      "note": "The harness working tree has pre-existing changes. This record is a new untracked directory."
+    }
+  },
+  "arb_install": {
+    "wheel": "C:\\Users\\myaml\\dev\\_mpfr-crosscheck\\wheelhouse\\python_flint-0.9.0-cp314-cp314-win_amd64.whl",
+    "wheel_sha256": "1c32c16bb7119ae200a138558cd5d41e61efab8a94b2a967e7168c9e04797ec6",
+    "target": "C:\\Users\\myaml\\dev\\_mpfr-crosscheck\\arbenv",
+    "note": "Installed only into the scratch tree; the system Python was not changed."
+  },
+  "inputs": [
+    {
+      "label": "boys_reference.csv",
+      "repository": "boys",
+      "path": "C:\\Users\\myaml\\dev\\_boys-library\\tests\\data\\boys_reference.csv",
+      "role": "45-digit committed grid (88 arguments, 33 orders)",
+      "sha256": "e25cf343be108c21842f5590aa98cf73d32faa6bf772862cd8afcf39772f17e8",
+      "bytes": 199657,
+      "sha256_at_tag_v5_3_1": "e25cf343be108c21842f5590aa98cf73d32faa6bf772862cd8afcf39772f17e8",
+      "byte_identical_to_tag_v5_3_1": true
+    },
+    {
+      "label": "boys_accuracy_gate_reference.csv",
+      "repository": "boys",
+      "path": "C:\\Users\\myaml\\dev\\_boys-library\\tests\\data\\boys_accuracy_gate_reference.csv",
+      "role": "25-digit accuracy gate (1,797 arguments, 33 orders)",
+      "sha256": "a2a667ce4d8bfdba12bd902d76e1e1bc1ee607965ca74d7da6a49aaf2ddcd678",
+      "bytes": 11103414,
+      "sha256_at_tag_v5_3_1": "a2a667ce4d8bfdba12bd902d76e1e1bc1ee607965ca74d7da6a49aaf2ddcd678",
+      "byte_identical_to_tag_v5_3_1": true
+    },
+    {
+      "label": "boys_far_gate_reference.csv",
+      "repository": "boys",
+      "path": "C:\\Users\\myaml\\dev\\_boys-library\\tests\\data\\boys_far_gate_reference.csv",
+      "role": "25-digit far gate (2,302 arguments, 33 orders)",
+      "sha256": "3ab4f11ebb44f062b484ecd9e065ea4bdb1b20b7ee73bc6b14309f277f6469d7",
+      "bytes": 13519212,
+      "sha256_at_tag_v5_3_1": "3ab4f11ebb44f062b484ecd9e065ea4bdb1b20b7ee73bc6b14309f277f6469d7",
+      "byte_identical_to_tag_v5_3_1": true
+    },
+    {
+      "label": "amplification_reference.csv",
+      "repository": "harness",
+      "path": "C:\\Users\\myaml\\dev\\papers-harness-repo\\amplification-sweeps\\amplification-form\\data\\reference.csv",
+      "role": "Paper A 60-digit reference (836 arguments, 33 orders)",
+      "sha256": "514411570e902bc2320932a8ae6200d46e11d950471994c80c2775871f9a528d",
+      "bytes": 1825960
+    },
+    {
+      "label": "product_reference.csv",
+      "repository": "harness",
+      "path": "C:\\Users\\myaml\\dev\\papers-harness-repo\\amplification-sweeps\\product-amplification\\first-sweep-9353\\sweeps\\product_amplification\\data\\reference.csv",
+      "role": "Paper A published 60-digit reference (9,353 arguments, 33 orders)",
+      "sha256": "c88a0af5bec51674fcbee78586911855299b1101f78c6fb8487e16fb39e5589b",
+      "bytes": 20588300
+    },
+    {
+      "label": "heldout_reference.csv",
+      "repository": "harness",
+      "path": "C:\\Users\\myaml\\dev\\papers-harness-repo\\amplification-sweeps\\held-out\\data\\reference.csv",
+      "role": "Paper A held-out 60-digit reference (1,300 arguments, 33 orders)",
+      "sha256": "cd8e16761db6e47563550d3f375d0747c1474d10d160ce77388656d097e7c09d",
+      "bytes": 2863953
+    },
+    {
+      "label": "r4_cells.csv",
+      "repository": "harness",
+      "path": "C:\\Users\\myaml\\dev\\papers-harness-repo\\boys-crossover\\r4-and-9353\\r4-cells.csv",
+      "role": "Paper A R4 45-digit subset (2,409 cells)",
+      "sha256": "bb25a9941c2db265b2d3b4dd0bb71c25506fa0d66560a1e29239b6cb5fb3b596",
+      "bytes": 175602
+    },
+    {
+      "label": "paperc_f1_validation.json",
+      "repository": "harness",
+      "path": "C:\\Users\\myaml\\dev\\papers-harness-repo\\coefficient-count-sweep\\results-second-instance-f1\\f1_validation.json",
+      "role": "Paper C F0/F1 validation samples (10 arguments, 25 digits)",
+      "sha256": "03f749180b8538af35fad297ccee14984c3cb55d86d81d9d13391b31ec17f651",
+      "bytes": 9664
+    },
+    {
+      "label": "product_reference_9352.csv.xz",
+      "repository": "harness",
+      "path": "C:\\Users\\myaml\\dev\\papers-harness-repo\\amplification-sweeps\\product-amplification\\data\\reference.csv.xz",
+      "role": "Paper A predecessor 60-digit reference (9,352 arguments, 33 orders)",
+      "sha256": "8eaff09875d7cc3b7e4ff4605a2260b21415c87af015c75f2f0b7935a7f1789e",
+      "bytes": 8590988,
+      "decompressed_sha256": "1e554a3540c6a15535b80f7f2597360bfc3a75919fa71d1496b284f348deb5b9"
+    }
+  ],
+  "runs": [
+    {
+      "name": "self-validation",
+      "runtime_s": 0.3063426000007894,
+      "worst": {
+        "n0_vs_erf": 8.350879110482045e-107,
+        "gamma_vs_series": 4.107871663480178e-100,
+        "leading_vs_series": 8.484251993830621e-88,
+        "identity": 9.13466488622116e-18
+      },
+      "verdict": {
+        "worst_n0_vs_erf_rel": 8.350879110482045e-107,
+        "worst_gamma_vs_series_rel": 4.107871663480178e-100,
+        "worst_leading_vs_series_rel": 8.484251993830621e-88,
+        "worst_identity_rel": 9.13466488622116e-18,
+        "all_witnesses_above_60_digits": true
+      }
+    },
+    {
+      "name": "deposited comparison",
+      "total_runtime_s": 81.209566000005,
+      "total_cells": 413163,
+      "sets": [
+        {
+          "set": "gate",
+          "cells": 12579,
+          "max_rel": 4.939053252445478e-25,
+          "cell": {
+            "n": 20,
+            "x": "8384.6429163002886",
+            "band": "",
+            "deposited": "1.000994856671751936117233e-63",
+            "mpfr": "1.00099485667175193611723250560330974741888487e-63",
+            "rel": 4.939053252445478e-25,
+            "digits": 24.306356291287624,
+            "route": "leading",
+            "dps": 140
+          },
+          "over_half": 0,
+          "over_one": 0,
+          "runtime_s": 3.588169700000435
+        },
+        {
+          "set": "far",
+          "cells": 16114,
+          "max_rel": 4.939053252445478e-25,
+          "cell": {
+            "n": 20,
+            "x": "8384.6429163002886",
+            "band": "",
+            "deposited": "1.000994856671751936117233e-63",
+            "mpfr": "1.00099485667175193611723250560330974741888487e-63",
+            "rel": 4.939053252445478e-25,
+            "digits": 24.306356291287624,
+            "route": "leading",
+            "dps": 140
+          },
+          "over_half": 0,
+          "over_one": 0,
+          "runtime_s": 8.764817200019024
+        },
+        {
+          "set": "boys45",
+          "cells": 2904,
+          "max_rel": 4.650726225906899e-45,
+          "cell": {
+            "n": 8,
+            "x": "10.655106119385133",
+            "band": "",
+            "deposited": "0.0000101871253247383622843590992701469668800285518",
+            "mpfr": "1.0187125324738362284359099270146966880028551847377530914361035846e-05",
+            "rel": 4.650726225906899e-45,
+            "digits": 44.332479225329905,
+            "route": "series",
+            "dps": 125
+          },
+          "over_half": 0,
+          "over_one": 0,
+          "runtime_s": 0.49407549999887124
+        },
+        {
+          "set": "amplification",
+          "cells": 27588,
+          "max_rel": 4.973022223360255e-60,
+          "cell": {
+            "n": 14,
+            "x": "8.924886114081364",
+            "band": "A2",
+            "deposited": "0.0000100162482716705155739681971260246884823017185524881966472685",
+            "mpfr": "1.0016248271670515573968197126024688482301718552488196647268549811025249711218017e-05",
+            "rel": 4.973022223360255e-60,
+            "digits": 59.303379599995374,
+            "route": "series",
+            "dps": 144
+          },
+          "over_half": 0,
+          "over_one": 0,
+          "runtime_s": 5.134977000008803
+        },
+        {
+          "set": "product",
+          "cells": 308649,
+          "max_rel": 5.025976343582139e-60,
+          "cell": {
+            "n": 31,
+            "x": "2.8495020539109395",
+            "band": "A1",
+            "deposited": "0.00100662904232619963433923053410616782115029535788190734048635",
+            "mpfr": "0.0010066290423261996343392305341061678211502953578819073404863550592937534942230653",
+            "rel": 5.025976343582139e-60,
+            "digits": 59.29877955988907,
+            "route": "series",
+            "dps": 142
+          },
+          "over_half": 3,
+          "over_one": 0,
+          "runtime_s": 53.735547399992356
+        },
+        {
+          "set": "heldout",
+          "cells": 42900,
+          "max_rel": 4.923594256978976e-60,
+          "cell": {
+            "n": 21,
+            "x": "0.8754445580652725",
+            "band": "A1",
+            "deposited": "0.0100817528837288068975661765224825755878584020962841159991157",
+            "mpfr": "0.010081752883728806897566176522482575587858402096284115999115650361539401391615029",
+            "rel": 4.923594256978976e-60,
+            "digits": 59.30771774355866,
+            "route": "series",
+            "dps": 141
+          },
+          "over_half": 0,
+          "over_one": 0,
+          "runtime_s": 8.548812299995916
+        },
+        {
+          "set": "r4",
+          "cells": 2409,
+          "max_rel": 4.650726225906899e-45,
+          "cell": {
+            "n": 8,
+            "x": "10.655106119385133",
+            "band": "A2",
+            "deposited": "0.0000101871253247383622843590992701469668800285518",
+            "mpfr": "1.0187125324738362284359099270146966880028551847377530914361035846e-05",
+            "rel": 4.650726225906899e-45,
+            "digits": 44.332479225329905,
+            "route": "series",
+            "dps": 125
+          },
+          "over_half": 0,
+          "over_one": 0,
+          "runtime_s": 0.4646556000225246
+        },
+        {
+          "set": "paperc_f1",
+          "cells": 20,
+          "max_rel": 2.9083494477645962e-25,
+          "cell": {
+            "n": 1,
+            "x": "43.899848152108487",
+            "band": "F1_reference",
+            "deposited": "0.001523422683811539752854469",
+            "mpfr": "0.00152342268381153975285446944306455211753507898",
+            "rel": 2.9083494477645962e-25,
+            "digits": 24.536353412765514,
+            "route": "series",
+            "dps": 140
+          },
+          "over_half": 0,
+          "over_one": 0,
+          "runtime_s": 0.012998399994103238
+        }
+      ]
+    },
+    {
+      "name": "arb",
+      "cells": 279,
+      "max_series": 0.0,
+      "max_leading": 8.484251993830621e-88,
+      "over_bound": 0,
+      "runtime_s": 0.4091056000033859
+    }
+  ],
+  "commands_txt": "commands.txt",
+  "readme": "README.md",
+  "files": {
+    "commands.txt": {
+      "sha256": "38b7b3567200b17ecadfed36734af03ede885ca40753ec09a2824eb300d4c573",
+      "bytes": 4582
+    },
+    "logs/arb.log": {
+      "sha256": "d8c9559b88713f3635dce2bbf7f8d001414bc5c7b2a9782b279a9fa2810fa77e",
+      "bytes": 2602
+    },
+    "logs/comparison-fullorder.log": {
+      "sha256": "7575d86913e151eba327b00a71b06d72a1a28f3fa2b0b388a2d6b7991dc2635b",
+      "bytes": 1146
+    },
+    "logs/comparison.log": {
+      "sha256": "62e00b3e37a8e8724e062ee049d34b5d08be86535ddd5fe2ed8e244b31ac5c52",
+      "bytes": 4315
+    },
+    "logs/duplicates.log": {
+      "sha256": "1be0183cf8e54b4f3d23e4d0a974114f66a00dcfb8a4ba8d60070281a93e7980",
+      "bytes": 1741
+    },
+    "logs/scan_inputs.log": {
+      "sha256": "c6a04b158526996c0c1191ce84fa11e45e2841613b0fb1129f40ceeea4d40b13",
+      "bytes": 4439
+    },
+    "logs/self_validation.log": {
+      "sha256": "3674b39141525e948fe04b702551afc9e32a4237c333af0902adefa267b51e98",
+      "bytes": 2721
+    },
+    "README.md": {
+      "sha256": "73f225f8f8a27923527aacfb76acff5f7c1feb038110979752465dadc271442f",
+      "bytes": 15528
+    },
+    "results/amplification_comparisons.csv.xz": {
+      "sha256": "df22a2565f2decac2ff1d32d8c00438e51d26909a2f5bbd1af97b97bab5d05a3",
+      "bytes": 1347644
+    },
+    "results/arb_comparisons.csv": {
+      "sha256": "83d947f06700e4978fb83dfb65c73dff67f7748dbd1ebad04bda8e10a39a2b04",
+      "bytes": 130946
+    },
+    "results/arb_summary.json": {
+      "sha256": "ec1c10839f289190345af890b9a258141c5c599ba8a0d8f2381c2fdd7b50a0b4",
+      "bytes": 5747
+    },
+    "results/boys45_comparisons.csv": {
+      "sha256": "958c56efb518eb9525ab5721e5e03bf3bea4b04b53cba22339a865055c6aa3d1",
+      "bytes": 614817
+    },
+    "results/comparison_summary.json": {
+      "sha256": "ff20c6796e5cc2c9526e9a336a30fa563aa66dd4e6f5d9c73bcda2ead23f357e",
+      "bytes": 37485
+    },
+    "results/far_comparisons.csv": {
+      "sha256": "d6a93008c24f9270de0e980fe481faaecf45fd28c9a132cac2df843fec7e88fd",
+      "bytes": 2720778
+    },
+    "results/gate_comparisons.csv": {
+      "sha256": "5bcc07d0299f45d7df9a2d2756205a846c39751dc5f29efd6ada784cea9fb1db",
+      "bytes": 2165872
+    },
+    "results/heldout_comparisons.csv.xz": {
+      "sha256": "487bdc3e2363806c59d0df4da1b7d016ee11e1e0754fe5bada27bce66e72a334",
+      "bytes": 2077616
+    },
+    "results/paperc_f1_comparisons.csv": {
+      "sha256": "f76fbbace45de167719f6b9af56198116977d2de0ac9b114853b2fb3c1d6af12",
+      "bytes": 3590
+    },
+    "results/product_comparisons.csv.xz": {
+      "sha256": "1fd4d70477bc1dc00ceeb15358905276079b6532520be212467c04216f8f0be3",
+      "bytes": 14958932
+    },
+    "results/r4_comparisons.csv": {
+      "sha256": "04c44be752649752c200ceaf44f84f23a095752a14a52025ffeecaac7786c3f3",
+      "bytes": 504642
+    },
+    "results/self_validation.json": {
+      "sha256": "35cb7c64b2ed4d47894607cbd378e66f471ac32da19f5f72a177e81195051160",
+      "bytes": 10317
+    },
+    "results-fullorder/comparison_summary.json": {
+      "sha256": "d5be334ff49694c5365e718948672255f6c8e8c548525712d1bd13355245c40c",
+      "bytes": 9817
+    },
+    "results-fullorder/far_comparisons.csv.xz": {
+      "sha256": "66f76b08e3e05542ef3e0f4b700b0537d7f942e99e6bb5829ae63b08c7494b66",
+      "bytes": 2531424
+    },
+    "results-fullorder/gate_comparisons.csv.xz": {
+      "sha256": "5173889c6e42b8cef090056c4f808f19ef23f9336c59c3b634a2ed047ab2818a",
+      "bytes": 1960980
+    },
+    "scripts/boys_mpfr.py": {
+      "sha256": "83f2990631eac2838e073e2f1ac0f7868c586294483ada095efcf7613b684d7b",
+      "bytes": 14429
+    },
+    "scripts/check_duplicates.py": {
+      "sha256": "14a037489906533a577d60fbd505b24e7b13a40880289280a67250a5e40c3be5",
+      "bytes": 2535
+    },
+    "scripts/compare_arb.py": {
+      "sha256": "e8f01fc9467c54e2bdc3158b26d4b150c29df3e1be105dc8c410192d8811c463",
+      "bytes": 10294
+    },
+    "scripts/compare_references.py": {
+      "sha256": "f36bacd81a1c4ef1ff997516781aa4d045f2429d10ed7c0fefce0f2ef35d6131",
+      "bytes": 17154
+    },
+    "scripts/extract_record_numbers.py": {
+      "sha256": "7af662126d1851dc34c534681c75d70a2268933c20b5e54a8445b935ddb304dc",
+      "bytes": 1832
+    },
+    "scripts/inspect_arb.py": {
+      "sha256": "f5e65027d0569daff64ba2b357fff75792aea7e3bb1357be35201d2fba127656",
+      "bytes": 1376
+    },
+    "scripts/inspect_over_half.py": {
+      "sha256": "9a1cb00fb774e844259cbead3d012e60a2718ef139bdf1e56404b68c4415608a",
+      "bytes": 854
+    },
+    "scripts/inspect_paperc.py": {
+      "sha256": "415f7f849d86b021399e91afd5814d4fa3c2872887adcae2cb9ab0497190488e",
+      "bytes": 795
+    },
+    "scripts/make_record.py": {
+      "sha256": "1f667a87a752986843ab3589898f5b11f691397abc11a3da05bb0262733fa73e",
+      "bytes": 13571
+    },
+    "scripts/probe_arb3.py": {
+      "sha256": "c947cc030e2acd3259e2fc5222f203764854300807942b10d530d21263ffb64a",
+      "bytes": 1255
+    },
+    "scripts/probe_arb_extremes.py": {
+      "sha256": "29a65f183ea72efec76d0d9011c9e1826fb6435a27162349b91041c8670b65e2",
+      "bytes": 1175
+    },
+    "scripts/probe_mpfr.py": {
+      "sha256": "36fe7dd2e85f17d4aaade2e2ed91f39241c40571a9dba12a1cdc5b3148048ae1",
+      "bytes": 758
+    },
+    "scripts/refresh_record_manifest.py": {
+      "sha256": "7b3524382adb2c4f21a9a0435e5acab0cb59bf78c04a43ddbe25fe161de9e009",
+      "bytes": 1157
+    },
+    "scripts/scan_inputs.py": {
+      "sha256": "0f49aaba43a67fb240321dcbc30c73152b28670fe82b4f45e2d1d79399fb8fe5",
+      "bytes": 2281
+    }
+  }
+}

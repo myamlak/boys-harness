@@ -1,0 +1,24 @@
+
+=== gate: C:\Users\myaml\dev\_boys-library\tests\data\boys_accuracy_gate_reference.csv
+    250/1797 arguments, 8250 cells, 1.6s
+    500/1797 arguments, 16500 cells, 3.1s
+    750/1797 arguments, 24750 cells, 5.1s
+    1000/1797 arguments, 33000 cells, 6.2s
+    1250/1797 arguments, 41250 cells, 9.1s
+    1500/1797 arguments, 49500 cells, 10.6s
+    1750/1797 arguments, 57750 cells, 11.1s
+  cells=59301 max_rel=4.944563e-25 (16, x=11.235743927045055) over half=0 over one=0 runtime=11.4s
+
+=== far: C:\Users\myaml\dev\_boys-library\tests\data\boys_far_gate_reference.csv
+    250/2302 arguments, 8250 cells, 5.8s
+    500/2302 arguments, 16500 cells, 8.4s
+    750/2302 arguments, 24750 cells, 11.6s
+    1000/2302 arguments, 33000 cells, 16.6s
+    1250/2302 arguments, 41250 cells, 22.6s
+    1500/2302 arguments, 49500 cells, 23.7s
+    1750/2302 arguments, 57750 cells, 27.0s
+    2000/2302 arguments, 66000 cells, 27.5s
+    2250/2302 arguments, 74250 cells, 28.0s
+  cells=75966 max_rel=4.976318e-25 (7, x=4.5982080672604793e+22) over half=0 over one=0 runtime=28.1s
+
+wrote results-fullorder\comparison_summary.json  total 39.7s

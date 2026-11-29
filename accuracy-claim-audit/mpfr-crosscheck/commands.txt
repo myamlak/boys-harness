@@ -1,0 +1,87 @@
+Exact commands and exit codes
+
+All commands were run with PowerShell on Windows 11. The scripts use absolute
+paths, so the working directory does not matter. This check created only
+untracked files; it did not change any tracked file in either repository. The
+pre-existing working-tree changes in both repositories are described in
+provenance.json.
+
+[stack] exit 0
+  python -c "import gmpy2; print(gmpy2.version(), gmpy2.mpfr_version(), gmpy2.mpc_version())"
+  output: gmpy2 2.3.1, MPFR 4.2.2, MPC 1.4.0
+
+[stack] exit 0
+  python -c "import sys; sys.path.insert(0, r'C:\Users\myaml\dev\_mpfr-crosscheck\arbenv'); import flint; print(flint.__version__)"
+  output: python-flint 0.9.0
+
+[install] reported success
+  python -m pip download python-flint --no-deps --only-binary=:all: -d C:\Users\myaml\dev\_mpfr-crosscheck\wheelhouse
+  output: saved python_flint-0.9.0-cp314-cp314-win_amd64.whl
+
+[install] reported success
+  python -m pip install --no-deps --target C:\Users\myaml\dev\_mpfr-crosscheck\arbenv C:\Users\myaml\dev\_mpfr-crosscheck\wheelhouse\python_flint-0.9.0-cp314-cp314-win_amd64.whl
+  output: Successfully installed python-flint-0.9.0
+
+[validation] exit 0
+  python C:\Users\myaml\dev\_mpfr-crosscheck\scripts\boys_mpfr.py --validate --out C:\Users\myaml\dev\_mpfr-crosscheck\results\self_validation.json
+  output: self_validation.json written; log in logs/self_validation.log
+
+[comparison] exit 0
+  python C:\Users\myaml\dev\_mpfr-crosscheck\scripts\compare_references.py --sets gate,far,boys45,amplification,product,heldout,r4,paperc_f1 --outdir C:\Users\myaml\dev\_mpfr-crosscheck\results --summary C:\Users\myaml\dev\_mpfr-crosscheck\results\comparison_summary.json
+  output: wrote comparison_summary.json, total 81.2 s; log in logs/comparison.log
+  cells: gate 12,579; far 16,114; boys45 2,904; amplification 27,588;
+         product 308,649; heldout 42,900; r4 2,409; paperc_f1 20; total 413,163
+
+[arb] exit 0
+  python C:\Users\myaml\dev\_mpfr-crosscheck\scripts\compare_arb.py --outdir C:\Users\myaml\dev\_mpfr-crosscheck\results --summary C:\Users\myaml\dev\_mpfr-crosscheck\results\arb_summary.json
+  output: 279 cells; series agreement 0 at 140 digits; leading worst 8.484252e-88;
+          log in logs/arb.log
+
+[inputs] exit 0
+  python C:\Users\myaml\dev\_mpfr-crosscheck\scripts\scan_inputs.py
+  output: input grid scan; log in logs/scan_inputs.log
+
+[inputs] exit 0
+  python C:\Users\myaml\dev\_mpfr-crosscheck\scripts\check_duplicates.py
+  output: duplicate record check; log in logs/duplicates.log
+
+[inspection] exit 0
+  python C:\Users\myaml\dev\_mpfr-crosscheck\scripts\inspect_over_half.py product
+  output: the three product cells outside the half-unit bound
+
+[inspection] exit 0
+  python C:\Users\myaml\dev\_mpfr-crosscheck\scripts\inspect_arb.py
+  output: Arb agreement split by route
+
+[inspection] exit 0
+  python C:\Users\myaml\dev\_mpfr-crosscheck\scripts\extract_record_numbers.py
+  output: the numbers used in README.md
+
+[fullorder] exit 0
+  python -I scripts/compare_references.py --sets gate,far --orders all ^
+      --outdir results-fullorder --summary results-fullorder\comparison_summary.json
+  output: gate 59,301 cells, max relative difference 4.944563e-25, 0 over half, 0 over one;
+          far 75,966 cells, max 4.976318e-25, 0 over half, 0 over one;
+          log in logs/comparison-fullorder.log
+
+[revision] exit 0
+  git -C C:\Users\myaml\dev\_boys-library rev-parse HEAD
+  git -C C:\Users\myaml\dev\_boys-library describe --tags --always --dirty
+  git -C C:\Users\myaml\dev\_boys-library rev-parse v5.3.1
+  git -C C:\Users\myaml\dev\_boys-library show v5.3.1:tests/data/boys_reference.csv
+  git -C C:\Users\myaml\dev\_boys-library show v5.3.1:tests/data/boys_accuracy_gate_reference.csv
+  git -C C:\Users\myaml\dev\_boys-library show v5.3.1:tests/data/boys_far_gate_reference.csv
+  git -C C:\Users\myaml\dev\papers-harness-repo rev-parse HEAD
+  git -C C:\Users\myaml\dev\papers-harness-repo describe --tags --always --dirty
+  output: the three Boys input files are byte-identical to their v5.3.1 blobs;
+          the harness input files are clean at HEAD
+
+[record] exit 0
+  python C:\Users\myaml\dev\_mpfr-crosscheck\scripts\make_record.py
+  python C:\Users\myaml\dev\_mpfr-crosscheck\scripts\refresh_record_manifest.py
+  output: this directory; 33 manifest entries
+
+Decompress the large tables before reading:
+  xz -dk results/product_comparisons.csv.xz results/heldout_comparisons.csv.xz ^
+        results/amplification_comparisons.csv.xz ^
+        results-fullorder/gate_comparisons.csv.xz results-fullorder/far_comparisons.csv.xz
