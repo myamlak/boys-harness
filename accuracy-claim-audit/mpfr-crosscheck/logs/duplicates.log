@@ -1,0 +1,18 @@
+﻿=== digests ===
+514411570e902bc2320932a8ae6200d46e11d950471994c80c2775871f9a528d  C:\Users\myaml\dev\papers-harness-repo\amplification-sweeps\amplification-form\data\reference.csv
+514411570e902bc2320932a8ae6200d46e11d950471994c80c2775871f9a528d  C:\Users\myaml\dev\papers-harness-repo\amplification-sweeps\seed-spliced\data\reference.csv
+514411570e902bc2320932a8ae6200d46e11d950471994c80c2775871f9a528d  C:\Users\myaml\dev\papers-harness-repo\amplification-sweeps\product-amplification\first-sweep-9353\sweeps\amplification_form\data\reference.csv
+c88a0af5bec51674fcbee78586911855299b1101f78c6fb8487e16fb39e5589b  C:\Users\myaml\dev\papers-harness-repo\amplification-sweeps\product-amplification\first-sweep-9353\sweeps\product_amplification\data\reference.csv
+8eaff09875d7cc3b7e4ff4605a2260b21415c87af015c75f2f0b7935a7f1789e  C:\Users\myaml\dev\papers-harness-repo\amplification-sweeps\product-amplification\data\reference.csv.xz
+1e554a3540c6a15535b80f7f2597360bfc3a75919fa71d1496b284f348deb5b9  C:\Users\myaml\dev\papers-harness-repo\amplification-sweeps\product-amplification\data\reference.csv.xz (decompressed)
+cd8e16761db6e47563550d3f375d0747c1474d10d160ce77388656d097e7c09d  C:\Users\myaml\dev\papers-harness-repo\amplification-sweeps\held-out\data\reference.csv
+cd8e16761db6e47563550d3f375d0747c1474d10d160ce77388656d097e7c09d  C:\Users\myaml\dev\papers-harness-repo\amplification-sweeps\held-out-v531\data\reference.csv
+
+=== product 9,352 (xz) vs 9,353 (published) ===
+9,352-file rows: 9352; 9,353-file rows: 9353
+missing from big: 0; extra in big: 1
+extra keys: [('A2', '5.949924076054243')]
+value mismatches on shared keys: 0
+
+=== amplification-form vs seed-spliced ===
+rows: 836 vs 836; identical dict: True

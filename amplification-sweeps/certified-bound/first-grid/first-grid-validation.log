@@ -1,0 +1,7 @@
+loaded 9353 reference arguments 308649 cells
+A1 4812 arguments
+A2 4541 arguments
+cells 617298 modes {'exact': 33, 'product': 308649, 'downward': 43296, 'seed': 8040, 'recursed': 125644, 'same-fit': 131636}
+violations 0 worst |r|/C 0.7187499999993462 at ['A1', 0.0, 24, 'ship']
+elapsed 130.2 s
+wrote summary.json
