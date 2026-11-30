@@ -1,0 +1,6 @@
+﻿initial mxcsr=0x1F80 x87=0x0008001F arguments=1300
+final mxcsr=0x1FA0 x87=0x0008001F
+calls=1302 nondefault=0 changed_control_by_call=0
+distinct control: 0x1F80
+distinct status: 0x00 0x20
+distinct x87: 0x0008001F

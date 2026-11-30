@@ -531,3 +531,38 @@ They read each study's own tree and its `tools/ledger.json`; an outsider
 cannot run them without that workspace. The deposited records they check are
 named above. The digest names the revision this manifest was written against,
 not a file in this deposit.
+
+## Paper A evidence additions (2026-11-30)
+
+Three records were added for the Paper A review items on the hypothesis, the
+out-of-sample check and the tables.
+
+The held-out containment test (`amplification-sweeps/certified-bound/held-out-validation/`)
+is the deposited per-cell enclosure test applied to the held-out grid; it
+reports 0 violations in 85,800 cells and a worst measured-to-certified ratio of
+0.569. From that directory:
+
+```sh
+python heldout_containment.py
+```
+
+It needs mpmath and a boys v5.3.2 checkout; the paths are at the top of the
+script. `summary.json` and `heldout-violations.csv` are the record.
+
+The H1 control-state probe (`amplification-sweeps/certified-bound/h1-control-state/`)
+reads MXCSR and the x87 control word before and after each kernel call of a
+held-out evaluation: the control state is the process default on all 1,302
+calls and no call changes it. The build line is in its README; the run log is
+`mxcsr-run.log`.
+
+The table generators (`boys-crossover/table-generators/`) are the manuscript's
+seven scripts. `make_tables_paper_a.py` regenerates nine of the manuscript's
+tables byte-identically from the deposited first-sweep tree:
+
+```sh
+set BOYS_SWEEP_TREE=<deposit>/amplification-sweeps/product-amplification/first-sweep-9353/sweeps/product_amplification
+python make_tables_paper_a.py
+```
+
+The other six scripts and the deposit paths that correspond to their inputs
+are tabulated in `boys-crossover/table-generators/README.md`.
