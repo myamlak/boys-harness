@@ -1,0 +1,129 @@
+#!/usr/bin/env python3
+"""Emit the compact result summary of the main text.
+
+Reads
+
+    sweeps/product_amplification/results/band_summary.csv
+    sweeps/amplification_form/results/prediction.csv
+    sweeps/held-out/results/prediction_heldout.csv
+
+and the certified-bound record under the harness checkout,
+``amplification-sweeps/certified-bound/results/certify.log``.  The harness
+checkout is found as the checker finds it: the ``PAPER_A_HARNESS`` environment
+variable, then the sibling checkout.  Writes ``tables/result-summary.tex``,
+the body rows of the table at the start of Section 5.
+
+The rows are aggregates the sections below state one at a time.  A record
+that does not carry the expected count stops the run; nothing is retyped.
+"""
+
+import csv
+import math
+import os
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+BASE = HERE / "sweeps"
+TARGET = HERE / "tables" / "result-summary.tex"
+
+S = {}
+
+
+def ratio(band, metric):
+    for row in csv.DictReader(
+            open(BASE / "product_amplification/results/band_summary.csv",
+                 newline="")):
+        if row["band"] == band and row["metric"] == metric:
+            return float(row["ratio_of_band_worsts"])
+    raise SystemExit("no band summary row for %s %s" % (band, metric))
+
+
+def score(path, state_column="state"):
+    rows = list(csv.DictReader(open(path, newline="")))
+    commits = [row for row in rows if row[state_column] != "abstain"]
+    correct = sum(1 for row in commits if row["right_where_committed"] == "1")
+    abstains = len(rows) - len(commits)
+    if correct != len(commits):
+        raise SystemExit("%s: %d of %d commitments right"
+                         % (path, correct, len(commits)))
+    return len(rows), len(commits), correct, abstains
+
+
+def harness_root():
+    env = os.environ.get("PAPER_A_HARNESS")
+    candidates = [Path(env)] if env else []
+    candidates += [HERE.parents[1] / "papers-harness-repo",
+                   Path.home() / "dev" / "papers-harness-repo"]
+    for candidate in candidates:
+        if (candidate / "amplification-sweeps").is_dir():
+            return candidate
+    raise SystemExit("no harness checkout; set PAPER_A_HARNESS")
+
+
+def certified():
+    log = (harness_root() / "amplification-sweeps" / "certified-bound"
+           / "results" / "certify.log").read_text(encoding="utf-8")
+    cells = re.search(r"cells (\d+) modes", log)
+    validation = re.search(
+        r"validation: violations (\d+) worst \|r\|/C ([0-9.]+)", log)
+    model = re.search(r"model-cell counts \{([^}]*)\}", log)
+    if not (cells and validation and model):
+        raise SystemExit("certify.log does not carry the expected lines")
+    counts = dict(re.findall(r"'([a-z_]+)': (\d+)", model.group(1)))
+    return (int(cells.group(1)), int(validation.group(1)),
+            validation.group(2), int(counts["all_overlap"]),
+            int(counts["committed"]))
+
+
+def main():
+    B1a, B1r = ratio("A1", "absolute"), ratio("A1", "relative")
+    B2a, B2r = ratio("A2", "absolute"), ratio("A2", "relative")
+    dev_rows, dev_commits, dev_right, dev_abstains = score(
+        BASE / "amplification_form/results/prediction.csv")
+    if dev_rows != 132:
+        raise SystemExit("development record has %d rows" % dev_rows)
+    held_rows, held_commits, held_right, held_abstains = score(
+        BASE / "held-out/results/prediction_heldout.csv")
+    if held_rows != 132:
+        raise SystemExit("held-out record has %d rows" % held_rows)
+    cells, violations, worst, comparisons, commitments = certified()
+    cells_text = format(cells, ",").replace(",", "\\,")
+
+    exponent = int(math.floor(math.log10(B2r)))
+    B2r_text = "%.3f\\times10^{%d}" % (B2r / 10.0 ** exponent, exponent)
+    rows = [
+        "Accuracy, first experiment & the product-form evaluator's worst is smaller at the band "
+        "level in both bands and both metrics: by %.2f and %.1f in B1 and "
+        "%.1f and $%s$ in B2 (absolute, relative)\\\\"
+        % (B1a, B1r, B2a, B2r_text),
+        "Decision rule, second experiment & %d comparisons with a named winner, "
+        "all %d agreeing with the measured ordering, and %d declines\\\\"
+        % (dev_commits, dev_right, dev_abstains),
+        "Decision rule, held-out grid & %d comparisons with a named winner, "
+        "all %d agreeing with the whole-band ordering, and %d declines\\\\"
+        % (held_commits, held_right, held_abstains),
+        "Enclosure, validation & %s test points, %d violations, worst "
+        "measured-to-certified-radius ratio %.3f\\\\"
+        % (cells_text, violations, float(worst)),
+        "Enclosure, comparisons & %d band-metric comparisons, %d certified "
+        "orderings\\\\" % (comparisons, 0),
+    ]
+    if (cells, commitments) != (55176, 65):
+        raise SystemExit("certificate counts %d cells, %d commitments"
+                         % (cells, commitments))
+    TARGET.write_text(
+        "% generated by make_result_summary.py from the first and second\n"
+        "% experiment records, the held-out record and the certified-bound record\n"
+        + "\n".join(rows) + "\n\\bottomrule\n")
+    print("wrote", TARGET)
+    print("ratios %.2f %.1f %.1f %.1f" % (B1a, B1r, B2a, B2r))
+    print("dev %d/%d/%d held %d/%d/%d cert %d %d %s %d/%d"
+          % (dev_commits, dev_right, dev_abstains,
+             held_commits, held_right, held_abstains,
+             cells, violations, worst, 0, comparisons))
+
+
+if __name__ == "__main__":
+    sys.exit(main())
