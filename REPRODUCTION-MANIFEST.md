@@ -556,7 +556,9 @@ calls and no call changes it. The build line is in its README; the run log is
 `mxcsr-run.log`.
 
 The table generators (`boys-crossover/table-generators/`) are the manuscript's
-seven scripts. `make_tables_paper_a.py` regenerates nine of the manuscript's
+eight scripts, including `make_result_summary.py`, whose labels the Paper A
+review found hand-edited in the generated table.
+`make_tables_paper_a.py` regenerates nine of the manuscript's
 tables byte-identically from the deposited first-sweep tree:
 
 ```sh

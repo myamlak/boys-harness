@@ -35,6 +35,7 @@ deposit directory (the scripts name their source files at the top).
 | `make_prediction_record.py` | `sweeps/amplification_form/results/prediction_record.csv` | `amplification-sweeps/amplification-form/results/` |
 | `make_seedfit_score.py` | `sweeps/seed-spliced/results/per_order.csv` | `amplification-sweeps/seed-spliced/results/` |
 | `make_worked_example.py` | `sweeps/amplification_form/{data/reference.csv, results/cells.csv, results/prediction_record.csv}` | `amplification-sweeps/amplification-form/` |
+| `make_result_summary.py` | `sweeps/product_amplification/results/band_summary.csv`, `sweeps/amplification_form/results/prediction.csv`, `sweeps/held-out/results/prediction_heldout.csv`, and `$PAPER_A_HARNESS/amplification-sweeps/certified-bound/results/certify.log` | `amplification-sweeps/product-amplification/first-sweep-9353/sweeps/product_amplification/results/`, `amplification-sweeps/amplification-form/results/`, `amplification-sweeps/held-out/results/` |
 | `make_tables.py` | the first sweep's `results/` and `data/documented.csv`; in the manuscript, a local `sweeps/` copy | `amplification-sweeps/product-amplification/first-sweep-9353/sweeps/product_amplification/` |
 
 The table files themselves are not deposited here: the manuscript's `tables/`
