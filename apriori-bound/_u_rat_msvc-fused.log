@@ -1,0 +1,13 @@
+build fused rows 9504
+horner        exact-division       accurate n=  792 maxR/F0 3.449e-16 at n=0 x=4.00000 g=2.121e-17 R=1.528e-16 minR/g 1.514 under 0 zero 0
+horner        exact-division       fast     n=  792 maxR/F0 3.449e-16 at n=0 x=4.00000 g=2.121e-17 R=1.528e-16 minR/g 1.514 under 0 zero 0
+horner        plain-reciprocal     accurate n=  792 maxR/F0 3.449e-16 at n=0 x=4.00000 g=2.121e-17 R=1.528e-16 minR/g 1.514 under 0 zero 0
+horner        plain-reciprocal     fast     n=  792 maxR/F0 3.449e-16 at n=0 x=4.00000 g=2.121e-17 R=1.528e-16 minR/g 1.514 under 0 zero 0
+horner        refined-reciprocal   accurate n=  792 maxR/F0 3.449e-16 at n=0 x=4.00000 g=2.121e-17 R=1.528e-16 minR/g 1.514 under 0 zero 0
+horner        refined-reciprocal   fast     n=  792 maxR/F0 3.449e-16 at n=0 x=4.00000 g=2.121e-17 R=1.528e-16 minR/g 1.514 under 0 zero 0
+split-clenshaw exact-division       accurate n=  792 maxR/F0 3.449e-16 at n=0 x=4.00000 g=2.121e-17 R=1.528e-16 minR/g 1.514 under 0 zero 0
+split-clenshaw exact-division       fast     n=  792 maxR/F0 3.449e-16 at n=0 x=4.00000 g=2.121e-17 R=1.528e-16 minR/g 1.514 under 0 zero 0
+split-clenshaw plain-reciprocal     accurate n=  792 maxR/F0 3.449e-16 at n=0 x=4.00000 g=2.121e-17 R=1.528e-16 minR/g 1.514 under 0 zero 0
+split-clenshaw plain-reciprocal     fast     n=  792 maxR/F0 3.449e-16 at n=0 x=4.00000 g=2.121e-17 R=1.528e-16 minR/g 1.514 under 0 zero 0
+split-clenshaw refined-reciprocal   accurate n=  792 maxR/F0 3.449e-16 at n=0 x=4.00000 g=2.121e-17 R=1.528e-16 minR/g 1.514 under 0 zero 0
+split-clenshaw refined-reciprocal   fast     n=  792 maxR/F0 3.449e-16 at n=0 x=4.00000 g=2.121e-17 R=1.528e-16 minR/g 1.514 under 0 zero 0

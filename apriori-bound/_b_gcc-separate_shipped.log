@@ -1,0 +1,13 @@
+build separate partition shipped
+horner        exact-division       accurate maxR/F0 5.167e-15 at n=32 x=12.0000 g=1.191e-16 R=1.322e-15 minR/g 8.260
+horner        exact-division       fast     maxR/F0 4.538e-15 at n=32 x=12.0000 g=1.250e-16 R=1.161e-15 minR/g 8.260
+horner        plain-reciprocal     accurate maxR/F0 6.313e-15 at n=32 x=12.0000 g=1.643e-16 R=1.615e-15 minR/g 8.260
+horner        plain-reciprocal     fast     maxR/F0 5.684e-15 at n=32 x=12.0000 g=1.644e-16 R=1.454e-15 minR/g 8.260
+horner        refined-reciprocal   accurate maxR/F0 5.167e-15 at n=32 x=12.0000 g=1.191e-16 R=1.322e-15 minR/g 8.260
+horner        refined-reciprocal   fast     maxR/F0 4.538e-15 at n=32 x=12.0000 g=1.250e-16 R=1.161e-15 minR/g 8.260
+split-clenshaw exact-division       accurate maxR/F0 5.493e-15 at n=32 x=12.0000 g=1.211e-16 R=1.405e-15 minR/g 11.326
+split-clenshaw exact-division       fast     maxR/F0 4.864e-15 at n=32 x=12.0000 g=1.270e-16 R=1.244e-15 minR/g 9.800
+split-clenshaw plain-reciprocal     accurate maxR/F0 6.639e-15 at n=32 x=12.0000 g=1.662e-16 R=1.699e-15 minR/g 10.221
+split-clenshaw plain-reciprocal     fast     maxR/F0 6.010e-15 at n=32 x=12.0000 g=1.663e-16 R=1.538e-15 minR/g 9.246
+split-clenshaw refined-reciprocal   accurate maxR/F0 5.493e-15 at n=32 x=12.0000 g=1.211e-16 R=1.405e-15 minR/g 11.326
+split-clenshaw refined-reciprocal   fast     maxR/F0 4.864e-15 at n=32 x=12.0000 g=1.270e-16 R=1.244e-15 minR/g 9.800

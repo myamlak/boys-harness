@@ -1,0 +1,25 @@
+build separate rows 7128
+narrow   horner        exact-division       accurate n=  297 maxR/F0 6.497e-15 at n=32 x=12.00000 g=4.199e-17 R=1.662e-15 minR/g 6.487 under 0 zero 0
+narrow   horner        exact-division       fast     n=  297 maxR/F0 5.868e-15 at n=32 x=12.00000 g=3.131e-17 R=1.501e-15 minR/g 6.487 under 0 zero 0
+narrow   horner        plain-reciprocal     accurate n=  297 maxR/F0 7.643e-15 at n=32 x=12.00000 g=1.106e-16 R=1.955e-15 minR/g 6.487 under 0 zero 0
+narrow   horner        plain-reciprocal     fast     n=  297 maxR/F0 7.014e-15 at n=32 x=12.00000 g=6.617e-17 R=1.794e-15 minR/g 6.487 under 0 zero 0
+narrow   horner        refined-reciprocal   accurate n=  297 maxR/F0 6.497e-15 at n=32 x=12.00000 g=4.199e-17 R=1.662e-15 minR/g 6.487 under 0 zero 0
+narrow   horner        refined-reciprocal   fast     n=  297 maxR/F0 5.868e-15 at n=32 x=12.00000 g=3.131e-17 R=1.501e-15 minR/g 6.487 under 0 zero 0
+narrow   split-clenshaw exact-division       accurate n=  297 maxR/F0 6.497e-15 at n=32 x=12.00000 g=4.199e-17 R=1.662e-15 minR/g 6.487 under 0 zero 0
+narrow   split-clenshaw exact-division       fast     n=  297 maxR/F0 5.868e-15 at n=32 x=12.00000 g=3.131e-17 R=1.501e-15 minR/g 6.487 under 0 zero 0
+narrow   split-clenshaw plain-reciprocal     accurate n=  297 maxR/F0 7.643e-15 at n=32 x=12.00000 g=1.106e-16 R=1.955e-15 minR/g 6.487 under 0 zero 0
+narrow   split-clenshaw plain-reciprocal     fast     n=  297 maxR/F0 7.014e-15 at n=32 x=12.00000 g=6.617e-17 R=1.794e-15 minR/g 6.487 under 0 zero 0
+narrow   split-clenshaw refined-reciprocal   accurate n=  297 maxR/F0 6.497e-15 at n=32 x=12.00000 g=4.199e-17 R=1.662e-15 minR/g 6.487 under 0 zero 0
+narrow   split-clenshaw refined-reciprocal   fast     n=  297 maxR/F0 5.868e-15 at n=32 x=12.00000 g=3.131e-17 R=1.501e-15 minR/g 6.487 under 0 zero 0
+shipped  horner        exact-division       accurate n=  297 maxR/F0 1.201e-13 at n=0 x=30.50000 g=1.004e-17 R=1.928e-14 minR/g 556.861 under 0 zero 0
+shipped  horner        exact-division       fast     n=  297 maxR/F0 1.201e-13 at n=0 x=30.50000 g=1.004e-17 R=1.928e-14 minR/g 304.641 under 0 zero 0
+shipped  horner        plain-reciprocal     accurate n=  297 maxR/F0 1.201e-13 at n=0 x=30.50000 g=1.004e-17 R=1.928e-14 minR/g 133.362 under 0 zero 0
+shipped  horner        plain-reciprocal     fast     n=  297 maxR/F0 1.201e-13 at n=0 x=30.50000 g=1.004e-17 R=1.928e-14 minR/g 165.199 under 0 zero 0
+shipped  horner        refined-reciprocal   accurate n=  297 maxR/F0 1.201e-13 at n=0 x=30.50000 g=1.004e-17 R=1.928e-14 minR/g 556.861 under 0 zero 0
+shipped  horner        refined-reciprocal   fast     n=  297 maxR/F0 1.201e-13 at n=0 x=30.50000 g=1.004e-17 R=1.928e-14 minR/g 304.641 under 0 zero 0
+shipped  split-clenshaw exact-division       accurate n=  297 maxR/F0 1.201e-13 at n=0 x=30.50000 g=1.004e-17 R=1.928e-14 minR/g 556.861 under 0 zero 0
+shipped  split-clenshaw exact-division       fast     n=  297 maxR/F0 1.201e-13 at n=0 x=30.50000 g=1.004e-17 R=1.928e-14 minR/g 304.641 under 0 zero 0
+shipped  split-clenshaw plain-reciprocal     accurate n=  297 maxR/F0 1.201e-13 at n=0 x=30.50000 g=1.004e-17 R=1.928e-14 minR/g 133.362 under 0 zero 0
+shipped  split-clenshaw plain-reciprocal     fast     n=  297 maxR/F0 1.201e-13 at n=0 x=30.50000 g=1.004e-17 R=1.928e-14 minR/g 165.199 under 0 zero 0
+shipped  split-clenshaw refined-reciprocal   accurate n=  297 maxR/F0 1.201e-13 at n=0 x=30.50000 g=1.004e-17 R=1.928e-14 minR/g 556.861 under 0 zero 0
+shipped  split-clenshaw refined-reciprocal   fast     n=  297 maxR/F0 1.201e-13 at n=0 x=30.50000 g=1.004e-17 R=1.928e-14 minR/g 304.641 under 0 zero 0
