@@ -1,0 +1,95 @@
+{
+ "criterion": "per-target: |chat_alpha| > delta_alpha + kappa_alpha * eta_Q",
+ "delta": "eq. (12): epsilon * sum_gamma |(Omega^-1)_{alpha gamma}| * mean_D |Phi_gamma|",
+ "per_cell_epsilon": {
+  "fp64": 2e-29,
+  "fp32": 1e-22
+ },
+ "reference_floor_for_comparison": 1e-32,
+ "arms": {
+  "fused": {
+   "fp64": {
+    "paper_epsilon": {
+     "lane": "fp64",
+     "epsilon": 2e-29,
+     "points": 858,
+     "alias_only_per_target": 857,
+     "with_measurement_per_target": 792,
+     "max_target_estimate": 1.3294744484644428e-14,
+     "max_bound_plus_delta": 2.770933467145036e-16
+    },
+    "reference_floor": {
+     "lane": "fp64",
+     "epsilon": 1e-32,
+     "points": 858,
+     "alias_only_per_target": 857,
+     "with_measurement_per_target": 825,
+     "max_target_estimate": 1.3294744484644428e-14,
+     "max_bound_plus_delta": 2.770933467143237e-16
+    }
+   },
+   "fp32": {
+    "paper_epsilon": {
+     "lane": "fp32",
+     "epsilon": 1e-22,
+     "points": 858,
+     "alias_only_per_target": 823,
+     "with_measurement_per_target": 659,
+     "max_target_estimate": 6.584065824396099e-08,
+     "max_bound_plus_delta": 1.710590479234797e-07
+    },
+    "reference_floor": {
+     "lane": "fp32",
+     "epsilon": 1e-32,
+     "points": 858,
+     "alias_only_per_target": 823,
+     "with_measurement_per_target": 732,
+     "max_target_estimate": 6.584065824396099e-08,
+     "max_bound_plus_delta": 1.710590479234788e-07
+    }
+   }
+  },
+  "separate": {
+   "fp64": {
+    "paper_epsilon": {
+     "lane": "fp64",
+     "epsilon": 2e-29,
+     "points": 858,
+     "alias_only_per_target": 857,
+     "with_measurement_per_target": 790,
+     "max_target_estimate": 1.3310096383587437e-14,
+     "max_bound_plus_delta": 2.770933467145036e-16
+    },
+    "reference_floor": {
+     "lane": "fp64",
+     "epsilon": 1e-32,
+     "points": 858,
+     "alias_only_per_target": 857,
+     "with_measurement_per_target": 825,
+     "max_target_estimate": 1.3310096383587437e-14,
+     "max_bound_plus_delta": 2.770933467143237e-16
+    }
+   },
+   "fp32": {
+    "paper_epsilon": {
+     "lane": "fp32",
+     "epsilon": 1e-22,
+     "points": 858,
+     "alias_only_per_target": 821,
+     "with_measurement_per_target": 627,
+     "max_target_estimate": 7.133650745015943e-08,
+     "max_bound_plus_delta": 1.7105904792347972e-07
+    },
+    "reference_floor": {
+     "lane": "fp32",
+     "epsilon": 1e-32,
+     "points": 858,
+     "alias_only_per_target": 821,
+     "with_measurement_per_target": 711,
+     "max_target_estimate": 7.133650745015943e-08,
+     "max_bound_plus_delta": 1.7105904792347882e-07
+    }
+   }
+  }
+ }
+}

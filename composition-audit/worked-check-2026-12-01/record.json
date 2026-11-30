@@ -1,0 +1,515 @@
+{
+  "title": "Worked check of the design theorem (claim-gate article)",
+  "date": "2026-11-25",
+  "command": "python -I worked-check/design_rule_check.py",
+  "working_directory": "papers/claim-gate",
+  "python_version": "3.14.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "script": "worked-check/design_rule_check.py",
+  "script_sha256": "89ce2b1cbcd875ee46983711eef92edca3dff5c271837bde3ff919ea09205930",
+  "script_sha256_note": "SHA-256 of the committed LF blob. On the core.autocrlf=true checkout used here the working-tree copy has CRLF line endings and hashes to e6cbeffe7f10c5a3125a3054bd7cb2aeada9e8a6fcfbc0a123cfbaac873a3bc7. The recorded value is the blob hash, so it is independent of the checkout's line-ending conversion.",
+  "exit_code": 0,
+  "checks_total": 39,
+  "checks_passed": 39,
+  "checks": [
+    {
+      "name": "cube_size",
+      "passed": true,
+      "values": {
+        "cells": 96,
+        "d_pos": 48
+      }
+    },
+    {
+      "name": "d_pos_strength_4_t_plus_3_binary",
+      "passed": true,
+      "values": {
+        "combinations": 240,
+        "expected_count": 2,
+        "failures": 0
+      }
+    },
+    {
+      "name": "d_pos_strength_4_four_binary",
+      "passed": true,
+      "values": {
+        "combinations": 80,
+        "expected_count": 3,
+        "failures": 0
+      }
+    },
+    {
+      "name": "d_pos_strength_exactly_4",
+      "passed": true,
+      "values": {
+        "five_binary_counts": [
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "name": "full_cube_recovery",
+      "passed": true,
+      "values": {
+        "coefficient": "order 2 {B1B2}",
+        "max_deviation": 1.3877787807814457e-17,
+        "placed": 0.1,
+        "tolerance": 1.4e-17
+      }
+    },
+    {
+      "name": "d_pos_alias_identity",
+      "passed": true,
+      "values": {
+        "coefficient": "order 2 {B1B2}",
+        "max_deviation": 1.3877787807814457e-17,
+        "tolerance": 1.4e-17
+      }
+    },
+    {
+      "name": "d_pos_alias_sum",
+      "passed": true,
+      "values": {
+        "aliased_terms": 0,
+        "coefficient": "order 2 {B1B2}",
+        "max_deviation": 1.3877787807814457e-17,
+        "strength": 4,
+        "tolerance": 1.4e-17
+      }
+    },
+    {
+      "name": "positive_coefficient_bound",
+      "passed": true,
+      "values": {
+        "G_w": 1.414213562373095,
+        "N_w": 20,
+        "delta": 0.10000000000000002,
+        "eta": 0.0,
+        "lhs_max": 0.1,
+        "rhs": 0.10000000000000002
+      }
+    },
+    {
+      "name": "positive_per_cell_bound",
+      "passed": true,
+      "values": {
+        "lhs_max": 0.1,
+        "rhs": 2.8284271247461903
+      }
+    },
+    {
+      "name": "unsupported_remainder_unsupported",
+      "passed": true,
+      "values": {
+        "cones": [
+          [
+            "B1",
+            "B2",
+            "T"
+          ],
+          [
+            "B3",
+            "T"
+          ]
+        ],
+        "support": "{B4,B5}"
+      }
+    },
+    {
+      "name": "unsupported_remainder_measured",
+      "passed": true,
+      "values": {
+        "estimate": 0.10000000000000002,
+        "note": "a cone-filtered protocol would omit this nonzero total coefficient",
+        "placed": 0.1
+      }
+    },
+    {
+      "name": "allowance_alias_exact",
+      "passed": true,
+      "values": {
+        "omega": 1.0,
+        "order2_support": "{B4,B5}",
+        "order3_support": "{B1,B2,B3}"
+      }
+    },
+    {
+      "name": "allowance_alias_cancels",
+      "passed": true,
+      "values": {
+        "order2_estimate": 0.0,
+        "order3_estimate": 0.0
+      }
+    },
+    {
+      "name": "allowance_delta",
+      "passed": true,
+      "values": {
+        "article_value": 0.02,
+        "delta": 0.02
+      }
+    },
+    {
+      "name": "allowance_remainder_within_eta",
+      "passed": true,
+      "values": {
+        "G_w": 1.0,
+        "G_w_eta": 0.159,
+        "eta": 0.159,
+        "high_order_weighted": 0.1
+      }
+    },
+    {
+      "name": "allowance_coefficient_bound",
+      "passed": true,
+      "values": {
+        "article_rhs": 0.179,
+        "article_slack": 0.079,
+        "lhs_max": 0.1,
+        "rhs": 0.179,
+        "slack": 0.07899999999999999
+      }
+    },
+    {
+      "name": "negative_fraction_strength_3",
+      "passed": true,
+      "values": {
+        "cells": 16,
+        "combinations": 80,
+        "expected_count": 2,
+        "failures": 0
+      }
+    },
+    {
+      "name": "negative_fraction_not_strength_4",
+      "passed": true,
+      "values": {
+        "four_set_patterns": 8,
+        "generator": "{B1,B2,B3,B5}",
+        "of": 16
+      }
+    },
+    {
+      "name": "negative_alias_cancels",
+      "passed": true,
+      "values": {
+        "estimate_minus": 0.0,
+        "estimate_plus": 0.0,
+        "omega": 1.0,
+        "supports": "{B1,B2} and {B3,B5}"
+      }
+    },
+    {
+      "name": "negative_coefficient_bound_fails",
+      "passed": true,
+      "values": {
+        "article_failure": 0.1,
+        "failure": 0.1,
+        "lhs": 0.1,
+        "rhs": 0.0
+      }
+    },
+    {
+      "name": "negative_allowance_bound_fails",
+      "passed": true,
+      "values": {
+        "article_failure": 0.2,
+        "failure": 0.2,
+        "lhs": 0.2,
+        "rhs": 0.0
+      }
+    },
+    {
+      "name": "d21_design_cells",
+      "passed": true,
+      "values": {
+        "cells": 21,
+        "runs": 21
+      }
+    },
+    {
+      "name": "d21_exact_rank",
+      "passed": true,
+      "values": {
+        "mod_ranks": [
+          21,
+          21,
+          21
+        ],
+        "primes": [
+          1009,
+          2017,
+          3001
+        ]
+      }
+    },
+    {
+      "name": "d21_target_kappa",
+      "passed": true,
+      "values": {
+        "kappa_max": 0.8164965809277267,
+        "sqrt_2_over_3": 0.816496580927726,
+        "sum_G_kappa": 14.000000000000002
+      }
+    },
+    {
+      "name": "d21_kappa_joint",
+      "passed": true,
+      "values": {
+        "kappa_joint": 4.000000000000001,
+        "per_beta": [
+          1.0,
+          2.0,
+          3.0,
+          4.0
+        ]
+      }
+    },
+    {
+      "name": "d21_condition_and_amplification",
+      "passed": true,
+      "values": {
+        "amplification": 14.024284493533195,
+        "gram_condition": 12.000000000000027,
+        "model_condition": 3.4641016151377584
+      }
+    },
+    {
+      "name": "d21_measurement_factors",
+      "passed": true,
+      "values": {
+        "max_target": 8.485281374238571,
+        "sum_targets": 74.11111111111111
+      }
+    },
+    {
+      "name": "d84_design_cells",
+      "passed": true,
+      "values": {
+        "added_cells": [
+          6,
+          18,
+          30,
+          42,
+          54,
+          66,
+          78,
+          90,
+          102,
+          114,
+          126,
+          138
+        ],
+        "runs": 84
+      }
+    },
+    {
+      "name": "d84_exact_rank",
+      "passed": true,
+      "values": {
+        "block_determinant": 12230590463.999992,
+        "block_expected": 12230590464.0,
+        "factor_determinants": [
+          -2.0,
+          -2.0,
+          5.196152422706631
+        ],
+        "mod_ranks": [
+          84,
+          84,
+          84
+        ],
+        "primes": [
+          1009,
+          2017,
+          3001
+        ]
+      }
+    },
+    {
+      "name": "d84_target_kappa",
+      "passed": true,
+      "values": {
+        "kappa_max": 1.0000000000000002,
+        "sum_G_kappa": 75.0
+      }
+    },
+    {
+      "name": "d84_kappa_joint",
+      "passed": true,
+      "values": {
+        "kappa_joint": 4.000000000000001,
+        "per_beta": [
+          1.0,
+          2.0,
+          2.5,
+          3.0,
+          4.0
+        ]
+      }
+    },
+    {
+      "name": "d84_condition_and_amplification",
+      "passed": true,
+      "values": {
+        "amplification": 14.024284493533186,
+        "gram_condition": 12.00000000000002,
+        "model_condition": 3.4641016151377575
+      }
+    },
+    {
+      "name": "d84_measurement_factors",
+      "passed": true,
+      "values": {
+        "max_target": 9.0,
+        "sum_targets": 357.2222222222222
+      }
+    },
+    {
+      "name": "frontier_ratios",
+      "passed": true,
+      "values": {
+        "bounds": [
+          [
+            "fused/fp64/path",
+            1.0029894766922278e-13,
+            1.0140732105608007e-13
+          ],
+          [
+            "separate/fp64/path",
+            1.0034467169691961e-13,
+            1.0140732203519068e-13
+          ],
+          [
+            "fused/fp64/pooled",
+            1.2097505353916478e-13,
+            1.209750535391648e-13
+          ],
+          [
+            "separate/fp64/pooled",
+            1.2090272576834007e-13,
+            1.209027257683401e-13
+          ],
+          [
+            "fused/fp32/path",
+            1.5957691216057325e-06,
+            1.8879530150611235e-06
+          ],
+          [
+            "separate/fp32/path",
+            1.5957691216057325e-06,
+            1.8689464541807369e-06
+          ],
+          [
+            "fused/fp32/pooled",
+            1.5957691216057325e-06,
+            1.90695957594151e-06
+          ],
+          [
+            "separate/fp32/pooled",
+            1.5957691216057325e-06,
+            1.9069595759415099e-06
+          ]
+        ],
+        "fp32_pathwise": [
+          1.619582,
+          1.657322
+        ],
+        "fp32_pooled": [
+          1.635887,
+          1.705403
+        ],
+        "fp64_pathwise": [
+          1.011051,
+          1.011051
+        ],
+        "fp64_pooled": [
+          1.009916,
+          1.009916
+        ],
+        "rows": 8
+      }
+    },
+    {
+      "name": "frontier_term_arithmetic",
+      "passed": true,
+      "values": {
+        "rows_pointwise_above_maxima": 7,
+        "worst_charge_identity": 0.0,
+        "worst_maxima_bracket": 5.219805593018881e-17,
+        "worst_ratio_lower_bound": 0.0
+      }
+    },
+    {
+      "name": "frontier_carrying_matches_record",
+      "passed": true,
+      "values": {
+        "figure_variant": "max over cube cells, reciprocal term included",
+        "fp32": [
+          0.20780581759566288,
+          0.20666238113727337
+        ],
+        "fp64": [
+          0.41987912865556665,
+          0.41843257323907257
+        ],
+        "max_ratio": 0.41987912865556665,
+        "paper_bound": 0.42,
+        "points_above_one": 0
+      }
+    },
+    {
+      "name": "record_check_deviations",
+      "passed": true,
+      "values": {
+        "alias_residuals": [
+          1.45e-29,
+          1.45e-29,
+          8.6e-23,
+          8.28e-23
+        ],
+        "arms": 4,
+        "fp32_max_chat": [
+          5.375867e-08,
+          5.375867e-08
+        ],
+        "fp64_max_chat": [
+          4.354102e-17,
+          4.354102e-17
+        ],
+        "points_above": [
+          857,
+          857,
+          820,
+          821
+        ],
+        "target_maxima": [
+          1.329474e-14,
+          1.33101e-14,
+          6.584066e-08,
+          7.133651e-08
+        ],
+        "worst_relative_deviation": 0.0020670039312023765
+      }
+    },
+    {
+      "name": "record_check_precision_floor",
+      "passed": true,
+      "values": {
+        "fp32_alias_floor": 1e-20,
+        "fp64_alias_floor": 1e-27,
+        "total_points": 858
+      }
+    },
+    {
+      "name": "record_check_signal_margin",
+      "passed": true,
+      "values": {
+        "article_value": 48,
+        "fp64_target_over_eta": 47.979298825788824
+      }
+    }
+  ],
+  "stdout": "worked check of the design theorem (claim-gate article)\none three-level axis T, five two-level axes B1..B5\n\n[PASS] cube_size | cells=96 d_pos=48\n[PASS] d_pos_strength_4_t_plus_3_binary | combinations=240 expected_count=2 failures=0\n[PASS] d_pos_strength_4_four_binary | combinations=80 expected_count=3 failures=0\n[PASS] d_pos_strength_exactly_4 | five_binary_counts=[0, 3]\n[PASS] full_cube_recovery | max_deviation=1.3877787807814457e-17 tolerance=1.4e-17 coefficient='order 2 {B1B2}' placed=0.1\n[PASS] d_pos_alias_identity | max_deviation=1.3877787807814457e-17 tolerance=1.4e-17 coefficient='order 2 {B1B2}'\n[PASS] d_pos_alias_sum | max_deviation=1.3877787807814457e-17 tolerance=1.4e-17 strength=4 aliased_terms=0 coefficient='order 2 {B1B2}'\n[PASS] positive_coefficient_bound | G_w=1.414213562373095 N_w=20 delta=0.10000000000000002 eta=0.0 rhs=0.10000000000000002 lhs_max=0.1\n[PASS] positive_per_cell_bound | lhs_max=0.1 rhs=2.8284271247461903\n[PASS] unsupported_remainder_unsupported | support='{B4,B5}' cones=[['B1', 'B2', 'T'], ['B3', 'T']]\n[PASS] unsupported_remainder_measured | placed=0.1 estimate=0.10000000000000002 note='a cone-filtered protocol would omit this nonzero total coefficient'\n[PASS] allowance_alias_exact | omega=1.0 order2_support='{B4,B5}' order3_support='{B1,B2,B3}'\n[PASS] allowance_alias_cancels | order2_estimate=0.0 order3_estimate=0.0\n[PASS] allowance_delta | delta=0.02 article_value=0.02\n[PASS] allowance_remainder_within_eta | high_order_weighted=0.1 eta=0.159 G_w=1.0 G_w_eta=0.159\n[PASS] allowance_coefficient_bound | lhs_max=0.1 rhs=0.179 slack=0.07899999999999999 article_rhs=0.179 article_slack=0.079\n[PASS] negative_fraction_strength_3 | cells=16 combinations=80 expected_count=2 failures=0\n[PASS] negative_fraction_not_strength_4 | four_set_patterns=8 of=16 generator='{B1,B2,B3,B5}'\n[PASS] negative_alias_cancels | omega=1.0 estimate_plus=0.0 estimate_minus=0.0 supports='{B1,B2} and {B3,B5}'\n[PASS] negative_coefficient_bound_fails | lhs=0.1 rhs=0.0 failure=0.1 article_failure=0.1\n[PASS] negative_allowance_bound_fails | lhs=0.2 rhs=0.0 failure=0.2 article_failure=0.2\n[PASS] d21_design_cells | runs=21 cells=21\n[PASS] d21_exact_rank | mod_ranks=[21, 21, 21] primes=[1009, 2017, 3001]\n[PASS] d21_target_kappa | kappa_max=0.8164965809277267 sqrt_2_over_3=0.816496580927726 sum_G_kappa=14.000000000000002\n[PASS] d21_kappa_joint | kappa_joint=4.000000000000001 per_beta=[1.0, 2.0, 3.0, 4.0]\n[PASS] d21_condition_and_amplification | gram_condition=12.000000000000027 model_condition=3.4641016151377584 amplification=14.024284493533195\n[PASS] d21_measurement_factors | max_target=8.485281374238571 sum_targets=74.11111111111111\n[PASS] d84_design_cells | runs=84 added_cells=[6, 18, 30, 42, 54, 66, 78, 90, 102, 114, 126, 138]\n[PASS] d84_exact_rank | mod_ranks=[84, 84, 84] primes=[1009, 2017, 3001] factor_determinants=[-2.0, -2.0, 5.196152422706631] block_determinant=12230590463.999992 block_expected=12230590464.0\n[PASS] d84_target_kappa | kappa_max=1.0000000000000002 sum_G_kappa=75.0\n[PASS] d84_kappa_joint | kappa_joint=4.000000000000001 per_beta=[1.0, 2.0, 2.5, 3.0, 4.0]\n[PASS] d84_condition_and_amplification | gram_condition=12.00000000000002 model_condition=3.4641016151377575 amplification=14.024284493533186\n[PASS] d84_measurement_factors | max_target=9.0 sum_targets=357.2222222222222\n[PASS] frontier_ratios | rows=8 fp64_pathwise=[1.011051, 1.011051] fp64_pooled=[1.009916, 1.009916] fp32_pathwise=[1.619582, 1.657322] fp32_pooled=[1.635887, 1.705403] bounds=[['fused/fp64/path', 1.0029894766922278e-13, 1.0140732105608007e-13], ['separate/fp64/path', 1.0034467169691961e-13, 1.0140732203519068e-13], ['fused/fp64/pooled', 1.2097505353916478e-13, 1.209750535391648e-13], ['separate/fp64/pooled', 1.2090272576834007e-13, 1.209027257683401e-13], ['fused/fp32/path', 1.5957691216057325e-06, 1.8879530150611235e-06], ['separate/fp32/path', 1.5957691216057325e-06, 1.8689464541807369e-06], ['fused/fp32/pooled', 1.5957691216057325e-06, 1.90695957594151e-06], ['separate/fp32/pooled', 1.5957691216057325e-06, 1.9069595759415099e-06]]\n[PASS] frontier_term_arithmetic | worst_charge_identity=0.0 worst_maxima_bracket=5.219805593018881e-17 worst_ratio_lower_bound=0.0 rows_pointwise_above_maxima=7\n[PASS] frontier_carrying_matches_record | figure_variant='max over cube cells, reciprocal term included' max_ratio=0.41987912865556665 paper_bound=0.42 points_above_one=0 fp64=[0.41987912865556665, 0.41843257323907257] fp32=[0.20780581759566288, 0.20666238113727337]\n[PASS] record_check_deviations | arms=4 worst_relative_deviation=0.0020670039312023765 fp64_max_chat=[4.354102e-17, 4.354102e-17] fp32_max_chat=[5.375867e-08, 5.375867e-08] alias_residuals=[1.45e-29, 1.45e-29, 8.6e-23, 8.28e-23] target_maxima=[1.329474e-14, 1.33101e-14, 6.584066e-08, 7.133651e-08] points_above=[857, 857, 820, 821]\n[PASS] record_check_precision_floor | fp64_alias_floor=1e-27 fp32_alias_floor=1e-20 total_points=858\n[PASS] record_check_signal_margin | fp64_target_over_eta=47.979298825788824 article_value=48\n\nALL 39 CHECKS PASS\n"
+}

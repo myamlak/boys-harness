@@ -1,0 +1,106 @@
+{
+ "fused/figure-complete": {
+  "ok": true,
+  "detail": "finite True shape (4, 858, 144)"
+ },
+ "fused/plain-cells": {
+  "ok": true,
+  "detail": "48 plain cells, 48 exact, 48 refined"
+ },
+ "fused/fp64/exact-base": {
+  "ok": true,
+  "detail": "exact-division cells agree: max dev 0.000e+00"
+ },
+ "fused/fp64/refined-base": {
+  "ok": true,
+  "detail": "refined cells agree: max dev 0.000e+00"
+ },
+ "fused/fp64/plain-term": {
+  "ok": true,
+  "detail": "plain minus base max dev from expected term 0.000e+00 (expected 0)"
+ },
+ "fused/fp64/accessor-formula": {
+  "ok": true,
+  "detail": "max relative deviation from the accessor formula 2.893e-15"
+ },
+ "fused/fp64/x-only": {
+  "ok": true,
+  "detail": "one base value per x over all 33 orders"
+ },
+ "fused/fp32/exact-base": {
+  "ok": true,
+  "detail": "exact-division cells agree: max dev 0.000e+00"
+ },
+ "fused/fp32/refined-base": {
+  "ok": true,
+  "detail": "refined cells agree: max dev 0.000e+00"
+ },
+ "fused/fp32/plain-term": {
+  "ok": true,
+  "detail": "plain minus base max dev from expected term 2.647e-23 (expected 1e-7)"
+ },
+ "fused/fp32/accessor-formula": {
+  "ok": true,
+  "detail": "max relative deviation from the accessor formula 2.892e-15"
+ },
+ "separate/figure-complete": {
+  "ok": true,
+  "detail": "finite True shape (4, 858, 144)"
+ },
+ "separate/plain-cells": {
+  "ok": true,
+  "detail": "48 plain cells, 48 exact, 48 refined"
+ },
+ "separate/fp64/exact-base": {
+  "ok": true,
+  "detail": "exact-division cells agree: max dev 0.000e+00"
+ },
+ "separate/fp64/refined-base": {
+  "ok": true,
+  "detail": "refined cells agree: max dev 0.000e+00"
+ },
+ "separate/fp64/plain-term": {
+  "ok": true,
+  "detail": "plain minus base max dev from expected term 0.000e+00 (expected 0)"
+ },
+ "separate/fp64/accessor-formula": {
+  "ok": true,
+  "detail": "max relative deviation from the accessor formula 2.893e-15"
+ },
+ "separate/fp64/x-only": {
+  "ok": true,
+  "detail": "one base value per x over all 33 orders"
+ },
+ "separate/fp32/exact-base": {
+  "ok": true,
+  "detail": "exact-division cells agree: max dev 0.000e+00"
+ },
+ "separate/fp32/refined-base": {
+  "ok": true,
+  "detail": "refined cells agree: max dev 0.000e+00"
+ },
+ "separate/fp32/plain-term": {
+  "ok": true,
+  "detail": "plain minus base max dev from expected term 2.647e-23 (expected 1e-7)"
+ },
+ "separate/fp32/accessor-formula": {
+  "ok": true,
+  "detail": "max relative deviation from the accessor formula 2.892e-15"
+ },
+ "arms/figure-identical": {
+  "ok": true,
+  "detail": "figure and fn columns bit-identical between arms"
+ },
+ "basis/r0-count": {
+  "ok": true,
+  "detail": "9 order<=1 components (1 mean + 8 main effects), 135 order>=2"
+ },
+ "basis/r0-is-mean-plus-order1": {
+  "ok": true,
+  "detail": "index 0 plus the 8 order-1 selectors"
+ },
+ "basis/pooled-R0-TQ-partition": {
+  "ok": true,
+  "detail": "R0 9 components match the 6-axis order<=1 block; T+Q 135 = order>=2"
+ }
+}
