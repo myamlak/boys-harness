@@ -192,3 +192,17 @@ losing entry's rounding charge, a median 83 times its truncation; 16 of the
 cannot be certified by any charge reduction. The operation-level enclosure
 that the old multiplication rule failed at `x = 2^-1074` is now recorded by
 the regression test.
+
+## Held-out validation and the H1 probe (2026-11-30)
+
+Two records answer the Paper A review's evidence items:
+
+- `held-out-validation/` applies the same per-cell containment test to the
+  held-out grid, whose arguments are disjoint from both earlier grids. It
+  reports 0 violations in 85,800 cells and a worst measured-to-certified ratio
+  of 0.569. This is the out-of-sample check of the bound; the radius was
+  designed on the earlier grids.
+- `h1-control-state/` probes the binary64 environment hypothesis H1: MXCSR and
+  the x87 control word are read before and after every kernel call of a
+  held-out evaluation. The control state is the process default on all 1,302
+  calls and no call changes it; only the sticky inexact flag accumulates.

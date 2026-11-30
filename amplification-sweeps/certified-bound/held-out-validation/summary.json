@@ -1,0 +1,31 @@
+{
+ "record": "Paper A held-out per-cell enclosure containment test (E5)",
+ "derived_from": "amplification-sweeps/certified-bound/first-grid/validate_first_grid.py",
+ "note": "the delivered exp(-x) double is computed with math.exp; the deposited exp-bits table covers only the earlier grids",
+ "generated_utc": "2026-11-30T22:46:30.549665+00:00",
+ "kernel_version": "5.3.2",
+ "grid_root": "C:\\Users\\myaml\\dev\\_harness-record-repo-2026-11-28\\amplification-sweeps\\held-out",
+ "cells": 85800,
+ "modes": {
+  "downward": 5511,
+  "product": 42900,
+  "seed": 1133,
+  "recursed": 17688,
+  "same-fit": 18568
+ },
+ "violations": 0,
+ "worst_ratio": 0.5689765142299816,
+ "worst_at": [
+  "A1",
+  0.6809357553706522,
+  25,
+  "ship"
+ ],
+ "elapsed_seconds": 14.7,
+ "inputs": {
+  "data/reference.csv": "cd8e16761db6e47563550d3f375d0747c1474d10d160ce77388656d097e7c09d",
+  "results/cells.csv": "252bd8df548fe118fcc04a805d20eae480ac032f521bcb694de1e5c4c5320d94"
+ },
+ "python": "3.14.7",
+ "platform": "Windows-11-10.0.26200-SP0"
+}
