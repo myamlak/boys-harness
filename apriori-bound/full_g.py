@@ -38,17 +38,16 @@ def fast_e0(x, text, fused):
     hi = sb.parse_scalar(text, "kRegionBExpLn2Head")
     lo = sb.parse_scalar(text, "kRegionBExpLn2Tail")
     coeffs = parse_fixed(text, "kRegionBExpReduced")
-    if fused and hasattr(math, "fma"):
-        biased = math.fma(x, inv, magic)
-    else:
-        biased = x * inv + magic
+    # The source spells x*log2e + magic bare, and the build pins contraction
+    # off, so the fast member rounds twice in both builds.
+    biased = x * inv + magic
     kd = biased - magic
     k = int(kd)
     r = mp.mpf(x) - mp.mpf(k) * mp.mpf(hi) - mp.mpf(k) * mp.mpf(lo)
     p = mp.mpf(coeffs[-1])
     for c in reversed(coeffs[:-1]):
         p = p * r + mp.mpf(c)
-    eta = (mp.mpf("3.40") if fused else mp.mpf("6.10")) * U
+    eta = mp.mpf("6.10") * U
     return mp.mpf("0.5") * mp.mpf(2) ** (-k) * p, eta
 
 
@@ -70,7 +69,9 @@ def ladder(n, x, F, form, fused, eta, E0, D):
         f_abs = abs(F[l - 1]) + D
         e_abs = abs(E0) * (1 + eta)
         A_abs = alpha * f_abs + e_abs
-        RA = U * A_abs if fused else U * alpha * f_abs + U * A_abs
+        # UpwardStep is the bare (l - 0.5) * f - expx, and contraction is
+        # pinned off, so it rounds twice even in the fused build.
+        RA = U * alpha * f_abs + U * A_abs
         D = (alpha * D + eta * abs(E0) + RA) / x + rq(form, A_abs, x)
     return D
 

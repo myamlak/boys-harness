@@ -1,0 +1,5 @@
+build fused
+narrow  fit  rows  4344 under 0  maxR/F0 4.727e-16 at (0, 0.7)  minR/g 2.426
+narrow  pair rows  1596 under 0  maxR/F0 7.462e-16 at (0, 11.7)  minR/g 2.728
+shipped fit  rows  4344 under 0  maxR/F0 9.858e-16 at (0, 1.0)  minR/g 6.272
+shipped pair rows  1596 under 0  maxR/F0 1.255e-14 at (0, 4.0)  minR/g 29.278

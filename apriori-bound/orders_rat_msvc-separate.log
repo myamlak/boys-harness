@@ -1,0 +1,5 @@
+build separate
+narrow  fit  rows  4344 under 0  maxR/F0 4.821e-16 at (0, 0.7)  minR/g 2.537
+narrow  pair rows  1596 under 0  maxR/F0 7.945e-16 at (0, 11.7)  minR/g 2.808
+shipped fit  rows  4344 under 0  maxR/F0 1.022e-15 at (0, 1.0)  minR/g 6.488
+shipped pair rows  1596 under 0  maxR/F0 1.303e-14 at (0, 4.0)  minR/g 31.341

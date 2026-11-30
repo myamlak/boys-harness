@@ -109,7 +109,8 @@ def main():
     m_ship = parse_coeff(text_cm, "kMonoCoeffs")
     c_narrow = parse_coeff(text_nc, "kNarrowACoeffs")
     m_narrow = parse_coeff(text_nm, "kNarrowAMonoCoeffs")
-    with open(r"C:/Users/myaml/dev/_d-apriori/_rat_margin.json", encoding="utf-8") as fh:
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "_rat_margin.json"),
+              encoding="utf-8") as fh:
         margins = json.load(fh)
     dmin_a = [mp.mpf(e["num"]) / e["den"] for e in margins["A_shipped"] if e["num"] is not None]
     dmin_na = [mp.mpf(e["num"]) / e["den"] for e in margins["A_narrow"] if e["num"] is not None]
