@@ -1,13 +1,13 @@
 build fused partition narrow
-horner        exact-division       accurate maxR/F0 3.694e-15 at n=32 x=12.0000 g=1.485e-17 R=9.449e-16 minR/g 3.243
-horner        exact-division       fast     maxR/F0 2.835e-15 at n=32 x=12.0000 g=5.503e-17 R=7.253e-16 minR/g 3.243
-horner        plain-reciprocal     accurate maxR/F0 4.840e-15 at n=32 x=12.0000 g=1.240e-16 R=1.238e-15 minR/g 3.243
-horner        plain-reciprocal     fast     maxR/F0 3.981e-15 at n=32 x=12.0000 g=1.292e-16 R=1.019e-15 minR/g 3.243
-horner        refined-reciprocal   accurate maxR/F0 3.694e-15 at n=32 x=12.0000 g=1.485e-17 R=9.449e-16 minR/g 3.243
-horner        refined-reciprocal   fast     maxR/F0 2.835e-15 at n=32 x=12.0000 g=5.503e-17 R=7.253e-16 minR/g 3.243
-split-clenshaw exact-division       accurate maxR/F0 4.076e-15 at n=32 x=12.0000 g=1.193e-17 R=1.043e-15 minR/g 15.440
-split-clenshaw exact-division       fast     maxR/F0 3.218e-15 at n=32 x=12.0000 g=5.211e-17 R=8.231e-16 minR/g 15.440
-split-clenshaw plain-reciprocal     accurate maxR/F0 5.222e-15 at n=32 x=12.0000 g=1.270e-16 R=1.336e-15 minR/g 8.101
-split-clenshaw plain-reciprocal     fast     maxR/F0 4.364e-15 at n=32 x=12.0000 g=1.321e-16 R=1.116e-15 minR/g 6.929
-split-clenshaw refined-reciprocal   accurate maxR/F0 4.076e-15 at n=32 x=12.0000 g=1.193e-17 R=1.043e-15 minR/g 15.440
-split-clenshaw refined-reciprocal   fast     maxR/F0 3.218e-15 at n=32 x=12.0000 g=5.211e-17 R=8.231e-16 minR/g 15.440
+horner        exact-division       accurate maxR/F0 4.755e-15 at n=32 x=12.0000 g=1.485e-17 R=1.216e-15 minR/g 3.243
+horner        exact-division       fast     maxR/F0 4.126e-15 at n=32 x=12.0000 g=5.503e-17 R=1.055e-15 minR/g 3.243
+horner        plain-reciprocal     accurate maxR/F0 5.901e-15 at n=32 x=12.0000 g=1.240e-16 R=1.510e-15 minR/g 3.243
+horner        plain-reciprocal     fast     maxR/F0 5.272e-15 at n=32 x=12.0000 g=1.292e-16 R=1.349e-15 minR/g 3.243
+horner        refined-reciprocal   accurate maxR/F0 4.755e-15 at n=32 x=12.0000 g=1.485e-17 R=1.216e-15 minR/g 3.243
+horner        refined-reciprocal   fast     maxR/F0 4.126e-15 at n=32 x=12.0000 g=5.503e-17 R=1.055e-15 minR/g 3.243
+split-clenshaw exact-division       accurate maxR/F0 5.137e-15 at n=32 x=12.0000 g=1.193e-17 R=1.314e-15 minR/g 15.440
+split-clenshaw exact-division       fast     maxR/F0 4.508e-15 at n=32 x=12.0000 g=5.211e-17 R=1.153e-15 minR/g 15.440
+split-clenshaw plain-reciprocal     accurate maxR/F0 6.284e-15 at n=32 x=12.0000 g=1.270e-16 R=1.608e-15 minR/g 9.352
+split-clenshaw plain-reciprocal     fast     maxR/F0 5.654e-15 at n=32 x=12.0000 g=1.321e-16 R=1.447e-15 minR/g 8.389
+split-clenshaw refined-reciprocal   accurate maxR/F0 5.137e-15 at n=32 x=12.0000 g=1.193e-17 R=1.314e-15 minR/g 15.440
+split-clenshaw refined-reciprocal   fast     maxR/F0 4.508e-15 at n=32 x=12.0000 g=5.211e-17 R=1.153e-15 minR/g 15.440

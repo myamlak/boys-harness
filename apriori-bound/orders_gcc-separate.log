@@ -1,0 +1,5 @@
+build separate
+narrow  horner        rows  2970 under 0  maxR/F0 2.314e-16 at (0, 0.7)  minR/g 1.850
+narrow  split-clenshaw rows  2970 under 0  maxR/F0 4.821e-16 at (0, 0.7)  minR/g 1.687
+shipped horner        rows  2970 under 0  maxR/F0 1.212e-15 at (0, 4.0)  minR/g 3.570
+shipped split-clenshaw rows  2970 under 0  maxR/F0 1.724e-15 at (0, 4.0)  minR/g 5.896

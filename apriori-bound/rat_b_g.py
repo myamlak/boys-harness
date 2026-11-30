@@ -77,7 +77,8 @@ def main():
     nb_off = parse_ints(text, "kNarrowRatBOffset")
     nb_m = parse_ints(text, "kNarrowRatBNumDeg")
     nb_k = parse_ints(text, "kNarrowRatBDenDeg")
-    with open(r"C:/Users/myaml/dev/_d-apriori/_rat_margin.json", encoding="utf-8") as fh:
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "_rat_margin.json"),
+              encoding="utf-8") as fh:
         margins = json.load(fh)
     dmin_b = mp.mpf(margins["B_shipped"][0]["num"]) / margins["B_shipped"][0]["den"]
     dmin_nb = [mp.mpf(e["num"]) / e["den"] for e in margins["B_narrow"]]

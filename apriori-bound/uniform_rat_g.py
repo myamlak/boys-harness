@@ -74,7 +74,8 @@ def main():
     stored = parse_ints(text, "kFlatRatStored")
     offsets = parse_ints(text, "kFlatRatOffsets")
     coeffs = parse_coeff(text_r, "kFlatRatCoeffs")
-    with open(r"C:/Users/myaml/dev/_d-apriori/_rat_margin.json", encoding="utf-8") as fh:
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "_rat_margin.json"),
+              encoding="utf-8") as fh:
         margins = json.load(fh)
     dmin = {}
     for e in margins["U"]:

@@ -1,0 +1,5 @@
+build fused
+narrow  horner        rows  2970 under 0  maxR/F0 2.213e-16 at (0, 0.7)  minR/g 1.785
+narrow  split-clenshaw rows  2970 under 0  maxR/F0 4.727e-16 at (0, 0.7)  minR/g 1.662
+shipped horner        rows  2970 under 0  maxR/F0 1.181e-15 at (0, 4.0)  minR/g 3.479
+shipped split-clenshaw rows  2970 under 0  maxR/F0 1.666e-15 at (0, 4.0)  minR/g 5.795
