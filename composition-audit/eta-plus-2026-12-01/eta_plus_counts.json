@@ -9,7 +9,7 @@
    "fp32": {
     "alias_only": 823,
     "with_measurement": 659,
-    "epsilon": 2e-29
+    "epsilon": 1e-22
    }
   },
   "separate": {
@@ -21,7 +21,7 @@
    "fp32": {
     "alias_only": 821,
     "with_measurement": 627,
-    "epsilon": 2e-29
+    "epsilon": 1e-22
    }
   }
  },

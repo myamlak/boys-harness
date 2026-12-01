@@ -132,7 +132,7 @@ def d84_counts(arm, epsilon):
             if (est > m84.kappa_t.astype(LD) * eta_plus + delta).any():
                 n_meas += 1
         out[lane_name] = {"alias_only": n_alias, "with_measurement": n_meas,
-                          "epsilon": None if epsilon is None else float(epsilon)}
+                          "epsilon": None if epsilon is None else float(eps)}
     return out
 
 

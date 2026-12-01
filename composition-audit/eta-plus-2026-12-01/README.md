@@ -1,5 +1,14 @@
 # Corrected outside-family bound η_Q⁺ and the rejection counts
 
+## Correction, 2026-12-01
+
+The `d84_counts` output metadata originally wrote the fp64 epsilon for the fp32
+lanes. The calculation always used the lane-specific value (2e-29 in fp64,
+1e-22 in fp32). The metadata now writes `float(eps)`, and the JSON reports
+1e-22 for both fp32 lanes. The counts are unchanged. The corrected record is
+the tag `eta-plus-2026-12-01-v2`; the original tag `eta-plus-2026-12-01`
+remains for history.
+
 Theorem 1 of the paper assumes a supplied η_Q⁺ ≥ η_Q, the true weighted total
 of the outside-family coefficients. The composition calculations formed the
 full-cube coefficients from the recorded response `y = e + ν` and used their
