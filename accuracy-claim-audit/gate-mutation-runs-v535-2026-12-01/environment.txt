@@ -1,0 +1,27 @@
+Kernel
+  repository: github.com/myamlak/boys
+  tag:        v5.3.5 (annotated)
+  tag object: d9913f823dc8324fbca64ade0bcc6519b2bd0591
+  commit:     6234a5f1e45ec8cb68ffca7f0e4ab2f026ac3b3b
+  tree:       b0bce3735c20cc900976d8dd9e165c32e1fd22d7
+
+Host
+  Windows 11 Pro, version 10.0.26200, build 26200
+  Intel Core i7-9850H, 6 cores / 12 threads, 32 GB RAM
+  MSVC 19.51.36260.0 (Visual Studio 18 2026, toolset 14.51.36231)
+  CMake 4.4.2
+  Generator: Visual Studio 18 2026, platform x64
+
+Build
+  cmake -S . -B build-q669 -G "Visual Studio 18 2026" -A x64 \
+      -DBUILD_CUDA=OFF -DBOYS_BUILD_TESTS=ON -DBOYS_FP16_SEAM=ON \
+      -DBUILD_EXAMPLES=ON
+  cmake --build build-q669 --config Release
+  ctest --test-dir build-q669 -C Release --output-on-failure
+
+Notes
+  The tree is a clean worktree at tag v5.3.5; the only change under test is
+  mut1-v535.diff, applied with `git apply` and reverted with `git apply -R`.
+  The build is host-only; no CUDA device lane is measured.
+  The test configuration is the default CMake option set (tests, examples,
+  half seam, AVX2, no CUDA): 24 CTest tests.

@@ -1,0 +1,53 @@
+Test project C:/Users/myaml/dev/_q669-boys535/build-q669
+      Start  1: boys-generator-clenshaw-split
+ 1/24 Test  #1: boys-generator-clenshaw-split .........   Passed    1.96 sec
+      Start  2: boys-tests
+ 2/24 Test  #2: boys-tests ............................   Passed   79.98 sec
+      Start  3: boys-boundary-standalone
+ 3/24 Test  #3: boys-boundary-standalone ..............   Passed    0.56 sec
+      Start  4: boys-consumer-umbrella
+ 4/24 Test  #4: boys-consumer-umbrella ................   Passed    0.30 sec
+      Start  5: boys-consumer-header-only
+ 5/24 Test  #5: boys-consumer-header-only .............   Passed    0.06 sec
+      Start  6: boys-accuracy-here
+ 6/24 Test  #6: boys-accuracy-here ....................   Passed    0.05 sec
+      Start  7: boys-consumer-defaults
+ 7/24 Test  #7: boys-consumer-defaults ................   Passed    0.08 sec
+      Start  8: boys-consumer-defaults-match-docs
+ 8/24 Test  #8: boys-consumer-defaults-match-docs .....   Passed    0.05 sec
+      Start  9: boys-consumer-option-space
+ 9/24 Test  #9: boys-consumer-option-space ............   Passed    0.06 sec
+      Start 10: boys-accuracy-gate
+10/24 Test #10: boys-accuracy-gate ....................   Passed   15.85 sec
+      Start 11: boys-accuracy-gate-selftest
+11/24 Test #11: boys-accuracy-gate-selftest ...........   Passed    0.02 sec
+      Start 12: boys-no-vector-fallback
+12/24 Test #12: boys-no-vector-fallback ...............   Passed    0.05 sec
+      Start 13: boys-example-00_first_call
+13/24 Test #13: boys-example-00_first_call ............   Passed    0.04 sec
+      Start 14: boys-example-01_one_order
+14/24 Test #14: boys-example-01_one_order .............   Passed    0.04 sec
+      Start 15: boys-example-02_all_orders
+15/24 Test #15: boys-example-02_all_orders ............   Passed    0.04 sec
+      Start 16: boys-example-03_arguments_array
+16/24 Test #16: boys-example-03_arguments_array .......   Passed    0.05 sec
+      Start 17: boys-example-05_policy
+17/24 Test #17: boys-example-05_policy ................   Passed    0.04 sec
+      Start 18: boys-example-06_what_it_guarantees
+18/24 Test #18: boys-example-06_what_it_guarantees ....   Passed    0.04 sec
+      Start 19: boys-example-07_option_probe
+19/24 Test #19: boys-example-07_option_probe ..........   Passed  261.92 sec
+      Start 20: boys-example-08_shell_quartet_batch
+20/24 Test #20: boys-example-08_shell_quartet_batch ...   Passed    0.04 sec
+      Start 21: boys-example-transcripts
+21/24 Test #21: boys-example-transcripts ..............   Passed  288.49 sec
+      Start 22: boys-defaults
+22/24 Test #22: boys-defaults .........................   Passed    0.04 sec
+      Start 23: boys-build-facts
+23/24 Test #23: boys-build-facts ......................   Passed    3.67 sec
+      Start 24: boys-checked-tests
+24/24 Test #24: boys-checked-tests ....................   Passed    0.04 sec
+
+100% tests passed out of 24
+
+Total Test time (real) = 654.02 sec
