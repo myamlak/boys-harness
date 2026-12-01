@@ -1,0 +1,123 @@
+{
+ "d84": {
+  "fused": {
+   "fp64": {
+    "alias_only": 857,
+    "with_measurement": 758,
+    "epsilon": 2e-29
+   },
+   "fp32": {
+    "alias_only": 823,
+    "with_measurement": 659,
+    "epsilon": 2e-29
+   }
+  },
+  "separate": {
+   "fp64": {
+    "alias_only": 857,
+    "with_measurement": 757,
+    "epsilon": 2e-29
+   },
+   "fp32": {
+    "alias_only": 821,
+    "with_measurement": 627,
+    "epsilon": 2e-29
+   }
+  }
+ },
+ "d21": {
+  "fused": {
+   "fp64": [
+    {
+     "base": 0,
+     "alias_only": 805,
+     "with_measurement": 552
+    },
+    {
+     "base": 36,
+     "alias_only": 821,
+     "with_measurement": 582
+    },
+    {
+     "base": 72,
+     "alias_only": 777,
+     "with_measurement": 403
+    },
+    {
+     "base": 108,
+     "alias_only": 780,
+     "with_measurement": 410
+    }
+   ],
+   "fp32": [
+    {
+     "base": 0,
+     "alias_only": 780,
+     "with_measurement": 525
+    },
+    {
+     "base": 36,
+     "alias_only": 775,
+     "with_measurement": 522
+    },
+    {
+     "base": 72,
+     "alias_only": 823,
+     "with_measurement": 602
+    },
+    {
+     "base": 108,
+     "alias_only": 823,
+     "with_measurement": 602
+    }
+   ]
+  },
+  "separate": {
+   "fp64": [
+    {
+     "base": 0,
+     "alias_only": 805,
+     "with_measurement": 548
+    },
+    {
+     "base": 36,
+     "alias_only": 817,
+     "with_measurement": 572
+    },
+    {
+     "base": 72,
+     "alias_only": 776,
+     "with_measurement": 402
+    },
+    {
+     "base": 108,
+     "alias_only": 778,
+     "with_measurement": 407
+    }
+   ],
+   "fp32": [
+    {
+     "base": 0,
+     "alias_only": 782,
+     "with_measurement": 527
+    },
+    {
+     "base": 36,
+     "alias_only": 776,
+     "with_measurement": 485
+    },
+    {
+     "base": 72,
+     "alias_only": 824,
+     "with_measurement": 576
+    },
+    {
+     "base": 108,
+     "alias_only": 824,
+     "with_measurement": 576
+    }
+   ]
+  }
+ },
+ "note": "longdouble transform, eta_Q^+ = observed + eps*factor + gamma*bound"
+}
