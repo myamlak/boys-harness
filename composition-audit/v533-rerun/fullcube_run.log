@@ -1,0 +1,108 @@
+loading fused: composition-audit/v533-rerun/results-fused/cells.csv.xz
+  494208 rows, 858 points, 144 cells, 14.5 s
+loading separate: composition-audit/v533-rerun/results-separate/cells.csv.xz
+  494208 rows, 858 points, 144 cells, 12.5 s
+
+orthonormality:
+  route: levels 2, max |G-I| = 0.000e+00
+  scheme: levels 2, max |G-I| = 0.000e+00
+  partition: levels 3, max |G-I| = 1.110e-16
+  pack: levels 2, max |G-I| = 0.000e+00
+  form: levels 3, max |G-I| = 1.110e-16
+  exp: levels 2, max |G-I| = 0.000e+00
+  full Phi: max |Phi Phi^T/144 - I| = 2.220e-16
+
+fused reconstruction:
+  fp64: max |r - r_hat| = 6.311e-30, max |r| = 4.730e-14, relative = 1.334e-16
+  fp32: max |r - r_hat| = 5.294e-23, max |r| = 3.033e-07, relative = 1.746e-16
+  fp16: max |r - r_hat| = 2.711e-20, max |r| = 4.283e-04, relative = 6.328e-17
+  bf16: max |r - r_hat| = 4.337e-19, max |r| = 2.861e-03, relative = 1.516e-16
+  transform check: max |C_tensor - C_matmul| = 3.903e-18 (relative 1.364e-15)
+  independent group-mean coefficient check: max |diff| = 3.783e-21
+    fp64 order-3 share stability: tensor 0.040897 (0/44, 0 readings) vs direct matmul 0.166643 (1/44, 2 readings)
+    fp32 order-3 share stability: tensor 0.395070 (4/44, 403 readings) vs direct matmul 0.395070 (5/44, 405 readings)
+
+fused full cube:
+  fp64:
+    order 1: max |c| = 1.389347e-14 at partition (quadratic), n=0, x=17.3, region B, 5/8 material components (A/B), 1825/6600 material readings (A/B); nonzero A/B 8/8, max share A/B 1.0000
+    order 2: max |c| = 1.450754e-14 at route+partition (contrast+quadratic), n=0, x=17.3, region B, 3/26 material components (A/B), 876/21450 material readings (A/B); nonzero A/B 24/26, max share A/B 0.7722
+    order 3: max |c| = 6.594322e-17 at route+partition+form (contrast+quadratic+quadratic), n=32, x=12, region B, 0/44 material components (A/B), 0/36300 material readings (A/B); nonzero A/B 34/44, max share A/B 0.0409
+    order 4: max |c| = 2.666332e-17 (global SS share 7.347e-07)
+    order 5: max |c| = 2.401140e-18 (global SS share 3.381e-09)
+    order 6: max |c| = 1.089763e-28 (global SS share 1.822e-29)
+    max non-additive residual = 2.051677e-14 at n=0, x=17.3, B; max order>=2 share A/B 0.7724; material points A/B 714
+    far check: response spread across cells at x>=31 = 0.000e+00
+  fp32:
+    order 1: max |c| = 7.812967e-08 at form (quadratic), n=32, x=12, region B, 7/8 material components (A/B), 1435/6600 material readings (A/B); nonzero A/B 7/8, max share A/B 1.0000
+    order 2: max |c| = 5.375867e-08 at pack+form (contrast+quadratic), n=0, x=11.5, region A, 10/26 material components (A/B), 1110/21450 material readings (A/B); nonzero A/B 19/26, max share A/B 0.7627
+    order 3: max |c| = 3.709785e-08 at route+partition+pack (contrast+linear+contrast), n=0, x=7.3, region A, 4/44 material components (A/B), 403/36300 material readings (A/B); nonzero A/B 25/44, max share A/B 0.3951
+    order 4: max |c| = 5.871893e-09 (global SS share 1.795e-03)
+    order 5: max |c| = 1.798232e-25 (global SS share 1.507e-36)
+    order 6: max |c| = 0.000000e+00 (global SS share 0.000e+00)
+    max non-additive residual = 2.221286e-07 at n=0, x=7.3, A; max order>=2 share A/B 0.8505; material points A/B 666
+    far check: response spread across cells at x>=31 = 0.000e+00
+
+fused d79 (note P):
+  fp64:
+    order 1: max |P| = 2.450235e-14 at route (contrast), n=0, x=30.3, region B, max rel 1.5911, material 7/8 components, 2740 readings; pure component under the same measure 7/8, 3471 readings; bit-exact zeros 1/8
+    order 2: max |P| = 3.553608e-14 at route+partition (contrast+quadratic), n=0, x=17.3, region B, max rel 1.4305, material 18/26 components, 2454 readings; pure component under the same measure 15/26, 2501 readings; bit-exact zeros 2/26
+    order 3: max |P| = 2.635556e-16 at route+partition+form (contrast+quadratic+quadratic), n=32, x=12, region B, max rel 0.6309, material 16/44 components, 171 readings; pure component under the same measure 9/44, 69 readings; bit-exact zeros 4/44
+    order-3 max alias split: self -2.797734e-16 (1.062 of P), 4FI 1.081e-17, 5FI 5.406e-18, 6FI 0.000e+00
+  fp32:
+    order 1: max |P| = 2.793383e-07 at form (quadratic), n=0, x=11.5, region A, max rel 1.6172, material 6/8 components, 1579 readings; pure component under the same measure 6/8, 3128 readings; bit-exact zeros 2/8
+    order 2: max |P| = 1.975220e-07 at pack+form (contrast+quadratic), n=0, x=11.5, region A, max rel 1.8459, material 14/26 components, 3511 readings; pure component under the same measure 14/26, 4701 readings; bit-exact zeros 8/26
+    order 3: max |P| = 1.396691e-07 at partition+pack+form (linear+contrast+quadratic), n=0, x=11.5, region A, max rel 1.3815, material 13/44 components, 2271 readings; pure component under the same measure 13/44, 2310 readings; bit-exact zeros 20/44
+    order-3 max alias split: self -1.396691e-07 (1.000 of P), 4FI -2.298e-24, 5FI 0.000e+00, 6FI 0.000e+00
+
+fused precision:
+  precision_main_effect: 9.478135e-04 (linear) at (call mean), n=0, x=29, lanes=['-4.473e-15', '4.244e-08', '-1.059e-04', '2.861e-03']
+  precision_by_call: 4.145013e-08 (cubic) at partition+pack, n=26, x=4, lanes=['0.000e+00', '3.836e-09', '1.274e-07', '0.000e+00']
+
+separate reconstruction:
+  fp64: max |r - r_hat| = 6.311e-30, max |r| = 4.730e-14, relative = 1.334e-16
+  fp32: max |r - r_hat| = 1.059e-22, max |r| = 3.033e-07, relative = 3.491e-16
+  fp16: max |r - r_hat| = 2.711e-20, max |r| = 4.283e-04, relative = 6.328e-17
+  bf16: max |r - r_hat| = 4.337e-19, max |r| = 2.861e-03, relative = 1.516e-16
+  transform check: max |C_tensor - C_matmul| = 3.903e-18 (relative 1.364e-15)
+  independent group-mean coefficient check: max |diff| = 3.783e-21
+    fp64 order-3 share stability: tensor 0.041351 (0/44, 0 readings) vs direct matmul 0.166643 (1/44, 2 readings)
+    fp32 order-3 share stability: tensor 0.387255 (4/44, 398 readings) vs direct matmul 0.387255 (6/44, 403 readings)
+
+separate full cube:
+  fp64:
+    order 1: max |c| = 1.387812e-14 at partition (quadratic), n=0, x=17.3, region B, 5/8 material components (A/B), 1821/6600 material readings (A/B); nonzero A/B 8/8, max share A/B 1.0000
+    order 2: max |c| = 1.449219e-14 at route+partition (contrast+quadratic), n=0, x=17.3, region B, 3/26 material components (A/B), 876/21450 material readings (A/B); nonzero A/B 24/26, max share A/B 0.7919
+    order 3: max |c| = 4.354102e-17 at route+pack+form (contrast+contrast+quadratic), n=32, x=11.5, region A, 0/44 material components (A/B), 0/36300 material readings (A/B); nonzero A/B 34/44, max share A/B 0.0414
+    order 4: max |c| = 2.666332e-17 (global SS share 1.201e-06)
+    order 5: max |c| = 8.175349e-18 (global SS share 4.061e-08)
+    order 6: max |c| = 5.064648e-19 (global SS share 1.409e-10)
+    max non-additive residual = 2.049506e-14 at n=0, x=17.3, B; max order>=2 share A/B 0.7921; material points A/B 714
+    far check: response spread across cells at x>=31 = 0.000e+00
+  fp32:
+    order 1: max |c| = 7.136361e-08 at form (quadratic), n=32, x=12, region B, 7/8 material components (A/B), 1415/6600 material readings (A/B); nonzero A/B 7/8, max share A/B 1.0000
+    order 2: max |c| = 7.133651e-08 at route+partition (contrast+linear), n=0, x=12, region B, 11/26 material components (A/B), 1066/21450 material readings (A/B); nonzero A/B 19/26, max share A/B 0.6449
+    order 3: max |c| = 3.292033e-08 at partition+pack+form (linear+contrast+quadratic), n=0, x=11.5, region A, 4/44 material components (A/B), 398/36300 material readings (A/B); nonzero A/B 25/44, max share A/B 0.3873
+    order 4: max |c| = 8.763014e-09 (global SS share 2.681e-03)
+    order 5: max |c| = 1.749396e-25 (global SS share 1.259e-36)
+    order 6: max |c| = 0.000000e+00 (global SS share 0.000e+00)
+    max non-additive residual = 2.145560e-07 at n=0, x=7.3, A; max order>=2 share A/B 0.9134; material points A/B 636
+    far check: response spread across cells at x>=31 = 0.000e+00
+
+separate d79 (note P):
+  fp64:
+    order 1: max |P| = 2.450235e-14 at route (contrast), n=0, x=30.3, region B, max rel 1.5911, material 7/8 components, 2747 readings; pure component under the same measure 7/8, 3499 readings; bit-exact zeros 1/8
+    order 2: max |P| = 3.549848e-14 at route+partition (contrast+quadratic), n=0, x=17.3, region B, max rel 1.4305, material 19/26 components, 2569 readings; pure component under the same measure 15/26, 2522 readings; bit-exact zeros 1/26
+    order 3: max |P| = 2.262458e-16 at route+pack+form (contrast+contrast+quadratic), n=32, x=11.5, region A, max rel 0.7033, material 18/44 components, 258 readings; pure component under the same measure 9/44, 58 readings; bit-exact zeros 1/44
+    order-3 max alias split: self 1.508305e-16 (0.667 of P), 4FI 7.542e-17, 5FI -8.030e-38, 6FI 0.000e+00
+  fp32:
+    order 1: max |P| = 2.793383e-07 at form (quadratic), n=0, x=11.5, region A, max rel 1.6172, material 6/8 components, 1598 readings; pure component under the same measure 6/8, 3101 readings; bit-exact zeros 2/8
+    order 2: max |P| = 1.975220e-07 at pack+form (contrast+quadratic), n=0, x=11.5, region A, max rel 1.8459, material 14/26 components, 3605 readings; pure component under the same measure 14/26, 4782 readings; bit-exact zeros 7/26
+    order 3: max |P| = 1.396691e-07 at partition+pack+form (linear+contrast+quadratic), n=0, x=11.5, region A, max rel 1.3815, material 14/44 components, 2485 readings; pure component under the same measure 14/44, 2538 readings; bit-exact zeros 19/44
+    order-3 max alias split: self -1.396691e-07 (1.000 of P), 4FI 1.057e-24, 5FI 0.000e+00, 6FI 0.000e+00
+
+separate precision:
+  precision_main_effect: 9.478135e-04 (linear) at (call mean), n=0, x=29, lanes=['-4.515e-15', '4.244e-08', '-1.059e-04', '2.861e-03']
+  precision_by_call: 4.145274e-08 (cubic) at partition+pack, n=26, x=4, lanes=['0.000e+00', '3.828e-09', '1.274e-07', '0.000e+00']
+
+wrote composition-audit\v533-rerun\fullcube/summary.json and CSVs
+runtime 30.5 s

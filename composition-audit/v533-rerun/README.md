@@ -118,11 +118,49 @@ the changed seed's cells.
   `1.6098653907154834e-14` (fused) and `1.6043142755923576e-14` (separate) to
   `1.0337893604199906e-14` on both.
 
+## Full-cube variance decomposition
+
+The full-cube decomposition in `../fullcube/` was computed from the v5.0.0
+cell archives. The same unmodified script,
+`../fullcube/fullcube_decomposition.py`, was run on the two v5.3.3 cell
+archives in this directory; `fullcube_summary.json` is its summary. The
+global shares are sums over all 858 points of each lane, one block per
+interaction order. The changed release cells are all on the fp64 lane, so
+the fp32 shares are unchanged.
+
+| lane | route | main effects | pairwise | orders >= 3 |
+| --- | --- | ---: | ---: | ---: |
+| fp64 | fused | 59.95% | 40.04% | 1.60e-5 |
+| fp64 | separate | 59.97% | 40.02% | 1.68e-5 |
+| fp32 | fused | 49.58% | 38.94% | 11.49% |
+| fp32 | separate | 50.72% | 38.25% | 11.03% |
+
+For comparison, the v5.0.0 cube gives 61.20% main and 38.80% pairwise on
+both double-lane routes, with 1.24e-5 (fused) and 1.80e-5 (separate) in
+orders three and higher. The release decomposition therefore moves the
+double-lane pairwise share by about one percentage point. The qualitative
+conclusion, that the double lane's non-additivity is pairwise, is unchanged.
+The manuscript quotes one decimal: 60.0 and 40.0 per cent, 1.6e-5 and
+1.7e-5.
+
+Verify with:
+
+```sh
+python -I verify_fullcube_v533.py   # exit 0, about 50 s
+```
+
+The verifier re-runs the decomposition from the deposited cells, checks
+every global share against `fullcube_summary.json`, and checks the rounded
+values the manuscript quotes.
+
 ## Files
 
 | file | what it is |
 | --- | --- |
 | `summary.json` | the re-measurement and comparison: design counts, changed cells, material counts, per-lane maxima and provenance |
+| `fullcube_summary.json` | the v5.3.3 full-cube decomposition: the same per-order blocks as `../fullcube/fullcube_summary.json`, recomputed from the cells above; its provenance records the input digests |
+| `verify_fullcube_v533.py` | re-runs the decomposition from the deposited cells and checks every global share and the manuscript's rounded values |
+| `fullcube_run.log`, `fullcube_verify.log` | the stdout of the decomposition and of its verifier |
 | `results-fused/cells.csv.xz`, `results-separate/cells.csv.xz` | the 494,208 measured rows per configuration, xz-compressed with `xz -6 -T4`; the decompressed digests are `65c223da...` and `7d1748cc...` |
 | `results-fused/environment.txt`, `results-separate/environment.txt` | the driver's own record of the kernel version, the route in force, the canary and the compiler |
 | `commands.txt` | the configure, build, run and comparison commands with exit codes |

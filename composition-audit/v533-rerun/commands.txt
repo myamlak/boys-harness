@@ -83,3 +83,24 @@ kernel worktree.
 Reference identity: the two cells files carry 988416 rows in total; each row's
 ref_hi and ref_lo pair equals the deposited reference's value at the same
 (lane, order, narrowed argument). Mismatches: 0.
+
+[12] fullcube-decomposition
+  date: 2026-12-04
+  cwd: <harness>
+  command: python -I composition-audit\fullcube\fullcube_decomposition.py --fused composition-audit\v533-rerun\results-fused\cells.csv.xz --separate composition-audit\v533-rerun\results-separate\cells.csv.xz --out-dir composition-audit\v533-rerun\fullcube
+  exit: 0
+  output: 494208 rows per route, 0 skipped, 0 zero-F0; 858 points and 144 cells per lane;
+          orthonormality residual <= 2.221e-16; wrote summary.json and CSVs; runtime 30.5 s
+  log: fullcube_run.log
+  record: the summary is deposited as composition-audit\v533-rerun\fullcube_summary.json;
+          the CSVs are not deposited
+
+[13] verify-fullcube
+  date: 2026-12-04
+  cwd: <harness>\composition-audit\v533-rerun
+  command: python -I verify_fullcube_v533.py
+  exit: 0
+  output: every global share reproduces from the deposited cells; the manuscript's rounded
+          values check: 60.0/40.0/1.6e-5 fused and 1.7e-5 separate on the double lane,
+          49.6/38.9/11.5 fused and 50.7/38.2/11.0 separate on the single lane
+  log: fullcube_verify.log
