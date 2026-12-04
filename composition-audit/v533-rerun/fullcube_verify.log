@@ -1,0 +1,41 @@
+PASS input exists: cells.csv.xz
+PASS input sha256 matches the record: fused
+PASS input exists: cells.csv.xz
+PASS input sha256 matches the record: separate
+PASS order blocks agree in name: fused fp64
+PASS global shares reproduce: fused fp64 (largest difference 0.000e+00)
+PASS order shares sum to one: fused fp64 (sum 1.000000000000000)
+PASS order blocks agree in name: fused fp32
+PASS global shares reproduce: fused fp32 (largest difference 0.000e+00)
+PASS order shares sum to one: fused fp32 (sum 1.000000000000000)
+PASS order blocks agree in name: fused fp16
+PASS global shares reproduce: fused fp16 (largest difference 0.000e+00)
+PASS order shares sum to one: fused fp16 (sum 1.000000000000000)
+PASS order blocks agree in name: fused bf16
+PASS global shares reproduce: fused bf16 (largest difference 0.000e+00)
+PASS order shares sum to one: fused bf16 (sum 1.000000000000000)
+PASS order blocks agree in name: separate fp64
+PASS global shares reproduce: separate fp64 (largest difference 0.000e+00)
+PASS order shares sum to one: separate fp64 (sum 1.000000000000000)
+PASS order blocks agree in name: separate fp32
+PASS global shares reproduce: separate fp32 (largest difference 0.000e+00)
+PASS order shares sum to one: separate fp32 (sum 1.000000000000000)
+PASS order blocks agree in name: separate fp16
+PASS global shares reproduce: separate fp16 (largest difference 0.000e+00)
+PASS order shares sum to one: separate fp16 (sum 1.000000000000000)
+PASS order blocks agree in name: separate bf16
+PASS global shares reproduce: separate bf16 (largest difference 0.000e+00)
+PASS order shares sum to one: separate bf16 (sum 1.000000000000000)
+PASS quoted value: double lane fused main = 60.0
+PASS quoted value: double lane fused pairwise = 40.0
+PASS quoted value: double lane fused orders>=3 = 1.6e-05
+PASS quoted value: double lane fused orders>=3 per cent = 0.0016
+PASS quoted value: double lane separate main = 60.0
+PASS quoted value: double lane separate pairwise = 40.0
+PASS quoted value: double lane separate orders>=3 = 1.7e-05
+PASS quoted value: single lane fused main = 49.6
+PASS quoted value: single lane fused pairwise = 38.9
+PASS quoted value: single lane fused orders>=3 = 11.5
+PASS quoted value: single lane separate main = 50.7
+PASS quoted value: single lane separate pairwise = 38.2
+PASS quoted value: single lane separate orders>=3 = 11.0
