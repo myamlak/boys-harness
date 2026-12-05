@@ -1,0 +1,344 @@
+{
+  "record": "clean-edge level comparison of the two-constant model",
+  "cases": 40,
+  "constants": {
+    "C_c": 0.025,
+    "C_r": 4.0
+  },
+  "chebyshev_max_deviation": 2,
+  "chebyshev_worst": [
+    "2^5",
+    "1e-08",
+    14,
+    16
+  ],
+  "rational_max_deviation": 2,
+  "rational_worst": [
+    "paper",
+    "1e-08",
+    9,
+    7
+  ],
+  "rows": [
+    {
+      "width": "2^-7",
+      "target": "1e-08",
+      "i_cheb": 3,
+      "cheb_measured": 3,
+      "i_rat": 3,
+      "rat_measured": 3
+    },
+    {
+      "width": "2^0",
+      "target": "1e-08",
+      "i_cheb": 5,
+      "cheb_measured": 5,
+      "i_rat": 5,
+      "rat_measured": 4
+    },
+    {
+      "width": "2^5",
+      "target": "1e-08",
+      "i_cheb": 14,
+      "cheb_measured": 16,
+      "i_rat": 9,
+      "rat_measured": 9
+    },
+    {
+      "width": "ship",
+      "target": "1e-08",
+      "i_cheb": 12,
+      "cheb_measured": 13,
+      "i_rat": 9,
+      "rat_measured": 8
+    },
+    {
+      "width": "paper",
+      "target": "1e-08",
+      "i_cheb": 11,
+      "cheb_measured": 13,
+      "i_rat": 9,
+      "rat_measured": 7
+    },
+    {
+      "width": "2^-7",
+      "target": "1e-09",
+      "i_cheb": 3,
+      "cheb_measured": 3,
+      "i_rat": 5,
+      "rat_measured": 3
+    },
+    {
+      "width": "2^0",
+      "target": "1e-09",
+      "i_cheb": 6,
+      "cheb_measured": 7,
+      "i_rat": 7,
+      "rat_measured": 5
+    },
+    {
+      "width": "2^5",
+      "target": "1e-09",
+      "i_cheb": 16,
+      "cheb_measured": 18,
+      "i_rat": 11,
+      "rat_measured": 9
+    },
+    {
+      "width": "ship",
+      "target": "1e-09",
+      "i_cheb": 13,
+      "cheb_measured": 15,
+      "i_rat": 9,
+      "rat_measured": 8
+    },
+    {
+      "width": "paper",
+      "target": "1e-09",
+      "i_cheb": 13,
+      "cheb_measured": 14,
+      "i_rat": 9,
+      "rat_measured": 8
+    },
+    {
+      "width": "2^-7",
+      "target": "1e-10",
+      "i_cheb": 4,
+      "cheb_measured": 3,
+      "i_rat": 5,
+      "rat_measured": 3
+    },
+    {
+      "width": "2^0",
+      "target": "1e-10",
+      "i_cheb": 6,
+      "cheb_measured": 7,
+      "i_rat": 7,
+      "rat_measured": 5
+    },
+    {
+      "width": "2^5",
+      "target": "1e-10",
+      "i_cheb": 18,
+      "cheb_measured": 20,
+      "i_rat": 11,
+      "rat_measured": 10
+    },
+    {
+      "width": "ship",
+      "target": "1e-10",
+      "i_cheb": 15,
+      "cheb_measured": 17,
+      "i_rat": 11,
+      "rat_measured": 9
+    },
+    {
+      "width": "paper",
+      "target": "1e-10",
+      "i_cheb": 14,
+      "cheb_measured": 15,
+      "i_rat": 11,
+      "rat_measured": 9
+    },
+    {
+      "width": "2^-7",
+      "target": "1e-11",
+      "i_cheb": 4,
+      "cheb_measured": 3,
+      "i_rat": 5,
+      "rat_measured": 3
+    },
+    {
+      "width": "2^0",
+      "target": "1e-11",
+      "i_cheb": 7,
+      "cheb_measured": 7,
+      "i_rat": 7,
+      "rat_measured": 6
+    },
+    {
+      "width": "2^5",
+      "target": "1e-11",
+      "i_cheb": 20,
+      "cheb_measured": 21,
+      "i_rat": 13,
+      "rat_measured": 11
+    },
+    {
+      "width": "ship",
+      "target": "1e-11",
+      "i_cheb": 16,
+      "cheb_measured": 17,
+      "i_rat": 11,
+      "rat_measured": 10
+    },
+    {
+      "width": "paper",
+      "target": "1e-11",
+      "i_cheb": 16,
+      "cheb_measured": 17,
+      "i_rat": 11,
+      "rat_measured": 10
+    },
+    {
+      "width": "2^-7",
+      "target": "1e-12",
+      "i_cheb": 4,
+      "cheb_measured": 5,
+      "i_rat": 5,
+      "rat_measured": 3
+    },
+    {
+      "width": "2^0",
+      "target": "1e-12",
+      "i_cheb": 8,
+      "cheb_measured": 7,
+      "i_rat": 7,
+      "rat_measured": 6
+    },
+    {
+      "width": "2^5",
+      "target": "1e-12",
+      "i_cheb": 22,
+      "cheb_measured": 23,
+      "i_rat": 13,
+      "rat_measured": 12
+    },
+    {
+      "width": "ship",
+      "target": "1e-12",
+      "i_cheb": 18,
+      "cheb_measured": 19,
+      "i_rat": 13,
+      "rat_measured": 11
+    },
+    {
+      "width": "paper",
+      "target": "1e-12",
+      "i_cheb": 17,
+      "cheb_measured": 19,
+      "i_rat": 13,
+      "rat_measured": 11
+    },
+    {
+      "width": "2^-7",
+      "target": "1e-13",
+      "i_cheb": 5,
+      "cheb_measured": 5,
+      "i_rat": 5,
+      "rat_measured": 4
+    },
+    {
+      "width": "2^0",
+      "target": "1e-13",
+      "i_cheb": 8,
+      "cheb_measured": 9,
+      "i_rat": 7,
+      "rat_measured": 6
+    },
+    {
+      "width": "2^5",
+      "target": "1e-13",
+      "i_cheb": 24,
+      "cheb_measured": 25,
+      "i_rat": 15,
+      "rat_measured": 13
+    },
+    {
+      "width": "ship",
+      "target": "1e-13",
+      "i_cheb": 20,
+      "cheb_measured": 21,
+      "i_rat": 13,
+      "rat_measured": 12
+    },
+    {
+      "width": "paper",
+      "target": "1e-13",
+      "i_cheb": 19,
+      "cheb_measured": 19,
+      "i_rat": 13,
+      "rat_measured": 11
+    },
+    {
+      "width": "2^-7",
+      "target": "1e-14",
+      "i_cheb": 5,
+      "cheb_measured": 5,
+      "i_rat": 5,
+      "rat_measured": 4
+    },
+    {
+      "width": "2^0",
+      "target": "1e-14",
+      "i_cheb": 9,
+      "cheb_measured": 9,
+      "i_rat": 9,
+      "rat_measured": 7
+    },
+    {
+      "width": "2^5",
+      "target": "1e-14",
+      "i_cheb": 26,
+      "cheb_measured": 27,
+      "i_rat": 15,
+      "rat_measured": 14
+    },
+    {
+      "width": "ship",
+      "target": "1e-14",
+      "i_cheb": 21,
+      "cheb_measured": 23,
+      "i_rat": 13,
+      "rat_measured": 13
+    },
+    {
+      "width": "paper",
+      "target": "1e-14",
+      "i_cheb": 20,
+      "cheb_measured": 21,
+      "i_rat": 13,
+      "rat_measured": 12
+    },
+    {
+      "width": "2^-7",
+      "target": "1e-15",
+      "i_cheb": 5,
+      "cheb_measured": 5,
+      "i_rat": 5,
+      "rat_measured": 4
+    },
+    {
+      "width": "2^0",
+      "target": "1e-15",
+      "i_cheb": 9,
+      "cheb_measured": 9,
+      "i_rat": 9,
+      "rat_measured": 7
+    },
+    {
+      "width": "2^5",
+      "target": "1e-15",
+      "i_cheb": 28,
+      "cheb_measured": 29,
+      "i_rat": 17,
+      "rat_measured": 15
+    },
+    {
+      "width": "ship",
+      "target": "1e-15",
+      "i_cheb": 23,
+      "cheb_measured": 25,
+      "i_rat": 15,
+      "rat_measured": 13
+    },
+    {
+      "width": "paper",
+      "target": "1e-15",
+      "i_cheb": 22,
+      "cheb_measured": 23,
+      "i_rat": 15,
+      "rat_measured": 13
+    }
+  ]
+}

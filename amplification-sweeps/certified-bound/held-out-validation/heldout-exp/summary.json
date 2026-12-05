@@ -1,0 +1,12 @@
+{
+  "record": "platform exponential at the 1,300 held-out arguments",
+  "grid": "amplification-sweeps/held-out/data/grid.csv",
+  "arguments": 1300,
+  "platform": "Windows 11, Visual Studio 18 Community x64, MSVC/UCRT",
+  "reference": "mpmath.exp at 100 decimal digits",
+  "worst_relative_departure": 1.08643124721e-16,
+  "worst_argument": 2.763409181989637,
+  "worst_in_2^-53_units": 0.978570272015,
+  "arguments_above_2^-52": 0,
+  "half_scaling_mismatches": 0
+}
