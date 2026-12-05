@@ -1,0 +1,14 @@
+{
+ "strict": 126,
+ "separated": 48,
+ "smallest_margin": {
+  "margin": 2.0542106645413298e-20,
+  "band": "A2",
+  "metric": "absolute",
+  "n": 11,
+  "winner": "product"
+ },
+ "smallest_margin_orders_above_uncertainty": 38.60797979409708,
+ "uncertainty": 5.066e-59,
+ "theta0": 1.0855252345349333
+}
