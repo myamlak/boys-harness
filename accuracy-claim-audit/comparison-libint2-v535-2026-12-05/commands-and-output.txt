@@ -1,0 +1,52 @@
++ date
+Sat Dec  5 19:13:58 CET 2026
++ git -C /mnt/c/Users/myaml/dev/_boys-v535-wt describe --tags --exact-match
+fatal: not a git repository: /mnt/c/Users/myaml/dev/_boys-v535-wt/C:/Users/myaml/dev/_boys-library/.git/worktrees/_boys-v535-wt
++ git -C /mnt/c/Users/myaml/dev/_boys-v535-wt rev-parse HEAD
+fatal: not a git repository: /mnt/c/Users/myaml/dev/_boys-v535-wt/C:/Users/myaml/dev/_boys-library/.git/worktrees/_boys-v535-wt
++ git -C /mnt/c/Users/myaml/dev/_boys-v535-wt rev-parse v5.3.5^{tree}
+fatal: not a git repository: /mnt/c/Users/myaml/dev/_boys-v535-wt/C:/Users/myaml/dev/_boys-library/.git/worktrees/_boys-v535-wt
++ git -C /mnt/c/Users/myaml/dev/_boys-v535-wt status --porcelain
+fatal: not a git repository: /mnt/c/Users/myaml/dev/_boys-v535-wt/C:/Users/myaml/dev/_boys-library/.git/worktrees/_boys-v535-wt
++ + g++ --versionhead -1
+
+g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
++ sha256sum /mnt/c/Users/myaml/dev/_boys-v535-wt/tests/data/boys_accuracy_gate_reference.csv /mnt/c/Users/myaml/dev/_boys-v535-wt/tests/data/boys_reference.csv /mnt/c/Users/myaml/dev/papers-harness-repo/accuracy-claim-audit/comparison-libint2/probe/compare_boys_accuracy.cpp
+a2a667ce4d8bfdba12bd902d76e1e1bc1ee607965ca74d7da6a49aaf2ddcd678  /mnt/c/Users/myaml/dev/_boys-v535-wt/tests/data/boys_accuracy_gate_reference.csv
+e25cf343be108c21842f5590aa98cf73d32faa6bf772862cd8afcf39772f17e8  /mnt/c/Users/myaml/dev/_boys-v535-wt/tests/data/boys_reference.csv
+32023cac3d4d0e5ba9e18f155973a12115c769b7a075023c8a47e2989e953595  /mnt/c/Users/myaml/dev/papers-harness-repo/accuracy-claim-audit/comparison-libint2/probe/compare_boys_accuracy.cpp
++ g++ -std=c++20 -O2 -mavx2 -mfma -Wall -Wextra -I /mnt/c/Users/myaml/dev/_boys-v535-wt/include -I /mnt/c/Users/myaml/dev/libint-2.13.1/inst/include /mnt/c/Users/myaml/dev/papers-harness-repo/accuracy-claim-audit/comparison-libint2/probe/compare_boys_accuracy.cpp /mnt/c/Users/myaml/dev/libint-2.13.1/inst/lib/libint2.a -o /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/bin/compare_v535
++ echo compile exit=0
+compile exit=0
++ /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/bin/compare_v535 /mnt/c/Users/myaml/dev/_boys-v535-wt/tests/data/boys_accuracy_gate_reference.csv boys_accuracy_gate_25digit
++ echo gate run exit=0
+gate run exit=0
++ /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/bin/compare_v535 /mnt/c/Users/myaml/dev/_boys-v535-wt/tests/data/boys_reference.csv boys_reference_45digit
++ echo ref45 run exit=0
+ref45 run exit=0
++ grep -v ^# /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/gate.txt
++ grep -v ^# /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/ref45.txt
++ echo === compare v5.3.2 deposit vs v5.3.5 rerun ===
+=== compare v5.3.2 deposit vs v5.3.5 rerun ===
++ sed s/boys_v5\.3\.[0-9]/boys_vX/g /mnt/c/Users/myaml/dev/papers-harness-repo/accuracy-claim-audit/comparison-libint2/raw-gate-grid.txt+ 
+grep -v ^#
++ sed s/boys_v5\.3\.[0-9]/boys_vX/g+  /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/gate.txt
+grep -v ^#
++ sed s/boys_v5\.3\.[0-9]/boys_vX/g /mnt/c/Users/myaml/dev/papers-harness-repo/accuracy-claim-audit/comparison-libint2/raw-45digit-grid.txt+ 
+grep -v ^#
++ sed s/boys_v5\.3\.[0-9]/boys_vX/g+  /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/ref45.txt
+grep -v ^#
++ diff /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/old-gate-normalized.txt /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/new-gate-normalized.txt
++ echo gate diff exit=0
+gate diff exit=0
++ diff /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/old-45-normalized.txt /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/new-45-normalized.txt
++ echo 45 diff exit=0
+45 diff exit=0
++ wc -l /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/gate-rows.tsv /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/ref45-rows.tsv /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/diff-gate.txt /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/diff-45.txt
+   4 /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/gate-rows.tsv
+   4 /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/ref45-rows.tsv
+   0 /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/diff-gate.txt
+   0 /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/diff-45.txt
+   8 total
++ head -20 /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/diff-gate.txt
++ head -20 /mnt/c/Users/myaml/dev/_b-v535-rerun/libint2/diff-45.txt
