@@ -21,6 +21,14 @@ route value `R`, the measured delivered value `e_hat`, `e = e_hat - F`,
 `../code` (`exactroute.py`, `model.py`); the reference and delivered cells are
 the deposited first-sweep archive.
 
+## Ordering census on this grid
+
+The band-aggregation and disjointness census over the 132 comparisons is in
+`census-9353/`. It certifies none of the 132 comparisons on this grid either:
+all overlap, and the comparison closest to separation is A2 absolute order 17,
+whose bands still overlap. `census-9353/README.md` gives the method, the
+digests and the result.
+
 ## Inputs
 
 | Input | Path | SHA-256 |

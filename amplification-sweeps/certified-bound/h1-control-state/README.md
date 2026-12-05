@@ -38,3 +38,12 @@ control word was constant. The only bit movement is in the sticky exception
 status flags (bits 0-5): the inexact flag `0x20` is raised by the arithmetic,
 which is expected and is not part of the control state. The probe exits zero
 when the control state is the default on every call and no call changes it.
+
+## The validation grids (2026-12-05)
+
+The same probe was run on the two validation grids' argument files:
+`validation-grids/`. It records 838 calls on the 836-argument grid and 9,355
+on the 9,353-argument grid, with the control state `0x1F80` on every call, no
+call changing it and the x87 control word constant. With this record's 1,302
+held-out calls, the three grids the paper reports total 11,495 probed calls,
+none non-default.

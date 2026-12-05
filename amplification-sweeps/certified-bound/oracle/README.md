@@ -23,6 +23,12 @@ classification; it adds no measurement.
   the comparison set.
 - Truncation class: reversal when the measured winner has the larger maximum
   truncation magnitude, tie when the two maxima are equal, agreeing otherwise.
+- Hybrid statistic: at a comparison, the measured winner's certified band upper
+  endpoint is compared with the other evaluator's maximum measured error. The
+  hybrid separates when the winner's certified upper endpoint is below the
+  loser's measured maximum. It combines a certified endpoint with a measured
+  maximum, which is why it is called the hybrid; it is a diagnostic only, and it
+  enters none of the paper's impossibility counts.
 
 ## Result
 
@@ -62,6 +68,11 @@ mix paths: B1 absolute orders 9 and 10, and B2 absolute orders 20, 21 and 22.
 
 Shared-fit test points: 9,676; delivered values that differ between the two
 evaluators: 7,006.
+
+The separation margins of the 48 magnitude-minimal-radius separations are
+recorded in `margins-2026-12-05/`: every margin is positive, and the smallest,
+`2.0542106645413298e-20` at A2 absolute order 11, is 38.6 orders of magnitude
+above the reference-and-route uncertainty.
 
 ## Inputs
 

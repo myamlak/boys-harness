@@ -1,0 +1,23 @@
+{
+ "cells": 617298,
+ "population_cells": 530640,
+ "comparisons": 132,
+ "counts": {
+  "overlap": 132
+ },
+ "per_group": {
+  "A1/absolute/overlap": 33,
+  "A1/relative/overlap": 33,
+  "A2/absolute/overlap": 33,
+  "A2/relative/overlap": 33
+ },
+ "closest_to_separation": {
+  "cross_ratio": 3.567059892025218,
+  "separation_gap": -1.5683606030122943e-19,
+  "band": "A2",
+  "metric": "absolute",
+  "n": 17,
+  "cert": ""
+ },
+ "theta0": 1.0855252345349333
+}
