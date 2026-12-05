@@ -1,0 +1,28 @@
+Boys against libint2 accuracy comparison at v5.3.5, 2026-12-05
+=============================================================
+
+Host: WSL2 Linux x86-64, Microsoft kernel 6.18.33.2, Intel Core i7-9850H.
+Compiler: g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0.
+libint2: 2.13.1, /mnt/c/Users/myaml/dev/libint-2.13.1/inst.
+Flags: -std=c++20 -O2 -mavx2 -mfma -Wall -Wextra.
+
+Boys tree: worktree C:\Users\myaml\dev\_boys-v535-wt at tag v5.3.5.
+  annotated tag object d9913f823dc8324fbca64ade0bcc6519b2bd0591
+  commit 6234a5f1e45ec8cb68ffca7f0e4ab2f026ac3b3b
+  tree b0bce3735c20cc900976d8dd9e165c32e1fd22d7
+  (The WSL-side `git -C` could not resolve the worktree's .git pointer, which
+  names a Windows path; the tag identities above were read on the Windows
+  side.)
+
+Grids and probe digests:
+  a2a667ce4d8bfdba12bd902d76e1e1bc1ee607965ca74d7da6a49aaf2ddcd678
+    tests/data/boys_accuracy_gate_reference.csv
+  e25cf343be108c21842f5590aa98cf73d32faa6bf772862cd8afcf39772f17e8
+    tests/data/boys_reference.csv
+  32023cac3d4d0e5ba9e18f155973a12115c769b7a075023c8a47e2989e953595
+    comparison-libint2/probe/compare_boys_accuracy.cpp
+    (byte-identical to the probe named in the v5.3.2 deposit's digests.txt)
+
+Build and run commands are in `commands-and-output.txt`; the probe output
+keys hardcode `boys_v5.3.2`, so the two diff files normalise that label to
+`boys_vX` before comparing.

@@ -1,0 +1,37 @@
+Half-lane exhaustive sweep at v5.3.5, 2026-12-05
+================================================
+
+Kernel: boys v5.3.5, annotated tag object d9913f823dc8324fbca64ade0bcc6519b2bd0591,
+commit 6234a5f1e45ec8cb68ffca7f0e4ab2f026ac3b3b, tree
+b0bce3735c20cc900976d8dd9e165c32e1fd22d7.
+Harness: half_sweep.cpp and half_sweep_oracle.py, byte-copies of the
+half-sweep-v533 deposit.
+Toolchain: Visual Studio 18 2026, cl 19.51.36260.0, toolset 14.51.36231,
+Windows 11 10.0.26200, Python 3.14.7, mpmath 1.4.1, numpy 2.5.2.
+
+Compile (header-only):
+  cl /nologo /std:c++20 /O2 /EHsc /MD /DBoysFp16=1 ^
+     /I C:\Users\myaml\dev\_boys-v535-wt\include half_sweep.cpp ^
+     /Fe:half_sweep_v535.exe
+  exit 0
+
+Run:
+  half_sweep_v535.exe half_sweep_v535.bin
+  binary16: 31743 arguments, 1047519 cells
+  bfloat16: 32639 arguments, 1077087 cells
+  total: 2124606 cells
+  raw binary size 46741352 bytes
+  sha256 6f0f4cc23cdede6f7a116e804d5fee9dce6dc3d887b280a10eec9d1fb53327a7
+  (byte-identical to the v5.0.0, v5.3.3 and v5.1.1 sweeps)
+
+Oracle:
+  python half_sweep_oracle.py half_sweep_v535.bin results-v535.json --jobs 8
+  exit 0; reference 121.2 s, total 121.6 s.
+
+Result:
+  binary16 worst ratio 0.999299207482777 at n=0, x=0.003665924072265625,
+  margin 0.07007925172229923 per cent;
+  bfloat16 worst ratio 0.9999150781501572 at n=0, x=1.28125,
+  margin 0.00849218498427673 per cent.
+  Identical to the v5.3.3 deposit. The oracle's revision block hardcodes
+  library_tag v5.1.1; that string is metadata, not the sweep's revision.
