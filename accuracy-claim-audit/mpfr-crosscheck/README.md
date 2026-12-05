@@ -70,6 +70,22 @@ Arb was installed only into the scratch tree
 `C:\Users\myaml\dev\_mpfr-crosscheck\wheelhouse`; the system Python was not
 changed.
 
+## Precision in bits, and what the Arb side is
+
+The comparison routes were run at 120 to 284 decimal digits, about 399 to 944
+bits; the per-row working precision was raised by the measured cancellation, so
+every value carries at least the requested significant digits. Arb ran at 500
+bits (150.5 decimal digits) with at least 147.5 digits of relative accuracy.
+
+The Arb side compares **midpoints**, not ball radii: the two Arb routes
+returned identical midpoints at 140 printed digits on all 246 cells where both
+are defined. Arb's radius field is therefore not used as an enclosure, and the
+comparison corroborates the reference at the stated scale rather than
+independently certifying it. Arb is built on MPFR for scalar arithmetic, so the
+two sides are not independent at the arithmetic layer; they are independent at
+the algorithm layer (the Taylor/asymptotic code with MPFR elementary functions
+on one side, FLINT's incomplete gamma and 1F1 on the other).
+
 ## Self-validation
 
 The MPFR routes were checked against independent witnesses before any deposited
