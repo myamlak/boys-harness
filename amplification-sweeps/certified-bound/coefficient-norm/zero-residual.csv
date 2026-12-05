@@ -1,0 +1,4 @@
+band,x,n,method,mode
+A1,0.0,0,ship,exact
+A1,5e-324,0,ship,downward
+A1,1e-300,0,ship,downward
