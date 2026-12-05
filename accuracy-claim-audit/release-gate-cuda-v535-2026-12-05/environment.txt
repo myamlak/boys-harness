@@ -1,0 +1,25 @@
+Release gate on a CUDA build, kernel v5.3.5, 2026-12-05
+======================================================
+
+Host: Windows 11 Pro 10.0.26200, x64
+CPU: Intel Core i7-9850H, 6 cores / 12 threads, 32 GB RAM
+GPU: NVIDIA Quadro T1000, 4096 MiB, driver 596.86
+CUDA: 13.3 (V13.3.73)
+Compiler: MSVC 19.51.36260.0 (Visual Studio 18 2026, toolset 14.51.36231)
+CMake: 4.4.2, generator "Visual Studio 18 2026"
+
+Kernel: boys v5.3.5, annotated tag object
+d9913f823dc8324fbca64ade0bcc6519b2bd0591, commit
+6234a5f1e45ec8cb68ffca7f0e4ab2f026ac3b3b, tree
+b0bce3735c20cc900976d8dd9e165c32e1fd22d7; the worktree was clean.
+
+Configure:
+  cmake -S <worktree> -B build-cuda-w4 -G "Visual Studio 18 2026" -A x64
+        -DBUILD_CUDA=ON -DBOYS_BUILD_TESTS=ON -DBOYS_FP16_SEAM=ON
+        -DBUILD_EXAMPLES=OFF
+Build:
+  cmake --build build-cuda-w4 --config Release --target boys-accuracy-gate
+        --parallel 1
+Gate:
+  build-cuda-w4\Release\boys-accuracy-gate.exe --strict
+  exit status 0
