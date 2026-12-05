@@ -1,0 +1,5 @@
+stored_coefficients: grid exact width 1.023324e-14, binary64 width 1.023297e-14
+stored_coefficients: bound 1.029541e-14; sample 1.023466e-14 slack 2.623e-19 rem 6.049e-17; qmin 1.361173e-01; meets=True
+binary64_coefficients: grid exact width 9.769346e-15, binary64 width 9.769074e-15
+binary64_coefficients: bound 9.831008e-15; sample 9.770249e-15 slack 2.717e-19 rem 6.049e-17; qmin 1.361173e-01; meets=True
+wrote rational_enclosure_paper_cell.json

@@ -1,0 +1,29 @@
+{
+  "schema": "markov-bridge-1",
+  "cell": {
+    "a": "11.899848152108484",
+    "W": "17.089489586712256",
+    "interval": "[x0, x1]",
+    "target": "5e-14 absolute",
+    "nodes": 2001,
+    "h_t": "0.001"
+  },
+  "degree_14_interpolant": {
+    "chebyshev_tail": 3.158626279273653e-10,
+    "lebesgue_factor": 3.680076076444663,
+    "interpolation_error_bound": 1.162398500478439e-09,
+    "sampled_error_crosscheck": 5.247577744743288e-10
+  },
+  "bridge": {
+    "second_difference_bound": 2e-07,
+    "markov_factor": 1.644736842105263,
+    "second_derivative_bound": 3.3202160656047586e-07,
+    "between_node_excursion": 4.150270082005948e-14,
+    "uniform_error_bound": 9.150270082005948e-14
+  },
+  "certificate_degree_16": 2.2125700393662003e-13,
+  "ratio_uniform_to_certificate": 0.41355843743717513,
+  "certificate_over_uniform": 2.418037959029461,
+  "conclusion": "a degree-16 fit meeting 5e-14 on the 2,001 nodes has uniform error below the degree-16 certificate",
+  "meets": true
+}
