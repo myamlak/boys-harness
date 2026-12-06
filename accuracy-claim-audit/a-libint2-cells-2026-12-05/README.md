@@ -59,7 +59,10 @@ extended-precision error against the 25-digit gate reference. It keeps all
 132 winners, 13 product form and 119 Libint2 with no ties. The smallest
 relative gap between the two maxima of a comparison is 2.73e-2, at A1
 relative order 0, and the Libint2 comparison-set maxima move by at most two
-units in the fifth significant figure. `libint_check.py` re-runs the join and
+units in the fifth significant figure. The script prints the largest relative difference between the probe's
+extended-precision error and the exact error over cells where both are nonzero,
+with the largest absolute difference (2.7e-20) and the counts of the cells
+whose probe error underflows to zero, so the line is not read as a large error. `libint_check.py` re-runs the join and
 prints both bases.
 
 ## Files

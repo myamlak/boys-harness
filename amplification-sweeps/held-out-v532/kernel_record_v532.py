@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the v5.3.1 kernel record the held-out rerun's provenance reads.
+"""Build the v5.3.2 kernel record the held-out rerun's provenance reads.
 
 The held-out provenance proves its kernel by content: every file under
 ``include/boys`` and the three reference-chain files is hashed and compared
@@ -9,17 +9,17 @@ This rerun reads the v5.3.1 digest column of the certified-bound
 ``v531-check`` record, the column the exact-tag replay proved against the tag
 tree at harness v1.0.35, so all 62 headers and 14 source files are compared.
 The three reference-chain digests are carried from the second sweep's record;
-the builder asserts the v5.3.1 tree hashes to them, which is the statement
+the builder asserts the v5.3.2 tree hashes to them, which is the statement
 that the reference chain did not move between the two kernels.
 
 The builder refuses to write the record unless every digest checks out in the
 tree it is pointed at.
 
 Usage:
-    python kernel_record_v531.py --tree C:\\path\\to\\boys-v5.3.1 \\
+    python kernel_record_v532.py --tree C:\\path\\to\\boys-v5.3.2 \\
         --v531-digests <harness>/amplification-sweeps/certified-bound/v531-check/digests.txt \\
         --previous <sweeps>/amplification_form/results/provenance.json \\
-        --out results/kernel_record_v531.json
+        --out results/kernel_record_v532.json
 """
 
 import argparse
