@@ -96,7 +96,7 @@ def main():
     rows = [
         "Accuracy, first experiment & the product-form evaluator's worst is smaller at the band "
         "level in both bands and both metrics: by %.2f and %.1f in B1 and "
-        "%.1f and $%s$ in B2 (absolute, relative)\\\\"
+        "%.2f and $%s$ in B2 (absolute, relative)\\\\"
         % (B1a, B1r, B2a, B2r_text),
         "Decision rule, second experiment & %d comparisons with a named winner, "
         "all %d agreeing with the measured ordering, and %d declines\\\\"
@@ -118,7 +118,7 @@ def main():
         "% experiment records, the held-out record and the certified-bound record\n"
         + "\n".join(rows) + "\n\\bottomrule\n")
     print("wrote", TARGET)
-    print("ratios %.2f %.1f %.1f %.1f" % (B1a, B1r, B2a, B2r))
+    print("ratios %.2f %.1f %.2f %.1f" % (B1a, B1r, B2a, B2r))
     print("dev %d/%d/%d held %d/%d/%d cert %d %d %s %d/%d"
           % (dev_commits, dev_right, dev_abstains,
              held_commits, held_right, held_abstains,

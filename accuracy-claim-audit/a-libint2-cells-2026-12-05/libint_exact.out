@@ -1,0 +1,7 @@
+max rel diff probe abs_err vs exact: 1.000e+00
+exact: prod 13 lib 119 tie 0
+smallest relative gaps between maxima: [('2.73e-02', 'A1', 'rel', 0), ('4.35e-02', 'A1', 'abs', 13), ('4.81e-02', 'A2', 'abs', 3), ('5.05e-02', 'A1', 'abs', 18), ('5.97e-02', 'A2', 'rel', 2)]
+A1 False 1.3117e-16 1.7420e-16 0.753
+A1 True 1.8415e-14 7.1066e-16 25.913
+A2 False 6.8381e-17 8.7713e-17 0.780
+A2 True 2.8537e-13 1.2238e-15 233.186
