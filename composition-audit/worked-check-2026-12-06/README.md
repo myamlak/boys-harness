@@ -20,9 +20,12 @@ python -I reject_scale.py
   four paths and 858 points: 8.71e-17 on fp64, 5.38e-8 on fp32; and the largest
   permitted interaction coefficient on the two Chebyshev paths, 5.22e-8 on
   fp32. These are the figures the supplement's S7.2 paragraph states.
-- `liveness.out` — the fp32 form axis is live at 2720 of 12672 region-A cells
-  (21.5%) and 3716 of 7128 region-B cells (52.1%); the fp32 exponential axis
-  is dead in every region (0 of 12672, 0 of 7128, 0 of 792).
+- `liveness.out` — the fp32 form axis is live at 2720 of 12672 region-A groups
+  (21.5%) and 3716 of 7128 region-B groups (52.1%), counted with pack by
+  argument; the fp32 exponential axis is dead in every region (0 of 12672,
+  0 of 7128, 0 of 792 groups). A group is one measured point together with a
+  setting of the other five options, as in the paper's Section 3.1. The
+  script's docstring says "fp64 only", but the script reads the fp32 lane.
 - `obs.out` — the fused build has 66 non-rejecting points, the separate build
   68; the separate build adds the two points x = 30.3 at n = 31 and 32.
 - `rej.out` — of 792 rejecting points, 786 are at or below 64u of the absolute
