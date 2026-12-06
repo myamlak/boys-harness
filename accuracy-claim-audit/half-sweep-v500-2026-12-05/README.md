@@ -18,3 +18,11 @@ half-lane bound.
 
 Files: `results-v500.json` (oracle output), `run-record.txt` (commands,
 environment, exit codes and digests), `MANIFEST.sha256`.
+
+**Metadata correction (2026-12-06).** The revision block of
+`results-v500.json` named `v5.1.1` and its revision, a hardcoded field the
+sweep driver does not set; the measured kernel is `v5.0.0` at commit
+`482fd3388c276091834a6c12a642d9de2481c9f2`, as `run-record.txt` states. Only
+those two identity fields changed: the result arrays, the 1,047,519 and
+1,077,087 cell counts and the two worst ratios are unchanged. This deposit
+keeps its tag; the corrected successor is `half-sweep-v500-2026-12-05-fix1`.

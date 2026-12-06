@@ -1,7 +1,7 @@
 {
   "revision": {
-    "library_tag": "v5.1.1",
-    "library_commit": "834bdbb18a30ac8538b519436429f78d41f187ce",
+    "library_tag": "v5.0.0",
+    "library_commit": "482fd3388c276091834a6c12a642d9de2481c9f2",
     "lane": "BoysSingleF16 / BoysSingleBf16 (store-half scalar entries)",
     "bound": "HalfBound = 1e-7 + 0.5*ulp(got)"
   },
