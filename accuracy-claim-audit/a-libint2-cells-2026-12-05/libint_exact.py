@@ -17,8 +17,16 @@ for line in open(D+'/cells.out'):
 keys=sorted(set(a)&set(ref)&set(lib))
 def e(v,k,rel):
     d=abs(Decimal(v)-ref[k]); return d/ref[k] if rel else d
-mx=max(abs(e(lib[k],k,False)-libp[k][0])/max(e(lib[k],k,False),Decimal('1e-300')) for k in keys if e(lib[k],k,False)>0)
-print('max rel diff probe abs_err vs exact: %.3e'%mx)
+# The probe's extended-precision error underflows to zero on cells whose exact
+# error is tiny but nonzero; those cells cannot enter a relative difference
+# (it would read 1.0 by construction). The maximum is taken over the cells
+# where both errors are nonzero, and the excluded cells are counted.
+both=[k for k in keys if e(lib[k],k,False)>0 and libp[k][0]>0]
+mx=max(abs(e(lib[k],k,False)-libp[k][0])/e(lib[k],k,False) for k in both)
+zprobe=sum(1 for k in keys if e(lib[k],k,False)>0 and libp[k][0]==0)
+zexact=sum(1 for k in keys if e(lib[k],k,False)==0)
+mad=max(abs(e(lib[k],k,False)-libp[k][0]) for k in both)
+print('max rel diff probe abs_err vs exact: %.3e (over %d cells with both errors nonzero; %d probe-zero and %d exact-zero cells excluded; max absolute diff %.3e)'%(mx,len(both),zprobe,zexact,mad))
 tot=[0,0,0];wins=[];margins=[]
 for band in ('A1','A2'):
   for rel in (False,True):
