@@ -21,6 +21,7 @@ jobs:
           python -m py_compile coefficient-count-sweep/*.py
           python -m py_compile amplification-sweeps/*/*.py
           python -m py_compile boys-crossover/*/*.py
+          python -m py_compile composition-audit/fresh-grid-2026-12-06/analyse_fresh.py
           python -m py_compile accuracy-claim-audit/headline_numbers.py
           python -m py_compile accuracy-claim-audit/boost_accuracy_rows/tools/*.py
           python -m py_compile accuracy-claim-audit/claim-audit-crlibm/work/*.py
@@ -71,6 +72,30 @@ jobs:
         run: |
           cmake -S composition-audit -B build -DCMAKE_BUILD_TYPE=Release
           cmake --build build --target measure-interaction -j 4
+      - name: The run-time grid reproduces the shipped arguments
+        run: |
+          python3 - <<'PY'
+          import csv, os
+          seen = []
+          names = set()
+          with open("composition-audit/records/arguments.csv", newline="") as f:
+              for row in csv.DictReader(f):
+                  if row["lane"] == "fp64" and row["x_nominal"] not in names:
+                      names.add(row["x_nominal"])
+                      seen.append((row["x_nominal"], row["kind"]))
+          path = os.path.join(os.environ["RUNNER_TEMP"], "old-grid.csv")
+          with open(path, "w", newline="") as f:
+              w = csv.writer(f)
+              w.writerow(["x_nominal", "kind"])
+              w.writerows(seen)
+          print("old grid:", len(seen), "arguments")
+          PY
+          build/measure-interaction --emit-arguments "$RUNNER_TEMP/args-grid.csv" --grid "$RUNNER_TEMP/old-grid.csv"
+          cmp "$RUNNER_TEMP/args-grid.csv" composition-audit/records/arguments.csv
+          build/measure-interaction --emit-arguments "$RUNNER_TEMP/args-default.csv"
+          cmp "$RUNNER_TEMP/args-default.csv" composition-audit/records/arguments.csv
+          build/measure-interaction --emit-arguments "$RUNNER_TEMP/args-fresh.csv" --grid composition-audit/fresh-grid-2026-12-06/arguments-plan.csv
+          test -s "$RUNNER_TEMP/args-fresh.csv"
       - name: Run the composition smoke test
         run: |
           build/measure-interaction --emit-arguments "$RUNNER_TEMP/args.csv" --smoke
