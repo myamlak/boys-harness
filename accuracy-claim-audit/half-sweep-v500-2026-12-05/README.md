@@ -24,5 +24,12 @@ environment, exit codes and digests), `MANIFEST.sha256`.
 sweep driver does not set; the measured kernel is `v5.0.0` at commit
 `482fd3388c276091834a6c12a642d9de2481c9f2`, as `run-record.txt` states. Only
 those two identity fields changed: the result arrays, the 1,047,519 and
-1,077,087 cell counts and the two worst ratios are unchanged. This deposit
-keeps its tag; the corrected successor is `half-sweep-v500-2026-12-05-fix1`.
+1,077,087 cell counts and the two worst ratios are unchanged. The corrected
+successor is `half-sweep-v500-2026-12-05-fix1`.
+
+**Sources and replay (2026-12-06, fix2).** This directory now carries the
+sweep's two sources, `half_sweep.cpp` and `half_sweep_oracle.py`, the
+byte-copies this record's run used, so the sweep and the oracle are
+reproducible from public files. The replay is the compile and oracle commands
+in `run-record.txt`; it reproduces the raw sweep's sha256
+`6f0f4cc2…` and the two worst ratios above.

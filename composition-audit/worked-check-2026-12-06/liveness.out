@@ -1,0 +1,18 @@
+exp axis liveness (fp32)
+  pack=arguments  region=A   live     0 / 19008 = 0.0%
+  pack=arguments  region=B   live     0 / 10692 = 0.0%
+  pack=arguments  region=far live     0 /  1188 = 0.0%
+  pack=orders     region=A   live     0 / 19008 = 0.0%
+  pack=orders     region=B   live     0 / 10692 = 0.0%
+  pack=orders     region=far live     0 /  1188 = 0.0%
+form axis liveness (fp32)
+  pack=arguments  region=A   live  2720 / 12672 = 21.5%
+  pack=arguments  region=B   live  3716 /  7128 = 52.1%
+  pack=arguments  region=far live     0 /   792 = 0.0%
+  pack=orders     region=A   live     0 / 12672 = 0.0%
+  pack=orders     region=B   live  3716 /  7128 = 52.1%
+  pack=orders     region=far live     0 /   792 = 0.0%
+exp axis under partition=uniform
+  region=A   live     0 / 12672 = 0.0%
+  region=B   live     0 /  7128 = 0.0%
+  region=far live     0 /   792 = 0.0%

@@ -16,4 +16,11 @@ The oracle reproduces the same worst cells and margins: binary16 ratio
 0.9999150781501572 (margin 0.008492 per cent). Both are below the published
 half-lane bound.
 
+**Metadata correction (2026-12-06).** The revision block of
+`results-v535.json` named `v5.1.1` and its revision, a hardcoded field the
+sweep driver does not set; the measured kernel is `v5.3.5` at commit
+`6234a5f1e45ec8cb68ffca7f0e4ab2f026ac3b3b`, as `run-record.txt` states. Only
+those two identity fields changed: the result arrays and the two worst ratios
+are unchanged. The corrected successor is `half-sweep-v535-2026-12-05-fix1`.
+
 Files: `results-v535.json`, `run-record.txt`, `MANIFEST.sha256`.
