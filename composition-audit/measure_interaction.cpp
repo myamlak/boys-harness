@@ -67,6 +67,14 @@ struct GridValue {
     const char* kind;
 };
 
+// A run-time grid read from a file (--grid), used instead of kGrid when the
+// caller supplies its own arguments.  The kind is owned because it comes from
+// the file rather than from a string literal.
+struct GridEntry {
+    double nominal = 0.0;
+    std::string kind;
+};
+
 // The runner may name a path whose directory does not exist yet (the manual
 // command sequence in the plan writes into results/). Creating it here keeps
 // the driver's own commands runnable without a preceding mkdir; a failure is
@@ -332,7 +340,97 @@ bool PrecisionFromLabel(const std::string& label, Precision& out) noexcept
     return false;
 }
 
-void EmitArguments(const char* path, bool smoke)
+// A run-time grid from a file: one argument per row, columns x_nominal,kind.
+std::vector<GridEntry> LoadGridFile(const char* path)
+{
+    std::FILE* f = std::fopen(path, "rb");
+
+    if (f == nullptr)
+    {
+        std::fprintf(stderr, "measure-interaction: cannot open grid '%s'\n", path);
+        std::exit(2);
+    }
+
+    char line[512];
+    std::vector<GridEntry> grid;
+
+    if (std::fgets(line, sizeof(line), f) == nullptr)
+    {
+        std::fprintf(stderr, "measure-interaction: grid '%s' is empty\n", path);
+        std::exit(2);
+    }
+
+    std::string header = line;
+
+    while (!header.empty() && (header.back() == '\n' || header.back() == '\r'))
+    {
+        header.pop_back();
+    }
+    if (header != "x_nominal,kind")
+    {
+        std::fprintf(stderr,
+                     "measure-interaction: grid '%s' header is '%s', want 'x_nominal,kind'\n",
+                     path, header.c_str());
+        std::exit(2);
+    }
+
+    while (std::fgets(line, sizeof(line), f) != nullptr)
+    {
+        char kind[32] = {};
+        double nominal = 0.0;
+
+        if (std::sscanf(line, "%lf,%31s", &nominal, kind) != 2)
+        {
+            std::fprintf(stderr, "measure-interaction: bad grid row '%s'\n", line);
+            std::exit(2);
+        }
+        if (!(nominal >= 0.0) || !std::isfinite(nominal))
+        {
+            std::fprintf(stderr, "measure-interaction: invalid grid argument %.17g\n",
+                         nominal);
+            std::exit(2);
+        }
+
+        const std::string kind_text = kind;
+
+        if (kind_text != "exact" && kind_text != "generic")
+        {
+            std::fprintf(stderr, "measure-interaction: unknown grid kind '%s'\n", kind);
+            std::exit(2);
+        }
+        for (const GridEntry& entry : grid)
+        {
+            if (entry.nominal == nominal)
+            {
+                std::fprintf(stderr, "measure-interaction: duplicate grid argument %.17g\n",
+                             nominal);
+                std::exit(2);
+            }
+        }
+
+        grid.push_back(GridEntry{nominal, kind_text});
+    }
+
+    std::fclose(f);
+
+    if (grid.empty())
+    {
+        std::fprintf(stderr, "measure-interaction: grid '%s' has no arguments\n", path);
+        std::exit(2);
+    }
+
+    return grid;
+}
+
+template <Precision kP>
+void EmitGridRow(std::FILE* f, double nominal, const char* kind)
+{
+    const double narrowed = Lane<kP>::Widen(Lane<kP>::Narrow(nominal));
+
+    std::fprintf(f, "%s,%.17g,%.17g,%s\n", PrecisionLabel<kP>(), nominal, narrowed, kind);
+}
+
+void EmitArguments(const char* path, bool smoke, const std::vector<GridEntry>* grid_override)
 {
     EnsureParentDirectory(path);
     std::FILE* f = std::fopen(path, "wb");
@@ -344,13 +442,25 @@ void EmitArguments(const char* path, bool smoke)
 
     std::fputs("lane,x_nominal,x,kind\n", f);
 
-    auto emit_lane = [f, smoke]<Precision kP>() {
-        for (const GridValue& g : smoke ? std::span<const GridValue>(kSmokeGrid)
-                                        : std::span<const GridValue>(kGrid))
+    auto emit_lane = [f, smoke, grid_override]<Precision kP>() {
+        if (grid_override != nullptr)
         {
-            const double narrowed = Lane<kP>::Widen(Lane<kP>::Narrow(g.nominal));
-            std::fprintf(f, "%s,%.17g,%.17g,%s\n", PrecisionLabel<kP>(), g.nominal, narrowed,
-                         g.kind);
+            for (const GridEntry& g : *grid_override)
+            {
+                EmitGridRow<kP>(f, g.nominal, g.kind.c_str());
+            }
+        } else if (smoke)
+        {
+            for (const GridValue& g : kSmokeGrid)
+            {
+                EmitGridRow<kP>(f, g.nominal, g.kind);
+            }
+        } else
+        {
+            for (const GridValue& g : kGrid)
+            {
+                EmitGridRow<kP>(f, g.nominal, g.kind);
+            }
         }
     };
 
@@ -1120,6 +1230,7 @@ int main(int argc, char** argv)
     const char* reference_path = nullptr;
     const char* out_path = nullptr;
     const char* env_path = nullptr;
+    const char* grid_path = nullptr;
     bool canary_only = false;
     bool smoke = false;
     int canary_samples = kCanarySamples;
@@ -1144,6 +1255,9 @@ int main(int argc, char** argv)
         } else if (arg == "--env" && i + 1 < argc)
         {
             env_path = argv[++i];
+        } else if (arg == "--grid" && i + 1 < argc)
+        {
+            grid_path = argv[++i];
         } else if (arg == "--canary-only")
         {
             canary_only = true;
@@ -1159,13 +1273,16 @@ int main(int argc, char** argv)
         } else
         {
             std::fprintf(stderr,
-                         "usage: measure-interaction --emit-arguments <csv> [--smoke]\n"
+                         "usage: measure-interaction --emit-arguments <csv> [--smoke] "
+                         "[--grid <csv>]\n"
                          "       measure-interaction --arguments <csv> --reference <csv> "
                          "--out <csv> [--env <txt>] [--smoke]\n"
                          "       measure-interaction --canary-only [--canary-samples N] "
                          "[--canary-iterations N]\n"
                          "  --smoke  a few cells, no canary: a functional check of the harness, "
-                         "never a measurement\n");
+                         "never a measurement\n"
+                         "  --grid   with --emit-arguments: use the file's x_nominal,kind "
+                         "rows instead of the built-in grid\n");
             return 2;
         }
     }
@@ -1177,11 +1294,40 @@ int main(int argc, char** argv)
         return 2;
     }
 
+    if (grid_path != nullptr && emit_path == nullptr)
+    {
+        std::fprintf(stderr,
+                     "measure-interaction: --grid is used only with --emit-arguments\n");
+        return 2;
+    }
+
+    if (grid_path != nullptr && smoke)
+    {
+        std::fprintf(stderr,
+                     "measure-interaction: --grid and --smoke are opposite requests; "
+                     "pick one\n");
+        return 2;
+    }
+
     if (emit_path != nullptr)
     {
-        EmitArguments(emit_path, smoke);
-        std::printf("arguments: written to %s%s\n", emit_path,
-                    smoke ? " (smoke grid, not the probe)" : "");
+        std::vector<GridEntry> grid;
+
+        if (grid_path != nullptr)
+        {
+            grid = LoadGridFile(grid_path);
+        }
+
+        EmitArguments(emit_path, smoke, grid_path != nullptr ? &grid : nullptr);
+
+        if (grid_path != nullptr)
+        {
+            std::printf("arguments: written to %s (grid from %s)\n", emit_path, grid_path);
+        } else
+        {
+            std::printf("arguments: written to %s%s\n", emit_path,
+                        smoke ? " (smoke grid, not the probe)" : "");
+        }
         return 0;
     }
 
