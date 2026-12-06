@@ -1,0 +1,1621 @@
+{
+ "meta": {
+  "protocol": "protocol.md (pre-registered)",
+  "frozen": "C:\\Users\\myaml\\dev\\papers-harness-repo\\composition-audit\\fresh-grid-2026-12-07\\frozen.json",
+  "frozen_sha256": "1920f663e1020d09037acd079e31cdd3828e59d20b66249ff740552724a2accb",
+  "harness": "C:\\Users\\myaml\\dev\\papers-harness-repo",
+  "script": "C:\\Users\\myaml\\dev\\papers-harness-repo\\composition-audit\\fresh-grid-2026-12-07\\analyse_fresh.py",
+  "epsilon": {
+   "fp64": 2e-29,
+   "fp32": 1e-22
+  },
+  "kappa_joint": 4.0,
+  "eta_frozen": {
+   "fp64": 2.770933e-16,
+   "fp32": 1.71059e-07
+  },
+  "kappa_alpha": {
+   "D21": {
+    "max": 0.8164965809277268,
+    "min": 0.4999999999999999
+   },
+   "D84": {
+    "max": 1.000000000000001,
+    "min": 0.5000000000000001
+   }
+  }
+ },
+ "self_check": {
+  "checks": {
+   "coverage_zero_failures": true,
+   "coverage_failures": [],
+   "fp64_path_ratios": [
+    1.0110506980642917,
+    1.0110506979564156
+   ],
+   "fp64_path_target": 1.011051,
+   "fp64_path_ok": true,
+   "fp32_worst_ratio": 1.705402643148835,
+   "fp32_worst_target": 1.705403,
+   "fp32_worst_ok": true
+  },
+  "summary": [
+   {
+    "arm": "fused",
+    "lane": "fp64",
+    "design": "D21",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.18932917064251437,
+    "coverage_at": {
+     "ratio": 0.18932917064251437,
+     "point_index": 848,
+     "n": 32,
+     "x": 12.0,
+     "region": "B",
+     "configuration": 21
+    },
+    "eta_over_frozen": 1.0000001685869822,
+    "family_full_ratio": 1.0110506980642917,
+    "family_full_at": {
+     "max": 1.0110506980642917,
+     "point_index": 846,
+     "n": 32,
+     "x": 11.5,
+     "region": "A",
+     "family": 1.0140732105608155e-13,
+     "full": 1.0029894766922278e-13,
+     "n_points": 858
+    },
+    "rejections": 0,
+    "rejections_per_path": {
+     "00": 0,
+     "01": 0,
+     "10": 0,
+     "11": 0
+    }
+   },
+   {
+    "arm": "fused",
+    "lane": "fp64",
+    "design": "D84",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.9223324613904677,
+    "coverage_at": {
+     "ratio": 0.9223324613904677,
+     "point_index": 352,
+     "n": 13,
+     "x": 11.5,
+     "region": "A",
+     "configuration": 20
+    },
+    "eta_over_frozen": 1.0000001685869822,
+    "family_full_ratio": 1.009916320893876,
+    "family_full_at": {
+     "max": 1.009916320893876,
+     "point_index": 846,
+     "n": 32,
+     "x": 11.5,
+     "region": "A",
+     "family": 1.0190647237327404e-13,
+     "full": 1.0090585751013185e-13,
+     "n_points": 858
+    },
+    "rejections": 147
+   },
+   {
+    "arm": "fused",
+    "lane": "fp32",
+    "design": "D21",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.1946903002403926,
+    "coverage_at": {
+     "ratio": 0.1946903002403926,
+     "point_index": 14,
+     "n": 0,
+     "x": 11.5,
+     "region": "A",
+     "configuration": 2
+    },
+    "eta_over_frozen": 1.0000002801575985,
+    "family_full_ratio": 1.6195822424337984,
+    "family_full_at": {
+     "max": 1.6195822424337984,
+     "point_index": 14,
+     "n": 0,
+     "x": 11.5,
+     "region": "A",
+     "family": 1.8879530150611309e-06,
+     "full": 1.1657037016064359e-06,
+     "n_points": 858
+    },
+    "rejections": 0,
+    "rejections_per_path": {
+     "00": 0,
+     "01": 0,
+     "10": 0,
+     "11": 0
+    }
+   },
+   {
+    "arm": "fused",
+    "lane": "fp32",
+    "design": "D84",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.21150203644260154,
+    "coverage_at": {
+     "ratio": 0.21150203644260154,
+     "point_index": 12,
+     "n": 0,
+     "x": 7.3,
+     "region": "A",
+     "configuration": 78
+    },
+    "eta_over_frozen": 1.0000002801575982,
+    "family_full_ratio": 1.6358870382873434,
+    "family_full_at": {
+     "max": 1.6358870382873434,
+     "point_index": 14,
+     "n": 0,
+     "x": 11.5,
+     "region": "A",
+     "family": 1.9069595759415454e-06,
+     "full": 1.1657037016064359e-06,
+     "n_points": 858
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "separate",
+    "lane": "fp64",
+    "design": "D21",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.21777443396840865,
+    "coverage_at": {
+     "ratio": 0.21777443396840865,
+     "point_index": 848,
+     "n": 32,
+     "x": 12.0,
+     "region": "B",
+     "configuration": 26
+    },
+    "eta_over_frozen": 1.0000001685869824,
+    "family_full_ratio": 1.0110506979564156,
+    "family_full_at": {
+     "max": 1.0110506979564156,
+     "point_index": 846,
+     "n": 32,
+     "x": 11.5,
+     "region": "A",
+     "family": 1.0140732203519215e-13,
+     "full": 1.0029894864833339e-13,
+     "n_points": 858
+    },
+    "rejections": 1,
+    "rejections_per_path": {
+     "00": 0,
+     "01": 0,
+     "10": 1,
+     "11": 1
+    }
+   },
+   {
+    "arm": "separate",
+    "lane": "fp64",
+    "design": "D84",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.9223331353879907,
+    "coverage_at": {
+     "ratio": 0.9223331353879907,
+     "point_index": 352,
+     "n": 13,
+     "x": 11.5,
+     "region": "A",
+     "configuration": 20
+    },
+    "eta_over_frozen": 1.0000001685869822,
+    "family_full_ratio": 1.0099163209569169,
+    "family_full_at": {
+     "max": 1.0099163209569169,
+     "point_index": 846,
+     "n": 32,
+     "x": 11.5,
+     "region": "A",
+     "family": 1.0190647173178779e-13,
+     "full": 1.0090585686864559e-13,
+     "n_points": 858
+    },
+    "rejections": 147
+   },
+   {
+    "arm": "separate",
+    "lane": "fp32",
+    "design": "D21",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.15789476478025513,
+    "coverage_at": {
+     "ratio": 0.15789476478025513,
+     "point_index": 14,
+     "n": 0,
+     "x": 11.5,
+     "region": "A",
+     "configuration": 3
+    },
+    "eta_over_frozen": 1.0000002801575985,
+    "family_full_ratio": 1.6573220416867638,
+    "family_full_at": {
+     "max": 1.6573220416867638,
+     "point_index": 14,
+     "n": 0,
+     "x": 11.5,
+     "region": "A",
+     "family": 1.8689464541807445e-06,
+     "full": 1.127690579845663e-06,
+     "n_points": 858
+    },
+    "rejections": 0,
+    "rejections_per_path": {
+     "00": 0,
+     "01": 0,
+     "10": 0,
+     "11": 0
+    }
+   },
+   {
+    "arm": "separate",
+    "lane": "fp32",
+    "design": "D84",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.19752666684650155,
+    "coverage_at": {
+     "ratio": 0.19752666684650155,
+     "point_index": 12,
+     "n": 0,
+     "x": 7.3,
+     "region": "A",
+     "configuration": 78
+    },
+    "eta_over_frozen": 1.0000002801575985,
+    "family_full_ratio": 1.705402643148835,
+    "family_full_at": {
+     "max": 1.705402643148835,
+     "point_index": 14,
+     "n": 0,
+     "x": 11.5,
+     "region": "A",
+     "family": 1.9069595759415456e-06,
+     "full": 1.1181872994054697e-06,
+     "n_points": 858
+    },
+    "rejections": 0
+   }
+  ],
+  "archive": {
+   "fused": "4af5694810099d07ac9eee268f20073f08d63242731d08a06ebc3d1328c0638d",
+   "separate": "f3493c4ca6aceaf642bcb8e5ef4b4d330c1214f64e467e284c7526ed1094b5bb"
+  },
+  "measurement_terms": {
+   "path": {
+    "fp64": 1.4822222222222227e-27,
+    "fp32": 7.411111111111115e-21
+   },
+   "pooled": {
+    "fp64": 7.144444444444445e-27,
+    "fp32": 3.572222222222223e-20
+   }
+  }
+ },
+ "fresh": {
+  "cells": {
+   "fused": {
+    "path": "C:\\Users\\myaml\\dev\\papers-harness-repo\\composition-audit\\fresh-grid-2026-12-07\\cells\\cells-msvc-fused.csv.xz",
+    "sha256": "b6efb6db95dc209034e0aaac3fcbf1234ecc8a2e1b3fdc5cc8efa566d13574c3"
+   },
+   "separate": {
+    "path": "C:\\Users\\myaml\\dev\\papers-harness-repo\\composition-audit\\fresh-grid-2026-12-07\\cells\\cells-msvc-separate.csv.xz",
+    "sha256": "e19f6e19afd1b1f2bb7e49842c763f60298e60b5e93364807796611141179a3b"
+   }
+  },
+  "rows": [
+   {
+    "arm": "fused",
+    "lane": "fp64",
+    "design": "D21",
+    "kind": "path",
+    "path": "00",
+    "coverage": {
+     "block": "00",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.1442397827781224,
+      "point_index": 4,
+      "n": 0,
+      "x": 8.895,
+      "region": "A",
+      "configuration": 16
+     },
+     "largest_point_ratio": {
+      "ratio": 0.1442397827781224,
+      "point_index": 4,
+      "n": 0,
+      "x": 8.895,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "00",
+     "max_eta_over_frozen": 0.25757034054086614,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "observed_eta": 7.137101564259238e-17,
+     "eta_frozen": 2.770933e-16
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "fused",
+    "lane": "fp64",
+    "design": "D21",
+    "kind": "path",
+    "path": "01",
+    "coverage": {
+     "block": "01",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.08555393717641527,
+      "point_index": 210,
+      "n": 8,
+      "x": 3.0,
+      "region": "A",
+      "configuration": 14
+     },
+     "largest_point_ratio": {
+      "ratio": 0.08555393717641527,
+      "point_index": 210,
+      "n": 8,
+      "x": 3.0,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "01",
+     "max_eta_over_frozen": 0.25757034054086614,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "observed_eta": 7.137101564259238e-17,
+     "eta_frozen": 2.770933e-16
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "fused",
+    "lane": "fp64",
+    "design": "D21",
+    "kind": "path",
+    "path": "10",
+    "coverage": {
+     "block": "10",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.05487622050332139,
+      "point_index": 6,
+      "n": 0,
+      "x": 9.5,
+      "region": "A",
+      "configuration": 13
+     },
+     "largest_point_ratio": {
+      "ratio": 0.05487622050332139,
+      "point_index": 6,
+      "n": 0,
+      "x": 9.5,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "10",
+     "max_eta_over_frozen": 0.012732840084763922,
+     "point_index": 841,
+     "n": 32,
+     "x": 13.397,
+     "region": "B",
+     "observed_eta": 3.528184677459515e-18,
+     "eta_frozen": 2.770933e-16
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "fused",
+    "lane": "fp64",
+    "design": "D21",
+    "kind": "path",
+    "path": "11",
+    "coverage": {
+     "block": "11",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.05487622050332139,
+      "point_index": 6,
+      "n": 0,
+      "x": 9.5,
+      "region": "A",
+      "configuration": 13
+     },
+     "largest_point_ratio": {
+      "ratio": 0.05487622050332139,
+      "point_index": 6,
+      "n": 0,
+      "x": 9.5,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "11",
+     "max_eta_over_frozen": 0.012732840084763922,
+     "point_index": 841,
+     "n": 32,
+     "x": 13.397,
+     "region": "B",
+     "observed_eta": 3.528184677459515e-18,
+     "eta_frozen": 2.770933e-16
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "fused",
+    "lane": "fp64",
+    "design": "D21",
+    "kind": "path",
+    "path": "worst",
+    "coverage": {
+     "block": "00",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.1442397827781224,
+      "point_index": 4,
+      "n": 0,
+      "x": 8.895,
+      "region": "A",
+      "configuration": 16
+     },
+     "largest_point_ratio": {
+      "ratio": 0.1442397827781224,
+      "point_index": 4,
+      "n": 0,
+      "x": 8.895,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "00",
+     "max_eta_over_frozen": 0.25757034054086614,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "observed_eta": 7.137101564259238e-17,
+     "eta_frozen": 2.770933e-16
+    },
+    "family_full": {
+     "max": 1.0028516365500095,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "family": 1.0039784325185654e-13,
+     "full": 1.0011235918928469e-13,
+     "n_points": 858
+    },
+    "rejections_worst_path": 0,
+    "rejections_per_path": {
+     "00": 0,
+     "01": 0,
+     "10": 0,
+     "11": 0
+    }
+   },
+   {
+    "arm": "fused",
+    "lane": "fp64",
+    "design": "D84",
+    "kind": "pooled",
+    "path": null,
+    "coverage": {
+     "block": "pooled",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.9220244678439797,
+      "point_index": 60,
+      "n": 2,
+      "x": 10.141,
+      "region": "A",
+      "configuration": 14
+     },
+     "largest_point_ratio": {
+      "ratio": 0.9220244678439797,
+      "point_index": 60,
+      "n": 2,
+      "x": 10.141,
+      "region": "A"
+     },
+     "pairs": 123552
+    },
+    "premise": {
+     "block": "pooled",
+     "max_eta_over_frozen": 0.2575703405408665,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "observed_eta": 7.137101564259249e-17,
+     "eta_frozen": 2.770933e-16
+    },
+    "family_full": {
+     "max": 1.0025485936614096,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "family": 1.0138356583336773e-13,
+     "full": 1.0112583716576234e-13,
+     "n_points": 858
+    },
+    "rejections": 108
+   },
+   {
+    "arm": "fused",
+    "lane": "fp32",
+    "design": "D21",
+    "kind": "path",
+    "path": "00",
+    "coverage": {
+     "block": "00",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.18861474674890927,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A",
+      "configuration": 2
+     },
+     "largest_point_ratio": {
+      "ratio": 0.18861474674890927,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "00",
+     "max_eta_over_frozen": 1.5103696935803264,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "observed_eta": 2.5836232941415705e-07,
+     "eta_frozen": 1.71059e-07
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "fused",
+    "lane": "fp32",
+    "design": "D21",
+    "kind": "path",
+    "path": "01",
+    "coverage": {
+     "block": "01",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.17999214671974978,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A",
+      "configuration": 2
+     },
+     "largest_point_ratio": {
+      "ratio": 0.17999214671974978,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "01",
+     "max_eta_over_frozen": 1.5103696935803261,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "observed_eta": 2.58362329414157e-07,
+     "eta_frozen": 1.71059e-07
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "fused",
+    "lane": "fp32",
+    "design": "D21",
+    "kind": "path",
+    "path": "10",
+    "coverage": {
+     "block": "10",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.19250502749995882,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A",
+      "configuration": 14
+     },
+     "largest_point_ratio": {
+      "ratio": 0.19250502749995882,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "10",
+     "max_eta_over_frozen": 1.5103696935803257,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "observed_eta": 2.5836232941415694e-07,
+     "eta_frozen": 1.71059e-07
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "fused",
+    "lane": "fp32",
+    "design": "D21",
+    "kind": "path",
+    "path": "11",
+    "coverage": {
+     "block": "11",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.19250502749995882,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A",
+      "configuration": 14
+     },
+     "largest_point_ratio": {
+      "ratio": 0.19250502749995882,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "11",
+     "max_eta_over_frozen": 1.5103696935803257,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "observed_eta": 2.5836232941415694e-07,
+     "eta_frozen": 1.71059e-07
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "fused",
+    "lane": "fp32",
+    "design": "D21",
+    "kind": "path",
+    "path": "worst",
+    "coverage": {
+     "block": "10",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.19250502749995882,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A",
+      "configuration": 14
+     },
+     "largest_point_ratio": {
+      "ratio": 0.19250502749995882,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "00",
+     "max_eta_over_frozen": 1.5103696935803264,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "observed_eta": 2.5836232941415705e-07,
+     "eta_frozen": 1.71059e-07
+    },
+    "family_full": {
+     "max": 2.010389163355498,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "family": 2.227628389616794e-06,
+     "full": 1.1080582954887732e-06,
+     "n_points": 858
+    },
+    "rejections_worst_path": 0,
+    "rejections_per_path": {
+     "00": 0,
+     "01": 0,
+     "10": 0,
+     "11": 0
+    }
+   },
+   {
+    "arm": "fused",
+    "lane": "fp32",
+    "design": "D84",
+    "kind": "pooled",
+    "path": null,
+    "coverage": {
+     "block": "pooled",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.1966724764202316,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A",
+      "configuration": 50
+     },
+     "largest_point_ratio": {
+      "ratio": 0.1966724764202316,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A"
+     },
+     "pairs": 123552
+    },
+    "premise": {
+     "block": "pooled",
+     "max_eta_over_frozen": 1.5103696935803257,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "observed_eta": 2.5836232941415694e-07,
+     "eta_frozen": 1.71059e-07
+    },
+    "family_full": {
+     "max": 2.0196091652425356,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "family": 2.2204516582442067e-06,
+     "full": 1.0994462178416347e-06,
+     "n_points": 858
+    },
+    "rejections": 1
+   },
+   {
+    "arm": "separate",
+    "lane": "fp64",
+    "design": "D21",
+    "kind": "path",
+    "path": "00",
+    "coverage": {
+     "block": "00",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.11877217953376581,
+      "point_index": 4,
+      "n": 0,
+      "x": 8.895,
+      "region": "A",
+      "configuration": 16
+     },
+     "largest_point_ratio": {
+      "ratio": 0.11877217953376581,
+      "point_index": 4,
+      "n": 0,
+      "x": 8.895,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "00",
+     "max_eta_over_frozen": 0.2575703405408662,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "observed_eta": 7.137101564259239e-17,
+     "eta_frozen": 2.770933e-16
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "separate",
+    "lane": "fp64",
+    "design": "D21",
+    "kind": "path",
+    "path": "01",
+    "coverage": {
+     "block": "01",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.08555393717641527,
+      "point_index": 210,
+      "n": 8,
+      "x": 3.0,
+      "region": "A",
+      "configuration": 14
+     },
+     "largest_point_ratio": {
+      "ratio": 0.08555393717641527,
+      "point_index": 210,
+      "n": 8,
+      "x": 3.0,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "01",
+     "max_eta_over_frozen": 0.25757034054086614,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "observed_eta": 7.137101564259238e-17,
+     "eta_frozen": 2.770933e-16
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "separate",
+    "lane": "fp64",
+    "design": "D21",
+    "kind": "path",
+    "path": "10",
+    "coverage": {
+     "block": "10",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.05487622050332139,
+      "point_index": 6,
+      "n": 0,
+      "x": 9.5,
+      "region": "A",
+      "configuration": 13
+     },
+     "largest_point_ratio": {
+      "ratio": 0.05487622050332139,
+      "point_index": 6,
+      "n": 0,
+      "x": 9.5,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "10",
+     "max_eta_over_frozen": 0.012732116774427473,
+     "point_index": 841,
+     "n": 32,
+     "x": 13.397,
+     "region": "B",
+     "observed_eta": 3.527984253011464e-18,
+     "eta_frozen": 2.770933e-16
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "separate",
+    "lane": "fp64",
+    "design": "D21",
+    "kind": "path",
+    "path": "11",
+    "coverage": {
+     "block": "11",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.05487622050332139,
+      "point_index": 6,
+      "n": 0,
+      "x": 9.5,
+      "region": "A",
+      "configuration": 13
+     },
+     "largest_point_ratio": {
+      "ratio": 0.05487622050332139,
+      "point_index": 6,
+      "n": 0,
+      "x": 9.5,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "11",
+     "max_eta_over_frozen": 0.012732116774427473,
+     "point_index": 841,
+     "n": 32,
+     "x": 13.397,
+     "region": "B",
+     "observed_eta": 3.527984253011464e-18,
+     "eta_frozen": 2.770933e-16
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "separate",
+    "lane": "fp64",
+    "design": "D21",
+    "kind": "path",
+    "path": "worst",
+    "coverage": {
+     "block": "00",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.11877217953376581,
+      "point_index": 4,
+      "n": 0,
+      "x": 8.895,
+      "region": "A",
+      "configuration": 16
+     },
+     "largest_point_ratio": {
+      "ratio": 0.11877217953376581,
+      "point_index": 4,
+      "n": 0,
+      "x": 8.895,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "00",
+     "max_eta_over_frozen": 0.2575703405408662,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "observed_eta": 7.137101564259239e-17,
+     "eta_frozen": 2.770933e-16
+    },
+    "family_full": {
+     "max": 1.0028516365500095,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "family": 1.0039784325185654e-13,
+     "full": 1.0011235918928469e-13,
+     "n_points": 858
+    },
+    "rejections_worst_path": 0,
+    "rejections_per_path": {
+     "00": 0,
+     "01": 0,
+     "10": 0,
+     "11": 0
+    }
+   },
+   {
+    "arm": "separate",
+    "lane": "fp64",
+    "design": "D84",
+    "kind": "pooled",
+    "path": null,
+    "coverage": {
+     "block": "pooled",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.9220183012716462,
+      "point_index": 60,
+      "n": 2,
+      "x": 10.141,
+      "region": "A",
+      "configuration": 14
+     },
+     "largest_point_ratio": {
+      "ratio": 0.9220183012716462,
+      "point_index": 60,
+      "n": 2,
+      "x": 10.141,
+      "region": "A"
+     },
+     "pairs": 123552
+    },
+    "premise": {
+     "block": "pooled",
+     "max_eta_over_frozen": 0.25757034054086664,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "observed_eta": 7.137101564259251e-17,
+     "eta_frozen": 2.770933e-16
+    },
+    "family_full": {
+     "max": 1.0025485918554804,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "family": 1.0138363749101395e-13,
+     "full": 1.0112590882340856e-13,
+     "n_points": 858
+    },
+    "rejections": 107
+   },
+   {
+    "arm": "separate",
+    "lane": "fp32",
+    "design": "D21",
+    "kind": "path",
+    "path": "00",
+    "coverage": {
+     "block": "00",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.18861474674890927,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A",
+      "configuration": 2
+     },
+     "largest_point_ratio": {
+      "ratio": 0.18861474674890927,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "00",
+     "max_eta_over_frozen": 1.5103696935803264,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "observed_eta": 2.5836232941415705e-07,
+     "eta_frozen": 1.71059e-07
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "separate",
+    "lane": "fp32",
+    "design": "D21",
+    "kind": "path",
+    "path": "01",
+    "coverage": {
+     "block": "01",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.17999214671974978,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A",
+      "configuration": 2
+     },
+     "largest_point_ratio": {
+      "ratio": 0.17999214671974978,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "01",
+     "max_eta_over_frozen": 1.5103696935803261,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "observed_eta": 2.58362329414157e-07,
+     "eta_frozen": 1.71059e-07
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "separate",
+    "lane": "fp32",
+    "design": "D21",
+    "kind": "path",
+    "path": "10",
+    "coverage": {
+     "block": "10",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.19250502749995882,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A",
+      "configuration": 14
+     },
+     "largest_point_ratio": {
+      "ratio": 0.19250502749995882,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "10",
+     "max_eta_over_frozen": 1.5103696935803257,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "observed_eta": 2.5836232941415694e-07,
+     "eta_frozen": 1.71059e-07
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "separate",
+    "lane": "fp32",
+    "design": "D21",
+    "kind": "path",
+    "path": "11",
+    "coverage": {
+     "block": "11",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.19250502749995882,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A",
+      "configuration": 14
+     },
+     "largest_point_ratio": {
+      "ratio": 0.19250502749995882,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "11",
+     "max_eta_over_frozen": 1.5103696935803257,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "observed_eta": 2.5836232941415694e-07,
+     "eta_frozen": 1.71059e-07
+    },
+    "rejections": 0
+   },
+   {
+    "arm": "separate",
+    "lane": "fp32",
+    "design": "D21",
+    "kind": "path",
+    "path": "worst",
+    "coverage": {
+     "block": "10",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.19250502749995882,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A",
+      "configuration": 14
+     },
+     "largest_point_ratio": {
+      "ratio": 0.19250502749995882,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A"
+     },
+     "pairs": 30888
+    },
+    "premise": {
+     "block": "00",
+     "max_eta_over_frozen": 1.5103696935803264,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "observed_eta": 2.5836232941415705e-07,
+     "eta_frozen": 1.71059e-07
+    },
+    "family_full": {
+     "max": 2.010389163355498,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "family": 2.227628389616794e-06,
+     "full": 1.1080582954887732e-06,
+     "n_points": 858
+    },
+    "rejections_worst_path": 0,
+    "rejections_per_path": {
+     "00": 0,
+     "01": 0,
+     "10": 0,
+     "11": 0
+    }
+   },
+   {
+    "arm": "separate",
+    "lane": "fp32",
+    "design": "D84",
+    "kind": "pooled",
+    "path": null,
+    "coverage": {
+     "block": "pooled",
+     "failing_pairs": 0,
+     "failing_points": 0,
+     "largest_pair_ratio": {
+      "ratio": 0.1966724764202316,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A",
+      "configuration": 50
+     },
+     "largest_point_ratio": {
+      "ratio": 0.1966724764202316,
+      "point_index": 5,
+      "n": 0,
+      "x": 9.444,
+      "region": "A"
+     },
+     "pairs": 123552
+    },
+    "premise": {
+     "block": "pooled",
+     "max_eta_over_frozen": 1.5103696935803257,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "observed_eta": 2.5836232941415694e-07,
+     "eta_frozen": 1.71059e-07
+    },
+    "family_full": {
+     "max": 2.0196091652425356,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "family": 2.2204516582442067e-06,
+     "full": 1.0994462178416347e-06,
+     "n_points": 858
+    },
+    "rejections": 1
+   }
+  ],
+  "summary": [
+   {
+    "arm": "fused",
+    "lane": "fp64",
+    "design": "D21",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.1442397827781224,
+    "coverage_at": {
+     "ratio": 0.1442397827781224,
+     "point_index": 4,
+     "n": 0,
+     "x": 8.895,
+     "region": "A",
+     "configuration": 16
+    },
+    "eta_over_frozen": 0.25757034054086614,
+    "family_full_ratio": 1.0028516365500095,
+    "family_full_at": {
+     "max": 1.0028516365500095,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "family": 1.0039784325185654e-13,
+     "full": 1.0011235918928469e-13,
+     "n_points": 858
+    },
+    "rejections": 0,
+    "rejections_per_path": {
+     "00": 0,
+     "01": 0,
+     "10": 0,
+     "11": 0
+    }
+   },
+   {
+    "arm": "fused",
+    "lane": "fp64",
+    "design": "D84",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.9220244678439797,
+    "coverage_at": {
+     "ratio": 0.9220244678439797,
+     "point_index": 60,
+     "n": 2,
+     "x": 10.141,
+     "region": "A",
+     "configuration": 14
+    },
+    "eta_over_frozen": 0.2575703405408665,
+    "family_full_ratio": 1.0025485936614096,
+    "family_full_at": {
+     "max": 1.0025485936614096,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "family": 1.0138356583336773e-13,
+     "full": 1.0112583716576234e-13,
+     "n_points": 858
+    },
+    "rejections": 108
+   },
+   {
+    "arm": "fused",
+    "lane": "fp32",
+    "design": "D21",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.19250502749995882,
+    "coverage_at": {
+     "ratio": 0.19250502749995882,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "configuration": 14
+    },
+    "eta_over_frozen": 1.5103696935803264,
+    "family_full_ratio": 2.010389163355498,
+    "family_full_at": {
+     "max": 2.010389163355498,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "family": 2.227628389616794e-06,
+     "full": 1.1080582954887732e-06,
+     "n_points": 858
+    },
+    "rejections": 0,
+    "rejections_per_path": {
+     "00": 0,
+     "01": 0,
+     "10": 0,
+     "11": 0
+    }
+   },
+   {
+    "arm": "fused",
+    "lane": "fp32",
+    "design": "D84",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.1966724764202316,
+    "coverage_at": {
+     "ratio": 0.1966724764202316,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "configuration": 50
+    },
+    "eta_over_frozen": 1.5103696935803257,
+    "family_full_ratio": 2.0196091652425356,
+    "family_full_at": {
+     "max": 2.0196091652425356,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "family": 2.2204516582442067e-06,
+     "full": 1.0994462178416347e-06,
+     "n_points": 858
+    },
+    "rejections": 1
+   },
+   {
+    "arm": "separate",
+    "lane": "fp64",
+    "design": "D21",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.11877217953376581,
+    "coverage_at": {
+     "ratio": 0.11877217953376581,
+     "point_index": 4,
+     "n": 0,
+     "x": 8.895,
+     "region": "A",
+     "configuration": 16
+    },
+    "eta_over_frozen": 0.2575703405408662,
+    "family_full_ratio": 1.0028516365500095,
+    "family_full_at": {
+     "max": 1.0028516365500095,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "family": 1.0039784325185654e-13,
+     "full": 1.0011235918928469e-13,
+     "n_points": 858
+    },
+    "rejections": 0,
+    "rejections_per_path": {
+     "00": 0,
+     "01": 0,
+     "10": 0,
+     "11": 0
+    }
+   },
+   {
+    "arm": "separate",
+    "lane": "fp64",
+    "design": "D84",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.9220183012716462,
+    "coverage_at": {
+     "ratio": 0.9220183012716462,
+     "point_index": 60,
+     "n": 2,
+     "x": 10.141,
+     "region": "A",
+     "configuration": 14
+    },
+    "eta_over_frozen": 0.25757034054086664,
+    "family_full_ratio": 1.0025485918554804,
+    "family_full_at": {
+     "max": 1.0025485918554804,
+     "point_index": 210,
+     "n": 8,
+     "x": 3.0,
+     "region": "A",
+     "family": 1.0138363749101395e-13,
+     "full": 1.0112590882340856e-13,
+     "n_points": 858
+    },
+    "rejections": 107
+   },
+   {
+    "arm": "separate",
+    "lane": "fp32",
+    "design": "D21",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.19250502749995882,
+    "coverage_at": {
+     "ratio": 0.19250502749995882,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "configuration": 14
+    },
+    "eta_over_frozen": 1.5103696935803264,
+    "family_full_ratio": 2.010389163355498,
+    "family_full_at": {
+     "max": 2.010389163355498,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "family": 2.227628389616794e-06,
+     "full": 1.1080582954887732e-06,
+     "n_points": 858
+    },
+    "rejections": 0,
+    "rejections_per_path": {
+     "00": 0,
+     "01": 0,
+     "10": 0,
+     "11": 0
+    }
+   },
+   {
+    "arm": "separate",
+    "lane": "fp32",
+    "design": "D84",
+    "coverage_failing_pairs": 0,
+    "coverage_largest_ratio": 0.1966724764202316,
+    "coverage_at": {
+     "ratio": 0.1966724764202316,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "configuration": 50
+    },
+    "eta_over_frozen": 1.5103696935803257,
+    "family_full_ratio": 2.0196091652425356,
+    "family_full_at": {
+     "max": 2.0196091652425356,
+     "point_index": 5,
+     "n": 0,
+     "x": 9.444,
+     "region": "A",
+     "family": 2.2204516582442067e-06,
+     "full": 1.0994462178416347e-06,
+     "n_points": 858
+    },
+    "rejections": 1
+   }
+  ],
+  "measurement_terms": {
+   "path": {
+    "fp64": 1.4822222222222227e-27,
+    "fp32": 7.411111111111115e-21
+   },
+   "pooled": {
+    "fp64": 7.144444444444445e-27,
+    "fp32": 3.572222222222223e-20
+   }
+  }
+ }
+}
