@@ -38,6 +38,7 @@ param(
     [string]$MulAddRoute = "fused",
     [string]$Python = "python",
     [switch]$AllowOtherRevision,
+    [switch]$SkipBuild,
     [switch]$QuietMachine
 )
 
@@ -162,9 +163,11 @@ Write-Host "configuring ($generator)..."
 # build returns, and their CPU shows up in the canary.  Disable reuse so the
 # nodes exit with the build.
 $env:MSBUILDDISABLENODEREUSE = "1"
-& cmake @cmakeArgs
-if ($LASTEXITCODE -ne 0) {
-    throw "cmake configure failed with exit code $LASTEXITCODE"
+if (-not $SkipBuild) {
+    & cmake @cmakeArgs
+    if ($LASTEXITCODE -ne 0) {
+        throw "cmake configure failed with exit code $LASTEXITCODE"
+    }
 }
 
 # A single-config build with an empty build type is -O0. Refuse it.
@@ -183,10 +186,14 @@ if ($isNinja) {
     $buildType = "Release (multi-config)"
 }
 
-Write-Host "building measure-interaction..."
-& cmake --build $BuildDir --target measure-interaction --config Release
-if ($LASTEXITCODE -ne 0) {
-    throw "build failed with exit code $LASTEXITCODE"
+if (-not $SkipBuild) {
+    Write-Host "building measure-interaction..."
+    & cmake --build $BuildDir --target measure-interaction --config Release
+    if ($LASTEXITCODE -ne 0) {
+        throw "build failed with exit code $LASTEXITCODE"
+    }
+} else {
+    Write-Host "skipping the build; using the driver already in $BuildDir"
 }
 
 if ($isNinja) {
