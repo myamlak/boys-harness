@@ -1,0 +1,42 @@
+{
+ "plan": "Fresh 26-argument grid for a pre-registered transport test of the frozen outside-family bound",
+ "created": "2026-12-06",
+ "seed": 20261206,
+ "generator": "numpy.random.default_rng(20261206); uniform in each region; rounded to 3 decimals; a draw that is exactly representable in binary (Fraction(v) == Fraction(str(v))) or equal to any of the driver's kGrid values is rejected and redrawn",
+ "regions": {
+  "A": {"interval": "(0, 11.899848152108484)", "count": 9},
+  "B": {"interval": "[11.899848152108484, 31)", "count": 13},
+  "far": {"interval": "[31, 40]", "count": 4}
+ },
+ "exact_values": "Four dyadic values are placed by hand, one or two per region: 3.0 and 9.5 in A, 20.0 in B, 35.0 in the far region.",
+ "x_zero": "x = 0 is excluded by design: it is a degenerate point at which every configuration returns the same double, so it carries no information about the interaction and would only dilute the test.",
+ "arguments": [
+  {"x": 10.141, "kind": "generic", "region": "A"},
+  {"x": 3.074, "kind": "generic", "region": "A"},
+  {"x": 9.712, "kind": "generic", "region": "A"},
+  {"x": 1.789, "kind": "generic", "region": "A"},
+  {"x": 8.895, "kind": "generic", "region": "A"},
+  {"x": 9.444, "kind": "generic", "region": "A"},
+  {"x": 2.824, "kind": "generic", "region": "A"},
+  {"x": 9.5, "kind": "exact", "region": "A"},
+  {"x": 3.0, "kind": "exact", "region": "A"},
+  {"x": 13.784, "kind": "generic", "region": "B"},
+  {"x": 25.659, "kind": "generic", "region": "B"},
+  {"x": 17.399, "kind": "generic", "region": "B"},
+  {"x": 29.446, "kind": "generic", "region": "B"},
+  {"x": 25.582, "kind": "generic", "region": "B"},
+  {"x": 26.096, "kind": "generic", "region": "B"},
+  {"x": 22.86, "kind": "generic", "region": "B"},
+  {"x": 13.397, "kind": "generic", "region": "B"},
+  {"x": 20.114, "kind": "generic", "region": "B"},
+  {"x": 28.572, "kind": "generic", "region": "B"},
+  {"x": 20.12, "kind": "generic", "region": "B"},
+  {"x": 25.92, "kind": "generic", "region": "B"},
+  {"x": 20.0, "kind": "exact", "region": "B"},
+  {"x": 33.279, "kind": "generic", "region": "far"},
+  {"x": 37.565, "kind": "generic", "region": "far"},
+  {"x": 36.474, "kind": "generic", "region": "far"},
+  {"x": 35.0, "kind": "exact", "region": "far"}
+ ],
+ "old_grid_exclusion": "No value equals any of the driver's 26 kGrid values."
+}

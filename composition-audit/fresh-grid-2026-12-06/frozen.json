@@ -1,0 +1,40 @@
+{
+ "what": "The premises frozen from the existing archive before any fresh measurement. Nothing here is derived from the fresh grid.",
+ "eta_frozen": {
+  "fp64": 2.770933e-16,
+  "fp32": 1.710590e-7,
+  "note": "Table S21 of the manuscript, the corrected outside-family bound with the measurement allowance and the transform enclosure, one scalar per lane and cube, printed to seven significant digits. The recomputed maxima below confirm the printed digits; the frozen values are the printed ones, so the test uses the published premise and not a re-rounded one."
+ },
+ "eta_recomputed": {
+  "source": "eta-plus-2026-12-01-v2, eta_plus_counts.py, recomputed 2026-12-06 with numpy longdouble (63-bit mantissa); the maximum of eta_Q^+ over the cube's 858 points",
+  "rows": {
+   "d84_fused_fp64": 2.7709334671583565e-16,
+   "d84_separate_fp64": 2.770933467158357e-16,
+   "d84_fused_fp32": 1.710590479234865e-7,
+   "d84_separate_fp32": 1.7105904792348647e-7,
+   "d21_fused_fp64": 2.77093346714701e-16,
+   "d21_separate_fp64": 2.7709334671470107e-16,
+   "d21_fused_fp32": 1.7105904792348054e-7,
+   "d21_separate_fp32": 1.7105904792348054e-7
+  }
+ },
+ "kappa_joint": 4.0,
+ "kappa_alpha": {
+  "D21": "per-interaction values from the certificates at support-family-2026-11-22-fix3",
+  "D84": "per-interaction values from the certificates at support-family-d84-2026-11-24"
+ },
+ "epsilon": {
+  "fp64": 2e-29,
+  "fp32": 1e-22,
+  "note": "in coefficient units, the full-cube measurement allowance per basis coefficient"
+ },
+ "basis_factors": {
+  "D84": 75.55555555555556,
+  "D21": 18.88888888888889,
+  "note": "680/9 and 170/9, the sums of the six-axis basis weights over the outside family"
+ },
+ "design": {
+  "D21": "the 21 configurations 0, 1, 2, 4, 7, 9, 11, 12, 13, 14, 16, 19, 21, 23, 24, 25, 26, 28, 31, 33, 35 on each 36-configuration path cube; four paths",
+  "D84": "the 84 pooled configurations of the D84 fixture"
+ }
+}
