@@ -1,0 +1,9 @@
+components 144, permitted 75, targets 66, Q 69, main effects 8
+fused fp64 max(eta_plus-eta) = 1.54e-27
+fused fp32 max(eta_plus-eta) = 7.82e-21
+separate fp64 max(eta_plus-eta) = 1.54e-27
+separate fp32 max(eta_plus-eta) = 7.79e-21
+fused fp64 D21 pathwise max(eta_plus-eta) = 3.81e-28 factor 18.888889
+fused fp32 D21 pathwise max(eta_plus-eta) = 1.91e-21 factor 18.888889
+separate fp64 D21 pathwise max(eta_plus-eta) = 3.81e-28 factor 18.888889
+separate fp32 D21 pathwise max(eta_plus-eta) = 1.91e-21 factor 18.888889
