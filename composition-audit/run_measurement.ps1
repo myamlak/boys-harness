@@ -158,6 +158,10 @@ if ($isNinja) {
 }
 
 Write-Host "configuring ($generator)..."
+# MSBuild's node reuse keeps child nodes alive for a few seconds after the
+# build returns, and their CPU shows up in the canary.  Disable reuse so the
+# nodes exit with the build.
+$env:MSBUILDDISABLENODEREUSE = "1"
 & cmake @cmakeArgs
 if ($LASTEXITCODE -ne 0) {
     throw "cmake configure failed with exit code $LASTEXITCODE"
@@ -235,8 +239,10 @@ if ($Reference) {
 # Machine rule: the canary gate runs after the build and the generator have
 # exited and before any cell is measured. A wide gate stops the run; the
 # driver's measurement mode repeats the gate before its first cell and reads it
-# again after the last.
+# again after the last.  The short pause lets the build's processes and the
+# system's file cache settle; without it the gate reads the build's tail.
 Write-Host "canary gate (quiet machine required)..."
+Start-Sleep -Seconds 15
 & $exe --canary-only
 if ($LASTEXITCODE -ne 0) {
     throw "canary gate is wide (exit $LASTEXITCODE); the machine is not quiet. Wait for other work to finish and rerun."
