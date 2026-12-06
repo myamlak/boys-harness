@@ -33,6 +33,7 @@ param(
     [string]$OutDir = "",
     [string]$BuildDir = "",
     [string]$Reference = "",
+    [string]$Grid = "",
     [ValidateSet("fused", "separate")]
     [string]$MulAddRoute = "fused",
     [string]$Python = "python",
@@ -86,7 +87,7 @@ New-Item -ItemType Directory -Force -Path $OutDir | Out-Null
 New-Item -ItemType Directory -Force -Path $BuildDir | Out-Null
 
 $arguments = Join-Path $OutDir "arguments.csv"
-$reference = Join-Path $OutDir "reference.csv"
+$referenceFile = Join-Path $OutDir "reference.csv"
 $cells = Join-Path $OutDir "cells.csv"
 $environment = Join-Path $OutDir "environment.txt"
 $summary = Join-Path $OutDir "summary.json"
@@ -197,7 +198,15 @@ if (-not (Test-Path $exe)) {
 # that narrowed input is what lets the reference be computed at the value the
 # lane actually sees, so the arithmetic is compared and not the narrowing.
 Write-Host "emitting per-lane arguments..."
-& $exe --emit-arguments $arguments
+if ($Grid) {
+    if (-not (Test-Path $Grid)) {
+        throw "grid '$Grid' does not exist"
+    }
+    Write-Host "using the run-time grid '$Grid'..."
+    & $exe --emit-arguments $arguments --grid $Grid
+} else {
+    & $exe --emit-arguments $arguments
+}
 if ($LASTEXITCODE -ne 0) {
     throw "argument emission failed with exit code $LASTEXITCODE"
 }
@@ -212,12 +221,12 @@ if ($Reference) {
     Write-Host "reusing reference '$Reference' (same narrowed inputs, checked by the driver)..."
     # PowerShell refuses to copy a file onto itself; the primary configuration's
     # default reference IS this configuration's directory.
-    if ([IO.Path]::GetFullPath($Reference) -ne [IO.Path]::GetFullPath($reference)) {
-        Copy-Item $Reference $reference -Force
+    if ([IO.Path]::GetFullPath($Reference) -ne [IO.Path]::GetFullPath($referenceFile)) {
+        Copy-Item $Reference $referenceFile -Force
     }
 } else {
     Write-Host "generating reference at each lane's exact narrowed input..."
-    & $Python (Join-Path $PSScriptRoot "gen_reference.py") --arguments $arguments --out $reference
+    & $Python (Join-Path $PSScriptRoot "gen_reference.py") --arguments $arguments --out $referenceFile
     if ($LASTEXITCODE -ne 0) {
         throw "reference generator failed with exit code $LASTEXITCODE (2 means mpmath is missing or the arguments are bad; do not use python -I, it hides user-site mpmath)"
     }
@@ -236,7 +245,7 @@ if ($LASTEXITCODE -ne 0) {
 # Nothing else runs here until the measurement process exits: no generator, no
 # build, no lane, no other timing run.
 Write-Host "measuring (alone)..."
-& $exe --arguments $arguments --reference $reference --out $cells --env $environment
+& $exe --arguments $arguments --reference $referenceFile --out $cells --env $environment
 if ($LASTEXITCODE -ne 0) {
     throw "measurement failed with exit code $LASTEXITCODE (a wide canary leaves the rows provisional; nothing ships from them)"
 }
@@ -255,6 +264,13 @@ if ($routeInForce -ne $MulAddRoute) {
 }
 
 $cmakeVersion = (& cmake --version | Select-Object -First 1)
+$gridFact = if ($Grid) {
+    $gridPath = (Resolve-Path $Grid).Path
+    $gridHash = (Get-FileHash -Algorithm SHA256 -Path $gridPath).Hash.ToLowerInvariant()
+    "grid=$gridPath" + "`n" + "grid_sha256=$gridHash"
+} else {
+    "grid=built-in kGrid"
+}
 
 $facts = @(
     "",
@@ -267,6 +283,7 @@ $facts = @(
     "cmake_build_type=$buildType",
     "cmake_version=$cmakeVersion",
     "python=$Python",
+    $gridFact,
     "source_date_utc=$((Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ'))",
     "machine_rule=quiet machine, alone; no build, other measurement or heavy process",
     "canary_policy=hint-only",
@@ -292,7 +309,7 @@ if ($LASTEXITCODE -ne 0) {
 # contain the digest of a manifest that hashes it. Verify environment ->
 # manifest_sha256 -> manifest.sha256 -> the files it lists.
 $manifest = Join-Path $OutDir "manifest.sha256"
-$hashTargets = @($exe, $arguments, $reference, $cells, $summary)
+$hashTargets = @($exe, $arguments, $referenceFile, $cells, $summary)
 if (Test-Path $compileCommands) {
     $hashTargets += (Join-Path $OutDir "compile_commands.json")
 }
