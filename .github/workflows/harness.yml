@@ -21,6 +21,7 @@ jobs:
           python -m py_compile coefficient-count-sweep/*.py
           python -m py_compile amplification-sweeps/*/*.py
           python -m py_compile boys-crossover/*/*.py
+          python -m py_compile composition-audit/fresh-grid-2026-12-06/analyse_fresh.py
           python -m py_compile accuracy-claim-audit/headline_numbers.py
           python -m py_compile accuracy-claim-audit/boost_accuracy_rows/tools/*.py
           python -m py_compile accuracy-claim-audit/claim-audit-crlibm/work/*.py
