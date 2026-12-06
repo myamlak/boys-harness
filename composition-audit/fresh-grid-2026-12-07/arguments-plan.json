@@ -1,0 +1,163 @@
+{
+ "plan": "Fresh 26-argument grid for a pre-registered transport test of the frozen outside-family bound, revision 2",
+ "supersedes": "revision 1, tag fresh-grid-prereg-2026-12-06; withdrawn before any measurement because two generic values collide with others after bf16 narrowing (25.659 and 25.582 to 25.625; 20.114 and 20.12 to 20.125), and the driver requires distinct per-lane arguments",
+ "created": "2026-12-07",
+ "seed": 20261206,
+ "generator": "numpy.random.default_rng(20261206); uniform in each region; rounded to 3 decimals; a draw is rejected and redrawn if it is outside the region, equals any of the driver's kGrid values, is exactly representable in binary, or its fp16 or bf16 narrowing coincides with that of an accepted value",
+ "rejections": {
+  "kgrid": 0,
+  "representable": 1,
+  "lane_collision": 2,
+  "range": 0
+ },
+ "regions": {
+  "A": {
+   "interval": "(0, 11.899848152108484)",
+   "count": 9
+  },
+  "B": {
+   "interval": "[11.899848152108484, 31)",
+   "count": 13
+  },
+  "far": {
+   "interval": "[31, 40]",
+   "count": 4
+  }
+ },
+ "exact_values": "3.0 and 9.5 in A, 20.0 in B, 35.0 in the far region",
+ "x_zero": "x = 0 is excluded: every configuration returns the same double there, so it carries no interaction information",
+ "arguments": [
+  {
+   "x": 3.0,
+   "kind": "exact",
+   "region": "A"
+  },
+  {
+   "x": 9.5,
+   "kind": "exact",
+   "region": "A"
+  },
+  {
+   "x": 10.141,
+   "kind": "generic",
+   "region": "A"
+  },
+  {
+   "x": 3.074,
+   "kind": "generic",
+   "region": "A"
+  },
+  {
+   "x": 9.712,
+   "kind": "generic",
+   "region": "A"
+  },
+  {
+   "x": 1.789,
+   "kind": "generic",
+   "region": "A"
+  },
+  {
+   "x": 8.895,
+   "kind": "generic",
+   "region": "A"
+  },
+  {
+   "x": 9.444,
+   "kind": "generic",
+   "region": "A"
+  },
+  {
+   "x": 2.824,
+   "kind": "generic",
+   "region": "A"
+  },
+  {
+   "x": 20.0,
+   "kind": "exact",
+   "region": "B"
+  },
+  {
+   "x": 26.757,
+   "kind": "generic",
+   "region": "B"
+  },
+  {
+   "x": 16.598,
+   "kind": "generic",
+   "region": "B"
+  },
+  {
+   "x": 13.784,
+   "kind": "generic",
+   "region": "B"
+  },
+  {
+   "x": 25.659,
+   "kind": "generic",
+   "region": "B"
+  },
+  {
+   "x": 17.399,
+   "kind": "generic",
+   "region": "B"
+  },
+  {
+   "x": 29.446,
+   "kind": "generic",
+   "region": "B"
+  },
+  {
+   "x": 26.096,
+   "kind": "generic",
+   "region": "B"
+  },
+  {
+   "x": 22.86,
+   "kind": "generic",
+   "region": "B"
+  },
+  {
+   "x": 13.397,
+   "kind": "generic",
+   "region": "B"
+  },
+  {
+   "x": 20.114,
+   "kind": "generic",
+   "region": "B"
+  },
+  {
+   "x": 28.572,
+   "kind": "generic",
+   "region": "B"
+  },
+  {
+   "x": 25.92,
+   "kind": "generic",
+   "region": "B"
+  },
+  {
+   "x": 35.0,
+   "kind": "exact",
+   "region": "far"
+  },
+  {
+   "x": 34.447,
+   "kind": "generic",
+   "region": "far"
+  },
+  {
+   "x": 33.279,
+   "kind": "generic",
+   "region": "far"
+  },
+  {
+   "x": 37.565,
+   "kind": "generic",
+   "region": "far"
+  }
+ ],
+ "old_grid_exclusion": "No value equals any of the driver's kGrid values.",
+ "lane_collision_rule": "fp64, fp32 (numpy), fp16 (numpy) and bf16 (round-to-nearest-even of the float32 image) narrowed values are kept distinct"
+}
