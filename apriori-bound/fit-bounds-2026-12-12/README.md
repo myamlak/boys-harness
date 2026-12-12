@@ -10,7 +10,7 @@ certificate becomes
     8 (rho_bar + tau_bar) + 7 epsilon,
 
 from the stored coefficients alone. The deposit also re-evaluates the rounding
-bound `rho_bar` off the measured grid on a step-1e-3 grid over `0 < x <= 40`,
+bound `rho_bar` off the measured grid on a cell grid over `0 < x < 31`,
 for every order 0..32, and at the 26 fresh arguments of the transport test.
 
 ## Provenance
@@ -49,18 +49,41 @@ their ladders, and the uniform grid's Chebyshev, monomial and rational members.
 The far body at `x > 31` is common to every configuration of a path (one
 arithmetic, the division form inert, pack bit-identical), so its fit error is
 the constant component of the additive span and the star reproduces it
-exactly. At `x = 31` exactly the uniform packed arm reads the grid fit while
-the other configurations read the far body, so the cancellation fails at that
-single point. The same cancellation holds at `x = 0`.
+exactly. At `x = 31` exactly every uniform configuration reads the grid fit,
+because `kFlatHi` belongs to the uniform grid and its locator clamps the last
+interval to its right end, while every shipped and narrow configuration reads
+the far body, so the cancellation fails at that single point. The probe of all
+144 fp64 configurations at `x = 31.0` is deposited here. It returns three values:
+`0.15917105461020217` (the correctly rounded one) for the uniform Horner and
+rational configurations, `0.1591710546102022` for the uniform Chebyshev
+split-Clenshaw configurations, and `0.15917105461020276` for every shipped and
+narrow configuration. The pack axis is inert there. The same cancellation holds
+at `x = 0`.
 
 `offgrid_sup.py` computes the off-grid rounding bound as a supremum, not a
 grid maximum. It evaluates the same state recurrence with `x` as an `arb`
-interval on every cell between consecutive selection edges: every piece edge,
-every tier threshold, `x_ext`, `x0`, the uniform 0.0625 edges and the 26 fresh
-arguments. Every term of the recurrence is a sum of products of nonnegative
-quantities, so the upper end of an interval evaluation bounds the cell. Both
+interval on every cell between consecutive selection edges: every shipped,
+narrow, extended and region-B piece edge, every rational region-A piece edge
+(shipped and narrow) and every rational serving threshold, every tier
+threshold, `x_ext`, `x0`, the uniform 0.0625 edges and the 26 fresh arguments.
+The cells tile `(0, 31)` without gaps, and the last cell is closed,
+`[30.999, 31.000]`. Each nonnegative quantity enters at the upper end of its
+ball; every signed state (`t`, the Clenshaw or Horner states, the seed value
+and `p(r)`) is enclosed as a signed ball over the cell and replaced by
+`max(|lo|,|hi|)`, then propagated by the nonnegative recurrence. Both
 multiply-add builds are evaluated and the larger is taken. The domain is
 `0 < x < 31`; the far body is outside it for the common-mode reason above.
+
+`port_consistency.py` checks the port at zero cell width against the deposited
+point bounds. At zero width the interval implementation reduces to the
+magnitude recurrence, which bounds each signed state by the magnitude of its
+ball instead of using it with its sign. The check covers 38 comparisons, the
+extended seed, its ladder and the region-B rational seed, at the measured
+grid's arguments and the two maximising cells, in both fused and separate
+arithmetic. The interval bound is at least the deposited point bound at every
+comparison: the smallest ratio is 1.000000 and the largest 1.070763, with zero
+underbounds. The up-to-7 per cent excess is the cost of the magnitude
+recurrence, and the difference is one-sided by construction.
 
 `measure_fit_errors.py` measures the stored-formula fit error visible in the
 archive, with the exact stored formula at 160 decimal digits (60 digits is not
@@ -82,10 +105,16 @@ Certified fit-level maxima, in coefficient units:
 | region-B total (seed + fast exp) | 3.609e-15 | 1.320e-13 |
 
 The Chebyshev column takes the worse of the split-Clenshaw and Horner schemes.
-`tau_exp` at selected orders, all at `x = kX0 = 11.899848` in region B: n=8
-1.099e-21, n=16 7.119e-21, n=24 4.879e-19, n=32 4.4668e-16. The assembled fit
-bound is `tau_bar = 3.609e-15` on the Chebyshev route and `1.554e-13` on the
-rational route.
+The assembled bound is `tau_bar = 3.6087e-15` on the Chebyshev route and
+`1.5537e-13` on the rational route. Its scope includes the uniform partition's
+Chebyshev and monomial rows (largest 3.195e-15 and 3.124e-15), its rational
+rows (largest 2.002e-16), and the rational route's per-order Chebyshev fits
+(largest 4.681e-16 and 5.041e-16 for the two schemes), all below the printed
+maxima. `tau_exp` at selected orders, all at `x = kX0 = 11.899848` in region B:
+n=8 1.099e-21, n=16 7.119e-21, n=24 4.879e-19, n=32 4.4668e-16. The last is an
+interval upper bound: the point gain there is 0.9999994, and the 0.004 per cent
+excess over `delta = 4.4666e-16` is the interval enclosure of the gain. It
+changes no total at the printed precision.
 
 Measured checks at the archive's grid points and on a dense sample, exact
 stored formula against `F_n`:
@@ -111,17 +140,28 @@ The interval supremum over `0 < x < 31`, every order and every stored formula:
 | --- | --- | --- | --- |
 | Chebyshev, split Clenshaw | 2.2473e-13 | 3.6087e-15 | 1.827e-12 |
 | Chebyshev, Horner | 2.1409e-13 | 3.5739e-15 | 1.741e-12 |
-| rational, both schemes | 1.2494e-13 | 1.5537e-13 | 2.243e-12 |
+| rational, both schemes | 1.2495e-13 | 1.5537e-13 | 2.243e-12 |
 
-The Chebyshev maxima are at `n = 32` in the cell `[10.783588, 10.784]`, where
-the extended ladder first serves the top order, and the plain-reciprocal
-division form sets them. The rational maximum is at `n = 0` in the cell
-`[30.998, 30.999]` of the shipped rational seed. The measured grid does not
-sample either cell, which is why its maxima are smaller, `3.04e-14` and
-`1.038e-13`. Both route constants exceed the fp64 lane figure, `1e-13` in
-coefficient units. The certificate is prospective from the stored coefficients
-and the declared `1.5e-15` bound for the accurate exponential, not from the
-stored coefficients alone.
+The Chebyshev maxima are at `n = 32` in the cell
+`[10.7835878589167624, 10.784]`, whose left edge is the exact threshold
+`kTierThresholds[17]` at which orders 17 to 32 switch to the extended ladder,
+and the plain-reciprocal division form sets them. The rational maximum is at
+`n = 0` in the closed cell `[30.999, 31.000]` of the shipped rational seed.
+The rational maximiser is a monomial evaluation, so both summation schemes
+carry the same row; the rational route's only scheme-dependent stored pieces
+are its per-order Chebyshev fits, whose maxima are 2.616e-15 (split Clenshaw)
+and 2.121e-15 (Horner) at the shipped pieces and 5.455e-16 and 2.755e-16 at
+the narrow pieces. The measured grid does not sample either maximising cell,
+which is why its maxima are smaller, `3.04e-14` and `1.038e-13`.
+
+The certificate is prospective on the fp64 lane for `0 < x < 31`, for the
+all-orders entry at `n_max = 32` and the per-order entry: it follows from the
+stored coefficients, the source's operation order under the pinned build flags,
+and the declared `1.5e-15` bound for the library exponential. At 1.74 to
+2.24e-12 it is 17 to 22 times the fp64 lane figure, `1e-13` in coefficient
+units, so it certifies the seven-run reconstruction, not the published
+accuracy. For `x > 31` every configuration returns the same value, so
+`|e - e_hat| <= 7 epsilon` holds there trivially.
 
 ## Commands
 
@@ -141,10 +181,14 @@ runs are `_fitbounds-2026-12-12.log` and `_offgrid-sup-2026-12-12.log`.
 | --- | --- |
 | `fit_bounds.py`, `fit_bounds.json` | the stored-formula fit bounds and their assembly |
 | `fast_exp_bound.py`, `fast_exp_bound.json` | the fast exponential's approximation error and `tau_exp` |
-| `offgrid_rho.py`, `offgrid_rho.json` | the off-grid rounding bound and its maxima |
+| `offgrid_sup.py`, `offgrid_rho.json` | the interval off-grid supremum and its per-family maxima |
+| `port_consistency.py`, `port_consistency.json` | the zero-width port against the deposited point bounds |
 | `measure_fit_errors.py` | the measured archive checks |
 | `fresh-arguments.csv` | the 26 fresh arguments, copied from the tagged transport deposit |
-| `_fitbounds-2026-12-12.log`, `_offgrid-2026-12-12.log` | run logs |
+| `grid.csv`, `arguments.csv`, `reference.csv` | the one-argument `x = 31` grid, its per-lane narrowing and the 60-digit reference |
+| `cells-fused.csv`, `cells-separate.csv` | the 144-configuration `x = 31` probe on the two builds |
+| `env-fused.txt`, `env-separate.txt` | the probe's canary, build and environment records |
+| `_fitbounds-2026-12-12.log`, `_offgrid-sup-2026-12-12.log` | run logs |
 
 ## Limits
 
@@ -153,9 +197,18 @@ runs are `_fitbounds-2026-12-12.log` and `_offgrid-sup-2026-12-12.log`.
   lane's.
 - The off-grid rounding bound is an interval supremum on cells between
   selection edges, with ladder cells at width 1e-3 and region-A fit and pair
-  cells at width 1e-2. It is a certified cell bound, not a continuum proof
-  beyond the cell construction, and it uses the same declared UCRT hypothesis
-  for the accurate exponential that the measured-grid bound uses.
+  cells at width 1e-2. The cells tile `(0, 31)` without gaps and the last cell
+  is closed. It is a certified cell bound, not a continuum proof beyond the
+  cell construction, and it uses the same declared UCRT hypothesis for the
+  accurate exponential that the measured-grid bound uses. The zero-width port
+  comparison establishes that the interval implementation bounds the validated
+  magnitude recurrence from above at every checked comparison; it is one-sided
+  throughout, with the largest excess 7.1 per cent.
+- The rounding model's containment is measured on the two validation grids
+  (the paper's five-hypothesis test). It is not measured on a dense sample at
+  the two maximising cells, which the bound evaluates but the archive does not
+  sample, so a dense delivered-against-model check there remains recommended
+  future work.
 - The rational route's fit bounds are the loosest part: about 1.8 times the
   measured region-A pair error and about 2.0 times the measured region-B seed
   error. They still make the certificate prospective, and they still exceed the

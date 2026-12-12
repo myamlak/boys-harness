@@ -1,0 +1,5 @@
+lane,x_nominal,x,kind
+fp64,31,31,exact
+fp32,31,31,exact
+fp16,31,31,exact
+bf16,31,31,exact

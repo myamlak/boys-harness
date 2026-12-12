@@ -11,11 +11,19 @@ endpoint of each interval evaluation bounds the cell, because every term of
 the recurrence is a sum of products of nonnegative quantities.
 
 The cell nodes include every piece edge (shipped, narrow, extended, region B),
-every tier threshold, kExtendedBX0, kRatARouteLo, kX0, every uniform 0.0625
-edge, and the 26 fresh arguments.  The separate and fused builds are both
-evaluated and the larger bound is taken.  The far body (x >= 31) and x = 0
-are common to every configuration and cancel in the star reconstruction, so
-they are outside the supremum.
+every rational region-A piece edge (the rational route fits the shipped
+pieces' own intervals, and the narrow rational route the narrow pieces'), every
+rational serving threshold (kRatARouteLo is kTierThresholds[0] and
+kRatARouteHi is kX0), every tier threshold, kExtendedBX0, kX0, every uniform
+0.0625 edge, and the 26 fresh arguments.  The cells tile (0, kFlatHi] without
+gaps, and the last cell is closed, [31 - step, 31], because kFlatHi belongs to
+the uniform grid.  A nonnegative quantity is evaluated at the upper end of its
+ball; every signed state (t, the Clenshaw or Horner states, the seed value and
+p(r)) is enclosed as a signed ball over the cell and replaced by
+max(|lo|, |hi|).  The separate and fused builds are both evaluated and the
+larger bound is taken.  The far body (x > 31) and x = 0 are common to every
+configuration and cancel in the star reconstruction, so they are outside the
+supremum.
 
 Run with `python -I offgrid_sup.py`; set BOYS_SOURCE to the v5.0.0 tree.
 """
@@ -342,7 +350,8 @@ def main():
     def cells_for(step):
         edges = set(k * step for k in range(1, int(XMAX / step) + 1))
         edges |= boundary
-        edges = sorted(x for x in edges if 0.0 < x < XMAX)
+        # Include the closed right end so the last cell is [31 - step, 31].
+        edges = sorted(x for x in edges if 0.0 < x <= XMAX)
         out = [(1e-6, edges[0])]
         out += list(zip(edges[:-1], edges[1:]))
         out += [(x, x) for x in fresh if 0.0 < x < XMAX]

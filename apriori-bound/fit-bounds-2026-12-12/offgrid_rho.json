@@ -12,8 +12,8 @@
    32
   ],
   "cells": {
-   "fine": 31558,
-   "coarse": 3798
+   "fine": 31559,
+   "coarse": 3799
   },
   "method": "arb interval evaluation on every cell between selection edges",
   "builds": "fused and separate, larger taken",
@@ -31,9 +31,9 @@
    "family": "extended-ladder/plain-reciprocal"
   },
   "rational/split-clenshaw": {
-   "value": 1.2493921411933928e-13,
-   "from": 30.998,
-   "to": 30.999000000000002,
+   "value": 1.249491527659849e-13,
+   "from": 30.999000000000002,
+   "to": 31.0,
    "n": 0,
    "family": "regionB-rat-seed/shipped/exact-division"
   },
@@ -45,9 +45,9 @@
    "family": "extended-ladder/plain-reciprocal"
   },
   "rational/horner": {
-   "value": 1.2493921411933928e-13,
-   "from": 30.998,
-   "to": 30.999000000000002,
+   "value": 1.249491527659849e-13,
+   "from": 30.999000000000002,
+   "to": 31.0,
    "n": 0,
    "family": "regionB-rat-seed/shipped/exact-division"
   }
@@ -270,39 +270,39 @@
    "n": 32
   },
   "rational/split-clenshaw/regionB-rat-seed/shipped/exact-division": {
-   "value": 1.2493921411933928e-13,
-   "from": 30.998,
-   "to": 30.999000000000002,
+   "value": 1.249491527659849e-13,
+   "from": 30.999000000000002,
+   "to": 31.0,
    "n": 0
   },
   "rational/monotone/regionB-rat-seed/shipped/exact-division": {
-   "value": 1.2493921411933928e-13,
-   "from": 30.998,
-   "to": 30.999000000000002,
+   "value": 1.249491527659849e-13,
+   "from": 30.999000000000002,
+   "to": 31.0,
    "n": 0
   },
   "rational/split-clenshaw/regionB-rat-seed/shipped/plain-reciprocal": {
-   "value": 1.2493921411933928e-13,
-   "from": 30.998,
-   "to": 30.999000000000002,
+   "value": 1.249491527659849e-13,
+   "from": 30.999000000000002,
+   "to": 31.0,
    "n": 0
   },
   "rational/monotone/regionB-rat-seed/shipped/plain-reciprocal": {
-   "value": 1.2493921411933928e-13,
-   "from": 30.998,
-   "to": 30.999000000000002,
+   "value": 1.249491527659849e-13,
+   "from": 30.999000000000002,
+   "to": 31.0,
    "n": 0
   },
   "rational/split-clenshaw/regionB-rat-seed/shipped/refined-reciprocal": {
-   "value": 1.2493921411933928e-13,
-   "from": 30.998,
-   "to": 30.999000000000002,
+   "value": 1.249491527659849e-13,
+   "from": 30.999000000000002,
+   "to": 31.0,
    "n": 0
   },
   "rational/monotone/regionB-rat-seed/shipped/refined-reciprocal": {
-   "value": 1.2493921411933928e-13,
-   "from": 30.998,
-   "to": 30.999000000000002,
+   "value": 1.249491527659849e-13,
+   "from": 30.999000000000002,
+   "to": 31.0,
    "n": 0
   },
   "chebyshev/split-clenshaw/regionB-seed/narrow/cheb/exact-division": {
