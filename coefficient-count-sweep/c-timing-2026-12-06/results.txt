@@ -1,0 +1,25 @@
+﻿Paper C evaluation-time check
+  each case: the counted fit's arrays, evaluated at the case's 2,001 nodes
+
+case       cell                                            cheb   rat    cheb rel    cheb abs     rat rel     rat abs
+refit1     W = 2^5, rel 1e-13                                25    15   2.636e-14   6.772e-15   6.093e-14   1.565e-14
+refit2     W = 2^4, rel 1e-14                                20    14   2.639e-15   6.661e-16   7.131e-15   1.832e-15
+refit3     W = W_prior, rel 1e-14                            20    14   6.698e-15   1.721e-15   6.728e-15   1.721e-15
+refit4     W = 2^5, rel 1e-14 (running example)              26    18   6.698e-15   1.721e-15   7.164e-15   1.832e-15
+certified  published width, absolute 5e-14 (the certified case)    19    12   3.868e-14   9.936e-15   5.767e-14   9.936e-15
+
+timing, ns per argument (median of 5 passes; 1048576 arguments per pass;
+the x -> t map is a common step and is excluded)
+case         cheb    rat        cheb ns         rat ns   rat/cheb
+refit1         25     15         15.988          4.405      0.276
+  passes cheb: 15.31 15.75 15.99 16.88 16.41  rat: 4.20 4.41 4.33 4.81 4.73  checksum 1844801.7094140465
+refit2         20     14         12.206          4.320      0.354
+  passes cheb: 12.21 12.27 12.32 11.82 10.86  rat: 4.43 4.39 4.32 3.88 3.93  checksum 2128600.5627557598
+refit3         20     14         11.116          3.918      0.352
+  passes cheb: 10.88 11.05 11.12 11.19 11.57  rat: 3.89 3.88 3.92 4.00 3.94  checksum 2103993.8023971166
+refit4         26     18         16.146          5.381      0.333
+  passes cheb: 16.03 15.73 16.36 16.40 16.15  rat: 5.33 5.29 5.50 5.52 5.38  checksum 1844801.7094139848
+certified      19     12         12.225          4.599      0.376
+  passes cheb: 12.20 14.92 12.70 12.02 12.22  rat: 6.35 4.60 4.69 4.57 4.58  checksum 2103993.8023971138
+
+checksum-sink 2103993.8023971138
