@@ -1,0 +1,37 @@
+{
+ "record": "Paper A first-grid per-cell enclosure validation",
+ "generated_utc": "2026-12-12T07:55:13.960712+00:00",
+ "kernel": {
+  "path": "/tmp/boys532",
+  "describe": "v5.3.2",
+  "version": "5.3.2"
+ },
+ "grid_root": "/tmp/ev/amplification-sweeps/product-amplification/first-sweep-9353/sweeps/product_amplification",
+ "exp_bits": "/tmp/ev/amplification-sweeps/certified-bound/exp/exp_bits.txt",
+ "cells": 617298,
+ "modes": {
+  "exact": 33,
+  "product": 308649,
+  "downward": 43296,
+  "seed": 8040,
+  "recursed": 125644,
+  "same-fit": 131636
+ },
+ "violations": 0,
+ "worst_ratio": 0.7187499999993462,
+ "worst_at": [
+  "A1",
+  0.0,
+  24,
+  "ship"
+ ],
+ "per_band": 0,
+ "elapsed_seconds": 85.0,
+ "inputs": {
+  "data/reference.csv": "c88a0af5bec51674fcbee78586911855299b1101f78c6fb8487e16fb39e5589b",
+  "results/cells.csv": "2a2c45d1d7f59b74f4d3aeca647b46e4e20e86c2fb1917767a21a725f86d7da6",
+  "exp_bits.txt": "493afdc2e62ac94c3a38cdf994bd3b587ffa649ac95c32eda90c60542febd95d"
+ },
+ "python": "3.13.18",
+ "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39"
+}
