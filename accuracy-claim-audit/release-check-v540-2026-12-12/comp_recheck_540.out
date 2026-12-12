@@ -1,0 +1,4 @@
+fused fp16 cells 123552 old-figure worst 0.993403 v5.4.0-figure worst 0.993809 cells over 0 ('chebyshev', 'split-clenshaw', 'shipped', 'arguments', 'exact-division', 'accurate', '0', '4', '0.00012141399378916001', '0.0001220703125')
+fused bf16 cells 123552 old-figure worst 0.998591 v5.4.0-figure worst 0.998693 cells over 0 ('chebyshev', 'split-clenshaw', 'shipped', 'arguments', 'exact-division', 'accurate', '0', '17.25', '0.00048774298688920018', '0.00048828125')
+separate fp16 cells 123552 old-figure worst 0.993403 v5.4.0-figure worst 0.993809 cells over 0 ('chebyshev', 'split-clenshaw', 'shipped', 'arguments', 'exact-division', 'accurate', '0', '4', '0.00012141399378916001', '0.0001220703125')
+separate bf16 cells 123552 old-figure worst 0.998591 v5.4.0-figure worst 0.998693 cells over 0 ('chebyshev', 'split-clenshaw', 'shipped', 'arguments', 'exact-division', 'accurate', '0', '17.25', '0.00048774298688920018', '0.00048828125')
