@@ -1,0 +1,123 @@
+{
+ "x0": "11.899848152108484",
+ "Cr": 4.0,
+ "widths": [
+  "2^-7",
+  "2^-6",
+  "2^-5",
+  "2^-4",
+  "2^-3",
+  "2^-2",
+  "2^-1",
+  "2^0",
+  "2^1",
+  "2^2",
+  "2^3",
+  "2^4",
+  "2^5"
+ ],
+ "Cc_centre": 0.025,
+ "Cc_band": [
+  0.021,
+  0.032
+ ],
+ "requirements": {
+  "rel13": {
+   "kind": "rel",
+   "eps": "1.0e-13",
+   "L": 29.933606208922594,
+   "by_Cc": {
+    "0.021": {
+     "cheb_slope": 0.205,
+     "even_slope": 0.1532,
+     "real_slope": 0.1424,
+     "gap_even": 0.0518,
+     "gap_real": 0.0626
+    },
+    "0.025": {
+     "cheb_slope": 0.2052,
+     "even_slope": 0.1532,
+     "real_slope": 0.1424,
+     "gap_even": 0.052,
+     "gap_real": 0.0628
+    },
+    "0.032": {
+     "cheb_slope": 0.2054,
+     "even_slope": 0.1532,
+     "real_slope": 0.1424,
+     "gap_even": 0.0522,
+     "gap_real": 0.063
+    }
+   }
+  },
+  "abs": {
+   "kind": "abs",
+   "eps": "5.0e-14",
+   "L": 29.267707262998933,
+   "by_Cc": {
+    "0.021": {
+     "cheb_slope": 0.2043,
+     "even_slope": 0.1532,
+     "real_slope": 0.1419,
+     "gap_even": 0.0511,
+     "gap_real": 0.0624
+    },
+    "0.025": {
+     "cheb_slope": 0.2045,
+     "even_slope": 0.1532,
+     "real_slope": 0.1419,
+     "gap_even": 0.0513,
+     "gap_real": 0.0626
+    },
+    "0.032": {
+     "cheb_slope": 0.2048,
+     "even_slope": 0.1532,
+     "real_slope": 0.1419,
+     "gap_even": 0.0515,
+     "gap_real": 0.0628
+    }
+   }
+  },
+  "rel14": {
+   "kind": "rel",
+   "eps": "1.0e-14",
+   "L": 32.23619130191664,
+   "by_Cc": {
+    "0.021": {
+     "cheb_slope": 0.2071,
+     "even_slope": 0.1512,
+     "real_slope": 0.1438,
+     "gap_even": 0.056,
+     "gap_real": 0.0633
+    },
+    "0.025": {
+     "cheb_slope": 0.2073,
+     "even_slope": 0.1512,
+     "real_slope": 0.1438,
+     "gap_even": 0.0561,
+     "gap_real": 0.0634
+    },
+    "0.032": {
+     "cheb_slope": 0.2075,
+     "even_slope": 0.1512,
+     "real_slope": 0.1438,
+     "gap_even": 0.0563,
+     "gap_real": 0.0636
+    }
+   }
+  }
+ },
+ "range_gap_even_centre": [
+  0.0513,
+  0.0561
+ ],
+ "range_gap_real_centre": [
+  0.0626,
+  0.0634
+ ],
+ "range_cheb_slope_centre": [
+  0.2045,
+  0.2073
+ ],
+ "cheb_slope_max_movement_across_band": 0.0005
+}

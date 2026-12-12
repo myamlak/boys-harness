@@ -1,0 +1,185 @@
+{
+ "schema": "c-coefficient-conditioning-1",
+ "generated_utc": "2026-11-09T19:47:48Z",
+ "definition": {
+  "grid": "2001 nodes uniform in t on [-1, 1]",
+  "kappa_P": "max_t sum_i |p_i t^i| / min_t |P(t)|",
+  "kappa_Q": "max_t sum_i |q_i t^i| / min_t |Q(t)|",
+  "denominator_guard": "min_t |Q(t)| / max_t |Q(t)|",
+  "coefficients": "as deposited: the control cells' 60-digit P60/Q60, the headline cells' stored binary64 witness_P/Q"
+ },
+ "sources": {
+  "control": "coefficient-count-sweep/control-60dig/ in the harness deposit",
+  "headline": "results-corrected/corrected-counts.json in the paper tree"
+ },
+ "rows": [
+  {
+   "block": "control-60dig",
+   "cell": "A",
+   "width_name": "paper",
+   "width": 17.089489586712254,
+   "target": "rel:1e-15",
+   "pair": [
+    7,
+    7
+   ],
+   "stored": 15,
+   "kappa_P": 53.9985978020695,
+   "kappa_Q": 84.28115050704346,
+   "denominator_guard": 0.01186504923086484,
+   "record_guard": 0.01186504923086484,
+   "e60": 8.017470843990921e-16,
+   "e64r": 2.0183482750010926e-15,
+   "e64": 5.314552509131714e-15,
+   "source": "coefficient-count-sweep/control-60dig/cell_A.json",
+   "source_sha256": "34e9d5fb2a6eac786740ce403408d6611a548f2b397c493d967b3ed20e4341e1"
+  },
+  {
+   "block": "control-60dig",
+   "cell": "B",
+   "width_name": "ship",
+   "width": 19.100151847891517,
+   "target": "rel:1e-15",
+   "pair": [
+    8,
+    7
+   ],
+   "stored": 16,
+   "kappa_P": 67.48106720671069,
+   "kappa_Q": 108.91597553287748,
+   "denominator_guard": 0.009181389553804611,
+   "record_guard": 0.009181389553804611,
+   "e60": 5.707283199913107e-16,
+   "e64r": 2.4385442918623803e-15,
+   "e64": 5.4364695444468656e-15,
+   "source": "coefficient-count-sweep/control-60dig/cell_B.json",
+   "source_sha256": "75064a076a4d6a13b8d49d115bc7ab1e89f4f48c99e3fe326c17e3da87880732"
+  },
+  {
+   "block": "control-60dig",
+   "cell": "C1",
+   "width_name": "p5",
+   "width": 32.0,
+   "target": "rel:1e-15",
+   "pair": [
+    6,
+    11
+   ],
+   "stored": 18,
+   "kappa_P": 451.5492294908353,
+   "kappa_Q": 867.2963198857267,
+   "denominator_guard": 0.001153013944063494,
+   "record_guard": 0.001153013944063494,
+   "e60": 7.529873855638666e-16,
+   "e64r": 4.225607213136467e-14,
+   "e64": 7.364509168873253e-14,
+   "source": "coefficient-count-sweep/control-60dig/cell_C1.json",
+   "source_sha256": "6a384430f08bb1fe5c89194a96c87ab81c9b21dafdf29d4c70c01092a6972afc"
+  },
+  {
+   "block": "control-60dig",
+   "cell": "C2",
+   "width_name": "p5",
+   "width": 32.0,
+   "target": "rel:1e-14",
+   "pair": [
+    9,
+    7
+   ],
+   "stored": 17,
+   "kappa_P": 516.4157477324968,
+   "kappa_Q": 991.8805718986871,
+   "denominator_guard": 0.001008185892869916,
+   "record_guard": 0.001008185892869916,
+   "e60": 1.940395304493386e-15,
+   "e64r": 5.811582474105131e-15,
+   "e64": 5.0811976954184616e-14,
+   "source": "coefficient-count-sweep/control-60dig/cell_C2.json",
+   "source_sha256": "5582d38abcb31e644dfaed3a23a977a6c1473949caafcf3fbbb7f6562953e46e"
+  },
+  {
+   "block": "control-60dig",
+   "cell": "D",
+   "width_name": "p0",
+   "width": 1.0,
+   "target": "rel:1e-15",
+   "pair": [
+    6,
+    1
+   ],
+   "stored": 8,
+   "kappa_P": 1.0331874757798571,
+   "kappa_Q": 1.0754616426213455,
+   "denominator_guard": 0.9298332551987665,
+   "record_guard": 0.9298332551987665,
+   "e60": 2.8499005022108706e-16,
+   "e64r": 3.601707991511359e-16,
+   "e64": 4.493761148520244e-16,
+   "source": "coefficient-count-sweep/control-60dig/cell_D.json",
+   "source_sha256": "a209a23b4ec3f9f8668fda11bbc74d17ab27edc4e79a670bd668c09ecae021df"
+  },
+  {
+   "block": "corrected-x0",
+   "cell": null,
+   "width_name": "p5",
+   "width": 32.0,
+   "target": "rel:1e-13",
+   "pair": [
+    10,
+    4
+   ],
+   "stored": 15,
+   "kappa_P": 61.166719748843576,
+   "kappa_Q": 117.42781887564526,
+   "denominator_guard": 0.008515869659974905,
+   "record_guard": 0.008515869659974884,
+   "e60": null,
+   "e64r": null,
+   "e64": 6.25677861209244e-14,
+   "source": "results-corrected/corrected-counts.json",
+   "source_sha256": "9bb8ac0633b10e8a7922684ca8a419135103f2c7825b4d06b9c71603399b7195"
+  },
+  {
+   "block": "corrected-x0",
+   "cell": null,
+   "width_name": "p5",
+   "width": 32.0,
+   "target": "abs:5e-14",
+   "pair": [
+    8,
+    5
+   ],
+   "stored": 14,
+   "kappa_P": 102.67640481908977,
+   "kappa_Q": 197.20449773205598,
+   "denominator_guard": 0.005070878258358552,
+   "record_guard": 0.005070878258358551,
+   "e60": null,
+   "e64r": null,
+   "e64": 2.8754776337791554e-14,
+   "source": "results-corrected/corrected-counts.json",
+   "source_sha256": "9bb8ac0633b10e8a7922684ca8a419135103f2c7825b4d06b9c71603399b7195"
+  },
+  {
+   "block": "corrected-x0",
+   "cell": null,
+   "width_name": "p5",
+   "width": 32.0,
+   "target": "rel:1e-14",
+   "pair": [
+    14,
+    3
+   ],
+   "stored": 18,
+   "kappa_P": 24.01657901596677,
+   "kappa_Q": 45.981630748288275,
+   "denominator_guard": 0.02174781502380617,
+   "record_guard": 0.021747815023806186,
+   "e60": null,
+   "e64r": null,
+   "e64": 6.325061236452513e-15,
+   "source": "results-corrected/corrected-counts.json",
+   "source_sha256": "9bb8ac0633b10e8a7922684ca8a419135103f2c7825b4d06b9c71603399b7195"
+  }
+ ]
+}
