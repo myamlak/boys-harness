@@ -54,6 +54,12 @@ and 1. The Chebyshev control holds at every width. The primary verdict stays
 secondary verdict stays `transient-specific`, the rational family holding at
 all five widths. The paper quotes these values, not the v5.0.0 record's.
 
+`level_check_v532.json` applies the two-constant model's level comparison, from
+tag `clean-edge-level-2026-12-05` and with the same rational side, to this
+record. The largest deviation is two coefficients in each family, at the same
+two cells as on the v5.0.0 record: `2^5` at 1e-8 for the Chebyshev counts and
+the published width at 1e-8 for the rational counts.
+
 No new pre-registration is needed. The protocol is the reference deposit's
 pre-registered design and analysis. `analyze_edge62.py` is byte-identical to
 the reference deposit's copy; it is included here so the record can be read on
@@ -78,6 +84,7 @@ its own.
 | `run.log` | the console transcript of the completing run |
 | `analyze_edge62.py` | the reference deposit's analysis, unchanged |
 | `edge62_analysis.json` | that analysis applied to this record |
+| `level_check_v532.py`, `level_check_v532.json` | the level comparison applied to this record and its output |
 | `MANIFEST.sha256` | SHA-256 of every file in this directory except itself |
 
 ## Reproducing and verifying
@@ -91,4 +98,4 @@ Regenerating the 40 rows needs a boys `v5.3.2` checkout for
 `../count_sweep_recorded.py`, and `mpmath`. The driver takes the kernel
 directory and the harness directory as arguments and writes the record after
 each row; run it without `-I`, because isolated mode hides the user-site
-`mpmath`.
+`mpmath`. The level check also needs `mpmath`, and likewise runs without `-I`.
