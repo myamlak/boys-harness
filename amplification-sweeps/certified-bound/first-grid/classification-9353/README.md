@@ -5,9 +5,14 @@ writes the per-cell table (band, x, n, method, t, e, r, C, eps, F, mode) to
 cells_cert_9353.csv. classify_9353.py applies the classification of
 ../../oracle/analysis.py to that table.
 
-Run (85 s):
-  python -I validate_first_grid_dump.py --kernel <boys v5.3.2 checkout> --out .
-  python classify_9353.py cells_cert_9353.csv
+Run from this directory (about one to three minutes):
+  python -I validate_first_grid_dump.py --kernel <boys v5.3.2 checkout> --out rerun
+  python -I classify_9353.py rerun/cells_cert_9353.csv
+
+The script resolves code/, exp/ and the first-sweep grid from its own location.
+Its output goes to rerun/ so the deposited summary.json is not overwritten.
+The per-cell table is 108 MB and is not deposited. Regenerate it with the
+command above.
 
 Check: run on ../../results-underflow-fix/cells_cert.csv, classify_9353.py gives
 the paper's 836-grid counts (126 strict, 29 same-fit, 24 reversals, 5 mixed ties,

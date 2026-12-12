@@ -20,7 +20,9 @@ from pathlib import Path
 from mpmath import mp, mpf
 
 HERE = Path(__file__).resolve().parent
-CERT = HERE.parent
+# This copy lives in classification-9353/, one level below first-grid/:
+# CERT is certified-bound/ and HARNESS is the repository root.
+CERT = HERE.parents[1]
 HARNESS = CERT.parents[1]
 sys.path.insert(0, str(CERT / "code"))
 import exactroute as er  # noqa: E402
