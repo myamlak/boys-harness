@@ -32,21 +32,33 @@
      "even_slope": 0.1532,
      "real_slope": 0.1424,
      "gap_even": 0.0518,
-     "gap_real": 0.0626
+     "gap_real": 0.0626,
+     "odd_slope": 0.1331,
+     "cheb_secant": 0.2136,
+     "cheb_slope_3pt": 0.3931,
+     "real_slope_3pt": 0.2064
     },
     "0.025": {
      "cheb_slope": 0.2052,
      "even_slope": 0.1532,
      "real_slope": 0.1424,
      "gap_even": 0.052,
-     "gap_real": 0.0628
+     "gap_real": 0.0628,
+     "odd_slope": 0.1331,
+     "cheb_secant": 0.2137,
+     "cheb_slope_3pt": 0.3933,
+     "real_slope_3pt": 0.2064
     },
     "0.032": {
      "cheb_slope": 0.2054,
      "even_slope": 0.1532,
      "real_slope": 0.1424,
      "gap_even": 0.0522,
-     "gap_real": 0.063
+     "gap_real": 0.063,
+     "odd_slope": 0.1331,
+     "cheb_secant": 0.214,
+     "cheb_slope_3pt": 0.3935,
+     "real_slope_3pt": 0.2064
     }
    }
   },
@@ -60,21 +72,33 @@
      "even_slope": 0.1532,
      "real_slope": 0.1419,
      "gap_even": 0.0511,
-     "gap_real": 0.0624
+     "gap_real": 0.0624,
+     "odd_slope": 0.1331,
+     "cheb_secant": 0.2129,
+     "cheb_slope_3pt": 0.3926,
+     "real_slope_3pt": 0.206
     },
     "0.025": {
      "cheb_slope": 0.2045,
      "even_slope": 0.1532,
      "real_slope": 0.1419,
      "gap_even": 0.0513,
-     "gap_real": 0.0626
+     "gap_real": 0.0626,
+     "odd_slope": 0.1331,
+     "cheb_secant": 0.2131,
+     "cheb_slope_3pt": 0.3927,
+     "real_slope_3pt": 0.206
     },
     "0.032": {
      "cheb_slope": 0.2048,
      "even_slope": 0.1532,
      "real_slope": 0.1419,
      "gap_even": 0.0515,
-     "gap_real": 0.0628
+     "gap_real": 0.0628,
+     "odd_slope": 0.1331,
+     "cheb_secant": 0.2133,
+     "cheb_slope_3pt": 0.3929,
+     "real_slope_3pt": 0.206
     }
    }
   },
@@ -88,21 +112,33 @@
      "even_slope": 0.1512,
      "real_slope": 0.1438,
      "gap_even": 0.056,
-     "gap_real": 0.0633
+     "gap_real": 0.0633,
+     "odd_slope": 0.1318,
+     "cheb_secant": 0.2156,
+     "cheb_slope_3pt": 0.3949,
+     "real_slope_3pt": 0.2076
     },
     "0.025": {
      "cheb_slope": 0.2073,
      "even_slope": 0.1512,
      "real_slope": 0.1438,
      "gap_even": 0.0561,
-     "gap_real": 0.0634
+     "gap_real": 0.0634,
+     "odd_slope": 0.1318,
+     "cheb_secant": 0.2158,
+     "cheb_slope_3pt": 0.3951,
+     "real_slope_3pt": 0.2076
     },
     "0.032": {
      "cheb_slope": 0.2075,
      "even_slope": 0.1512,
      "real_slope": 0.1438,
      "gap_even": 0.0563,
-     "gap_real": 0.0636
+     "gap_real": 0.0636,
+     "odd_slope": 0.1318,
+     "cheb_secant": 0.216,
+     "cheb_slope_3pt": 0.3952,
+     "real_slope_3pt": 0.2076
     }
    }
   }
