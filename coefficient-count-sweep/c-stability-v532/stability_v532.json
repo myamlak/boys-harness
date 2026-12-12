@@ -1,0 +1,287 @@
+{
+ "boys": "C:\\Users\\myaml\\dev\\_c-q699\\trees\\v5.3.2",
+ "rows": [
+  {
+   "key": "rel:1e-13|2^-7",
+   "reported": 5,
+   "old_doubled": 5,
+   "new_doubled": 5,
+   "same": true
+  },
+  {
+   "key": "rel:1e-13|2^-6",
+   "reported": 5,
+   "old_doubled": 5,
+   "new_doubled": 5,
+   "same": true
+  },
+  {
+   "key": "rel:1e-13|2^-5",
+   "reported": 5,
+   "old_doubled": 5,
+   "new_doubled": 5,
+   "same": true
+  },
+  {
+   "key": "rel:1e-13|2^-4",
+   "reported": 5,
+   "old_doubled": 5,
+   "new_doubled": 5,
+   "same": true
+  },
+  {
+   "key": "rel:1e-13|2^-3",
+   "reported": 5,
+   "old_doubled": 5,
+   "new_doubled": 5,
+   "same": true
+  },
+  {
+   "key": "rel:1e-13|2^-2",
+   "reported": 7,
+   "old_doubled": 7,
+   "new_doubled": 6,
+   "same": false
+  },
+  {
+   "key": "rel:1e-13|2^-1",
+   "reported": 7,
+   "old_doubled": 7,
+   "new_doubled": 7,
+   "same": true
+  },
+  {
+   "key": "rel:1e-13|2^0",
+   "reported": 9,
+   "old_doubled": 9,
+   "new_doubled": 8,
+   "same": false
+  },
+  {
+   "key": "rel:1e-13|2^1",
+   "reported": 9,
+   "old_doubled": 9,
+   "new_doubled": 9,
+   "same": true
+  },
+  {
+   "key": "rel:1e-13|2^2",
+   "reported": 11,
+   "old_doubled": 11,
+   "new_doubled": 11,
+   "same": true
+  },
+  {
+   "key": "rel:1e-13|2^3",
+   "reported": 15,
+   "old_doubled": 15,
+   "new_doubled": 14,
+   "same": false
+  },
+  {
+   "key": "rel:1e-13|2^4",
+   "reported": 19,
+   "old_doubled": 19,
+   "new_doubled": 18,
+   "same": false
+  },
+  {
+   "key": "rel:1e-13|2^5",
+   "reported": 25,
+   "old_doubled": 25,
+   "new_doubled": 25,
+   "same": true
+  },
+  {
+   "key": "rel:1e-13|ship",
+   "reported": 21,
+   "old_doubled": 21,
+   "new_doubled": 20,
+   "same": false
+  },
+  {
+   "key": "rel:1e-13|paper",
+   "reported": 19,
+   "old_doubled": 19,
+   "new_doubled": 19,
+   "same": true
+  },
+  {
+   "key": "abs:5e-14|2^-7",
+   "reported": 5,
+   "old_doubled": 5,
+   "new_doubled": 5,
+   "same": true
+  },
+  {
+   "key": "abs:5e-14|2^-6",
+   "reported": 5,
+   "old_doubled": 5,
+   "new_doubled": 5,
+   "same": true
+  },
+  {
+   "key": "abs:5e-14|2^-5",
+   "reported": 5,
+   "old_doubled": 5,
+   "new_doubled": 5,
+   "same": true
+  },
+  {
+   "key": "abs:5e-14|2^-4",
+   "reported": 5,
+   "old_doubled": 5,
+   "new_doubled": 5,
+   "same": true
+  },
+  {
+   "key": "abs:5e-14|2^-3",
+   "reported": 5,
+   "old_doubled": 5,
+   "new_doubled": 5,
+   "same": true
+  },
+  {
+   "key": "abs:5e-14|2^-2",
+   "reported": 7,
+   "old_doubled": 7,
+   "new_doubled": 6,
+   "same": false
+  },
+  {
+   "key": "abs:5e-14|2^-1",
+   "reported": 7,
+   "old_doubled": 7,
+   "new_doubled": 7,
+   "same": true
+  },
+  {
+   "key": "abs:5e-14|2^0",
+   "reported": 9,
+   "old_doubled": 9,
+   "new_doubled": 8,
+   "same": false
+  },
+  {
+   "key": "abs:5e-14|2^1",
+   "reported": 9,
+   "old_doubled": 9,
+   "new_doubled": 9,
+   "same": true
+  },
+  {
+   "key": "abs:5e-14|2^2",
+   "reported": 11,
+   "old_doubled": 11,
+   "new_doubled": 11,
+   "same": true
+  },
+  {
+   "key": "abs:5e-14|2^3",
+   "reported": 15,
+   "old_doubled": 15,
+   "new_doubled": 14,
+   "same": false
+  },
+  {
+   "key": "abs:5e-14|2^4",
+   "reported": 19,
+   "old_doubled": 19,
+   "new_doubled": 18,
+   "same": false
+  },
+  {
+   "key": "abs:5e-14|2^5",
+   "reported": 25,
+   "old_doubled": 25,
+   "new_doubled": 24,
+   "same": false
+  },
+  {
+   "key": "abs:5e-14|ship",
+   "reported": 19,
+   "old_doubled": 19,
+   "new_doubled": 19,
+   "same": true
+  },
+  {
+   "key": "abs:5e-14|paper",
+   "reported": 19,
+   "old_doubled": 19,
+   "new_doubled": 19,
+   "same": true
+  }
+ ],
+ "changed": [
+  {
+   "key": "rel:1e-13|2^-2",
+   "reported": 7,
+   "old_doubled": 7,
+   "new_doubled": 6,
+   "same": false
+  },
+  {
+   "key": "rel:1e-13|2^0",
+   "reported": 9,
+   "old_doubled": 9,
+   "new_doubled": 8,
+   "same": false
+  },
+  {
+   "key": "rel:1e-13|2^3",
+   "reported": 15,
+   "old_doubled": 15,
+   "new_doubled": 14,
+   "same": false
+  },
+  {
+   "key": "rel:1e-13|2^4",
+   "reported": 19,
+   "old_doubled": 19,
+   "new_doubled": 18,
+   "same": false
+  },
+  {
+   "key": "rel:1e-13|ship",
+   "reported": 21,
+   "old_doubled": 21,
+   "new_doubled": 20,
+   "same": false
+  },
+  {
+   "key": "abs:5e-14|2^-2",
+   "reported": 7,
+   "old_doubled": 7,
+   "new_doubled": 6,
+   "same": false
+  },
+  {
+   "key": "abs:5e-14|2^0",
+   "reported": 9,
+   "old_doubled": 9,
+   "new_doubled": 8,
+   "same": false
+  },
+  {
+   "key": "abs:5e-14|2^3",
+   "reported": 15,
+   "old_doubled": 15,
+   "new_doubled": 14,
+   "same": false
+  },
+  {
+   "key": "abs:5e-14|2^4",
+   "reported": 19,
+   "old_doubled": 19,
+   "new_doubled": 18,
+   "same": false
+  },
+  {
+   "key": "abs:5e-14|2^5",
+   "reported": 25,
+   "old_doubled": 25,
+   "new_doubled": 24,
+   "same": false
+  }
+ ]
+}
