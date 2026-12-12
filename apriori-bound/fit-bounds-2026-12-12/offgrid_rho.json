@@ -1,0 +1,477 @@
+{
+ "meta": {
+  "what": "interval supremum of the state-recurrence rounding bound",
+  "source": "C:\\Users\\myaml\\dev\\_boys-v500",
+  "source_revision": "482fd3388c276091834a6c12a642d9de2481c9f2",
+  "domain": [
+   0.0,
+   31.0
+  ],
+  "orders": [
+   0,
+   32
+  ],
+  "cells": {
+   "fine": 31558,
+   "coarse": 3798
+  },
+  "method": "arb interval evaluation on every cell between selection edges",
+  "builds": "fused and separate, larger taken",
+  "far_body": "excluded, common to every configuration",
+  "environment": {
+   "python_flint": "0.9.0"
+  }
+ },
+ "max": {
+  "chebyshev/split-clenshaw": {
+   "value": 2.2472726375641723e-13,
+   "from": 10.783587858916762,
+   "to": 10.784,
+   "n": 32,
+   "family": "extended-ladder/plain-reciprocal"
+  },
+  "rational/split-clenshaw": {
+   "value": 1.2493921411933928e-13,
+   "from": 30.998,
+   "to": 30.999000000000002,
+   "n": 0,
+   "family": "regionB-rat-seed/shipped/exact-division"
+  },
+  "chebyshev/horner": {
+   "value": 2.140851450223962e-13,
+   "from": 10.783587858916762,
+   "to": 10.784,
+   "n": 32,
+   "family": "extended-ladder/plain-reciprocal"
+  },
+  "rational/horner": {
+   "value": 1.2493921411933928e-13,
+   "from": 30.998,
+   "to": 30.999000000000002,
+   "n": 0,
+   "family": "regionB-rat-seed/shipped/exact-division"
+  }
+ },
+ "families": {
+  "chebyshev/split-clenshaw/downward/shipped/exact-division": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "rational/split-clenshaw/downward/shipped/exact-division": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "chebyshev/split-clenshaw/downward/shipped/plain-reciprocal": {
+   "value": 2.197412109654344e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "rational/split-clenshaw/downward/shipped/plain-reciprocal": {
+   "value": 2.197412109654344e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "chebyshev/split-clenshaw/downward/shipped/refined-reciprocal": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "rational/split-clenshaw/downward/shipped/refined-reciprocal": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "chebyshev/monotone/downward/shipped/exact-division": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "rational/monotone/downward/shipped/exact-division": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "chebyshev/monotone/downward/shipped/plain-reciprocal": {
+   "value": 2.197412109654344e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "rational/monotone/downward/shipped/plain-reciprocal": {
+   "value": 2.197412109654344e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "chebyshev/monotone/downward/shipped/refined-reciprocal": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "rational/monotone/downward/shipped/refined-reciprocal": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "chebyshev/split-clenshaw/downward/narrow/exact-division": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "rational/split-clenshaw/downward/narrow/exact-division": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "chebyshev/split-clenshaw/downward/narrow/plain-reciprocal": {
+   "value": 2.197412109654344e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "rational/split-clenshaw/downward/narrow/plain-reciprocal": {
+   "value": 2.197412109654344e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "chebyshev/split-clenshaw/downward/narrow/refined-reciprocal": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "rational/split-clenshaw/downward/narrow/refined-reciprocal": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "chebyshev/monotone/downward/narrow/exact-division": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "rational/monotone/downward/narrow/exact-division": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "chebyshev/monotone/downward/narrow/plain-reciprocal": {
+   "value": 2.197412109654344e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "rational/monotone/downward/narrow/plain-reciprocal": {
+   "value": 2.197412109654344e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "chebyshev/monotone/downward/narrow/refined-reciprocal": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "rational/monotone/downward/narrow/refined-reciprocal": {
+   "value": 1.9956078517868406e-15,
+   "from": 1.084,
+   "to": 1.085,
+   "n": 0
+  },
+  "chebyshev/split-clenshaw/extended-ladder/exact-division": {
+   "value": 1.9285695647477995e-13,
+   "from": 10.783587858916762,
+   "to": 10.784,
+   "n": 32
+  },
+  "chebyshev/split-clenshaw/extended-ladder/plain-reciprocal": {
+   "value": 2.2472726375641723e-13,
+   "from": 10.783587858916762,
+   "to": 10.784,
+   "n": 32
+  },
+  "chebyshev/split-clenshaw/extended-ladder/refined-reciprocal": {
+   "value": 1.9285695647477998e-13,
+   "from": 10.783587858916762,
+   "to": 10.784,
+   "n": 32
+  },
+  "chebyshev/monotone/extended-ladder/exact-division": {
+   "value": 1.82214837740759e-13,
+   "from": 10.783587858916762,
+   "to": 10.784,
+   "n": 32
+  },
+  "chebyshev/monotone/extended-ladder/plain-reciprocal": {
+   "value": 2.140851450223962e-13,
+   "from": 10.783587858916762,
+   "to": 10.784,
+   "n": 32
+  },
+  "chebyshev/monotone/extended-ladder/refined-reciprocal": {
+   "value": 1.8221483774075901e-13,
+   "from": 10.783587858916762,
+   "to": 10.784,
+   "n": 32
+  },
+  "chebyshev/split-clenshaw/regionB-seed/shipped/cheb/exact-division": {
+   "value": 6.999758100992738e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "chebyshev/split-clenshaw/regionB-seed/shipped/cheb/plain-reciprocal": {
+   "value": 8.487154537586341e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "chebyshev/split-clenshaw/regionB-seed/shipped/cheb/refined-reciprocal": {
+   "value": 6.99975810099274e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "chebyshev/monotone/regionB-seed/shipped/mono/exact-division": {
+   "value": 6.60753730010531e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "chebyshev/monotone/regionB-seed/shipped/mono/plain-reciprocal": {
+   "value": 8.094933736698912e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "chebyshev/monotone/regionB-seed/shipped/mono/refined-reciprocal": {
+   "value": 6.607537300105312e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "rational/split-clenshaw/regionB-rat-seed/shipped/exact-division": {
+   "value": 1.2493921411933928e-13,
+   "from": 30.998,
+   "to": 30.999000000000002,
+   "n": 0
+  },
+  "rational/monotone/regionB-rat-seed/shipped/exact-division": {
+   "value": 1.2493921411933928e-13,
+   "from": 30.998,
+   "to": 30.999000000000002,
+   "n": 0
+  },
+  "rational/split-clenshaw/regionB-rat-seed/shipped/plain-reciprocal": {
+   "value": 1.2493921411933928e-13,
+   "from": 30.998,
+   "to": 30.999000000000002,
+   "n": 0
+  },
+  "rational/monotone/regionB-rat-seed/shipped/plain-reciprocal": {
+   "value": 1.2493921411933928e-13,
+   "from": 30.998,
+   "to": 30.999000000000002,
+   "n": 0
+  },
+  "rational/split-clenshaw/regionB-rat-seed/shipped/refined-reciprocal": {
+   "value": 1.2493921411933928e-13,
+   "from": 30.998,
+   "to": 30.999000000000002,
+   "n": 0
+  },
+  "rational/monotone/regionB-rat-seed/shipped/refined-reciprocal": {
+   "value": 1.2493921411933928e-13,
+   "from": 30.998,
+   "to": 30.999000000000002,
+   "n": 0
+  },
+  "chebyshev/split-clenshaw/regionB-seed/narrow/cheb/exact-division": {
+   "value": 6.5844521129202774e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "chebyshev/split-clenshaw/regionB-seed/narrow/cheb/plain-reciprocal": {
+   "value": 8.071848549513881e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "chebyshev/split-clenshaw/regionB-seed/narrow/cheb/refined-reciprocal": {
+   "value": 6.584452112920279e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "chebyshev/monotone/regionB-seed/narrow/mono/exact-division": {
+   "value": 6.1529563169587065e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "chebyshev/monotone/regionB-seed/narrow/mono/plain-reciprocal": {
+   "value": 7.640352753552309e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "chebyshev/monotone/regionB-seed/narrow/mono/refined-reciprocal": {
+   "value": 6.152956316958708e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "rational/split-clenshaw/regionB-rat-seed/narrow/exact-division": {
+   "value": 8.158729784807634e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "rational/monotone/regionB-rat-seed/narrow/exact-division": {
+   "value": 8.158729784807634e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "rational/split-clenshaw/regionB-rat-seed/narrow/plain-reciprocal": {
+   "value": 9.646126221401238e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "rational/monotone/regionB-rat-seed/narrow/plain-reciprocal": {
+   "value": 9.646126221401238e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "rational/split-clenshaw/regionB-rat-seed/narrow/refined-reciprocal": {
+   "value": 8.158729784807634e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "rational/monotone/regionB-rat-seed/narrow/refined-reciprocal": {
+   "value": 8.158729784807634e-15,
+   "from": 11.899848152108484,
+   "to": 11.9,
+   "n": 32
+  },
+  "chebyshev/split-clenshaw/direct/shipped": {
+   "value": 2.6160508636066482e-15,
+   "from": 5.94,
+   "to": 5.949924076054242,
+   "n": 0
+  },
+  "rational/split-clenshaw/direct/shipped": {
+   "value": 2.6160508636066482e-15,
+   "from": 5.94,
+   "to": 5.949924076054242,
+   "n": 0
+  },
+  "chebyshev/monotone/direct/shipped": {
+   "value": 2.1207374539543005e-15,
+   "from": 5.94,
+   "to": 5.949924076054242,
+   "n": 0
+  },
+  "rational/monotone/direct/shipped": {
+   "value": 2.1207374539543005e-15,
+   "from": 5.94,
+   "to": 5.949924076054242,
+   "n": 0
+  },
+  "chebyshev/split-clenshaw/direct/narrow": {
+   "value": 5.45463523470644e-16,
+   "from": 0.9,
+   "to": 0.9024082752123196,
+   "n": 0
+  },
+  "rational/split-clenshaw/direct/narrow": {
+   "value": 5.45463523470644e-16,
+   "from": 0.9,
+   "to": 0.9024082752123196,
+   "n": 0
+  },
+  "chebyshev/monotone/direct/narrow": {
+   "value": 2.7550919489752634e-16,
+   "from": 0.9,
+   "to": 0.9024082752123196,
+   "n": 0
+  },
+  "rational/monotone/direct/narrow": {
+   "value": 2.7550919489752634e-16,
+   "from": 0.9,
+   "to": 0.9024082752123196,
+   "n": 0
+  },
+  "chebyshev/split-clenshaw/uniform": {
+   "value": 3.455955315961375e-16,
+   "from": 0.06,
+   "to": 0.0625,
+   "n": 0
+  },
+  "chebyshev/monotone/uniform": {
+   "value": 1.2023103276378668e-16,
+   "from": 0.06,
+   "to": 0.0625,
+   "n": 0
+  },
+  "rational/split-clenshaw/uniform-rat": {
+   "value": 9.416079848740531e-16,
+   "from": 10.81,
+   "to": 10.8125,
+   "n": 0
+  },
+  "rational/monotone/uniform-rat": {
+   "value": 9.416079848740531e-16,
+   "from": 10.81,
+   "to": 10.8125,
+   "n": 0
+  },
+  "rational/split-clenshaw/pair/shipped": {
+   "value": 2.0235486504123224e-14,
+   "from": 5.94,
+   "to": 5.949924076054242,
+   "n": 0
+  },
+  "rational/monotone/pair/shipped": {
+   "value": 2.0235486504123224e-14,
+   "from": 5.94,
+   "to": 5.949924076054242,
+   "n": 0
+  },
+  "rational/split-clenshaw/pair/narrow": {
+   "value": 8.599291752379541e-16,
+   "from": 10.141,
+   "to": 10.143159270448715,
+   "n": 0
+  },
+  "rational/monotone/pair/narrow": {
+   "value": 8.599291752379541e-16,
+   "from": 10.141,
+   "to": 10.143159270448715,
+   "n": 0
+  }
+ }
+}
