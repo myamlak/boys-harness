@@ -69,13 +69,15 @@ def sha256(path: Path) -> str:
 
 def parse_constants():
     text = HEADER.read_text(encoding="utf-8")
+    coefficient_text = (HEADER.parent / "boys_coefficients.hpp").read_text(
+        encoding="utf-8")
 
-    def scalar(name):
+    def scalar(name, source=None):
         match = re.search(
             rf"{name}\s*=\s*([+-]?(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?)\s*;",
-            text)
+            source if source is not None else text)
         if match is None:
-            raise SystemExit(f"{name} not found in {HEADER}")
+            raise SystemExit(f"{name} not found")
         return float(match.group(1))
 
     block = re.search(
@@ -92,7 +94,8 @@ def parse_constants():
         "ln2_head": scalar("kRegionBExpLn2Head"),
         "ln2_tail": scalar("kRegionBExpLn2Tail"),
         "cheap_from": scalar("kRegionBExpCheapFrom"),
-        "flat_hi": 31.0,
+        "x0": scalar("kX0", coefficient_text),
+        "flat_hi": scalar("kFlatHi", coefficient_text),
         "k_max_order": 32,
     }
 
@@ -231,9 +234,14 @@ def f0_lower(x: Fraction) -> float:
 
 
 def propagation(constants, delta):
-    """tau_exp(n, x) = 2 T(n, x) t delta / F0(x), sup over the domain."""
+    """tau_exp(n, x) = 2 T(n, x) t delta / F0(x), sup over region B.
+
+    The kernel calls the fast member only for kX0 <= x < kFlatHi.  Below kX0
+    every region-A body calls the accurate member, so kRegionBExpCheapFrom is
+    not the start of the certificate's domain.
+    """
     step = Fraction(1, 1000)
-    start = fraction(constants["cheap_from"])
+    start = fraction(constants["x0"])
     end = fraction(constants["flat_hi"])
     edges = []
     x = start

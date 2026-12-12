@@ -1,0 +1,11 @@
+uniform pieces below kFlatHi: cheb/mono 16368, rational 16368
+tau_region_a chebyshev 3.411240e-15 at extended-ladder/cheb/n=32
+tau_region_a rational  1.553735e-13 at rational/rat_a_narrow
+tau_region_b chebyshev 3.608706e-15 at n=32
+tau_region_b rational  1.320156e-13 at n=32
+tau_fit chebyshev 3.608706e-15
+tau_fit rational  1.553735e-13
+measured max |orders-arguments|/F0 chebyshev: {'ratio': 3.775920350157967e-16, 'n': 0, 'x_nominal': '4', 'partition': 'narrow'}
+measured max |orders-arguments|/F0 rational-minimax: {'ratio': 2.406825794235362e-16, 'n': 0, 'x_nominal': '0.25', 'partition': 'narrow'}
+wrote C:\Users\myaml\dev\_harness-fit-bounds\apriori-bound\fit-bounds-2026-12-06\fit_bounds.json
+exit=0
