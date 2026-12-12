@@ -58,7 +58,7 @@ deposit.
 
 ## Half sweep
 
-`scripts/half_sweep.cpp` (the sweep of `half-sweep-v533/`) at v5.4.0: raw output
+`scripts/half_sweep.cpp` (the sweep of `half-sweep-v500-2026-12-05/`) at v5.4.0: raw output
 sha256 `6f0f4cc23cdede6f7a116e804d5fee9dce6dc3d887b280a10eec9d1fb53327a7`,
 byte-identical to the v5.0.0, v5.3.3 and v5.3.5 sweeps, so their margins stand.
 
