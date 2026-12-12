@@ -1,0 +1,9 @@
+rep 1 A [0,11.9)   default 26.0 ns
+rep 1 B [11.9,29)  default 27.2 ns
+rep 1 [29,31]      default 19.8 ns
+rep 1 C (31,200)   default 14.9  asymptotic 15.5  corrected seed 120.3 ns
+rep 2 A [0,11.9)   default 25.8 ns
+rep 2 B [11.9,29)  default 26.6 ns
+rep 2 [29,31]      default 32.3 ns
+rep 2 C (31,200)   default 13.6  asymptotic 12.2  corrected seed 131.0 ns
+sink 766411

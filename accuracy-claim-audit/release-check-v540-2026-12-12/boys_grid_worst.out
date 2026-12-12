@@ -1,0 +1,2 @@
+boys/tests/data/boys_accuracy_gate_reference.csv: normal-ref cells 55524, over 1e-13 F0: 0, worst abs 4.581e-15 at (n=32, x=31.000000000000004), worst ratio 0.2878 at (n=32, x=31.000000000000004), BoysAllN bit-identical 55524
+boys/tests/data/boys_reference.csv: normal-ref cells 2904, over 1e-13 F0: 0, worst abs 3.097e-15 at (n=0, x=0.0042169650342858229), worst ratio 0.0310 at (n=0, x=0.0042169650342858229), BoysAllN bit-identical 2904

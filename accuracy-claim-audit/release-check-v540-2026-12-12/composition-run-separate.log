@@ -1,0 +1,4 @@
+canary before measurement: min 77.529 ms, median 77.529 ms, max 77.529 ms, spread 0.00%
+reference: 3432 values across 104 lane-arguments
+canary after measurement: min 76.427 ms, median 76.427 ms, max 76.427 ms, spread 0.00%
+measure-interaction: 494208 rows, 0 refused cells-readings, 0 readings over the published figure
