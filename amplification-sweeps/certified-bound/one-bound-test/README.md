@@ -13,11 +13,11 @@ the factor by which the winner's rounding bound would have to shrink.
 | dense (9,353 arguments) | per-point dump written by `../first-grid/classification-9353/validate_first_grid_dump.py` | `result-dense.txt`: 46 of 99 proved |
 | held-out (1,300 arguments) | per-point dump written by `heldout_dump.py` | `result-heldout.txt`: 42 of 98 proved |
 
-`heldout_dump.py` is the deposited held-out containment test
+`heldout_dump.py` is a copy of the deposited held-out containment test
 (`../held-out-validation/heldout_containment.py`) with paths taken from the
-command line and one added line that writes every point to
-`cells_cert_heldout.csv`. It reproduces the deposited result (85,800 values,
-0 violations, worst ratio 0.5689765).
+command line, the held-out data root pointed at `held-out-v532`, and a
+per-point dump written to `cells_cert_heldout.csv`. It reproduces the
+deposited result (85,800 values, 0 violations, worst ratio 0.5689765).
 
 ## Reproduce
 
@@ -46,12 +46,21 @@ bands are named A1 and A2 (B1 and B2 in the paper) and the evaluators
 | held-out | `result-advance-heldout.txt`: 29 of 98 (28) |
 
     cd ../../apriori-bound
-    BOYS_INCLUDE=BOYS_V5.3.2_ROOT/include/boys python3 ../certified-bound/one-bound-test/advance_one_bound.py CELLS_CSV
+    PYTHONPATH=. BOYS_INCLUDE=BOYS_V5.3.2_ROOT/include/boys python3 ../certified-bound/one-bound-test/advance_one_bound.py CELLS_CSV
 
 `coeffs_boys_include.py` is `apriori-bound/coeffs.py` with the header path
 read from the `BOYS_INCLUDE` variable. Copy it over `coeffs.py` in a scratch
-copy of `apriori-bound` before running. The run takes about 30 s on the
-main test set and 5 min on the dense test set.
+copy of `apriori-bound` before running (`PYTHONPATH=.` puts the directory
+holding `bounds.py`, `core.py` and `coeffs.py` on the import path). The run
+takes about 30 s on the main test set and 5 min on the dense test set.
+
+`table_97.py` writes the LaTeX rows of the table of the 97 contested
+comparisons on the main test set (`comparisons-main.tex`): the first seven
+columns come from `one_bound_test.py`, and the last column records whether the
+advance-bound test proves each comparison, read from the `proved:` list in
+`result-advance-main.txt`.
+
+    python3 -I table_97.py ../results-underflow-fix/cells_cert.csv > comparisons-main.tex
 
 `exp_compare.py` compares Python's exponential on the machine that runs it
 with the system values recorded at the held-out arguments

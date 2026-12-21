@@ -6,7 +6,7 @@ largest measured error.  Here |Delta| is replaced by a bound built in advance
 from the stored coefficients alone, with no 70 digit calculation:
 
   * a stored fit p of order n: the anchored residual identity of
-    ../apriori-bound/bounds.py, E(x) = rho E(a) + (1 - rho) [R]/(2n+1),
+    ../../apriori-bound/bounds.py, E(x) = rho E(a) + (1 - rho) [R]/(2n+1),
     with the residual R = 2x p' + (2n+1) p - exp(-x) enclosed on [a, x];
   * the recurrence evaluator on its upward path: Delta = A_n(x) E_seed(x),
     since exact recurrence from the seed s gives s_n - F_n = A_n (s - F_0).
@@ -20,8 +20,8 @@ The rounding bound C is the one of the paper (column C of the cell table).
 The margin is eps = 1e-45 + 2^-51 A.  The script also checks that the bound
 built in advance contains |Delta| at every point of the comparison sets.
 
-usage: BOYS_INCLUDE=<boys v5.3.2>/include/boys python3 -I advance_one_bound.py CELLS_CSV
-(run from a directory holding bounds.py, core.py, coeffs.py of ../apriori-bound)
+usage: BOYS_INCLUDE=<boys v5.3.2>/include/boys PYTHONPATH=<apriori-bound> python3 advance_one_bound.py CELLS_CSV
+(PYTHONPATH must name a directory holding bounds.py, core.py and coeffs.py; the __main__ block runs without -I)
 """
 import csv, sys, statistics
 from collections import Counter, defaultdict
