@@ -1,0 +1,16 @@
+method sampled
+  points where the advance bound is below |Delta|: 0
+  advance bound / |Delta|: median 13.9, quartiles 7.93 64.2
+  contested 99 {'L': 25, 'S/N': 67, 'E': 7}
+  one-bound test proves 34 {'S/N': 33, 'L': 1}
+  with the rounding bound halved proves 40
+  proved: A1/absolute/4 A1/absolute/6 A1/absolute/7 A1/absolute/8 A1/absolute/14 A1/absolute/15 A1/absolute/16 A1/relative/8 A1/relative/14 A1/relative/15 A1/relative/16 A2/absolute/13 A2/absolute/14 A2/absolute/15 A2/absolute/16 A2/absolute/25 A2/absolute/26 A2/absolute/27 A2/absolute/28 A2/absolute/29 A2/absolute/30 A2/absolute/31 A2/absolute/32 A2/relative/6 A2/relative/7 A2/relative/8 A2/relative/9 A2/relative/26 A2/relative/27 A2/relative/28 A2/relative/29 A2/relative/30 A2/relative/31 A2/relative/32
+  loser/U ratio: max 2.08e+03, median 0.331, smallest among proved 1.058
+method coef
+  points where the advance bound is below |Delta|: 0
+  advance bound / |Delta|: median 49.9, quartiles 28.1 107
+  contested 99 {'L': 25, 'S/N': 67, 'E': 7}
+  one-bound test proves 33 {'S/N': 32, 'L': 1}
+  with the rounding bound halved proves 36
+  proved: A1/absolute/4 A1/absolute/6 A1/absolute/7 A1/absolute/8 A1/absolute/14 A1/absolute/15 A1/absolute/16 A1/relative/8 A1/relative/14 A1/relative/15 A1/relative/16 A2/absolute/13 A2/absolute/14 A2/absolute/15 A2/absolute/16 A2/absolute/25 A2/absolute/26 A2/absolute/27 A2/absolute/28 A2/absolute/29 A2/absolute/30 A2/absolute/31 A2/absolute/32 A2/relative/6 A2/relative/7 A2/relative/8 A2/relative/26 A2/relative/27 A2/relative/28 A2/relative/29 A2/relative/30 A2/relative/31 A2/relative/32
+  loser/U ratio: max 2.04e+03, median 0.274, smallest among proved 1.042
