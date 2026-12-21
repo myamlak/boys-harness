@@ -1,0 +1,14 @@
+equal approximation errors                         6  proved   0
+exact tie                                          2  proved   0
+larger approximation error wins                   24  proved   2
+same fit                                          32  proved   0
+smaller wins, no valid radius separates           19  proved   3
+smaller wins, smallest valid radius separates     49  proved  37
+comparisons between the two evaluators 98  proved 42
+smallest loser/upper ratio among proved 1.034
+unproved 56  shrink factor min 1.008 median 4.661 max 64.39
+  factor <= 2 proves 13
+  factor <= 4 proves 25
+  factor <= 10 proves 47
+largest |e - t| / C over the comparison sets 0.428
+proved with the rounding bound halved 55
