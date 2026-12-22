@@ -1,0 +1,2 @@
+composition-audit/v533-rerun/results-fused/cells.csv.xz: rows 494208, x>31 19008, by precision {'bf16': 4752, 'fp16': 4752, 'fp32': 4752, 'fp64': 4752}
+composition-audit/v533-rerun/results-separate/cells.csv.xz: rows 494208, x>31 19008, by precision {'bf16': 4752, 'fp16': 4752, 'fp32': 4752, 'fp64': 4752}

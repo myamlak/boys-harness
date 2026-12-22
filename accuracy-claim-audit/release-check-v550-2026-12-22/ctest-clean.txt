@@ -1,0 +1,36 @@
+Test project C:/Users/myaml/dev/_boys-farfix/build
+      Start  2: boys-tests
+      Start 10: boys-accuracy-gate
+      Start 14: boys-build-facts
+      Start  1: boys-generator-clenshaw-split
+      Start  3: boys-boundary-standalone
+      Start  4: boys-consumer-umbrella
+      Start  5: boys-consumer-header-only
+      Start  7: boys-consumer-defaults
+ 1/15 Test  #5: boys-consumer-header-only ...........   Passed    0.13 sec
+ 2/15 Test  #4: boys-consumer-umbrella ..............   Passed    0.18 sec
+      Start  8: boys-consumer-defaults-match-docs
+      Start 12: boys-no-vector-fallback
+ 3/15 Test  #8: boys-consumer-defaults-match-docs ...   Passed    0.10 sec
+      Start  6: boys-accuracy-here
+ 4/15 Test  #7: boys-consumer-defaults ..............   Passed    0.22 sec
+      Start 13: boys-defaults
+ 5/15 Test #12: boys-no-vector-fallback .............   Passed    0.15 sec
+      Start  9: boys-consumer-option-space
+ 6/15 Test  #6: boys-accuracy-here ..................   Passed    0.15 sec
+      Start 15: boys-checked-tests
+ 7/15 Test #13: boys-defaults .......................   Passed    0.17 sec
+      Start 11: boys-accuracy-gate-selftest
+ 8/15 Test #15: boys-checked-tests ..................   Passed    0.11 sec
+ 9/15 Test  #9: boys-consumer-option-space ..........   Passed    0.20 sec
+10/15 Test #11: boys-accuracy-gate-selftest .........   Passed    0.08 sec
+11/15 Test  #3: boys-boundary-standalone ............   Passed    1.20 sec
+12/15 Test  #1: boys-generator-clenshaw-split .......   Passed    1.97 sec
+13/15 Test #14: boys-build-facts ....................   Passed    6.13 sec
+14/15 Test #10: boys-accuracy-gate ..................   Passed   19.97 sec
+15/15 Test  #2: boys-tests ..........................   Passed   84.58 sec
+
+100% tests passed out of 15
+
+Total Test time (real) =  84.59 sec
+EXIT=0

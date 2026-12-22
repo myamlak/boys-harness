@@ -1,0 +1,2 @@
+C:/Users/myaml/dev/_boys-farfix/tests/data/boys_accuracy_gate_reference.csv: normal-ref cells 55524, over 1e-13 F0: 0, worst abs 3.109e-15 at (n=0, x=9.9999999999999998e-13), worst ratio 0.0311 at (n=0, x=0.0042169650342858229), BoysAllN bit-identical 55524
+C:/Users/myaml/dev/_boys-farfix/tests/data/boys_reference.csv: normal-ref cells 2904, over 1e-13 F0: 0, worst abs 3.109e-15 at (n=0, x=9.9999999999999998e-13), worst ratio 0.0311 at (n=0, x=0.0042169650342858229), BoysAllN bit-identical 2904
