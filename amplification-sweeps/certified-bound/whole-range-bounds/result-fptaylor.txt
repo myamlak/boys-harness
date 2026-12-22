@@ -1,0 +1,11 @@
+0 2 10 [1.17,1.18] rc 0 8s: Absolute error (exact): 4.669627e-17 (0x1.aeb270aa149bep-55)
+0 2 14 [1.17,1.18] rc 0 38s: Absolute error (exact): 5.277121e-17 (0x1.e6ba7d52ce517p-55)
+0 2 6 [1.17,1.18] rc 0 2s: Absolute error (exact): 4.580670e-17 (0x1.a67dffce2e4a9p-55)
+0 5 10 [2.06,2.07] rc 0 8s: Absolute error (exact): 1.345958e-17 (0x1.f0921c1665792p-57)
+1 8 10 [6.0,6.01] rc 0 10s: Absolute error (exact): 1.800829e-19 (0x1.a9356c593cd21p-63)
+1 1.17 1.171 FPTaylor ['2.573915e-17'] ours 2.574e-17 exact subtractions at []
+2 1.17 1.171 FPTaylor ['6.959120e-17'] ours 6.366e-17 exact subtractions at [2]
+3 6.0 6.001 FPTaylor ['1.879284e-18'] ours 1.879e-18 exact subtractions at []
+4 1.17 1.171 FPTaylor ['5.267254e-16'] ours 4.681e-16 exact subtractions at [2, 3, 4]
+4 2.06 2.061 FPTaylor ['7.542632e-17'] ours 7.374e-17 exact subtractions at [4]
+8 3.0 3.001 FPTaylor ['3.585568e-16'] ours 3.479e-16 exact subtractions at [5, 6, 7, 8]

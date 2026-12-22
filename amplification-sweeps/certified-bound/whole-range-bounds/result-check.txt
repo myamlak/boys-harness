@@ -1,0 +1,13 @@
+cells_cert.csv 37752
+  product  product    18876  max |r|/C 0.814  max |Delta|/D 0.999999999999  max |D/|Delta|-1| 1.0e-12  old/new C median 4.83 [1.66, 33.45]
+  ship     recursed    8628  max |r|/C 0.628  max |Delta|/D 0.999999999999  max |D/|Delta|-1| 1.0e-12  old/new C median 1.80 [1.37, 5.30]
+  ship     same-fit    9676  max |r|/C 0.666  max |Delta|/D 0.999999999999  max |D/|Delta|-1| 1.0e-12  old/new C median 2.48 [1.50, 15.35]
+  ship     seed         572  max |r|/C 0.680  max |Delta|/D 0.999999999999  max |D/|Delta|-1| 1.0e-12  old/new C median 1.71 [1.33, 6.32]
+cells_cert_9353.csv 530640
+  product  product   265320  max |r|/C 0.921  max |Delta|/D 0.999999999999  max |D/|Delta|-1| 1.0e-12  old/new C median 5.07 [1.34, 33.46]
+  ship     recursed  125644  max |r|/C 0.662  max |Delta|/D 0.999999999999  max |D/|Delta|-1| 1.0e-12  old/new C median 1.67 [1.36, 5.30]
+  ship     same-fit  131636  max |r|/C 0.778  max |Delta|/D 0.999999999999  max |D/|Delta|-1| 1.0e-12  old/new C median 2.58 [1.10, 15.46]
+  ship     seed        8040  max |r|/C 0.730  max |Delta|/D 0.999999999999  max |D/|Delta|-1| 1.0e-12  old/new C median 1.71 [1.33, 6.32]
+cells_cert_heldout.csv 74778
+  product  all        37389  max |r|/C 0.902  max |Delta|/D 0.999999999999  max |D/|Delta|-1| 1.0e-12  old/new C median 5.30 [1.66, 33.46]
+  ship     all        37389  max |r|/C 0.730  max |Delta|/D 0.999999999999  max |D/|Delta|-1| 1.0e-12  old/new C median 2.08 [1.37, 15.45]
