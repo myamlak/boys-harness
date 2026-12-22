@@ -1,0 +1,40 @@
+Running main() from C:\Users\myaml\dev\_boys-farfix\third_party\googletest\googletest\src\gtest_main.cc
+Note: Google Test filter = BoysIntegralError.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from BoysIntegralError
+[ RUN      ] BoysIntegralError.ExactValuesRoundedCostAtMostOneUnitTimesKappa
+rounded      L =  2  largest E_L 1.63e-16  largest E_L / (kappa_L 2^-53) 0.74
+rounded      L =  4  largest E_L 8.36e-16  largest E_L / (kappa_L 2^-53) 0.61
+rounded      L =  6  largest E_L 3.16e-15  largest E_L / (kappa_L 2^-53) 0.83
+rounded      L =  8  largest E_L 1.08e-14  largest E_L / (kappa_L 2^-53) 0.68
+rounded      L = 10  largest E_L 5.15e-14  largest E_L / (kappa_L 2^-53) 0.69
+rounded      L = 12  largest E_L 2.82e-13  largest E_L / (kappa_L 2^-53) 0.77
+rounded      L = 14  largest E_L 1.09e-12  largest E_L / (kappa_L 2^-53) 0.92
+rounded      L = 16  largest E_L 3.64e-12  largest E_L / (kappa_L 2^-53) 0.52
+[       OK ] BoysIntegralError.ExactValuesRoundedCostAtMostOneUnitTimesKappa (89 ms)
+[ RUN      ] BoysIntegralError.AllOrdersLadder
+all orders   L =  2  largest E_L 9.74e-15  largest E_L / (kappa_L 2^-53) 71.32
+all orders   L =  4  largest E_L 1.96e-14  largest E_L / (kappa_L 2^-53) 105.10
+all orders   L =  6  largest E_L 3.22e-14  largest E_L / (kappa_L 2^-53) 131.93
+all orders   L =  8  largest E_L 4.52e-14  largest E_L / (kappa_L 2^-53) 152.49
+all orders   L = 10  largest E_L 6.85e-14  largest E_L / (kappa_L 2^-53) 170.68
+all orders   L = 12  largest E_L 4.49e-13  largest E_L / (kappa_L 2^-53) 185.75
+all orders   L = 14  largest E_L 2.16e-12  largest E_L / (kappa_L 2^-53) 197.60
+all orders   L = 16  largest E_L 9.30e-12  largest E_L / (kappa_L 2^-53) 208.54
+[       OK ] BoysIntegralError.AllOrdersLadder (80 ms)
+[ RUN      ] BoysIntegralError.OrderByOrder
+one by one   L =  2  largest E_L 9.74e-15  largest E_L / (kappa_L 2^-53) 71.32
+one by one   L =  4  largest E_L 1.96e-14  largest E_L / (kappa_L 2^-53) 105.10
+one by one   L =  6  largest E_L 3.22e-14  largest E_L / (kappa_L 2^-53) 131.93
+one by one   L =  8  largest E_L 4.52e-14  largest E_L / (kappa_L 2^-53) 152.49
+one by one   L = 10  largest E_L 6.85e-14  largest E_L / (kappa_L 2^-53) 170.68
+one by one   L = 12  largest E_L 4.49e-13  largest E_L / (kappa_L 2^-53) 185.75
+one by one   L = 14  largest E_L 2.16e-12  largest E_L / (kappa_L 2^-53) 197.60
+one by one   L = 16  largest E_L 9.30e-12  largest E_L / (kappa_L 2^-53) 208.54
+[       OK ] BoysIntegralError.OrderByOrder (102 ms)
+[----------] 3 tests from BoysIntegralError (274 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (274 ms total)
+[  PASSED  ] 3 tests.
