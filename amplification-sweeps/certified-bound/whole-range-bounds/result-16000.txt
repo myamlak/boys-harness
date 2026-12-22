@@ -1,0 +1,309 @@
+== main N 16000
+  case L {('product', 'all'): 24, ('product', 'two'): 0, ('product', 'tworange'): 0, ('product', 'tested'): 16, ('product', 'range'): 15, ('ship', 'all'): 0, ('ship', 'two'): 0, ('ship', 'tworange'): 0, ('ship', 'tested'): 0, ('ship', 'range'): 0}
+  case E {('product', 'all'): 3, ('product', 'two'): 0, ('product', 'tworange'): 0, ('product', 'tested'): 1, ('product', 'range'): 1, ('ship', 'all'): 2, ('ship', 'two'): 0, ('ship', 'tworange'): 0, ('ship', 'tested'): 0, ('ship', 'range'): 0}
+  case S {('product', 'all'): 46, ('product', 'two'): 0, ('product', 'tworange'): 0, ('product', 'tested'): 42, ('product', 'range'): 42, ('ship', 'all'): 22, ('ship', 'two'): 5, ('ship', 'tworange'): 5, ('ship', 'tested'): 8, ('ship', 'range'): 8}
+  total {'all': 97, 'two': 5, 'tworange': 5, 'tested': 67, 'range': 66}
+B1 absolute  0 recurrence S  winner [0.0000e+00, 3.3613e-16] loser [0.0000e+00, 2.2566e-16] U=3.3613e-16 L=1.3117e-16  tested    0.390  range    0.390 
+B1 absolute  1 direct     L  winner [0.0000e+00, 9.4293e-17] loser [0.0000e+00, 2.1602e-16] U=9.4511e-17 L=5.9080e-17  tested    0.627  range    0.625 
+B1 absolute  2 direct     L  winner [0.0000e+00, 4.9513e-17] loser [0.0000e+00, 3.6556e-16] U=4.9513e-17 L=7.8048e-17  tested    1.576  range    1.576 PROVED
+B1 absolute  3 direct     S  winner [0.0000e+00, 4.1934e-17] loser [0.0000e+00, 8.9615e-16] U=4.1934e-17 L=1.8431e-16  tested    4.395  range    4.395 PROVED
+B1 absolute  4 direct     S  winner [0.0000e+00, 2.7379e-17] loser [0.0000e+00, 2.9402e-15] U=2.8555e-17 L=5.5411e-16  tested   20.239  range   19.405 PROVED
+B1 absolute  5 direct     L  winner [0.0000e+00, 2.6085e-17] loser [0.0000e+00, 4.7707e-16] U=2.6104e-17 L=9.5310e-17  tested    3.654  range    3.651 PROVED
+B1 absolute  6 direct     S  winner [0.0000e+00, 2.0356e-17] loser [0.0000e+00, 1.3136e-15] U=2.0405e-17 L=2.5329e-16  tested   12.443  range   12.413 PROVED
+B1 absolute  7 direct     S  winner [0.0000e+00, 1.6292e-17] loser [0.0000e+00, 4.2485e-15] U=1.6329e-17 L=7.9595e-16  tested   48.856  range   48.745 PROVED
+B1 absolute  8 direct     S  winner [0.0000e+00, 1.5576e-17] loser [0.0000e+00, 1.5823e-14] U=1.5617e-17 L=2.8882e-15  tested  185.426  range  184.938 PROVED
+B1 absolute  9 recurrence E  winner [0.0000e+00, 2.6060e-17] loser [0.0000e+00, 1.5556e-17] U=2.6060e-17 L=1.0472e-17  tested    0.402  range    0.402 
+B1 absolute 10 direct     E  winner [0.0000e+00, 1.2555e-17] loser [0.0000e+00, 5.0858e-17] U=1.2586e-17 L=9.7318e-18  tested    0.775  range    0.773 
+B1 absolute 11 direct     S  winner [0.0000e+00, 1.3149e-17] loser [0.0000e+00, 1.0934e-16] U=1.3190e-17 L=2.0829e-17  tested    1.584  range    1.579 PROVED
+B1 absolute 12 direct     S  winner [0.0000e+00, 1.0048e-17] loser [0.0000e+00, 2.5701e-16] U=1.0318e-17 L=4.8892e-17  tested    4.866  range    4.738 PROVED
+B1 absolute 13 direct     S  winner [0.0000e+00, 9.5078e-18] loser [0.0000e+00, 6.5622e-16] U=9.5528e-18 L=1.2471e-16  tested   13.116  range   13.055 PROVED
+B1 absolute 14 direct     S  winner [0.0000e+00, 8.6769e-18] loser [0.0000e+00, 1.8090e-15] U=8.6870e-18 L=3.4355e-16  tested   39.594  range   39.547 PROVED
+B1 absolute 15 direct     S  winner [0.0000e+00, 7.9708e-18] loser [0.0000e+00, 5.3558e-15] U=7.9952e-18 L=1.0167e-15  tested  127.550  range  127.161 PROVED
+B1 absolute 16 direct     S  winner [0.0000e+00, 7.8722e-18] loser [0.0000e+00, 1.6950e-14] U=7.8973e-18 L=3.2162e-15  tested  408.547  range  407.247 PROVED
+B1 relative  0 recurrence S  winner [0.0000e+00, 4.5983e-16] loser [0.0000e+00, 4.9093e-16] U=4.5988e-16 L=2.7686e-16  tested    0.602  range    0.602 
+B1 relative  1 recurrence S  winner [0.0000e+00, 1.1926e-15] loser [0.0000e+00, 1.7006e-15] U=1.1928e-15 L=1.0950e-15  tested    0.918  range    0.918 
+B1 relative  2 recurrence S  winner [0.0000e+00, 3.8586e-15] loser [0.0000e+00, 4.2744e-15] U=3.8594e-15 L=1.7479e-15  tested    0.453  range    0.453 
+B1 relative  3 direct     L  winner [0.0000e+00, 7.1250e-15] loser [0.0000e+00, 1.4309e-14] U=8.6056e-15 L=3.1276e-15  tested    0.439  range    0.363 
+B1 relative  4 direct     L  winner [0.0000e+00, 9.9617e-15] loser [0.0000e+00, 6.3404e-14] U=1.2209e-14 L=1.2753e-14  tested    1.280  range    1.045 PROVED
+B1 relative  5 recurrence S  winner [0.0000e+00, 2.7762e-14] loser [0.0000e+00, 1.5899e-14] U=2.7769e-14 L=6.8017e-15  tested    0.245  range    0.245 
+B1 relative  6 direct     L  winner [0.0000e+00, 2.5804e-14] loser [0.0000e+00, 9.4976e-14] U=2.9501e-14 L=1.9096e-14  tested    0.740  range    0.647 
+B1 relative  7 direct     L  winner [0.0000e+00, 1.9905e-14] loser [0.0000e+00, 3.6807e-13] U=2.3996e-14 L=7.1987e-14  tested    3.617  range    3.000 PROVED
+B1 relative  8 direct     L  winner [0.0000e+00, 2.8215e-14] loser [0.0000e+00, 1.6000e-12] U=3.3025e-14 L=3.0516e-13  tested   10.816  range    9.240 PROVED
+B1 relative  9 recurrence S  winner [0.0000e+00, 3.7171e-14] loser [0.0000e+00, 2.7959e-14] U=3.7181e-14 L=1.5505e-14  tested    0.417  range    0.417 
+B1 relative 10 direct     L  winner [0.0000e+00, 3.3235e-14] loser [0.0000e+00, 8.5044e-14] U=3.9279e-14 L=1.6301e-14  tested    0.490  range    0.415 
+B1 relative 11 direct     L  winner [0.0000e+00, 3.5840e-14] loser [0.0000e+00, 2.1018e-13] U=4.1894e-14 L=4.0109e-14  tested    1.119  range    0.957 
+B1 relative 12 direct     S  winner [0.0000e+00, 3.7144e-14] loser [0.0000e+00, 5.5913e-13] U=4.3955e-14 L=1.0655e-13  tested    2.869  range    2.424 PROVED
+B1 relative 13 direct     S  winner [0.0000e+00, 3.6655e-14] loser [0.0000e+00, 1.5954e-12] U=4.3228e-14 L=3.0374e-13  tested    8.286  range    7.026 PROVED
+B1 relative 14 direct     S  winner [0.0000e+00, 3.5907e-14] loser [0.0000e+00, 4.8642e-12] U=4.2473e-14 L=9.2542e-13  tested   25.773  range   21.789 PROVED
+B1 relative 15 direct     S  winner [0.0000e+00, 3.2671e-14] loser [0.0000e+00, 1.5789e-11] U=4.0338e-14 L=3.0026e-12  tested   91.904  range   74.436 PROVED
+B1 relative 16 direct     S  winner [0.0000e+00, 3.6199e-14] loser [0.0000e+00, 5.4380e-11] U=4.2870e-14 L=1.0337e-11  tested  285.570  range  241.136 PROVED
+B2 absolute  0 direct     S  winner [0.0000e+00, 8.8826e-17] loser [0.0000e+00, 2.0536e-16] U=9.3588e-17 L=8.8684e-17  tested    0.998  range    0.948 
+B2 absolute  1 direct     S  winner [0.0000e+00, 8.0540e-18] loser [0.0000e+00, 1.6737e-17] U=9.8981e-18 L=7.2032e-18  tested    0.894  range    0.728 
+B2 absolute  2 direct     L  winner [0.0000e+00, 3.0161e-18] loser [0.0000e+00, 5.8677e-18] U=3.4129e-18 L=2.8511e-18  tested    0.945  range    0.835 
+B2 absolute  3 direct     L  winner [0.0000e+00, 1.5182e-18] loser [0.0000e+00, 3.3138e-18] U=1.5787e-18 L=1.5855e-18  tested    1.044  range    1.004 PROVED
+B2 absolute  4 direct     L  winner [8.0909e-20, 9.5361e-19] loser [0.0000e+00, 2.3977e-18] U=9.5967e-19 L=8.9019e-19  tested    0.933  range    0.928 
+B2 absolute  5 direct     L  winner [1.1740e-19, 7.1636e-19] loser [0.0000e+00, 2.0619e-18] U=7.2120e-19 L=6.5075e-19  tested    0.908  range    0.902 
+B2 absolute  6 direct     L  winner [1.0187e-19, 5.4846e-19] loser [0.0000e+00, 2.1180e-18] U=5.5502e-19 L=5.6183e-19  tested    1.024  range    1.012 PROVED
+B2 absolute  7 direct     L  winner [9.4616e-20, 4.3289e-19] loser [0.0000e+00, 2.4987e-18] U=4.3909e-19 L=5.5616e-19  tested    1.285  range    1.267 PROVED
+B2 absolute  8 direct     L  winner [1.0185e-19, 3.8101e-19] loser [0.0000e+00, 3.2980e-18] U=3.8705e-19 L=7.1955e-19  tested    1.889  range    1.859 PROVED
+B2 absolute  9 direct     L  winner [9.6353e-20, 3.4099e-19] loser [0.0000e+00, 4.8416e-18] U=3.4677e-19 L=9.7391e-19  tested    2.856  range    2.809 PROVED
+B2 absolute 10 direct     L  winner [1.0161e-19, 2.8299e-19] loser [0.0000e+00, 7.8466e-18] U=2.8860e-19 L=1.5177e-18  tested    5.363  range    5.259 PROVED
+B2 absolute 11 direct     S  winner [9.0956e-20, 2.6553e-19] loser [0.0000e+00, 1.3945e-17] U=2.7092e-19 L=2.6414e-18  tested    9.948  range    9.750 PROVED
+B2 absolute 12 direct     S  winner [8.8845e-20, 2.4660e-19] loser [0.0000e+00, 2.7049e-17] U=2.5170e-19 L=5.0602e-18  tested   20.520  range   20.104 PROVED
+B2 absolute 13 direct     S  winner [8.6570e-20, 2.2937e-19] loser [0.0000e+00, 5.6921e-17] U=2.3352e-19 L=1.0642e-17  tested   46.396  range   45.572 PROVED
+B2 absolute 14 direct     S  winner [8.6886e-20, 2.1503e-19] loser [0.0000e+00, 1.2924e-16] U=2.1982e-19 L=2.4109e-17  tested  112.120  range  109.674 PROVED
+B2 absolute 15 direct     S  winner [7.7903e-20, 1.9253e-19] loser [0.0000e+00, 3.1504e-16] U=1.9714e-19 L=5.8713e-17  tested  304.956  range  297.828 PROVED
+B2 absolute 16 direct     S  winner [7.6336e-20, 1.7687e-19] loser [0.0000e+00, 8.2073e-16] U=1.8134e-19 L=1.5281e-16  tested  863.929  range  842.643 PROVED
+B2 absolute 20 recurrence E  winner [6.7772e-20, 6.1074e-19] loser [6.8867e-20, 1.5109e-19] U=6.1074e-19 L=1.1109e-19  tested    0.182  range    0.182 
+B2 absolute 21 direct     E  winner [6.6176e-20, 1.4091e-19] loser [6.4913e-20, 1.1615e-18] U=1.4463e-19 L=1.3511e-19  tested    0.959  range    0.934 
+B2 absolute 22 direct     E  winner [6.3108e-20, 1.3759e-19] loser [6.3359e-20, 2.3161e-18] U=1.4129e-19 L=2.6741e-19  tested    1.943  range    1.893 PROVED
+B2 absolute 23 direct     S  winner [6.4582e-20, 1.3348e-19] loser [6.5489e-20, 4.8330e-18] U=1.3623e-19 L=5.5379e-19  tested    4.149  range    4.065 PROVED
+B2 absolute 24 direct     S  winner [6.2204e-20, 1.2652e-19] loser [6.3692e-20, 1.0533e-17] U=1.2876e-19 L=1.1977e-18  tested    9.467  range    9.302 PROVED
+B2 absolute 25 direct     S  winner [6.1920e-20, 1.2341e-19] loser [6.4023e-20, 2.3930e-17] U=1.2682e-19 L=2.7007e-18  tested   21.884  range   21.295 PROVED
+B2 absolute 26 direct     S  winner [5.9197e-20, 1.1383e-19] loser [6.0500e-20, 5.6589e-17] U=1.1716e-19 L=6.3383e-18  tested   55.680  range   54.099 PROVED
+B2 absolute 27 direct     S  winner [5.8177e-20, 1.1074e-19] loser [5.9267e-20, 1.3906e-16] U=1.1398e-19 L=1.5459e-17  tested  139.598  range  135.628 PROVED
+B2 absolute 28 direct     S  winner [5.6358e-20, 1.0749e-19] loser [5.7453e-20, 3.5464e-16] U=1.1066e-19 L=3.9128e-17  tested  364.017  range  353.598 PROVED
+B2 absolute 29 direct     S  winner [5.5041e-20, 1.0528e-19] loser [5.6215e-20, 9.3727e-16] U=1.0837e-19 L=1.0264e-16  tested  974.905  range  947.102 PROVED
+B2 absolute 30 direct     S  winner [5.2139e-20, 1.0176e-19] loser [5.3414e-20, 2.5640e-15] U=1.0477e-19 L=2.7868e-16  tested 2738.668  range 2659.943 PROVED
+B2 absolute 31 direct     S  winner [5.1102e-20, 9.9495e-20] loser [5.2459e-20, 7.2520e-15] U=1.0182e-19 L=7.8229e-16  tested 7862.572  range 7683.243 PROVED
+B2 absolute 32 direct     S  winner [5.0756e-20, 9.5755e-20] loser [5.1196e-20, 2.1184e-14] U=9.8631e-20 L=2.2680e-15  tested 23685.745  range 22995.053 PROVED
+B2 relative  0 direct     S  winner [0.0000e+00, 3.4575e-16] loser [0.0000e+00, 7.9937e-16] U=3.4579e-16 L=3.2307e-16  tested    0.934  range    0.934 
+B2 relative  1 direct     S  winner [0.0000e+00, 4.7798e-16] loser [0.0000e+00, 9.8779e-16] U=4.7866e-16 L=4.3759e-16  tested    0.915  range    0.914 
+B2 relative  2 direct     L  winner [0.0000e+00, 9.1277e-16] loser [0.0000e+00, 1.2821e-15] U=9.1279e-16 L=5.1147e-16  tested    0.560  range    0.560 
+B2 relative  3 recurrence S  winner [0.0000e+00, 1.5062e-15] loser [0.0000e+00, 2.4412e-15] U=1.5063e-15 L=1.4584e-15  tested    0.968  range    0.968 
+B2 relative  4 recurrence S  winner [0.0000e+00, 1.8108e-15] loser [6.1108e-16, 4.8699e-15] U=1.8110e-15 L=2.7316e-15  tested    1.509  range    1.508 PROVED
+B2 relative  5 recurrence S  winner [0.0000e+00, 2.3167e-15] loser [1.2915e-15, 8.7212e-15] U=2.3233e-15 L=5.1938e-15  tested    2.242  range    2.236 PROVED
+B2 relative  6 recurrence S  winner [0.0000e+00, 3.4350e-15] loser [4.2044e-15, 1.6812e-14] U=3.4391e-15 L=1.0167e-14  tested    2.960  range    2.956 PROVED
+B2 relative  7 recurrence S  winner [0.0000e+00, 5.4887e-15] loser [8.4788e-15, 2.5295e-14] U=5.4906e-15 L=1.7172e-14  tested    3.129  range    3.128 PROVED
+B2 relative  8 recurrence S  winner [0.0000e+00, 9.2927e-15] loser [1.5799e-14, 3.7371e-14] U=9.2964e-15 L=2.6192e-14  tested    2.819  range    2.817 PROVED
+B2 relative  9 recurrence S  winner [0.0000e+00, 1.6806e-14] loser [2.2241e-14, 4.9148e-14] U=1.6814e-14 L=3.6082e-14  tested    2.147  range    2.146 PROVED
+B2 relative 10 recurrence S  winner [0.0000e+00, 3.2553e-14] loser [3.1769e-14, 6.6019e-14] U=3.2569e-14 L=4.9386e-14  tested    1.517  range    1.516 PROVED
+B2 relative 11 recurrence S  winner [0.0000e+00, 6.7544e-14] loser [4.4350e-14, 8.0273e-14] U=6.7584e-14 L=6.3114e-14  tested    0.934  range    0.934 
+B2 relative 12 recurrence S  winner [0.0000e+00, 1.5018e-13] loser [5.6016e-14, 1.0744e-13] U=1.5028e-13 L=8.7449e-14  tested    0.582  range    0.582 
+B2 relative 13 recurrence S  winner [0.0000e+00, 3.5694e-13] loser [6.8556e-14, 1.1846e-13] U=3.5719e-13 L=9.1689e-14  tested    0.257  range    0.257 
+B2 relative 14 direct     L  winner [8.1475e-14, 1.3143e-13] loser [0.0000e+00, 9.0432e-13] U=1.3143e-13 L=1.6919e-13  tested    1.287  range    1.287 PROVED
+B2 relative 15 direct     L  winner [9.0556e-14, 1.5062e-13] loser [0.0000e+00, 2.4352e-12] U=1.5062e-13 L=4.5519e-13  tested    3.022  range    3.022 PROVED
+B2 relative 16 direct     S  winner [1.0300e-13, 1.6684e-13] loser [0.0000e+00, 6.9496e-12] U=1.6685e-13 L=1.2978e-12  tested    7.778  range    7.778 PROVED
+B2 relative 17 recurrence S  winner [4.0795e-14, 9.1186e-14] loser [1.2040e-13, 1.8887e-13] U=9.1217e-14 L=1.4831e-13  tested    1.626  range    1.626 PROVED
+B2 relative 18 recurrence S  winner [4.3363e-14, 1.6559e-13] loser [1.2695e-13, 1.9179e-13] U=1.6565e-13 L=1.5736e-13  tested    0.950  range    0.950 
+B2 relative 19 recurrence S  winner [4.5532e-14, 3.1450e-13] loser [1.3371e-13, 2.1494e-13] U=3.1461e-13 L=1.8037e-13  tested    0.574  range    0.573 
+B2 relative 20 recurrence S  winner [4.9747e-14, 6.2407e-13] loser [1.4384e-13, 2.3146e-13] U=6.2429e-13 L=1.8266e-13  tested    0.293  range    0.293 
+B2 relative 21 recurrence S  winner [5.2308e-14, 1.2921e-12] loser [1.5608e-13, 2.4217e-13] U=1.2925e-12 L=2.0222e-13  tested    0.157  range    0.156 
+B2 relative 22 direct     L  winner [1.6987e-13, 2.6144e-13] loser [5.5560e-14, 2.7881e-12] U=2.6145e-13 L=3.4719e-13  tested    1.328  range    1.328 PROVED
+B2 relative 23 direct     L  winner [1.7741e-13, 2.5691e-13] loser [5.8927e-14, 6.2620e-12] U=2.5692e-13 L=7.7420e-13  tested    3.013  range    3.013 PROVED
+B2 relative 24 direct     S  winner [1.8606e-13, 2.6879e-13] loser [5.9559e-14, 1.4620e-11] U=2.6879e-13 L=1.7944e-12  tested    6.676  range    6.676 PROVED
+B2 relative 25 direct     S  winner [1.9605e-13, 2.7396e-13] loser [6.3785e-14, 3.5439e-11] U=2.7397e-13 L=4.3179e-12  tested   15.761  range   15.760 PROVED
+B2 relative 26 direct     S  winner [2.0319e-13, 2.9111e-13] loser [6.6803e-14, 8.9076e-11] U=2.9112e-13 L=1.0774e-11  tested   37.011  range   37.010 PROVED
+B2 relative 27 direct     S  winner [2.1349e-13, 3.0503e-13] loser [6.9546e-14, 2.3190e-10] U=3.0504e-13 L=2.7846e-11  tested   91.288  range   91.286 PROVED
+B2 relative 28 direct     S  winner [2.2129e-13, 3.1667e-13] loser [7.0777e-14, 6.2464e-10] U=3.1668e-13 L=7.4458e-11  tested  235.127  range  235.121 PROVED
+B2 relative 29 direct     S  winner [2.3302e-13, 3.2540e-13] loser [7.2468e-14, 1.7390e-09] U=3.2541e-13 L=2.0578e-10  tested  632.369  range  632.351 PROVED
+B2 relative 30 direct     S  winner [2.3612e-13, 3.2954e-13] loser [7.3364e-14, 4.9988e-09] U=3.2955e-13 L=5.8718e-10  tested 1781.809  range 1781.759 PROVED
+B2 relative 31 direct     S  winner [2.3875e-13, 3.2460e-13] loser [7.3543e-14, 1.4823e-08] U=3.2461e-13 L=1.7284e-09  tested 5324.697  range 5324.542 PROVED
+B2 relative 32 direct     S  winner [2.4530e-13, 3.3129e-13] loser [7.5871e-14, 4.5303e-08] U=3.3130e-13 L=5.2436e-09  tested 15828.062  range 15827.600 PROVED
+== dense N 16000
+  case L {('product', 'all'): 25, ('product', 'two'): 0, ('product', 'tworange'): 0, ('product', 'tested'): 18, ('product', 'range'): 18, ('ship', 'all'): 0, ('ship', 'two'): 0, ('ship', 'tworange'): 0, ('ship', 'tested'): 0, ('ship', 'range'): 0}
+  case E {('product', 'all'): 4, ('product', 'two'): 0, ('product', 'tworange'): 0, ('product', 'tested'): 3, ('product', 'range'): 3, ('ship', 'all'): 3, ('ship', 'two'): 0, ('ship', 'tworange'): 0, ('ship', 'tested'): 0, ('ship', 'range'): 0}
+  case S {('product', 'all'): 46, ('product', 'two'): 0, ('product', 'tworange'): 0, ('product', 'tested'): 45, ('product', 'range'): 45, ('ship', 'all'): 21, ('ship', 'two'): 6, ('ship', 'tworange'): 6, ('ship', 'tested'): 11, ('ship', 'range'): 11}
+  total {'all': 99, 'two': 6, 'tworange': 6, 'tested': 77, 'range': 77}
+B1 absolute  0 direct     L  winner [0.0000e+00, 2.2572e-16] loser [0.0000e+00, 3.3613e-16] U=2.2573e-16 L=1.3755e-16  tested    0.609  range    0.609 
+B1 absolute  1 recurrence S  winner [0.0000e+00, 2.1602e-16] loser [0.0000e+00, 9.4508e-17] U=2.1603e-16 L=6.3656e-17  tested    0.295  range    0.295 
+B1 absolute  2 direct     L  winner [0.0000e+00, 4.9513e-17] loser [0.0000e+00, 3.6556e-16] U=4.9513e-17 L=9.8103e-17  tested    1.981  range    1.981 PROVED
+B1 absolute  3 direct     S  winner [0.0000e+00, 4.1934e-17] loser [0.0000e+00, 8.9615e-16] U=4.1934e-17 L=2.1947e-16  tested    5.234  range    5.234 PROVED
+B1 absolute  4 direct     S  winner [0.0000e+00, 2.8554e-17] loser [0.0000e+00, 2.9402e-15] U=2.8555e-17 L=6.7169e-16  tested   23.524  range   23.523 PROVED
+B1 absolute  5 direct     L  winner [0.0000e+00, 2.6101e-17] loser [0.0000e+00, 4.7707e-16] U=2.6104e-17 L=1.9609e-16  tested    7.513  range    7.512 PROVED
+B1 absolute  6 direct     S  winner [0.0000e+00, 2.0389e-17] loser [0.0000e+00, 1.3136e-15] U=2.0405e-17 L=5.2867e-16  tested   25.930  range   25.910 PROVED
+B1 absolute  7 direct     S  winner [0.0000e+00, 1.6317e-17] loser [0.0000e+00, 4.2485e-15] U=1.6329e-17 L=1.6791e-15  tested  102.905  range  102.831 PROVED
+B1 absolute  8 direct     S  winner [0.0000e+00, 1.5605e-17] loser [0.0000e+00, 1.5823e-14] U=1.5617e-17 L=6.1497e-15  tested  394.077  range  393.771 PROVED
+B1 absolute  9 recurrence E  winner [0.0000e+00, 2.6060e-17] loser [0.0000e+00, 1.5580e-17] U=2.6060e-17 L=1.0472e-17  tested    0.402  range    0.402 
+B1 absolute 10 direct     E  winner [0.0000e+00, 1.2576e-17] loser [0.0000e+00, 5.0858e-17] U=1.2586e-17 L=1.0337e-17  tested    0.822  range    0.821 
+B1 absolute 11 direct     S  winner [0.0000e+00, 1.3183e-17] loser [0.0000e+00, 1.0934e-16] U=1.3190e-17 L=2.1991e-17  tested    1.668  range    1.667 PROVED
+B1 absolute 12 direct     S  winner [0.0000e+00, 1.0318e-17] loser [0.0000e+00, 2.5701e-16] U=1.0318e-17 L=5.1128e-17  tested    4.955  range    4.955 PROVED
+B1 absolute 13 direct     S  winner [0.0000e+00, 9.5454e-18] loser [0.0000e+00, 6.5622e-16] U=9.5528e-18 L=1.2928e-16  tested   13.543  range   13.533 PROVED
+B1 absolute 14 direct     S  winner [0.0000e+00, 8.6769e-18] loser [0.0000e+00, 1.8090e-15] U=8.6870e-18 L=3.5306e-16  tested   40.689  range   40.642 PROVED
+B1 absolute 15 direct     S  winner [0.0000e+00, 7.9874e-18] loser [0.0000e+00, 5.3558e-15] U=7.9952e-18 L=1.0355e-15  tested  129.644  range  129.517 PROVED
+B1 absolute 16 direct     S  winner [0.0000e+00, 7.8893e-18] loser [0.0000e+00, 1.6950e-14] U=7.8973e-18 L=3.2464e-15  tested  411.499  range  411.080 PROVED
+B1 relative  0 recurrence S  winner [0.0000e+00, 4.5983e-16] loser [0.0000e+00, 5.5206e-16] U=4.5988e-16 L=3.5267e-16  tested    0.767  range    0.767 
+B1 relative  1 recurrence S  winner [0.0000e+00, 1.1926e-15] loser [0.0000e+00, 2.0013e-15] U=1.1928e-15 L=1.0950e-15  tested    0.918  range    0.918 
+B1 relative  2 recurrence S  winner [0.0000e+00, 3.8586e-15] loser [0.0000e+00, 5.0778e-15] U=3.8594e-15 L=2.6155e-15  tested    0.678  range    0.678 
+B1 relative  3 recurrence S  winner [0.0000e+00, 1.4309e-14] loser [0.0000e+00, 8.6055e-15] U=1.4312e-14 L=4.4255e-15  tested    0.309  range    0.309 
+B1 relative  4 direct     L  winner [0.0000e+00, 1.2203e-14] loser [0.0000e+00, 6.3404e-14] U=1.2209e-14 L=1.5565e-14  tested    1.276  range    1.275 PROVED
+B1 relative  5 direct     L  winner [0.0000e+00, 1.8941e-14] loser [0.0000e+00, 2.7762e-14] U=1.8941e-14 L=1.1717e-14  tested    0.619  range    0.619 
+B1 relative  6 direct     L  winner [0.0000e+00, 2.9490e-14] loser [0.0000e+00, 9.4976e-14] U=2.9501e-14 L=3.9287e-14  tested    1.332  range    1.332 PROVED
+B1 relative  7 direct     L  winner [0.0000e+00, 2.3979e-14] loser [0.0000e+00, 3.6807e-13] U=2.3996e-14 L=1.4963e-13  tested    6.240  range    6.236 PROVED
+B1 relative  8 direct     L  winner [0.0000e+00, 3.3006e-14] loser [0.0000e+00, 1.6000e-12] U=3.3025e-14 L=6.4001e-13  tested   19.390  range   19.380 PROVED
+B1 relative  9 recurrence S  winner [0.0000e+00, 3.7171e-14] loser [0.0000e+00, 3.3174e-14] U=3.7181e-14 L=1.4920e-14  tested    0.401  range    0.401 
+B1 relative 10 direct     L  winner [0.0000e+00, 3.9278e-14] loser [0.0000e+00, 8.5044e-14] U=3.9279e-14 L=2.2661e-14  tested    0.577  range    0.577 
+B1 relative 11 direct     L  winner [0.0000e+00, 4.1863e-14] loser [0.0000e+00, 2.1018e-13] U=4.1894e-14 L=5.2033e-14  tested    1.243  range    1.242 PROVED
+B1 relative 12 direct     S  winner [0.0000e+00, 4.3954e-14] loser [0.0000e+00, 5.5913e-13] U=4.3955e-14 L=1.2859e-13  tested    2.926  range    2.926 PROVED
+B1 relative 13 direct     S  winner [0.0000e+00, 4.3194e-14] loser [0.0000e+00, 1.5954e-12] U=4.3228e-14 L=3.4103e-13  tested    7.895  range    7.889 PROVED
+B1 relative 14 direct     S  winner [0.0000e+00, 4.2433e-14] loser [0.0000e+00, 4.8642e-12] U=4.2473e-14 L=9.9002e-13  tested   23.332  range   23.310 PROVED
+B1 relative 15 direct     S  winner [0.0000e+00, 4.0337e-14] loser [0.0000e+00, 1.5789e-11] U=4.0338e-14 L=3.1846e-12  tested   78.949  range   78.948 PROVED
+B1 relative 16 direct     S  winner [0.0000e+00, 4.2823e-14] loser [0.0000e+00, 5.4380e-11] U=4.2870e-14 L=1.0869e-11  tested  253.805  range  253.527 PROVED
+B2 absolute  0 direct     S  winner [0.0000e+00, 9.3586e-17] loser [0.0000e+00, 2.0536e-16] U=9.3588e-17 L=9.4668e-17  tested    1.012  range    1.012 PROVED
+B2 absolute  1 direct     S  winner [0.0000e+00, 9.8978e-18] loser [0.0000e+00, 1.6739e-17] U=9.8981e-18 L=9.0489e-18  tested    0.914  range    0.914 
+B2 absolute  2 direct     L  winner [0.0000e+00, 3.4040e-18] loser [0.0000e+00, 5.8685e-18] U=3.4129e-18 L=2.7375e-18  tested    0.804  range    0.802 
+B2 absolute  3 direct     L  winner [0.0000e+00, 1.5704e-18] loser [0.0000e+00, 3.3143e-18] U=1.5787e-18 L=1.4981e-18  tested    0.954  range    0.949 
+B2 absolute  4 direct     L  winner [8.2166e-20, 9.5960e-19] loser [0.0000e+00, 2.3982e-18] U=9.5967e-19 L=9.0890e-19  tested    0.947  range    0.947 
+B2 absolute  5 direct     L  winner [1.1854e-19, 7.2106e-19] loser [0.0000e+00, 2.0624e-18] U=7.2120e-19 L=7.5142e-19  tested    1.042  range    1.042 PROVED
+B2 absolute  6 direct     L  winner [1.0311e-19, 5.5497e-19] loser [0.0000e+00, 2.1186e-18] U=5.5502e-19 L=6.3204e-19  tested    1.139  range    1.139 PROVED
+B2 absolute  7 direct     L  winner [9.5388e-20, 4.3904e-19] loser [0.0000e+00, 2.4996e-18] U=4.3909e-19 L=7.1883e-19  tested    1.637  range    1.637 PROVED
+B2 absolute  8 direct     L  winner [1.0293e-19, 3.8701e-19] loser [0.0000e+00, 3.2994e-18] U=3.8705e-19 L=9.0154e-19  tested    2.330  range    2.329 PROVED
+B2 absolute  9 direct     L  winner [9.7380e-20, 3.4673e-19] loser [0.0000e+00, 4.8439e-18] U=3.4677e-19 L=1.3207e-18  tested    3.809  range    3.809 PROVED
+B2 absolute 10 direct     L  winner [1.0218e-19, 2.8857e-19] loser [0.0000e+00, 7.8509e-18] U=2.8860e-19 L=2.1063e-18  tested    7.299  range    7.299 PROVED
+B2 absolute 11 direct     S  winner [9.1794e-20, 2.7089e-19] loser [0.0000e+00, 1.3953e-17] U=2.7092e-19 L=3.7077e-18  tested   13.687  range   13.686 PROVED
+B2 absolute 12 direct     S  winner [8.9067e-20, 2.5167e-19] loser [0.0000e+00, 2.7067e-17] U=2.5170e-19 L=7.1777e-18  tested   28.520  range   28.517 PROVED
+B2 absolute 13 direct     S  winner [8.7509e-20, 2.3350e-19] loser [0.0000e+00, 5.6964e-17] U=2.3352e-19 L=1.5119e-17  tested   64.749  range   64.743 PROVED
+B2 absolute 14 direct     S  winner [8.7794e-20, 2.1980e-19] loser [0.0000e+00, 1.2935e-16] U=2.1982e-19 L=3.4311e-17  tested  156.100  range  156.084 PROVED
+B2 absolute 15 direct     S  winner [7.8637e-20, 1.9712e-19] loser [0.0000e+00, 3.1532e-16] U=1.9714e-19 L=8.3633e-17  tested  424.282  range  424.237 PROVED
+B2 absolute 16 direct     S  winner [7.6780e-20, 1.8132e-19] loser [0.0000e+00, 8.2151e-16] U=1.8134e-19 L=2.1784e-16  tested 1201.381  range 1201.255 PROVED
+B2 absolute 17 recurrence E  winner [7.6418e-20, 1.6803e-19] loser [7.6391e-20, 1.7714e-19] U=1.6806e-19 L=1.4176e-19  tested    0.844  range    0.843 
+B2 absolute 19 recurrence E  winner [7.0948e-20, 3.3743e-19] loser [7.1508e-20, 1.5810e-19] U=3.3744e-19 L=1.2720e-19  tested    0.377  range    0.377 
+B2 absolute 20 direct     E  winner [6.8867e-20, 1.5498e-19] loser [6.8149e-20, 6.1074e-19] U=1.5499e-19 L=1.5601e-19  tested    1.007  range    1.007 PROVED
+B2 absolute 21 direct     E  winner [6.6730e-20, 1.4462e-19] loser [6.5416e-20, 1.1615e-18] U=1.4463e-19 L=2.9534e-19  tested    2.042  range    2.042 PROVED
+B2 absolute 22 direct     E  winner [6.3535e-20, 1.4126e-19] loser [6.3359e-20, 2.3161e-18] U=1.4129e-19 L=5.8610e-19  tested    4.149  range    4.148 PROVED
+B2 absolute 23 direct     S  winner [6.4853e-20, 1.3621e-19] loser [6.5489e-20, 4.8330e-18] U=1.3623e-19 L=1.2175e-18  tested    8.938  range    8.937 PROVED
+B2 absolute 24 direct     S  winner [6.2740e-20, 1.2875e-19] loser [6.3692e-20, 1.0533e-17] U=1.2876e-19 L=2.6411e-18  tested   20.514  range   20.512 PROVED
+B2 absolute 25 direct     S  winner [6.2535e-20, 1.2681e-19] loser [6.4023e-20, 2.3930e-17] U=1.2682e-19 L=5.9728e-18  tested   47.101  range   47.096 PROVED
+B2 absolute 26 direct     S  winner [5.9760e-20, 1.1715e-19] loser [6.0500e-20, 5.6589e-17] U=1.1716e-19 L=1.4059e-17  tested  120.005  range  119.994 PROVED
+B2 absolute 27 direct     S  winner [5.8621e-20, 1.1397e-19] loser [5.9267e-20, 1.3906e-16] U=1.1398e-19 L=3.4389e-17  tested  301.731  range  301.702 PROVED
+B2 absolute 28 direct     S  winner [5.6901e-20, 1.1065e-19] loser [5.7453e-20, 3.5464e-16] U=1.1066e-19 L=8.7293e-17  tested  788.923  range  788.851 PROVED
+B2 absolute 29 direct     S  winner [5.5575e-20, 1.0836e-19] loser [5.6215e-20, 9.3727e-16] U=1.0837e-19 L=2.2964e-16  tested 2119.227  range 2119.034 PROVED
+B2 absolute 30 direct     S  winner [5.2511e-20, 1.0476e-19] loser [5.3414e-20, 2.5640e-15] U=1.0477e-19 L=6.2531e-16  tested 5969.115  range 5968.570 PROVED
+B2 absolute 31 direct     S  winner [5.1530e-20, 1.0167e-19] loser [5.2459e-20, 7.2520e-15] U=1.0182e-19 L=1.7604e-15  tested 17314.462  range 17290.174 PROVED
+B2 absolute 32 direct     S  winner [5.1175e-20, 9.8622e-20] loser [5.1196e-20, 2.1184e-14] U=9.8631e-20 L=5.1187e-15  tested 51902.185  range 51897.449 PROVED
+B2 relative  0 direct     S  winner [0.0000e+00, 3.4575e-16] loser [0.0000e+00, 7.9937e-16] U=3.4579e-16 L=3.6847e-16  tested    1.066  range    1.066 PROVED
+B2 relative  1 direct     S  winner [0.0000e+00, 4.7798e-16] loser [0.0000e+00, 9.8779e-16] U=4.7866e-16 L=4.9783e-16  tested    1.042  range    1.040 PROVED
+B2 relative  2 direct     L  winner [0.0000e+00, 9.1277e-16] loser [0.0000e+00, 1.2821e-15] U=9.1279e-16 L=5.5746e-16  tested    0.611  range    0.611 
+B2 relative  3 recurrence S  winner [0.0000e+00, 1.5062e-15] loser [0.0000e+00, 2.4412e-15] U=1.5063e-15 L=1.5488e-15  tested    1.028  range    1.028 PROVED
+B2 relative  4 recurrence S  winner [0.0000e+00, 1.8108e-15] loser [6.3353e-16, 4.8699e-15] U=1.8110e-15 L=3.5262e-15  tested    1.947  range    1.947 PROVED
+B2 relative  5 recurrence S  winner [0.0000e+00, 2.3227e-15] loser [1.3066e-15, 8.7212e-15] U=2.3233e-15 L=5.7010e-15  tested    2.454  range    2.454 PROVED
+B2 relative  6 recurrence S  winner [0.0000e+00, 3.4381e-15] loser [4.2314e-15, 1.6812e-14] U=3.4391e-15 L=1.2231e-14  tested    3.557  range    3.556 PROVED
+B2 relative  7 recurrence S  winner [0.0000e+00, 5.4890e-15] loser [8.6642e-15, 2.5295e-14] U=5.4906e-15 L=1.8462e-14  tested    3.364  range    3.363 PROVED
+B2 relative  8 recurrence S  winner [0.0000e+00, 9.2935e-15] loser [1.5877e-14, 3.7480e-14] U=9.2964e-15 L=2.9548e-14  tested    3.179  range    3.178 PROVED
+B2 relative  9 recurrence S  winner [0.0000e+00, 1.6809e-14] loser [2.3492e-14, 4.9148e-14] U=1.6814e-14 L=3.8444e-14  tested    2.287  range    2.286 PROVED
+B2 relative 10 recurrence S  winner [0.0000e+00, 3.2559e-14] loser [3.4080e-14, 6.6019e-14] U=3.2569e-14 L=5.3712e-14  tested    1.650  range    1.649 PROVED
+B2 relative 11 recurrence S  winner [0.0000e+00, 6.7561e-14] loser [4.4559e-14, 8.0273e-14] U=6.7584e-14 L=6.7763e-14  tested    1.003  range    1.003 PROVED
+B2 relative 12 recurrence S  winner [0.0000e+00, 1.5023e-13] loser [5.9703e-14, 1.0744e-13] U=1.5028e-13 L=9.0117e-14  tested    0.600  range    0.600 
+B2 relative 13 recurrence S  winner [0.0000e+00, 3.5707e-13] loser [6.8877e-14, 1.1888e-13] U=3.5719e-13 L=9.9093e-14  tested    0.278  range    0.277 
+B2 relative 14 direct     L  winner [8.1849e-14, 1.3143e-13] loser [0.0000e+00, 9.0472e-13] U=1.3143e-13 L=2.3999e-13  tested    1.826  range    1.826 PROVED
+B2 relative 15 direct     L  winner [9.5903e-14, 1.5062e-13] loser [0.0000e+00, 2.4364e-12] U=1.5062e-13 L=6.4623e-13  tested    4.290  range    4.290 PROVED
+B2 relative 16 direct     S  winner [1.0566e-13, 1.6684e-13] loser [0.0000e+00, 6.9536e-12] U=1.6685e-13 L=1.8439e-12  tested   11.051  range   11.051 PROVED
+B2 relative 17 recurrence S  winner [4.0828e-14, 9.1186e-14] loser [1.2716e-13, 1.8887e-13] U=9.1217e-14 L=1.6440e-13  tested    1.803  range    1.802 PROVED
+B2 relative 18 recurrence S  winner [4.3369e-14, 1.6559e-13] loser [1.2756e-13, 1.9179e-13] U=1.6565e-13 L=1.6880e-13  tested    1.019  range    1.019 PROVED
+B2 relative 19 recurrence S  winner [4.5565e-14, 3.1450e-13] loser [1.4103e-13, 2.1494e-13] U=3.1461e-13 L=1.8821e-13  tested    0.598  range    0.598 
+B2 relative 20 recurrence S  winner [4.9792e-14, 6.2407e-13] loser [1.5140e-13, 2.3146e-13] U=6.2429e-13 L=2.0324e-13  tested    0.326  range    0.326 
+B2 relative 21 direct     L  winner [1.6386e-13, 2.4217e-13] loser [5.2356e-14, 1.2921e-12] U=2.4218e-13 L=3.4410e-13  tested    1.421  range    1.421 PROVED
+B2 relative 22 direct     L  winner [1.7785e-13, 2.6144e-13] loser [5.5622e-14, 2.7881e-12] U=2.6145e-13 L=7.3910e-13  tested    2.827  range    2.827 PROVED
+B2 relative 23 direct     L  winner [1.8031e-13, 2.5691e-13] loser [5.8984e-14, 6.2620e-12] U=2.5692e-13 L=1.6529e-12  tested    6.434  range    6.433 PROVED
+B2 relative 24 direct     S  winner [1.9439e-13, 2.6879e-13] loser [5.9611e-14, 1.4620e-11] U=2.6879e-13 L=3.8421e-12  tested   14.294  range   14.294 PROVED
+B2 relative 25 direct     S  winner [1.9696e-13, 2.7396e-13] loser [6.3844e-14, 3.5439e-11] U=2.7397e-13 L=9.2715e-12  tested   33.842  range   33.841 PROVED
+B2 relative 26 direct     S  winner [2.1181e-13, 2.9111e-13] loser [6.6880e-14, 8.9076e-11] U=2.9112e-13 L=2.3200e-11  tested   79.695  range   79.693 PROVED
+B2 relative 27 direct     S  winner [2.2224e-13, 3.0503e-13] loser [6.9631e-14, 2.3190e-10] U=3.0504e-13 L=6.0129e-11  tested  197.123  range  197.118 PROVED
+B2 relative 28 direct     S  winner [2.3016e-13, 3.1667e-13] loser [7.0865e-14, 6.2464e-10] U=3.1668e-13 L=1.6123e-10  tested  509.151  range  509.137 PROVED
+B2 relative 29 direct     S  winner [2.4200e-13, 3.2540e-13] loser [7.2559e-14, 1.7390e-09] U=3.2541e-13 L=4.4685e-10  tested 1373.211  range 1373.173 PROVED
+B2 relative 30 direct     S  winner [2.4521e-13, 3.2954e-13] loser [7.3456e-14, 4.9988e-09] U=3.2955e-13 L=1.2787e-09  tested 3880.210  range 3880.102 PROVED
+B2 relative 31 direct     S  winner [2.3985e-13, 3.2460e-13] loser [7.3621e-14, 1.4823e-08] U=3.2461e-13 L=3.7746e-09  tested 11628.373  range 11628.034 PROVED
+B2 relative 32 direct     S  winner [2.4643e-13, 3.3129e-13] loser [7.5950e-14, 4.5303e-08] U=3.3130e-13 L=1.1484e-08  tested 34664.406  range 34663.393 PROVED
+== heldout N 16000
+  case L {('product', 'all'): 24, ('product', 'two'): 0, ('product', 'tworange'): 0, ('product', 'tested'): 15, ('product', 'range'): 14, ('ship', 'all'): 0, ('ship', 'two'): 0, ('ship', 'tworange'): 0, ('ship', 'tested'): 0, ('ship', 'range'): 0}
+  case E {('product', 'all'): 5, ('product', 'two'): 0, ('product', 'tworange'): 0, ('product', 'tested'): 1, ('product', 'range'): 1, ('ship', 'all'): 1, ('ship', 'two'): 0, ('ship', 'tworange'): 0, ('ship', 'tested'): 0, ('ship', 'range'): 0}
+  case S {('product', 'all'): 45, ('product', 'two'): 0, ('product', 'tworange'): 0, ('product', 'tested'): 44, ('product', 'range'): 44, ('ship', 'all'): 23, ('ship', 'two'): 6, ('ship', 'tworange'): 6, ('ship', 'tested'): 9, ('ship', 'range'): 9}
+  total {'all': 98, 'two': 6, 'tworange': 6, 'tested': 69, 'range': 68}
+B1 absolute  0 direct     L  winner [0.0000e+00, 2.2570e-16] loser [0.0000e+00, 2.4804e-16] U=2.2573e-16 L=1.3169e-16  tested    0.584  range    0.583 
+B1 absolute  1 recurrence S  winner [0.0000e+00, 1.7329e-16] loser [0.0000e+00, 9.4290e-17] U=2.1603e-16 L=5.5210e-17  tested    0.319  range    0.256 
+B1 absolute  2 direct     L  winner [0.0000e+00, 4.8219e-17] loser [0.0000e+00, 3.0286e-16] U=4.9513e-17 L=8.8008e-17  tested    1.825  range    1.777 PROVED
+B1 absolute  3 direct     L  winner [0.0000e+00, 3.5055e-17] loser [0.0000e+00, 7.3980e-16] U=4.1934e-17 L=1.9367e-16  tested    5.525  range    4.618 PROVED
+B1 absolute  4 direct     S  winner [0.0000e+00, 2.7378e-17] loser [0.0000e+00, 2.4093e-15] U=2.8555e-17 L=5.7807e-16  tested   21.115  range   20.244 PROVED
+B1 absolute  5 direct     L  winner [0.0000e+00, 2.6096e-17] loser [0.0000e+00, 4.6155e-16] U=2.6104e-17 L=9.3851e-17  tested    3.596  range    3.595 PROVED
+B1 absolute  6 direct     S  winner [0.0000e+00, 2.0355e-17] loser [0.0000e+00, 1.2622e-15] U=2.0405e-17 L=2.5501e-16  tested   12.528  range   12.498 PROVED
+B1 absolute  7 direct     S  winner [0.0000e+00, 1.6291e-17] loser [0.0000e+00, 4.0539e-15] U=1.6329e-17 L=8.1764e-16  tested   50.188  range   50.073 PROVED
+B1 absolute  8 direct     S  winner [0.0000e+00, 1.5576e-17] loser [0.0000e+00, 1.4992e-14] U=1.5617e-17 L=3.0196e-15  tested  193.869  range  193.351 PROVED
+B1 absolute 10 direct     E  winner [0.0000e+00, 1.2554e-17] loser [0.0000e+00, 5.0519e-17] U=1.2586e-17 L=9.5472e-18  tested    0.760  range    0.759 
+B1 absolute 11 direct     S  winner [0.0000e+00, 1.3155e-17] loser [0.0000e+00, 1.0853e-16] U=1.3190e-17 L=2.0517e-17  tested    1.560  range    1.555 PROVED
+B1 absolute 12 direct     S  winner [0.0000e+00, 1.0048e-17] loser [0.0000e+00, 2.5489e-16] U=1.0318e-17 L=4.8163e-17  tested    4.793  range    4.668 PROVED
+B1 absolute 13 direct     S  winner [0.0000e+00, 9.1249e-18] loser [0.0000e+00, 6.5029e-16] U=9.5528e-18 L=1.2271e-16  tested   13.448  range   12.845 PROVED
+B1 absolute 14 direct     S  winner [0.0000e+00, 8.6518e-18] loser [0.0000e+00, 1.7912e-15] U=8.6870e-18 L=3.3775e-16  tested   39.039  range   38.880 PROVED
+B1 absolute 15 direct     S  winner [0.0000e+00, 7.9704e-18] loser [0.0000e+00, 5.2989e-15] U=7.9952e-18 L=9.9837e-16  tested  125.261  range  124.872 PROVED
+B1 absolute 16 direct     S  winner [0.0000e+00, 7.8717e-18] loser [0.0000e+00, 1.6756e-14] U=7.8973e-18 L=3.1547e-15  tested  400.766  range  399.468 PROVED
+B1 relative  0 recurrence S  winner [0.0000e+00, 4.1368e-16] loser [0.0000e+00, 4.9098e-16] U=4.5988e-16 L=2.9611e-16  tested    0.716  range    0.644 
+B1 relative  1 recurrence S  winner [0.0000e+00, 9.6268e-16] loser [0.0000e+00, 1.7055e-15] U=1.1928e-15 L=9.5667e-16  tested    0.994  range    0.802 
+B1 relative  2 recurrence S  winner [0.0000e+00, 3.2220e-15] loser [0.0000e+00, 4.2767e-15] U=3.8594e-15 L=1.9208e-15  tested    0.596  range    0.498 
+B1 relative  3 recurrence S  winner [0.0000e+00, 1.1917e-14] loser [0.0000e+00, 7.1303e-15] U=1.4312e-14 L=3.5600e-15  tested    0.299  range    0.249 
+B1 relative  4 direct     L  winner [0.0000e+00, 9.9611e-15] loser [0.0000e+00, 5.2446e-14] U=1.2209e-14 L=1.3189e-14  tested    1.324  range    1.080 PROVED
+B1 relative  5 recurrence S  winner [0.0000e+00, 2.7169e-14] loser [0.0000e+00, 1.5914e-14] U=2.7769e-14 L=7.6823e-15  tested    0.283  range    0.277 
+B1 relative  6 direct     L  winner [0.0000e+00, 2.5804e-14] loser [0.0000e+00, 9.2355e-14] U=2.9501e-14 L=1.8658e-14  tested    0.723  range    0.632 
+B1 relative  7 direct     L  winner [0.0000e+00, 1.9898e-14] loser [0.0000e+00, 3.5554e-13] U=2.3996e-14 L=7.1709e-14  tested    3.604  range    2.988 PROVED
+B1 relative  8 direct     L  winner [0.0000e+00, 2.8235e-14] loser [0.0000e+00, 1.5351e-12] U=3.3025e-14 L=3.0919e-13  tested   10.951  range    9.362 PROVED
+B1 relative  9 recurrence S  winner [0.0000e+00, 3.7077e-14] loser [0.0000e+00, 2.8011e-14] U=3.7181e-14 L=1.4399e-14  tested    0.388  range    0.387 
+B1 relative 10 direct     L  winner [0.0000e+00, 3.3280e-14] loser [0.0000e+00, 8.4768e-14] U=3.9279e-14 L=1.6069e-14  tested    0.483  range    0.409 
+B1 relative 11 direct     L  winner [0.0000e+00, 3.5830e-14] loser [0.0000e+00, 2.0934e-13] U=4.1894e-14 L=3.9700e-14  tested    1.108  range    0.948 
+B1 relative 12 direct     S  winner [0.0000e+00, 3.7200e-14] loser [0.0000e+00, 5.5648e-13] U=4.3955e-14 L=1.0548e-13  tested    2.836  range    2.400 PROVED
+B1 relative 13 direct     S  winner [0.0000e+00, 3.6660e-14] loser [0.0000e+00, 1.5866e-12] U=4.3228e-14 L=3.0036e-13  tested    8.193  range    6.948 PROVED
+B1 relative 14 direct     S  winner [0.0000e+00, 3.5894e-14] loser [0.0000e+00, 4.8337e-12] U=4.2473e-14 L=9.1441e-13  tested   25.475  range   21.529 PROVED
+B1 relative 15 direct     S  winner [0.0000e+00, 3.2738e-14] loser [0.0000e+00, 1.5678e-11] U=4.0338e-14 L=2.9636e-12  tested   90.524  range   73.469 PROVED
+B1 relative 16 direct     S  winner [0.0000e+00, 3.6219e-14] loser [0.0000e+00, 5.3955e-11] U=4.2870e-14 L=1.0192e-11  tested  281.396  range  237.743 PROVED
+B2 absolute  0 direct     S  winner [0.0000e+00, 8.7150e-17] loser [0.0000e+00, 1.8968e-16] U=9.3588e-17 L=9.8475e-17  tested    1.130  range    1.052 PROVED
+B2 absolute  1 direct     S  winner [0.0000e+00, 8.0644e-18] loser [0.0000e+00, 1.6739e-17] U=9.8981e-18 L=7.2137e-18  tested    0.895  range    0.729 
+B2 absolute  2 direct     L  winner [0.0000e+00, 3.0219e-18] loser [0.0000e+00, 5.8685e-18] U=3.4129e-18 L=2.2856e-18  tested    0.756  range    0.670 
+B2 absolute  3 direct     L  winner [0.0000e+00, 1.5181e-18] loser [0.0000e+00, 3.3143e-18] U=1.5787e-18 L=1.0225e-18  tested    0.674  range    0.648 
+B2 absolute  4 direct     L  winner [8.2016e-20, 9.5947e-19] loser [0.0000e+00, 2.3982e-18] U=9.5967e-19 L=6.8991e-19  tested    0.719  range    0.719 
+B2 absolute  5 direct     L  winner [1.1795e-19, 7.1748e-19] loser [0.0000e+00, 2.0624e-18] U=7.2120e-19 L=5.2865e-19  tested    0.737  range    0.733 
+B2 absolute  6 direct     L  winner [1.0297e-19, 5.5479e-19] loser [0.0000e+00, 2.1186e-18] U=5.5502e-19 L=5.5157e-19  tested    0.994  range    0.994 
+B2 absolute  7 direct     L  winner [9.4973e-20, 4.3888e-19] loser [0.0000e+00, 2.4996e-18] U=4.3909e-19 L=6.9847e-19  tested    1.591  range    1.591 PROVED
+B2 absolute  8 direct     L  winner [1.0279e-19, 3.8682e-19] loser [0.0000e+00, 3.2994e-18] U=3.8705e-19 L=8.8114e-19  tested    2.278  range    2.277 PROVED
+B2 absolute  9 direct     L  winner [9.7249e-20, 3.4654e-19] loser [0.0000e+00, 4.8439e-18] U=3.4677e-19 L=1.2682e-18  tested    3.660  range    3.657 PROVED
+B2 absolute 10 direct     L  winner [1.0200e-19, 2.8836e-19] loser [0.0000e+00, 7.8509e-18] U=2.8860e-19 L=2.0638e-18  tested    7.157  range    7.151 PROVED
+B2 absolute 11 direct     S  winner [9.1538e-20, 2.7069e-19] loser [0.0000e+00, 1.3953e-17] U=2.7092e-19 L=3.6262e-18  tested   13.396  range   13.385 PROVED
+B2 absolute 12 direct     S  winner [8.8830e-20, 2.5148e-19] loser [0.0000e+00, 2.7067e-17] U=2.5170e-19 L=7.0496e-18  tested   28.032  range   28.008 PROVED
+B2 absolute 13 direct     S  winner [8.7412e-20, 2.3330e-19] loser [0.0000e+00, 5.6964e-17] U=2.3352e-19 L=1.4871e-17  tested   63.739  range   63.680 PROVED
+B2 absolute 14 direct     S  winner [8.7700e-20, 2.1962e-19] loser [0.0000e+00, 1.2935e-16] U=2.1982e-19 L=3.3789e-17  tested  153.852  range  153.712 PROVED
+B2 absolute 15 direct     S  winner [7.8561e-20, 1.9694e-19] loser [0.0000e+00, 3.1532e-16] U=1.9714e-19 L=8.2361e-17  tested  418.210  range  417.788 PROVED
+B2 absolute 16 direct     S  winner [7.6706e-20, 1.8115e-19] loser [0.0000e+00, 8.2151e-16] U=1.8134e-19 L=2.1455e-16  tested 1184.404  range 1183.132 PROVED
+B2 absolute 17 direct     E  winner [7.6303e-20, 1.7696e-19] loser [7.6305e-20, 1.6788e-19] U=1.7715e-19 L=1.2533e-19  tested    0.708  range    0.707 
+B2 absolute 19 direct     E  winner [7.1407e-20, 1.5796e-19] loser [7.0841e-20, 3.3188e-19] U=1.5811e-19 L=1.1798e-19  tested    0.747  range    0.746 
+B2 absolute 20 recurrence E  winner [6.8108e-20, 6.0002e-19] loser [6.8775e-20, 1.5482e-19] U=6.1074e-19 L=1.2467e-19  tested    0.208  range    0.204 
+B2 absolute 21 direct     E  winner [6.6670e-20, 1.4446e-19] loser [6.5376e-20, 1.1398e-18] U=1.4463e-19 L=1.2444e-19  tested    0.861  range    0.860 
+B2 absolute 22 direct     E  winner [6.3482e-20, 1.4113e-19] loser [6.3260e-20, 2.2703e-18] U=1.4129e-19 L=2.3936e-19  tested    1.696  range    1.694 PROVED
+B2 absolute 23 direct     S  winner [6.4771e-20, 1.3606e-19] loser [6.5441e-20, 4.7321e-18] U=1.3623e-19 L=4.8198e-19  tested    3.542  range    3.538 PROVED
+B2 absolute 24 direct     S  winner [6.2634e-20, 1.2860e-19] loser [6.3690e-20, 1.0301e-17] U=1.2876e-19 L=1.0135e-18  tested    7.881  range    7.871 PROVED
+B2 absolute 25 direct     S  winner [6.2433e-20, 1.2667e-19] loser [6.4021e-20, 2.3378e-17] U=1.2682e-19 L=2.2216e-18  tested   17.539  range   17.518 PROVED
+B2 absolute 26 direct     S  winner [5.9705e-20, 1.1701e-19] loser [6.0411e-20, 5.5219e-17] U=1.1716e-19 L=5.0688e-18  tested   43.320  range   43.263 PROVED
+B2 absolute 27 direct     S  winner [5.8567e-20, 1.1384e-19] loser [5.9180e-20, 1.3554e-16] U=1.1398e-19 L=1.2018e-17  tested  105.573  range  105.438 PROVED
+B2 absolute 28 direct     S  winner [5.6847e-20, 1.1051e-19] loser [5.7370e-20, 3.4527e-16] U=1.1066e-19 L=2.9570e-17  tested  267.577  range  267.222 PROVED
+B2 absolute 29 direct     S  winner [5.5521e-20, 1.0823e-19] loser [5.6136e-20, 9.1149e-16] U=1.0837e-19 L=7.5402e-17  tested  696.705  range  695.781 PROVED
+B2 absolute 30 direct     S  winner [5.2526e-20, 1.0463e-19] loser [5.3412e-20, 2.4907e-15] U=1.0477e-19 L=1.9902e-16  tested 1902.132  range 1899.602 PROVED
+B2 absolute 31 direct     S  winner [5.1479e-20, 1.0061e-19] loser [5.2458e-20, 7.0366e-15] U=1.0182e-19 L=5.4309e-16  tested 5397.799  range 5333.955 PROVED
+B2 absolute 32 direct     S  winner [5.1127e-20, 9.8498e-20] loser [5.1194e-20, 2.0531e-14] U=9.8631e-20 L=1.5306e-15  tested 15539.530  range 15518.639 PROVED
+B2 relative  0 direct     S  winner [0.0000e+00, 3.2896e-16] loser [0.0000e+00, 7.3833e-16] U=3.4579e-16 L=3.7850e-16  tested    1.151  range    1.095 PROVED
+B2 relative  1 direct     S  winner [0.0000e+00, 4.2764e-16] loser [0.0000e+00, 9.2675e-16] U=4.7866e-16 L=5.0289e-16  tested    1.176  range    1.051 PROVED
+B2 relative  2 direct     L  winner [0.0000e+00, 8.9677e-16] loser [0.0000e+00, 1.2210e-15] U=9.1279e-16 L=5.6947e-16  tested    0.635  range    0.624 
+B2 relative  3 recurrence S  winner [0.0000e+00, 1.4450e-15] loser [0.0000e+00, 2.1456e-15] U=1.5063e-15 L=1.2654e-15  tested    0.876  range    0.840 
+B2 relative  4 recurrence S  winner [0.0000e+00, 1.7494e-15] loser [6.2543e-16, 4.3460e-15] U=1.8110e-15 L=3.0906e-15  tested    1.767  range    1.707 PROVED
+B2 relative  5 recurrence S  winner [0.0000e+00, 2.3206e-15] loser [1.3061e-15, 7.8648e-15] U=2.3233e-15 L=5.3763e-15  tested    2.317  range    2.314 PROVED
+B2 relative  6 recurrence S  winner [0.0000e+00, 3.4370e-15] loser [4.1358e-15, 1.5517e-14] U=3.4391e-15 L=1.1967e-14  tested    3.482  range    3.480 PROVED
+B2 relative  7 recurrence S  winner [0.0000e+00, 5.4890e-15] loser [8.5988e-15, 2.3473e-14] U=5.4906e-15 L=1.8475e-14  tested    3.366  range    3.365 PROVED
+B2 relative  8 recurrence S  winner [0.0000e+00, 9.2935e-15] loser [1.5857e-14, 3.7444e-14] U=9.2964e-15 L=2.9455e-14  tested    3.169  range    3.168 PROVED
+B2 relative  9 recurrence S  winner [0.0000e+00, 1.6809e-14] loser [2.3466e-14, 4.6134e-14] U=1.6814e-14 L=3.7214e-14  tested    2.214  range    2.213 PROVED
+B2 relative 10 recurrence S  winner [0.0000e+00, 3.2559e-14] loser [3.4080e-14, 6.2405e-14] U=3.2569e-14 L=5.4116e-14  tested    1.662  range    1.662 PROVED
+B2 relative 11 recurrence S  winner [0.0000e+00, 6.7561e-14] loser [4.4504e-14, 7.7767e-14] U=6.7584e-14 L=6.3347e-14  tested    0.938  range    0.937 
+B2 relative 12 recurrence S  winner [0.0000e+00, 1.5023e-13] loser [5.9703e-14, 1.0271e-13] U=1.5028e-13 L=8.7976e-14  tested    0.586  range    0.585 
+B2 relative 13 recurrence S  winner [0.0000e+00, 3.5707e-13] loser [6.8790e-14, 1.1874e-13] U=3.5719e-13 L=9.5612e-14  tested    0.268  range    0.268 
+B2 relative 14 direct     L  winner [8.1748e-14, 1.2576e-13] loser [0.0000e+00, 9.0472e-13] U=1.3143e-13 L=2.3634e-13  tested    1.879  range    1.798 PROVED
+B2 relative 15 direct     L  winner [9.5903e-14, 1.4455e-13] loser [0.0000e+00, 2.4364e-12] U=1.5062e-13 L=6.3641e-13  tested    4.403  range    4.225 PROVED
+B2 relative 16 direct     S  winner [1.0559e-13, 1.6041e-13] loser [0.0000e+00, 6.9536e-12] U=1.6685e-13 L=1.8160e-12  tested   11.321  range   10.884 PROVED
+B2 relative 17 recurrence S  winner [4.0757e-14, 9.0875e-14] loser [1.2716e-13, 1.8211e-13] U=9.1217e-14 L=1.6207e-13  tested    1.783  range    1.777 PROVED
+B2 relative 18 recurrence S  winner [4.3324e-14, 1.6486e-13] loser [1.2739e-13, 1.8580e-13] U=1.6565e-13 L=1.6582e-13  tested    1.006  range    1.001 PROVED
+B2 relative 19 recurrence S  winner [4.5491e-14, 3.1280e-13] loser [1.4103e-13, 2.0762e-13] U=3.1461e-13 L=1.8384e-13  tested    0.588  range    0.584 
+B2 relative 20 recurrence S  winner [4.9699e-14, 6.2004e-13] loser [1.5140e-13, 2.2390e-13] U=6.2429e-13 L=1.9802e-13  tested    0.319  range    0.317 
+B2 relative 21 recurrence S  winner [5.2257e-14, 1.2824e-12] loser [1.6386e-13, 2.3439e-13] U=1.2925e-12 L=2.0716e-13  tested    0.162  range    0.160 
+B2 relative 22 direct     L  winner [1.7785e-13, 2.5346e-13] loser [5.5502e-14, 2.7641e-12] U=2.6145e-13 L=4.1504e-13  tested    1.638  range    1.587 PROVED
+B2 relative 23 direct     L  winner [1.8031e-13, 2.4875e-13] loser [5.8869e-14, 6.2016e-12] U=2.5692e-13 L=9.0113e-13  tested    3.623  range    3.507 PROVED
+B2 relative 24 direct     S  winner [1.9439e-13, 2.6046e-13] loser [5.9502e-14, 1.4463e-11] U=2.6879e-13 L=2.0332e-12  tested    7.806  range    7.564 PROVED
+B2 relative 25 direct     S  winner [1.9670e-13, 2.6548e-13] loser [6.3724e-14, 3.5020e-11] U=2.7397e-13 L=4.7615e-12  tested   17.935  range   17.380 PROVED
+B2 relative 26 direct     S  winner [2.1181e-13, 2.8249e-13] loser [6.6734e-14, 8.7929e-11] U=2.9112e-13 L=1.1562e-11  tested   40.928  range   39.715 PROVED
+B2 relative 27 direct     S  winner [2.2224e-13, 2.9628e-13] loser [6.9472e-14, 2.2866e-10] U=3.0504e-13 L=2.9074e-11  tested   98.131  range   95.313 PROVED
+B2 relative 28 direct     S  winner [2.3016e-13, 3.0780e-13] loser [7.0702e-14, 6.1525e-10] U=3.1668e-13 L=7.5637e-11  tested  245.731  range  238.842 PROVED
+B2 relative 29 direct     S  winner [2.4200e-13, 3.1642e-13] loser [7.2390e-14, 1.7109e-09] U=3.2541e-13 L=2.0335e-10  tested  642.659  range  624.905 PROVED
+B2 relative 30 direct     S  winner [2.4521e-13, 3.2046e-13] loser [7.3284e-14, 4.9127e-09] U=3.2955e-13 L=5.6447e-10  tested 1761.433  range 1712.831 PROVED
+B2 relative 31 direct     S  winner [2.3953e-13, 3.1542e-13] loser [7.3468e-14, 1.4552e-08] U=3.2461e-13 L=1.6162e-09  tested 5123.958  range 4978.897 PROVED
+B2 relative 32 direct     S  winner [2.4610e-13, 3.2426e-13] loser [7.5794e-14, 4.4424e-08] U=3.3130e-13 L=4.7692e-09  tested 14707.858  range 14395.599 PROVED
