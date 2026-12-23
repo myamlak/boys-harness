@@ -1,0 +1,1 @@
+L 16  largest B 1.612 at x = 33.56   1 - largest lambda/kappa 1.68e-05 at x = 0.00016

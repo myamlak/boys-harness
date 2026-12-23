@@ -1,0 +1,8 @@
+l 4 quartets 500 seed 4 from 0 to 11.8998 largest integral 0.565
+amplification largest 54.9 typical 2.02 count 500
+libcint absolute 4.15e-16 relative 1.07e-15 typical 8.59e-17 count 500
+libint2 absolute 1.56e-15 relative 4.01e-15 typical 9.19e-17 count 500
+boys-recurrence absolute 5.77e-16 relative 6.53e-15 typical 4.33e-16 count 500
+boys-separate-fits absolute 1.87e-14 relative 4.82e-14 typical 1.56e-16 count 500
+exact-rounded absolute 4.17e-16 relative 1.08e-15 typical 5.11e-17 count 500
+libcint-random-signs absolute 3.7e-14 relative 1.24e-13 typical 1.19e-16 count 500

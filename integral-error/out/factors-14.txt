@@ -1,0 +1,1 @@
+L 14  largest B 1.642 at x = 28.86   1 - largest lambda/kappa 1.65e-05 at x = 0.00014

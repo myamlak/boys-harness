@@ -1,0 +1,5 @@
+L 12 arguments 100000 agreement 2.9e-33 kappa 9814 ratio 3.41
+single usual 8.91e-04
+single legendre 2.48e-06
+double usual 1.49e-12
+double legendre 4.91e-15

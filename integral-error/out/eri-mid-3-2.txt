@@ -1,0 +1,8 @@
+l 3 quartets 1000 seed 2 from 11.8998 to 31 largest integral 0.22
+amplification largest 2.82 typical 1.09 count 1000
+libcint absolute 2.6e-17 relative 2.99e-16 typical 5.67e-17 count 1000
+libint2 absolute 2.51e-17 relative 3.48e-16 typical 5.47e-17 count 1000
+boys-recurrence absolute 2.44e-17 relative 3.8e-16 typical 3.68e-17 count 1000
+boys-no-exponential absolute 2.34e-09 relative 1.21e-08 typical 4.33e-11 count 70
+exact-rounded absolute 1.46e-17 relative 1.26e-16 typical 2.76e-17 count 1000
+libcint-random-signs absolute 8.81e-17 relative 4.96e-16 typical 5.64e-17 count 1000
