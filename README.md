@@ -33,6 +33,7 @@ named there is that record's history, not a current reference.
 | `accuracy-claim-audit/` | Documented accuracy claims of two external libraries (Boost.Math 1.92.0 and crlibm 1.0beta5) measured against independent references, and the libint2 accuracy comparison. |
 | `boys-crossover/` | The route-comparison study's exact-tag replays at boys v5.3.1 and v5.3.2 and the two reconstructed input lists. |
 | `chemistry-bridge/` | The integral-engine bridge: the same host tensor built through two Boys evaluation routes, compared at the floating-point contract and in total energy. |
+| `option-errors/` | Whether the errors of accuracy options add up: all combinations of the options of two compilers, two sparse solvers, a quantum chemistry program and boys v5.5.0. |
 
 Each campaign folder has its own README with build and run commands. For each
 record those READMEs say whether the deposit regenerates it, only verifies it,

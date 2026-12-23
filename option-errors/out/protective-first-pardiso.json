@@ -1,0 +1,884 @@
+[
+ {
+  "kept": [],
+  "runs": 45,
+  "numbers": [
+   2.3691244392023504e-16,
+   0.0,
+   2.426685198550028e-16,
+   2.8341007276851266e-16,
+   3.2388867668463047e-16,
+   1.8364720057784648e-16
+  ],
+  "accurate": 64,
+  "confirmed": 64,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "494_bus",
+  "measure": "backward",
+  "limit": 64,
+  "limit_kept": [],
+  "plain": 64,
+  "optimum": 64,
+  "proved": true
+ },
+ {
+  "kept": [],
+  "runs": 45,
+  "numbers": [
+   1.2346025632982972e-12,
+   0.0,
+   8.653327144317519e-13,
+   1.2366762808611258e-12,
+   3.8260089034187185e-13,
+   3.7386165204138e-13
+  ],
+  "accurate": 64,
+  "confirmed": 64,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "494_bus",
+  "measure": "forward",
+  "limit": 64,
+  "limit_kept": [],
+  "plain": 64,
+  "optimum": 64,
+  "proved": true
+ },
+ {
+  "kept": [],
+  "runs": 45,
+  "numbers": [
+   6.022692568273215e-15,
+   0.0,
+   9.335173480823494e-15,
+   9.335173480823494e-15,
+   9.335173480823494e-15,
+   9.335173480823494e-15
+  ],
+  "accurate": 64,
+  "confirmed": 64,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "Pd",
+  "measure": "backward",
+  "limit": 64,
+  "limit_kept": [],
+  "plain": 64,
+  "optimum": 64,
+  "proved": true
+ },
+ {
+  "kept": [],
+  "runs": 45,
+  "numbers": [
+   2.486096282011531e-10,
+   0.0,
+   2.377041180041362e-10,
+   2.643851924739882e-10,
+   1.5523534237004812e-10,
+   1.5523534237004812e-10
+  ],
+  "accurate": 64,
+  "confirmed": 64,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "Pd",
+  "measure": "forward",
+  "limit": 64,
+  "limit_kept": [],
+  "plain": 64,
+  "optimum": 64,
+  "proved": true
+ },
+ {
+  "kept": [
+   0,
+   1
+  ],
+  "runs": 48,
+  "numbers": [
+   0.9996000799840034,
+   0.9996000799840034,
+   8.072102856490884e-15,
+   8.072102856490884e-15,
+   6.502527301062111e-15,
+   8.072102856490884e-15
+  ],
+  "accurate": 32,
+  "confirmed": 16,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "adder_dcop_05",
+  "measure": "backward",
+  "limit": 16,
+  "limit_kept": [
+   2,
+   3
+  ],
+  "plain": 1,
+  "optimum": 16,
+  "proved": true
+ },
+ {
+  "kept": [
+   0,
+   1
+  ],
+  "runs": 48,
+  "numbers": [
+   1.0000001580800932,
+   1.0000001580800932,
+   2.499946220718561e-07,
+   2.0466688736174808e-07,
+   1.8312300802003812e-07,
+   3.90189405256346e-08
+  ],
+  "accurate": 32,
+  "confirmed": 16,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "adder_dcop_05",
+  "measure": "forward",
+  "limit": 16,
+  "limit_kept": [
+   2,
+   3
+  ],
+  "plain": 2,
+  "optimum": 16,
+  "proved": true
+ },
+ {
+  "kept": [
+   3
+  ],
+  "runs": 52,
+  "numbers": [
+   8.845328110832729e-07,
+   8.841281008297176e-07,
+   1.4879149373209385e-06,
+   1.0000000000000002,
+   6.033821261886458e-07,
+   0.0
+  ],
+  "accurate": 32,
+  "confirmed": 8,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "bayer10",
+  "measure": "backward",
+  "limit": 32,
+  "limit_kept": [
+   3
+  ],
+  "plain": 8,
+  "optimum": 32,
+  "proved": true
+ },
+ {
+  "kept": [
+   0,
+   1,
+   3
+  ],
+  "runs": 45,
+  "numbers": [
+   1.000000202794606,
+   1.000000202794606,
+   2.784232420787892e-07,
+   1.000000202794606,
+   1.1324374937841394e-07,
+   0.0
+  ],
+  "accurate": 12,
+  "confirmed": 8,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "bayer10",
+  "measure": "forward",
+  "limit": 8,
+  "limit_kept": [
+   0,
+   2,
+   3
+  ],
+  "plain": 2,
+  "optimum": 8,
+  "proved": true
+ },
+ {
+  "kept": [],
+  "runs": 45,
+  "numbers": [
+   1.200838609854662e-15,
+   0.0,
+   9.049661709015139e-16,
+   1.0510398587489572e-15,
+   1.3845448757683104e-15,
+   7.422825873881686e-16
+  ],
+  "accurate": 64,
+  "confirmed": 64,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "bfwa62",
+  "measure": "backward",
+  "limit": 64,
+  "limit_kept": [],
+  "plain": 64,
+  "optimum": 64,
+  "proved": true
+ },
+ {
+  "kept": [],
+  "runs": 45,
+  "numbers": [
+   2.4943822505829542e-14,
+   0.0,
+   1.3065811788767856e-14,
+   1.3065811788767856e-14,
+   2.880417598887459e-14,
+   7.126806430237011e-15
+  ],
+  "accurate": 64,
+  "confirmed": 64,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "bfwa62",
+  "measure": "forward",
+  "limit": 64,
+  "limit_kept": [],
+  "plain": 64,
+  "optimum": 64,
+  "proved": true
+ },
+ {
+  "kept": [],
+  "runs": 45,
+  "numbers": [
+   2.0011051464472085e-12,
+   0.0,
+   2.001170022296469e-12,
+   2.001170022296469e-12,
+   2.001197123921842e-12,
+   1.5179744516567334e-15
+  ],
+  "accurate": 64,
+  "confirmed": 64,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "bcsstk13",
+  "measure": "backward",
+  "limit": 64,
+  "limit_kept": [],
+  "plain": 64,
+  "optimum": 64,
+  "proved": true
+ },
+ {
+  "kept": [],
+  "runs": 45,
+  "numbers": [
+   2.2076915195543363e-10,
+   0.0,
+   2.1826368631044277e-10,
+   2.1826368631044277e-10,
+   2.2572136717896706e-10,
+   5.5661794391568e-12
+  ],
+  "accurate": 64,
+  "confirmed": 64,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "bcsstk13",
+  "measure": "forward",
+  "limit": 64,
+  "limit_kept": [],
+  "plain": 64,
+  "optimum": 64,
+  "proved": true
+ },
+ {
+  "kept": [
+   0
+  ],
+  "runs": 52,
+  "numbers": [
+   0.9325926846771089,
+   8.047385737912236e-07,
+   9.158718994873059e-07,
+   7.909122590906798e-07,
+   7.909122590677351e-07,
+   6.469698501533492e-14
+  ],
+  "accurate": 48,
+  "confirmed": 8,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "c-62",
+  "measure": "backward",
+  "limit": 32,
+  "limit_kept": [
+   0
+  ],
+  "plain": 2,
+  "optimum": 32,
+  "proved": true
+ },
+ {
+  "kept": [
+   1
+  ],
+  "runs": 53,
+  "numbers": [
+   8.252087288553747e-15,
+   5.023701081061457e-06,
+   1.1362493983311325e-14,
+   1.1347029966159554e-14,
+   1.1420353119138636e-14,
+   1.1362493983311325e-14
+  ],
+  "accurate": 54,
+  "confirmed": 32,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "cryg2500",
+  "measure": "backward",
+  "limit": 32,
+  "limit_kept": [
+   3
+  ],
+  "plain": 1,
+  "optimum": 32,
+  "proved": true
+ },
+ {
+  "kept": [
+   1
+  ],
+  "runs": 53,
+  "numbers": [
+   5.082445687067745e-07,
+   1.00000008329461,
+   6.479127942039956e-07,
+   4.815253259893047e-07,
+   6.228816631272628e-07,
+   1.562527931160829e-07
+  ],
+  "accurate": 36,
+  "confirmed": 10,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "cryg2500",
+  "measure": "forward",
+  "limit": 32,
+  "limit_kept": [
+   1
+  ],
+  "plain": 4,
+  "optimum": 18,
+  "proved": true
+ },
+ {
+  "kept": [
+   3
+  ],
+  "runs": 52,
+  "numbers": [
+   2.1014031735502555e-09,
+   0.0,
+   3.493370645500323e-09,
+   0.9999993575129126,
+   3.459584348683063e-09,
+   0.0
+  ],
+  "accurate": 34,
+  "confirmed": 32,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "hangGlider_2",
+  "measure": "backward",
+  "limit": 32,
+  "limit_kept": [
+   3
+  ],
+  "plain": 1,
+  "optimum": 32,
+  "proved": true
+ },
+ {
+  "kept": [
+   3
+  ],
+  "runs": 52,
+  "numbers": [
+   1.8398184296309922e-08,
+   0.0,
+   2.688896657948143e-08,
+   1.0000000001416562,
+   2.7713775006713554e-08,
+   0.0
+  ],
+  "accurate": 32,
+  "confirmed": 32,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "hangGlider_2",
+  "measure": "forward",
+  "limit": 32,
+  "limit_kept": [
+   3
+  ],
+  "plain": 2,
+  "optimum": 32,
+  "proved": true
+ },
+ {
+  "kept": [
+   3
+  ],
+  "runs": 52,
+  "numbers": [
+   2.950664708797083e-13,
+   0.0,
+   3.1701028797619465e-13,
+   1.0,
+   2.6511469666871467e-13,
+   0.0
+  ],
+  "accurate": 32,
+  "confirmed": 32,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "impcol_a",
+  "measure": "backward",
+  "limit": 32,
+  "limit_kept": [
+   3
+  ],
+  "plain": 1,
+  "optimum": 32,
+  "proved": true
+ },
+ {
+  "kept": [
+   3
+  ],
+  "runs": 52,
+  "numbers": [
+   1.6640350638933607e-11,
+   0.0,
+   7.780690920211256e-12,
+   1.0000000000022888,
+   3.493753529776335e-11,
+   0.0
+  ],
+  "accurate": 32,
+  "confirmed": 32,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "impcol_a",
+  "measure": "forward",
+  "limit": 32,
+  "limit_kept": [
+   3
+  ],
+  "plain": 32,
+  "optimum": 32,
+  "proved": true
+ },
+ {
+  "kept": [],
+  "runs": 45,
+  "numbers": [
+   4.455471232716864e-16,
+   0.0,
+   4.369761713892393e-16,
+   2.659557826647505e-16,
+   3.9641364329437697e-16,
+   4.369761713892393e-16
+  ],
+  "accurate": 64,
+  "confirmed": 64,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "olm1000",
+  "measure": "backward",
+  "limit": 64,
+  "limit_kept": [],
+  "plain": 64,
+  "optimum": 64,
+  "proved": true
+ },
+ {
+  "kept": [],
+  "runs": 45,
+  "numbers": [
+   8.171928424375171e-13,
+   0.0,
+   9.334691486389765e-13,
+   9.533175881689072e-13,
+   5.246505433956292e-13,
+   5.413884065813169e-13
+  ],
+  "accurate": 64,
+  "confirmed": 64,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "olm1000",
+  "measure": "forward",
+  "limit": 64,
+  "limit_kept": [],
+  "plain": 64,
+  "optimum": 64,
+  "proved": true
+ },
+ {
+  "kept": [],
+  "runs": 45,
+  "numbers": [
+   2.0005315781884566e-16,
+   0.0,
+   2.4546578398213247e-16,
+   2.1135102528330104e-16,
+   2.258083186608931e-16,
+   1.805317993753889e-16
+  ],
+  "accurate": 64,
+  "confirmed": 64,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "olm500",
+  "measure": "backward",
+  "limit": 64,
+  "limit_kept": [],
+  "plain": 64,
+  "optimum": 64,
+  "proved": true
+ },
+ {
+  "kept": [],
+  "runs": 45,
+  "numbers": [
+   2.0751987896591652e-13,
+   0.0,
+   3.306098285880983e-13,
+   3.1653817369747583e-13,
+   1.6100935648533283e-13,
+   1.493076645236573e-13
+  ],
+  "accurate": 64,
+  "confirmed": 64,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "olm500",
+  "measure": "forward",
+  "limit": 64,
+  "limit_kept": [],
+  "plain": 64,
+  "optimum": 64,
+  "proved": true
+ },
+ {
+  "kept": [
+   1,
+   3
+  ],
+  "runs": 48,
+  "numbers": [
+   2.491293172391613e-10,
+   0.8181818181818183,
+   4.294326093889686e-10,
+   0.8181818181818183,
+   2.4912930200765656e-10,
+   0.0
+  ],
+  "accurate": 20,
+  "confirmed": 16,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "rajat19",
+  "measure": "backward",
+  "limit": 16,
+  "limit_kept": [
+   1,
+   3
+  ],
+  "plain": 2,
+  "optimum": 16,
+  "proved": true
+ },
+ {
+  "kept": [
+   0,
+   1,
+   3
+  ],
+  "runs": 45,
+  "numbers": [
+   0.869117953052826,
+   0.869117953052826,
+   5.021746296522531e-10,
+   0.869117953052826,
+   4.512806385505575e-10,
+   0.0
+  ],
+  "accurate": 14,
+  "confirmed": 8,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "rajat19",
+  "measure": "forward",
+  "limit": 8,
+  "limit_kept": [
+   1,
+   3,
+   4
+  ],
+  "plain": 1,
+  "optimum": 8,
+  "proved": true
+ },
+ {
+  "kept": [
+   0
+  ],
+  "runs": 52,
+  "numbers": [
+   0.04732434710369016,
+   7.043620207387493e-08,
+   7.043602935071245e-08,
+   1.4935223992561205e-07,
+   1.056183825099564e-07,
+   1.9569714438994272e-14
+  ],
+  "accurate": 56,
+  "confirmed": 32,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "tumorAntiAngiogenesis_2",
+  "measure": "backward",
+  "limit": 32,
+  "limit_kept": [
+   3
+  ],
+  "plain": 4,
+  "optimum": 32,
+  "proved": true
+ },
+ {
+  "kept": [
+   3
+  ],
+  "runs": 52,
+  "numbers": [
+   6.190161493064936e-12,
+   0.0,
+   7.791589664695679e-12,
+   0.628734288202915,
+   4.130038008170437e-12,
+   0.0
+  ],
+  "accurate": 45,
+  "confirmed": 32,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "tumorAntiAngiogenesis_2",
+  "measure": "forward",
+  "limit": 32,
+  "limit_kept": [
+   3
+  ],
+  "plain": 1,
+  "optimum": 32,
+  "proved": true
+ },
+ {
+  "kept": [
+   3
+  ],
+  "runs": 52,
+  "numbers": [
+   1.140452388684365e-15,
+   0.0,
+   1.5310714257972796e-15,
+   1.0,
+   1.065920061159849e-15,
+   0.0
+  ],
+  "accurate": 32,
+  "confirmed": 32,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "west0067",
+  "measure": "backward",
+  "limit": 32,
+  "limit_kept": [
+   3
+  ],
+  "plain": 1,
+  "optimum": 32,
+  "proved": true
+ },
+ {
+  "kept": [
+   3
+  ],
+  "runs": 52,
+  "numbers": [
+   6.904093729292105e-15,
+   0.0,
+   7.869182100053367e-15,
+   1.000000000000002,
+   1.0615972078373882e-14,
+   0.0
+  ],
+  "accurate": 32,
+  "confirmed": 32,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "west0067",
+  "measure": "forward",
+  "limit": 32,
+  "limit_kept": [
+   3
+  ],
+  "plain": 32,
+  "optimum": 32,
+  "proved": true
+ },
+ {
+  "kept": [
+   3
+  ],
+  "runs": 52,
+  "numbers": [
+   3.1901986497486023e-13,
+   0.0,
+   2.869712116417877e-13,
+   1.0000000000000002,
+   5.177087894086784e-13,
+   0.0
+  ],
+  "accurate": 32,
+  "confirmed": 32,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "west0497",
+  "measure": "backward",
+  "limit": 32,
+  "limit_kept": [
+   3
+  ],
+  "plain": 1,
+  "optimum": 32,
+  "proved": true
+ },
+ {
+  "kept": [
+   3
+  ],
+  "runs": 52,
+  "numbers": [
+   5.550127309691006e-11,
+   0.0,
+   9.98346883818899e-11,
+   1.000000000023629,
+   6.965084051882165e-11,
+   0.0
+  ],
+  "accurate": 32,
+  "confirmed": 32,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "west0497",
+  "measure": "forward",
+  "limit": 32,
+  "limit_kept": [
+   3
+  ],
+  "plain": 32,
+  "optimum": 32,
+  "proved": true
+ },
+ {
+  "kept": [],
+  "runs": 45,
+  "numbers": [
+   6.910370272535448e-16,
+   0.0,
+   8.932637863255245e-16,
+   8.932637863255245e-16,
+   8.228200848464011e-16,
+   6.801764923982862e-16
+  ],
+  "accurate": 64,
+  "confirmed": 64,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "xenon1",
+  "measure": "backward",
+  "limit": 64,
+  "limit_kept": [],
+  "plain": 64,
+  "optimum": 64,
+  "proved": true
+ },
+ {
+  "kept": [],
+  "runs": 45,
+  "numbers": [
+   4.655743621349994e-13,
+   0.0,
+   7.620171793608614e-13,
+   7.620171793608614e-13,
+   6.628328160443432e-13,
+   7.620171793608614e-13
+  ],
+  "accurate": 64,
+  "confirmed": 64,
+  "wrong": 0,
+  "exceeded": 1.0,
+  "program": "PARDISO",
+  "name": "xenon1",
+  "measure": "forward",
+  "limit": 64,
+  "limit_kept": [],
+  "plain": 64,
+  "optimum": 64,
+  "proved": true
+ }
+]

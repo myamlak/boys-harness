@@ -515,6 +515,49 @@ Finite-grid versus continuous: the designs are finite two-level factorial
 designs; the certificate bounds the joint call at the measured cells. No
 continuum statement is made.
 
+## Option-error study
+
+Records: `option-errors/out/` (all results, with `out/all.json` collected) and
+the test programs and analysis scripts in `option-errors/`. The study runs all
+combinations of the accuracy options of GCC and Clang (six flags each),
+PARDISO, MUMPS (six and twelve options), PySCF (six) and boys v5.5.0 (six), and
+compares the true errors with the sums of the errors measured one option at a
+time.
+
+Commands, from `option-errors`:
+
+```sh
+python3 collect.py out
+python3 tables.py out/all.json /tmp
+python3 solver/least.py out/all.json
+python3 example/smooth.py
+```
+
+The full campaign commands are in `option-errors/README.md`. Requirements:
+Python 3 with numpy 2.5.3, scipy 1.18.1, mpmath 1.4.1, matplotlib 3.11.2,
+pyscf 2.15.1, pypardiso 0.4.7, mkl 2026.3.0 and pyamg 5.4.1; gcc, g++ and
+clang; libmumps-seq-dev and libopenblas-dev; and the musl 1.2.4 and QD 2.3.23
+source trees. The four commands above need only numpy, scipy and mpmath with
+the deposited `out/` files; `collect.py out` leaves `out/all.json`
+byte-identical (`SHA256SUMS` checks clean).
+
+Reproduced and re-serialised:
+
+- Reproduced on the deposit: `collect.py out`, `tables.py`, `solver/least.py`
+  and `example/smooth.py` run from the deposited `out/` without changing
+  `out/all.json` (SHA-256 identical).
+- Delivered as measured: the compiler, solver, chemistry, boys, transfer and
+  protective JSON/npz records in `out/` are the measurement-tree runs; the full
+  campaigns are not rerun here because they need the external compilers,
+  solvers, PySCF and source trees.
+
+Missing artifacts:
+
+- musl 1.2.4 and QD 2.3.23 source trees, SuiteSparse 7.6.1/Matrix Market
+  `*.mtx` matrices, SuperLU 6.0.1 `g20.rua`, and the external PARDISO, MUMPS
+  and PySCF installations: external inputs named in `option-errors/README.md`;
+  the test programs and results are deposited.
+
 ## Consumers
 
 The study-side gates that consume these records are campaign tools, not part
