@@ -1,0 +1,2 @@
+two-centre integrals, largest difference from PySCF   5.1e-13
+three-centre integrals, largest difference from PySCF 1.7e-13

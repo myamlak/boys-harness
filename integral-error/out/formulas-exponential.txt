@@ -1,13 +1,15 @@
 x = 28.98934: largest absolute error of orders 0..32 5.000e-14
               E_L 6: 1.33e-06 8: 6.72e-05 10: 1.93e-03 12: 3.51e-02 15: 1.08e+00 16: 1.30e+00
+x = 36: relative error of order 8 9.73e-09, in units in the last place 7.805e+07, largest of the lower orders 1.96e-09
+        E_L 4: 2.48e-11 8: 3.23e-07
 1e-07  rule 17 + 2.6 L: largest E_L for L = 1..32 8.02e-08
 1e-10  rule 25 + 2.7 L: largest E_L for L = 1..32 6.46e-11
 1e-15  rule 38 + 2.8 L: largest E_L for L = 1..32 6.15e-16
-L  4  smallest x for 1e-6, 1e-10, 1e-13, 1e-15: 24.0 34.5 42.1 47.1
-L  8  smallest x for 1e-6, 1e-10, 1e-13, 1e-15: 34.6 46.0 54.1 59.4
-L 12  smallest x for 1e-6, 1e-10, 1e-13, 1e-15: 44.8 56.8 65.4 71.0
-L 16  smallest x for 1e-6, 1e-10, 1e-13, 1e-15: 54.8 67.4 76.3 82.1
-L 20  smallest x for 1e-6, 1e-10, 1e-13, 1e-15: 64.7 77.8 87.0 93.0
-L 24  smallest x for 1e-6, 1e-10, 1e-13, 1e-15: 74.6 88.0 97.5 103.6
-L 28  smallest x for 1e-6, 1e-10, 1e-13, 1e-15: 84.5 98.2 107.9 114.2
-L 32  smallest x for 1e-6, 1e-10, 1e-13, 1e-15: 94.3 108.3 118.2 124.6
+L  4  smallest x for 1e-7, 1e-10, 1e-13, 1e-15: 26.7 34.5 42.1 47.1
+L  8  smallest x for 1e-7, 1e-10, 1e-13, 1e-15: 37.5 46.0 54.1 59.4
+L 12  smallest x for 1e-7, 1e-10, 1e-13, 1e-15: 47.9 56.8 65.4 71.0
+L 16  smallest x for 1e-7, 1e-10, 1e-13, 1e-15: 58.1 67.4 76.3 82.1
+L 20  smallest x for 1e-7, 1e-10, 1e-13, 1e-15: 68.1 77.8 87.0 93.0
+L 24  smallest x for 1e-7, 1e-10, 1e-13, 1e-15: 78.1 88.0 97.5 103.6
+L 28  smallest x for 1e-7, 1e-10, 1e-13, 1e-15: 88.0 98.2 107.9 114.2
+L 32  smallest x for 1e-7, 1e-10, 1e-13, 1e-15: 97.9 108.3 118.2 124.6

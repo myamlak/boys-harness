@@ -1,0 +1,7 @@
+l=3 derivatives 2 triples 10000 xmax 60 identity 1.2e-15
+  3 double usual rounded   largest 7.11e-15 typical 6.21e-16
+  3 double harm rounded    largest 4.91e-15 typical 6.40e-16
+  3 double usual libcint   largest 1.84e-14 typical 6.41e-16
+  3 double harm libcint    largest 7.71e-15 typical 6.55e-16
+  3 single usual rounded   largest 1.24e-05 typical 3.68e-07
+  3 single harm rounded    largest 2.52e-06 typical 3.68e-07

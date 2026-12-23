@@ -1,0 +1,10 @@
+benzene cc-pvtz functions 264 limit 28.98934
+cc-pvtz-jkfit: 654 functions, highest l 4, condition number 3.1e+07
+  largest change: two-centre 3.59e-10  three-centre 2.60e-10
+  largest relative change of (P|Q) by l_P + l_Q: 0: 1.2e-14  1: 1.5e-12  2: 3.6e-11  3: 6.2e-10  4: 3.6e-09  5: 2.1e-08  6: 5.5e-09  7: 3.7e-07
+cc-pvtz-ri: 666 functions, highest l 4, condition number 4.4e+07
+  largest change: two-centre 3.64e-10  three-centre 1.12e-10
+  largest relative change of (P|Q) by l_P + l_Q: 0: 1.1e-14  1: 9.1e-13  2: 3.6e-11  3: 3.5e-10  4: 3.2e-09  5: 2.8e-08  6: 1.2e-07  7: 5.1e-07
+HF energy -230.77979514  MP2 correlation energy -1.04238225
+changes with two-centre HF   5.68e-14  MP2 correlation   1.11e-13
+changes with both       HF   1.14e-13  MP2 correlation   7.44e-13

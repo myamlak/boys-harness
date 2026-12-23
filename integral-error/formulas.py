@@ -87,10 +87,15 @@ def exponential():
     x = mpf("28.989337738820740")
     print("x = 28.98934: largest absolute error of orders 0..32 %.3e" % max(float(G(n, x) - F(n, x)) for n in range(33)))
     print("              E_L", *("%d: %.2e" % (L, factors(L, x)[3]) for L in (6, 8, 10, 12, 15, 16)))
+    x = mpf(36)                                                           # the switching point of LibintX for the orders 0..8
+    unit = mpf(2) ** (mp.floor(mp.log(F(8, x), 2)) - 52)
+    print("x = 36: relative error of order 8 %.2e, in units in the last place %.3e, largest of the lower orders %.2e" % (
+        G(8, x) / F(8, x) - 1, (G(8, x) - F(8, x)) / unit, max(G(n, x) / F(n, x) - 1 for n in range(8))))
+    print("        E_L", *("%d: %.2e" % (L, factors(L, x)[3]) for L in (4, 8)))
     for tolerance, a, b in ((1e-7, 17, 2.6), (1e-10, 25, 2.7), (1e-15, 38, 2.8)):
         print("%.0e  rule %d + %.1f L: largest E_L for L = 1..32 %.2e" % (tolerance, a, b, max(factors(L, a + b * L)[3] for L in range(1, 33))))
     for L in range(4, 33, 4):
-        print("L %2d  smallest x for 1e-6, 1e-10, 1e-13, 1e-15:" % L, *("%.1f" % smallest(L, t) for t in (1e-6, 1e-10, 1e-13, 1e-15)))
+        print("L %2d  smallest x for 1e-7, 1e-10, 1e-13, 1e-15:" % L, *("%.1f" % smallest(L, t) for t in (1e-7, 1e-10, 1e-13, 1e-15)))
 
 
 {"identity": identity, "kappa": kappa, "upward": upward, "exponential": exponential}[sys.argv[1]]()
