@@ -1,5 +1,7 @@
 l 4 quartets 250 seed 3 from 31 to 60 largest integral 0.219
 amplification largest 1.33 typical 1.02 count 250
+highest-order-factor largest 1
+mismatch-factor largest 16.1
 libcint absolute 8.92e-18 relative 2.83e-16 typical 4.77e-17 count 250
 libint2 absolute 8e-18 relative 3.65e-16 typical 5.47e-17 count 250
 boys-recurrence absolute 8.92e-18 relative 2.83e-16 typical 4.88e-17 count 250

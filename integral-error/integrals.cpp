@@ -196,16 +196,46 @@ static void hall(const Real* F, int L, Real al, const Real* R, std::vector<Real>
     o = r[0];
 }
 
+// The error of an integral I = sum a_n F_n is at most b |e_L| / F_L + m d, where e_L is the error of the highest order
+// and d the largest relative mismatch. b and m follow from the identity for the error with the asymptotic values G_n.
+struct Factors {
+    double highest = 0, mismatch = 0;
+};
+
+void AddFactors(const std::vector<V> &res, int first, int L, double x, const Q *F, Real largest, Factors &factors) {
+    std::vector<Real> ratio(L + 1); // G_n / F_n
+    Q g = sqrtq(M_PIq / Q(x)) / 2;
+    for (int n = 0; n <= L; ++n) {
+        ratio[n] = Real(g / F[n]);
+        g *= Q(2 * n + 1) / (2 * Q(x));
+    }
+    Real highest = 0, mismatch = 0;
+    for (size_t i = 0; i < res[first].size(); ++i) {
+        Real partial = 0, sum = 0;
+        for (int n = 0; n <= L; ++n) {
+            partial += res[first + n][i] * ratio[n];
+            if (n < L) {
+                sum += fabsl(partial) / ratio[n];
+            }
+        }
+        highest = fmaxl(highest, fabsl(partial) / ratio[L]);
+        mismatch = fmaxl(mismatch, sum);
+    }
+    factors.highest = fmax(factors.highest, double(highest / largest));
+    factors.mismatch = fmax(factors.mismatch, double(mismatch / largest));
+}
+
 int main(int c, char** v) {
-    if (c != 6)
+    if (c != 6 && c != 7)
     {
-        std::puts("integrals l COUNT SEED LOW HIGH");
+        std::puts("integrals l COUNT SEED LOW HIGH [LIMIT]");
         return 1;
     }
     int l = atoi(v[1]);
     int count = atoi(v[2]);
     int seed = atoi(v[3]);
     double low = atof(v[4]), high = atof(v[5]);
+    double limit = c == 7 ? atof(v[6]) : 20; // charge distributions with exp(-limit) and less are left out
     LoadCodes();
     MakeHarmonics(l);
     FILE* f;
@@ -238,6 +268,7 @@ int main(int c, char** v) {
         }
     }
     std::mt19937_64 g(seed), sign(seed + 1000);
+    Factors factors;
     const int W = 7;
     const char* nm[W] = {"libcint",
                          "libint2",
@@ -268,7 +299,7 @@ int main(int c, char** v) {
         }
         double kab = A.a * B.a / p * (pow(A.R[0] - B.R[0], 2) + pow(A.R[1] - B.R[1], 2)),
                kcd = C.a * D.a / q * (pow(C.R[0] - D.R[0], 2) + pow(C.R[1] - D.R[1], 2));
-        if (kab + kcd > 20)
+        if (kab + kcd > limit)
         {
             continue;
         }
@@ -410,6 +441,7 @@ int main(int c, char** v) {
         }
         amplification = fmax(amplification, double(sizes / mx));
         logs += log(double(sizes / mx));
+        AddFactors(res, W + 1, L, xd, F, mx, factors);
         for (int k = 0; k < W; k++)
         {
             if (res[k + 1].empty())
@@ -436,6 +468,8 @@ int main(int c, char** v) {
            high,
            big);
     printf("amplification largest %.3g typical %.3g count %d\n", amplification, exp(logs / n), n);
+    printf("highest-order-factor largest %.3g\n", factors.highest);
+    printf("mismatch-factor largest %.3g\n", factors.mismatch);
     for (int k = 0; k < W; k++)
     {
         if (used[k])
