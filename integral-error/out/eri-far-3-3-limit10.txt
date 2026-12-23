@@ -1,0 +1,10 @@
+l 3 quartets 1000 seed 3 from 31 to 60 largest integral 0.217
+amplification largest 1.38 typical 1.03 count 1000
+highest-order-factor largest 1
+mismatch-factor largest 12.1
+libcint absolute 3.08e-17 relative 2.88e-16 typical 4.82e-17 count 1000
+libint2 absolute 2.09e-17 relative 3.52e-16 typical 6.03e-17 count 1000
+boys-recurrence absolute 4.47e-17 relative 3.01e-16 typical 4.86e-17 count 1000
+boys-no-exponential absolute 3.22e-10 relative 2.98e-09 typical 2.33e-14 count 1000
+exact-rounded absolute 1.66e-17 relative 1.03e-16 typical 3.23e-17 count 1000
+libcint-random-signs absolute 3.18e-17 relative 2.88e-16 typical 4.61e-17 count 1000

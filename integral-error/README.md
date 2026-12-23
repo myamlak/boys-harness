@@ -22,7 +22,7 @@ amount by which the values violate 2x F_n = (2n-1) F_(n-1) - exp(-x).
 | `working_precision.cpp`, `integrals_working_precision.cpp`, `nuclear_working_precision.cpp` | every step in single or in double precision |
 | `hermite_forms.hpp` | the two forms of the Hermite integrals for these programs |
 | `formulas.py` | the identity for the error, the factors and the limits for leaving out the exponential, with mpmath |
-| `truncated_legendre.py` | exact proof of the inequality behind the bound for L up to 100 |
+| `truncated_legendre.py` | exact check of the inequality behind the bound for L up to 100 |
 | `theory.py` | the largest factor of the highest order, and the largest effect of the mismatches |
 | `libint2_table.py` | writes the coefficient table of Libint2 as raw doubles |
 | `codes.hpp` | the ways of computing the Boys function, and the reference |
@@ -36,14 +36,19 @@ amount by which the values violate 2x F_n = (2n-1) F_(n-1) - exp(-x).
 | `efg-near-*`, `efg-far-*` | `run_nuclear.sh`, electric field gradients |
 | `efg-second-near-*`, `efg-second-far-*` | `run_nuclear.sh`, second derivatives of electric field gradients. The last number is the seed |
 | `*-mid-*`, `*-limit-*` | `run_more.sh`, arguments from 11.9 to 31 and from 28.98934 to 31 |
+| `*-limit10.txt`, `*-limit40.txt` | `run_screening.sh`, f shells with other limits for leaving out negligible charge distributions |
 | `working-*`, `eri-working-*`, `efg-working-*` | `run_working.sh`. The last number of `efg-working-*` is the number of derivatives |
 | `formulas-*.txt`, `factors-L.txt` | `formulas.py NAME`, `theory.py L` |
-| `check-nuclear.txt` | `check_nuclear.py`, with the two commands in its header, for l from 2 to 4 |
+| `check-nuclear.txt` | `check_nuclear.py` |
 | `energy-*`, `fitting-*`, `check-energy.txt`, `check-fitting.txt` | `run_energy.sh`. The last part of the name is the argument above which the exponential is left out |
 
 The row `boys-no-exponential` is the asymptotic formula used from x = 31 on, in
-the `limit` files from 28.98934 on. Its results in the `mid` files cover only
+the `*-limit-*` files from 28.98934 on. Its results in the `mid` files cover only
 arguments above 28.98934.
+
+`integrals` and `nuclear` also print two factors for the complete integrals. The error of an integral, relative to the
+largest one of its combination of shells, is at most the highest-order factor times the relative error of the highest
+order plus the mismatch factor times the largest relative mismatch.
 
 ## Run
 
@@ -60,7 +65,7 @@ The energies also need PySCF 2.15.1 and SciPy.
       g++ -std=gnu++20 -O3 -mavx2 -ffp-contract=off -I$BOYS/include $p.cpp $BOYS/src/boys_defaults.cpp -o $p -lquadmath -ldl
     done
     g++ -std=c++20 -O3 -mavx2 -mfma -fopenmp -shared -fPIC energy.cpp -o libenergy.so
-    ./run_errors.sh; ./run_integrals.sh; ./run_nuclear.sh; ./run_more.sh; ./run_working.sh; ./run_energy.sh
+    ./run_errors.sh; ./run_integrals.sh; ./run_nuclear.sh; ./run_more.sh; ./run_screening.sh; ./run_working.sh; ./run_energy.sh
 
 The runs use four processes at a time (`JOBS`). `run_energy.sh` takes about 15 minutes on four cores. Its
 energy changes are below 2e-12 hartree. They are numerical noise and differ from run to run, while the changes of

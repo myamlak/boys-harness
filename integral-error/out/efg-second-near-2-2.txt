@@ -1,5 +1,7 @@
 l 2 derivatives 4 triples 12500 seed 2 from 0 to 11.8998
 amplification largest 248 typical 11.6 count 12500
+highest-order-factor largest 1.62
+mismatch-factor largest 159
 libcint absolute 2.07e-14 relative 8.64e-15 typical 3.83e-16 count 12500
 libint2 absolute 9.05e-14 relative 1.75e-14 typical 5.4e-16 count 12500
 boys-recurrence absolute 4.42e-12 relative 2.34e-14 typical 5.24e-15 count 12500

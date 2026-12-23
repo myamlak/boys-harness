@@ -1,5 +1,7 @@
 l 2 quartets 12000 seed 2 from 0 to 11.8998 largest integral 0.954
 amplification largest 16.7 typical 1.39 count 12000
+highest-order-factor largest 0.875
+mismatch-factor largest 9.82
 libcint absolute 1.06e-16 relative 6.32e-16 typical 7.16e-17 count 12000
 libint2 absolute 3.16e-16 relative 1.65e-15 typical 7.83e-17 count 12000
 boys-recurrence absolute 9.87e-16 relative 1.17e-14 typical 4.04e-16 count 12000

@@ -1,0 +1,10 @@
+l 3 quartets 2000 seed 1 from 0 to 11.8998 largest integral 0.46
+amplification largest 20 typical 1.45 count 2000
+highest-order-factor largest 0.467
+mismatch-factor largest 16.6
+libcint absolute 1.12e-16 relative 7.83e-16 typical 7.07e-17 count 2000
+libint2 absolute 3.52e-16 relative 9.92e-16 typical 7.5e-17 count 2000
+boys-recurrence absolute 5.03e-16 relative 7.77e-15 typical 3.17e-16 count 2000
+boys-separate-fits absolute 4.28e-15 relative 1.45e-14 typical 9.94e-17 count 2000
+exact-rounded absolute 1.28e-16 relative 5.03e-16 typical 3.87e-17 count 2000
+libcint-random-signs absolute 2.47e-15 relative 9.42e-15 typical 8.04e-17 count 2000

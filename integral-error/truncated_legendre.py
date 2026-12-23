@@ -1,8 +1,8 @@
-"""Exact proof of the inequality behind the factor kappa_L.
+"""Exact check of the inequality behind the factor kappa_L.
 
 Keep in the Legendre polynomial P_L only the powers below 2n-L (L/2 < n <= L). On [0, 1] the size of
-this truncated polynomial is at most the size of its own highest coefficient. The program proves this
-for every n and every L from 2 to LMAX in rational arithmetic: top - S and top + S are written in the
+this truncated polynomial is at most the size of its own highest coefficient. This holds for every L. The
+program checks it for every n and every L from 2 to LMAX in rational arithmetic: top - S and top + S are written in the
 Bernstein basis, whose coefficients enclose the values, and [0, 1] is halved until all are >= 0.
 usage: truncated_legendre.py [LMAX]"""
 import sys

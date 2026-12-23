@@ -1,5 +1,7 @@
 l 4 derivatives 2 triples 50000 seed 1 from 31 to 60
 amplification largest 4.89 typical 1.65 count 50000
+highest-order-factor largest 1
+mismatch-factor largest 8.83
 libcint absolute 1.28e-17 relative 4.12e-16 typical 1.12e-16 count 50000
 libint2 absolute 1.31e-17 relative 6.73e-16 typical 1.06e-16 count 50000
 boys-recurrence absolute 1.28e-17 relative 4.7e-16 typical 1.16e-16 count 50000

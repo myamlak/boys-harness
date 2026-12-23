@@ -1,5 +1,7 @@
 x = 28.98934: largest absolute error of orders 0..32 5.000e-14
               E_L 6: 1.33e-06 8: 6.72e-05 10: 1.93e-03 12: 3.51e-02 15: 1.08e+00 16: 1.30e+00
+x = 28: largest absolute error of orders 0..8 1.66e-14, E_L 4: 3.08e-08 6: 2.94e-06 8: 1.38e-04
+x = 13: largest absolute error of orders 0..8 1.78e-07, E_L 4: 7.13e-03 6: 1.51e-01 8: 1.39e+00
 x = 36: relative error of order 8 9.73e-09, in units in the last place 7.805e+07, largest of the lower orders 1.96e-09
         E_L 4: 2.48e-11 8: 3.23e-07
 1e-07  rule 17 + 2.6 L: largest E_L for L = 1..32 8.02e-08

@@ -225,13 +225,45 @@ static V FieldGradientDerivatives(const V &fourth) {
     return out;
 }
 
+// The error of an integral I = sum a_n F_n is at most b |e_L| / F_L + m d, where e_L is the error of the
+// highest order and d the largest relative mismatch. b and m follow from the identity for the error with the
+// asymptotic values G_n.
+struct Factors {
+    double highest = 0, mismatch = 0;
+};
+
+void AddFactors(const std::vector<V> &res, int first, int L, double x, const Q *F, Real largest,
+                Factors &factors) {
+    std::vector<Real> ratio(L + 1); // G_n / F_n
+    Q g = sqrtq(M_PIq / Q(x)) / 2;
+    for (int n = 0; n <= L; ++n) {
+        ratio[n] = Real(g / F[n]);
+        g *= Q(2 * n + 1) / (2 * Q(x));
+    }
+    Real highest = 0, mismatch = 0;
+    for (size_t i = 0; i < res[first].size(); ++i) {
+        Real partial = 0, sum = 0;
+        for (int n = 0; n <= L; ++n) {
+            partial += res[first + n][i] * ratio[n];
+            if (n < L) {
+                sum += fabsl(partial) / ratio[n];
+            }
+        }
+        highest = fmaxl(highest, fabsl(partial) / ratio[L]);
+        mismatch = fmaxl(mismatch, sum);
+    }
+    factors.highest = fmax(factors.highest, double(highest / largest));
+    factors.mismatch = fmax(factors.mismatch, double(mismatch / largest));
+}
+
 int main(int c, char **v) {
-    if (c != 7) {
-        std::puts("nuclear l DERIVATIVES COUNT SEED LOW HIGH");
+    if (c != 7 && c != 8) {
+        std::puts("nuclear l DERIVATIVES COUNT SEED LOW HIGH [LIMIT]");
         return 1;
     }
     const int l = atoi(v[1]), derivatives = atoi(v[2]), count = atoi(v[3]), seed = atoi(v[4]);
-    const double low = atof(v[5]), high = atof(v[6]), bohr = 0.529177210903;
+    // charge distributions with exp(-LIMIT) and less are left out
+    const double low = atof(v[5]), high = atof(v[6]), limit = c == 8 ? atof(v[7]) : 20, bohr = 0.529177210903;
     LoadCodes();
     MakeHarmonics(l);
     std::vector<Sh> sh;
@@ -254,6 +286,7 @@ int main(int c, char **v) {
         }
     }
     std::mt19937_64 g(seed), sign(seed + 1000);
+    Factors factors;
     const int W = 7, L = 2 * l + derivatives;
     const char *nm[W] = {"libcint",
                          "libint2",
@@ -273,7 +306,7 @@ int main(int c, char **v) {
             x2 += std::pow((A.a * A.R[d] + B.a * B.R[d]) / p - C[d], 2);
         }
         const double kab = A.a * B.a / p * (pow(A.R[0] - B.R[0], 2) + pow(A.R[1] - B.R[1], 2));
-        if (p * x2 < low || p * x2 > high || kab > 20) {
+        if (p * x2 < low || p * x2 > high || kab > limit) {
             continue;
         }
         const Pair P = mk(A, B);
@@ -381,6 +414,7 @@ int main(int c, char **v) {
         }
         amplification = fmax(amplification, double(sizes / mx));
         logs += log(double(sizes / mx));
+        AddFactors(res, W + 1, L, xd, F, mx, factors);
         for (int k = 0; k < W; k++) {
             if (res[k + 1].empty()) {
                 continue;
@@ -398,6 +432,8 @@ int main(int c, char **v) {
     }
     printf("l %d derivatives %d triples %d seed %d from %g to %g\n", l, derivatives, count, seed, low, high);
     printf("amplification largest %.3g typical %.3g count %d\n", amplification, exp(logs / count), count);
+    printf("highest-order-factor largest %.3g\n", factors.highest);
+    printf("mismatch-factor largest %.3g\n", factors.mismatch);
     for (int k = 0; k < W; k++) {
         if (used[k]) {
             printf("%s absolute %.3g relative %.3g typical %.3g count %d\n", nm[k], ab[k], re[k],
