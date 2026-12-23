@@ -1,0 +1,8 @@
+l 4 quartets 250 seed 5 from 31 to 60 largest integral 0.194
+amplification largest 1.33 typical 1.03 count 250
+libcint absolute 1.2e-17 relative 2.42e-16 typical 5.22e-17 count 250
+libint2 absolute 2.44e-17 relative 3.59e-16 typical 5.72e-17 count 250
+boys-recurrence absolute 1.2e-17 relative 2.42e-16 typical 5.19e-17 count 250
+boys-no-exponential absolute 3.67e-09 relative 1.98e-08 typical 2.32e-14 count 250
+exact-rounded absolute 9.41e-18 relative 9.52e-17 typical 3.39e-17 count 250
+libcint-random-signs absolute 1.04e-17 relative 2.53e-16 typical 4.99e-17 count 250

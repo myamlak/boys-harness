@@ -1,0 +1,8 @@
+L  2  largest kappa 2.982 at x = 2.3  limit 2
+L  4  largest kappa 15.64 at x = 6.1  limit 8.5
+L  6  largest kappa 75.11 at x = 10.4  limit 41
+L  8  largest kappa 370.7 at x = 15.0  limit 208.4
+L 10  largest kappa 1873 at x = 19.6  limit 1091
+L 12  largest kappa 9772 at x = 24.2  limit 5819
+L 14  largest kappa 5.188e+04 at x = 28.9  limit 3.146e+04
+L 16  largest kappa 2.782e+05 at x = 33.6  limit 1.718e+05

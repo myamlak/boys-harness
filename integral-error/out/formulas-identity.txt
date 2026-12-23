@@ -1,0 +1,4 @@
+L  3  identity 1.5e-41  Legendre form 8.0e-41
+L  6  identity -4.4e-41  Legendre form -6.7e-41
+L 12  identity -1.3e-41  Legendre form -1.3e-39
+L 16  identity -4.3e-41  Legendre form 6.3e-39

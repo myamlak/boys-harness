@@ -1,0 +1,9 @@
+l=3 quartets 4000 xmax 60 identity 2.6e-16
+  3 double usual rounded   largest 5.01e-15 typical 7.88e-16
+  3 double harm rounded    largest 5.01e-15 typical 7.87e-16
+  3 double usual libint2   largest 5.01e-15 typical 7.94e-16
+  3 double harm libint2    largest 5.01e-15 typical 7.89e-16
+  3 double usual libcint   largest 4.88e-15 typical 7.86e-16
+  3 double harm libcint    largest 4.88e-15 typical 7.86e-16
+  3 single usual rounded   largest 2.50e-06 typical 4.90e-07
+  3 single harm rounded    largest 2.50e-06 typical 4.91e-07

@@ -1,0 +1,5 @@
+L 8 arguments 100000 agreement 1.5e-33 kappa 372.8 ratio 2.81
+single usual 3.84e-05
+single legendre 1.55e-06
+double usual 6.58e-14
+double legendre 3.25e-15

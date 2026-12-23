@@ -1,0 +1,8 @@
+l 2 quartets 8000 seed 1 from 31 to 60 largest integral 0.221
+amplification largest 2.04 typical 1.03 count 8000
+libcint absolute 4.01e-17 relative 3.37e-16 typical 5.25e-17 count 8000
+libint2 absolute 5.45e-17 relative 3.69e-16 typical 6.22e-17 count 8000
+boys-recurrence absolute 4.01e-17 relative 3.37e-16 typical 5.37e-17 count 8000
+boys-no-exponential absolute 1.88e-11 relative 1.38e-10 typical 1.82e-15 count 8000
+exact-rounded absolute 1.71e-17 relative 1.18e-16 typical 3.3e-17 count 8000
+libcint-random-signs absolute 3.93e-17 relative 3.12e-16 typical 4.92e-17 count 8000

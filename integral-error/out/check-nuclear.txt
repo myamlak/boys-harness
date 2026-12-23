@@ -1,0 +1,3 @@
+l = 2: largest difference relative to the largest integral 2.5e-07
+l = 3: largest difference relative to the largest integral 1.0e-06
+l = 4: largest difference relative to the largest integral 2.3e-06

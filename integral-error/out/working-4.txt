@@ -1,0 +1,5 @@
+L 4 arguments 100000 agreement 9.7e-34 kappa 15.69 ratio 2.47
+single usual 2.80e-06
+single legendre 9.26e-07
+double usual 4.84e-15
+double legendre 1.47e-15
