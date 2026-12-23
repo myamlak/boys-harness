@@ -1,0 +1,11208 @@
+[
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "494_bus",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "494_bus",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "494_bus",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "adder_dcop_05",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 32,
+  "limit": 16,
+  "kept": [
+   16,
+   0
+  ],
+  "pairs": [
+   16.0,
+   0.0,
+   0.0,
+   13.345
+  ],
+  "random, as pairs": [
+   17.92,
+   0.235,
+   3.04,
+   12.52
+  ],
+  "triples": [
+   16.0,
+   0.0,
+   0.0,
+   21.0
+  ],
+  "random, as triples": [
+   16.12,
+   0.015,
+   0.12,
+   19.81
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "adder_dcop_05",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 32,
+  "limit": 16,
+  "pairs": [
+   16.0,
+   0.0,
+   0.0,
+   13.345
+  ],
+  "random, as pairs": [
+   17.92,
+   0.235,
+   3.04,
+   12.52
+  ],
+  "triples": [
+   16.0,
+   0.0,
+   0.0,
+   21.0
+  ],
+  "random, as triples": [
+   16.12,
+   0.015,
+   0.12,
+   19.81
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "adder_dcop_05",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 32,
+  "limit": 16,
+  "pairs": [
+   16.0,
+   0.0,
+   0.0,
+   13.345
+  ],
+  "random, as pairs": [
+   17.92,
+   0.235,
+   3.04,
+   12.52
+  ],
+  "triples": [
+   16.0,
+   0.0,
+   0.0,
+   21.0
+  ],
+  "random, as triples": [
+   16.12,
+   0.015,
+   0.12,
+   19.81
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "bayer10",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 32,
+  "limit": 32,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "bayer10",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 32,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "bayer10",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 12,
+  "limit": 8,
+  "pairs": [
+   8.0,
+   0.0,
+   0.0,
+   16.015
+  ],
+  "random, as pairs": [
+   8.45,
+   0.16,
+   0.87,
+   13.895
+  ],
+  "triples": [
+   8.0,
+   0.0,
+   0.0,
+   19.675
+  ],
+  "random, as triples": [
+   8.06,
+   0.015,
+   0.06,
+   19.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "bcsstk13",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "bcsstk13",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "bcsstk13",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "bfwa62",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "bfwa62",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "bfwa62",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "c-62",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 48,
+  "limit": 32,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   35.6,
+   0.3,
+   4.4,
+   9.255
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.5,
+   0.05,
+   0.7,
+   19.04
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "c-62",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 56,
+  "limit": 32,
+  "pairs": [
+   40.76,
+   0.365,
+   2.92,
+   7.905
+  ],
+  "random, as pairs": [
+   45.52,
+   0.68,
+   5.04,
+   7.635
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   35.69,
+   0.215,
+   1.51,
+   18.36
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "cryg2500",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 54,
+  "limit": 32,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   31.44,
+   0.14,
+   0.56,
+   11.325
+  ],
+  "random, as pairs": [
+   40.64,
+   0.51,
+   4.56,
+   8.85
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   19.24
+  ],
+  "random, as triples": [
+   34.675,
+   0.175,
+   1.485,
+   18.135
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "cryg2500",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "cryg2500",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 36,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.3
+  ],
+  "random, as pairs": [
+   32.18,
+   0.065,
+   1.74,
+   10.455
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.905
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "hangGlider_2",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 34,
+  "limit": 32,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.09,
+   0.045,
+   1.35,
+   10.435
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.895
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "hangGlider_2",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 40,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   11.145
+  ],
+  "random, as pairs": [
+   32.71,
+   0.2,
+   4.05,
+   10.225
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.04,
+   0.005,
+   0.12,
+   19.5
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "hangGlider_2",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 20,
+  "limit": 16,
+  "pairs": [
+   16.0,
+   0.0,
+   0.0,
+   12.785
+  ],
+  "random, as pairs": [
+   16.02,
+   0.075,
+   0.78,
+   13.13
+  ],
+  "triples": [
+   16.0,
+   0.0,
+   0.0,
+   20.66
+  ],
+  "random, as triples": [
+   15.98,
+   0.005,
+   0.02,
+   19.17
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "impcol_a",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 32,
+  "limit": 32,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "impcol_a",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 32,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "impcol_a",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 32,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "olm1000",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "olm1000",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "olm1000",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "olm500",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "olm500",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "olm500",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "Pd",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "Pd",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "Pd",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "rajat19",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 20,
+  "limit": 16,
+  "kept": [
+   16,
+   0
+  ],
+  "pairs": [
+   16.0,
+   0.0,
+   0.0,
+   13.485
+  ],
+  "random, as pairs": [
+   15.88,
+   0.07,
+   0.72,
+   12.91
+  ],
+  "triples": [
+   16.0,
+   0.0,
+   0.0,
+   22.18
+  ],
+  "random, as triples": [
+   15.98,
+   0.005,
+   0.02,
+   19.6
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "rajat19",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 24,
+  "limit": 16,
+  "pairs": [
+   16.0,
+   0.0,
+   0.0,
+   13.595
+  ],
+  "random, as pairs": [
+   16.94,
+   0.19,
+   1.78,
+   12.41
+  ],
+  "triples": [
+   16.0,
+   0.0,
+   0.0,
+   21.87
+  ],
+  "random, as triples": [
+   16.04,
+   0.005,
+   0.04,
+   19.375
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "rajat19",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 20,
+  "limit": 16,
+  "pairs": [
+   16.0,
+   0.0,
+   0.0,
+   13.485
+  ],
+  "random, as pairs": [
+   15.88,
+   0.07,
+   0.72,
+   12.91
+  ],
+  "triples": [
+   16.0,
+   0.0,
+   0.0,
+   22.18
+  ],
+  "random, as triples": [
+   15.98,
+   0.005,
+   0.02,
+   19.6
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "tumorAntiAngiogenesis_2",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 56,
+  "limit": 32,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   41.0,
+   0.375,
+   3.0,
+   7.875
+  ],
+  "random, as pairs": [
+   44.37,
+   0.565,
+   4.35,
+   8.0
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   37.16,
+   0.25,
+   1.88,
+   17.095
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "tumorAntiAngiogenesis_2",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 56,
+  "limit": 32,
+  "pairs": [
+   41.0,
+   0.375,
+   3.0,
+   7.875
+  ],
+  "random, as pairs": [
+   44.37,
+   0.565,
+   4.35,
+   8.0
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   37.16,
+   0.25,
+   1.88,
+   17.095
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "tumorAntiAngiogenesis_2",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 42,
+  "limit": 32,
+  "pairs": [
+   31.16,
+   0.14,
+   0.84,
+   11.31
+  ],
+  "random, as pairs": [
+   33.01,
+   0.24,
+   4.07,
+   10.51
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   20.07
+  ],
+  "random, as triples": [
+   31.89,
+   0.045,
+   0.43,
+   19.57
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "west0067",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 32,
+  "limit": 32,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "west0067",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 32,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "west0067",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 32,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "west0497",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 32,
+  "limit": 32,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "west0497",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 32,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "west0497",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 32,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "xenon1",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "xenon1",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "xenon1",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "494_bus",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "494_bus",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "494_bus",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "adder_dcop_05",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 32,
+  "limit": 16,
+  "kept": [
+   16,
+   0
+  ],
+  "pairs": [
+   16.0,
+   0.0,
+   0.0,
+   13.345
+  ],
+  "random, as pairs": [
+   17.92,
+   0.235,
+   3.04,
+   12.52
+  ],
+  "triples": [
+   16.0,
+   0.0,
+   0.0,
+   21.0
+  ],
+  "random, as triples": [
+   16.12,
+   0.015,
+   0.12,
+   19.81
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "adder_dcop_05",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 32,
+  "limit": 16,
+  "pairs": [
+   16.0,
+   0.0,
+   0.0,
+   13.345
+  ],
+  "random, as pairs": [
+   17.92,
+   0.235,
+   3.04,
+   12.52
+  ],
+  "triples": [
+   16.0,
+   0.0,
+   0.0,
+   21.0
+  ],
+  "random, as triples": [
+   16.12,
+   0.015,
+   0.12,
+   19.81
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "bayer10",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 12,
+  "limit": 8,
+  "kept": [
+   8,
+   0
+  ],
+  "pairs": [
+   8.0,
+   0.0,
+   0.0,
+   16.015
+  ],
+  "random, as pairs": [
+   8.45,
+   0.16,
+   0.87,
+   13.895
+  ],
+  "triples": [
+   8.0,
+   0.0,
+   0.0,
+   19.675
+  ],
+  "random, as triples": [
+   8.06,
+   0.015,
+   0.06,
+   19.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "bayer10",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 18,
+  "limit": 8,
+  "pairs": [
+   9.86,
+   0.31,
+   0.62,
+   15.31
+  ],
+  "random, as pairs": [
+   10.45,
+   0.495,
+   1.71,
+   14.27
+  ],
+  "triples": [
+   8.0,
+   0.0,
+   0.0,
+   22.06
+  ],
+  "random, as triples": [
+   8.88,
+   0.15,
+   0.32,
+   21.15
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "bcsstk13",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "bcsstk13",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "bcsstk13",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "bfwa62",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "bfwa62",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "bfwa62",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "c-62",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 56,
+  "limit": 32,
+  "pairs": [
+   40.76,
+   0.365,
+   2.92,
+   7.905
+  ],
+  "random, as pairs": [
+   45.52,
+   0.68,
+   5.04,
+   7.635
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   35.69,
+   0.215,
+   1.51,
+   18.36
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "cryg2500",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 36,
+  "limit": 32,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.3
+  ],
+  "random, as pairs": [
+   32.18,
+   0.065,
+   1.74,
+   10.455
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.905
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "cryg2500",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 36,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.3
+  ],
+  "random, as pairs": [
+   32.18,
+   0.065,
+   1.74,
+   10.455
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.905
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "hangGlider_2",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 32,
+  "limit": 32,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "hangGlider_2",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 34,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.09,
+   0.045,
+   1.35,
+   10.435
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.895
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "hangGlider_2",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 16,
+  "limit": 16,
+  "pairs": [
+   16.0,
+   0.0,
+   0.0,
+   12.205
+  ],
+  "random, as pairs": [
+   15.92,
+   0.01,
+   0.08,
+   12.315
+  ],
+  "triples": [
+   16.0,
+   0.0,
+   0.0,
+   20.31
+  ],
+  "random, as triples": [
+   16.0,
+   0.0,
+   0.0,
+   18.07
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "impcol_a",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 32,
+  "limit": 32,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "impcol_a",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 32,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "impcol_a",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 32,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "olm1000",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "olm1000",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "olm1000",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "olm500",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "olm500",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "olm500",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "Pd",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "Pd",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "Pd",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "rajat19",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 14,
+  "limit": 8,
+  "kept": [
+   8,
+   0
+  ],
+  "pairs": [
+   8.0,
+   0.0,
+   0.0,
+   17.215
+  ],
+  "random, as pairs": [
+   8.61,
+   0.22,
+   0.99,
+   14.39
+  ],
+  "triples": [
+   8.0,
+   0.0,
+   0.0,
+   20.86
+  ],
+  "random, as triples": [
+   8.04,
+   0.01,
+   0.04,
+   20.775
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "rajat19",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 20,
+  "limit": 16,
+  "pairs": [
+   16.0,
+   0.0,
+   0.0,
+   13.485
+  ],
+  "random, as pairs": [
+   15.88,
+   0.07,
+   0.72,
+   12.91
+  ],
+  "triples": [
+   16.0,
+   0.0,
+   0.0,
+   22.18
+  ],
+  "random, as triples": [
+   15.98,
+   0.005,
+   0.02,
+   19.6
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "rajat19",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 10,
+  "limit": 8,
+  "pairs": [
+   8.0,
+   0.0,
+   0.0,
+   16.305
+  ],
+  "random, as pairs": [
+   8.015,
+   0.12,
+   0.565,
+   13.905
+  ],
+  "triples": [
+   8.0,
+   0.0,
+   0.0,
+   21.445
+  ],
+  "random, as triples": [
+   8.0,
+   0.0,
+   0.0,
+   20.045
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "tumorAntiAngiogenesis_2",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 45,
+  "limit": 32,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   30.605,
+   0.465,
+   1.395,
+   9.825
+  ],
+  "random, as pairs": [
+   32.17,
+   0.395,
+   3.99,
+   10.285
+  ],
+  "triples": [
+   31.805,
+   0.065,
+   0.195,
+   19.59
+  ],
+  "random, as triples": [
+   30.985,
+   0.125,
+   0.455,
+   19.87
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "tumorAntiAngiogenesis_2",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 56,
+  "limit": 32,
+  "pairs": [
+   41.0,
+   0.375,
+   3.0,
+   7.875
+  ],
+  "random, as pairs": [
+   44.37,
+   0.565,
+   4.35,
+   8.0
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   37.16,
+   0.25,
+   1.88,
+   17.095
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "tumorAntiAngiogenesis_2",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 42,
+  "limit": 32,
+  "pairs": [
+   31.16,
+   0.14,
+   0.84,
+   11.31
+  ],
+  "random, as pairs": [
+   33.01,
+   0.24,
+   4.07,
+   10.51
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   20.07
+  ],
+  "random, as triples": [
+   31.89,
+   0.045,
+   0.43,
+   19.57
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "west0067",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 32,
+  "limit": 32,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "west0067",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 32,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "west0067",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 32,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "west0497",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 32,
+  "limit": 32,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "west0497",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 32,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "west0497",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 32,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.0
+  ],
+  "random, as pairs": [
+   32.0,
+   0.025,
+   0.8,
+   10.29
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.83
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "xenon1",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "xenon1",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "xenon1",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "494_bus",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 3808,
+  "limit": 2048,
+  "kept": [
+   2048,
+   0
+  ],
+  "pairs": [
+   2668.64,
+   0.485,
+   106.4,
+   12.88
+  ],
+  "random, as pairs": [
+   3124.8,
+   0.805,
+   198.08,
+   9.775
+  ],
+  "triples": [
+   2435.68,
+   0.395,
+   73.12,
+   22.605
+  ],
+  "random, as triples": [
+   2581.76,
+   0.565,
+   111.36,
+   27.27
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "494_bus",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 3840,
+  "limit": 2048,
+  "pairs": [
+   2675.2,
+   0.35,
+   89.6,
+   12.64
+  ],
+  "random, as pairs": [
+   3285.44,
+   0.795,
+   191.04,
+   9.215
+  ],
+  "triples": [
+   2576.64,
+   0.295,
+   75.52,
+   22.085
+  ],
+  "random, as triples": [
+   2679.04,
+   0.47,
+   106.24,
+   25.885
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "494_bus",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 988,
+  "limit": 512,
+  "pairs": [
+   486.36,
+   0.17,
+   5.16,
+   37.005
+  ],
+  "random, as pairs": [
+   487.86,
+   0.34,
+   36.3,
+   29.51
+  ],
+  "triples": [
+   501.76,
+   0.04,
+   1.28,
+   41.58
+  ],
+  "random, as triples": [
+   474.55,
+   0.155,
+   5.45,
+   52.345
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "adder_dcop_05",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 1117,
+  "limit": 256,
+  "kept": [
+   255,
+   1
+  ],
+  "pairs": [
+   461.29,
+   0.895,
+   14.87,
+   27.17
+  ],
+  "random, as pairs": [
+   429.435,
+   0.82,
+   63.365,
+   30.79
+  ],
+  "triples": [
+   375.55,
+   0.635,
+   7.17,
+   46.45
+  ],
+  "random, as triples": [
+   343.395,
+   0.505,
+   7.325,
+   62.285
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "adder_dcop_05",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 1264,
+  "limit": 256,
+  "pairs": [
+   482.12,
+   0.945,
+   11.96,
+   27.465
+  ],
+  "random, as pairs": [
+   448.52,
+   0.815,
+   76.28,
+   30.77
+  ],
+  "triples": [
+   406.68,
+   0.63,
+   6.76,
+   47.045
+  ],
+  "random, as triples": [
+   390.46,
+   0.645,
+   11.46,
+   61.54
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "adder_dcop_05",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 238,
+  "limit": 64,
+  "pairs": [
+   72.0,
+   0.21,
+   3.2,
+   88.165
+  ],
+  "random, as pairs": [
+   72.06,
+   0.38,
+   7.78,
+   52.1
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   77.495
+  ],
+  "random, as triples": [
+   66.6,
+   0.06,
+   0.92,
+   79.495
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "bcsstk13",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 1952,
+  "limit": 512,
+  "kept": [
+   512,
+   0
+  ],
+  "pairs": [
+   723.66,
+   0.755,
+   68.66,
+   29.33
+  ],
+  "random, as pairs": [
+   723.275,
+   0.745,
+   133.045,
+   27.435
+  ],
+  "triples": [
+   600.71,
+   0.48,
+   22.65,
+   46.91
+  ],
+  "random, as triples": [
+   610.55,
+   0.515,
+   33.29,
+   62.005
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "bcsstk13",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 2496,
+  "limit": 1024,
+  "pairs": [
+   1060.8,
+   0.285,
+   47.68,
+   21.705
+  ],
+  "random, as pairs": [
+   1161.44,
+   0.48,
+   208.16,
+   20.81
+  ],
+  "triples": [
+   1008.0,
+   0.13,
+   8.32,
+   33.29
+  ],
+  "random, as triples": [
+   942.88,
+   0.145,
+   12.0,
+   47.32
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "bcsstk13",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 575,
+  "limit": 128,
+  "pairs": [
+   140.625,
+   0.305,
+   7.855,
+   64.755
+  ],
+  "random, as pairs": [
+   164.935,
+   0.505,
+   28.825,
+   44.565
+  ],
+  "triples": [
+   127.725,
+   0.05,
+   0.595,
+   70.66
+  ],
+  "random, as triples": [
+   132.95,
+   0.145,
+   3.37,
+   79.61
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "bfwa62",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 4096,
+  "limit": 4096,
+  "kept": [
+   4096,
+   0
+  ],
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "bfwa62",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "bfwa62",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 1024,
+  "limit": 512,
+  "pairs": [
+   512.0,
+   0.0,
+   0.0,
+   33.8
+  ],
+  "random, as pairs": [
+   525.76,
+   0.145,
+   31.04,
+   27.73
+  ],
+  "triples": [
+   512.0,
+   0.0,
+   0.0,
+   41.41
+  ],
+  "random, as triples": [
+   512.0,
+   0.0,
+   0.0,
+   47.02
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "cryg2500",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 2864,
+  "limit": 512,
+  "kept": [
+   512,
+   0
+  ],
+  "pairs": [
+   1166.65,
+   0.985,
+   168.39,
+   26.79
+  ],
+  "random, as pairs": [
+   1333.835,
+   1.0,
+   312.245,
+   21.035
+  ],
+  "triples": [
+   846.69,
+   0.905,
+   46.75,
+   44.27
+  ],
+  "random, as triples": [
+   807.01,
+   0.83,
+   64.67,
+   60.585
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "cryg2500",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 3312,
+  "limit": 1024,
+  "pairs": [
+   2040.24,
+   0.98,
+   89.68,
+   15.84
+  ],
+  "random, as pairs": [
+   2183.84,
+   0.945,
+   258.4,
+   13.625
+  ],
+  "triples": [
+   1914.96,
+   0.9,
+   30.64,
+   26.72
+  ],
+  "random, as triples": [
+   1803.72,
+   0.83,
+   44.6,
+   36.47
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "cryg2500",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 670,
+  "limit": 256,
+  "pairs": [
+   269.48,
+   0.36,
+   13.4,
+   52.335
+  ],
+  "random, as pairs": [
+   276.41,
+   0.475,
+   32.07,
+   36.395
+  ],
+  "triples": [
+   252.08,
+   0.085,
+   1.36,
+   58.215
+  ],
+  "random, as triples": [
+   252.14,
+   0.185,
+   7.38,
+   63.235
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "hangGlider_2",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 928,
+  "limit": 256,
+  "kept": [
+   256,
+   0
+  ],
+  "pairs": [
+   272.01,
+   0.505,
+   19.83,
+   41.165
+  ],
+  "random, as pairs": [
+   286.76,
+   0.65,
+   55.64,
+   37.015
+  ],
+  "triples": [
+   252.96,
+   0.155,
+   3.68,
+   55.71
+  ],
+  "random, as triples": [
+   241.385,
+   0.22,
+   7.895,
+   69.375
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "hangGlider_2",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 1831,
+  "limit": 512,
+  "pairs": [
+   825.96,
+   0.795,
+   58.52,
+   26.105
+  ],
+  "random, as pairs": [
+   843.57,
+   0.89,
+   130.51,
+   23.505
+  ],
+  "triples": [
+   707.3,
+   0.605,
+   36.38,
+   40.09
+  ],
+  "random, as triples": [
+   660.86,
+   0.63,
+   34.18,
+   55.015
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "hangGlider_2",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 220,
+  "limit": 64,
+  "pairs": [
+   64.78,
+   0.165,
+   2.42,
+   95.44
+  ],
+  "random, as pairs": [
+   66.55,
+   0.385,
+   9.53,
+   53.965
+  ],
+  "triples": [
+   61.92,
+   0.0,
+   0.0,
+   78.65
+  ],
+  "random, as triples": [
+   60.86,
+   0.06,
+   0.66,
+   82.465
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "impcol_a",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 1980,
+  "limit": 512,
+  "kept": [
+   1000,
+   24
+  ],
+  "pairs": [
+   757.37,
+   0.73,
+   40.07,
+   26.53
+  ],
+  "random, as pairs": [
+   846.02,
+   0.835,
+   148.54,
+   24.445
+  ],
+  "triples": [
+   759.74,
+   0.605,
+   19.78,
+   41.845
+  ],
+  "random, as triples": [
+   732.44,
+   0.595,
+   25.32,
+   51.665
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "impcol_a",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 2646,
+  "limit": 1024,
+  "pairs": [
+   1388.69,
+   0.705,
+   80.75,
+   19.685
+  ],
+  "random, as pairs": [
+   1532.455,
+   0.77,
+   269.785,
+   17.855
+  ],
+  "triples": [
+   1180.92,
+   0.405,
+   32.52,
+   32.8
+  ],
+  "random, as triples": [
+   1209.35,
+   0.4,
+   45.05,
+   43.415
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "impcol_a",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 662,
+  "limit": 128,
+  "pairs": [
+   205.265,
+   0.76,
+   8.815,
+   54.345
+  ],
+  "random, as pairs": [
+   206.805,
+   0.77,
+   29.355,
+   42.83
+  ],
+  "triples": [
+   186.545,
+   0.55,
+   4.495,
+   64.13
+  ],
+  "random, as triples": [
+   183.73,
+   0.53,
+   4.75,
+   71.56
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "nnc1374",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 521,
+  "limit": 256,
+  "kept": [
+   256,
+   0
+  ],
+  "pairs": [
+   251.755,
+   0.08,
+   4.565,
+   59.02
+  ],
+  "random, as pairs": [
+   255.695,
+   0.135,
+   13.745,
+   37.6
+  ],
+  "triples": [
+   256.0,
+   0.0,
+   0.0,
+   58.06
+  ],
+  "random, as triples": [
+   257.37,
+   0.01,
+   1.19,
+   60.755
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "nnc1374",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 1122,
+  "limit": 256,
+  "pairs": [
+   276.98,
+   0.52,
+   20.62,
+   63.85
+  ],
+  "random, as pairs": [
+   294.25,
+   0.65,
+   44.63,
+   37.67
+  ],
+  "triples": [
+   254.52,
+   0.37,
+   1.48,
+   64.3
+  ],
+  "random, as triples": [
+   250.99,
+   0.425,
+   7.25,
+   68.54
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "nnc1374",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 144,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   118.01
+  ],
+  "random, as pairs": [
+   66.9,
+   0.185,
+   6.06,
+   53.69
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   84.125
+  ],
+  "random, as triples": [
+   64.16,
+   0.005,
+   0.16,
+   78.565
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "olm1000",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 3072,
+  "limit": 2048,
+  "kept": [
+   2048,
+   0
+  ],
+  "pairs": [
+   1995.52,
+   0.4,
+   52.48,
+   14.1
+  ],
+  "random, as pairs": [
+   2104.8,
+   0.525,
+   270.88,
+   14.005
+  ],
+  "triples": [
+   2029.44,
+   0.145,
+   18.56,
+   24.73
+  ],
+  "random, as triples": [
+   1903.36,
+   0.145,
+   26.88,
+   34.695
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "olm1000",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 3840,
+  "limit": 2048,
+  "pairs": [
+   2675.2,
+   0.35,
+   89.6,
+   12.64
+  ],
+  "random, as pairs": [
+   3285.44,
+   0.795,
+   191.04,
+   9.215
+  ],
+  "triples": [
+   2576.64,
+   0.295,
+   75.52,
+   22.085
+  ],
+  "random, as triples": [
+   2679.04,
+   0.47,
+   106.24,
+   25.885
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "olm1000",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 992,
+  "limit": 512,
+  "pairs": [
+   481.76,
+   0.145,
+   4.64,
+   36.23
+  ],
+  "random, as pairs": [
+   492.04,
+   0.33,
+   39.8,
+   29.46
+  ],
+  "triples": [
+   495.04,
+   0.05,
+   1.6,
+   41.85
+  ],
+  "random, as triples": [
+   474.56,
+   0.15,
+   8.0,
+   52.265
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "olm500",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 3008,
+  "limit": 2048,
+  "kept": [
+   2048,
+   0
+  ],
+  "pairs": [
+   1992.96,
+   0.43,
+   55.04,
+   13.4
+  ],
+  "random, as pairs": [
+   2044.0,
+   0.525,
+   244.64,
+   14.435
+  ],
+  "triples": [
+   2026.88,
+   0.165,
+   21.12,
+   24.17
+  ],
+  "random, as triples": [
+   1868.48,
+   0.135,
+   20.8,
+   34.165
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "olm500",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 3840,
+  "limit": 2048,
+  "pairs": [
+   2675.2,
+   0.35,
+   89.6,
+   12.64
+  ],
+  "random, as pairs": [
+   3285.44,
+   0.795,
+   191.04,
+   9.215
+  ],
+  "triples": [
+   2576.64,
+   0.295,
+   75.52,
+   22.085
+  ],
+  "random, as triples": [
+   2679.04,
+   0.47,
+   106.24,
+   25.885
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "olm500",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 992,
+  "limit": 512,
+  "pairs": [
+   481.76,
+   0.145,
+   4.64,
+   36.23
+  ],
+  "random, as pairs": [
+   492.04,
+   0.33,
+   39.8,
+   29.46
+  ],
+  "triples": [
+   495.04,
+   0.05,
+   1.6,
+   41.85
+  ],
+  "random, as triples": [
+   474.56,
+   0.15,
+   8.0,
+   52.265
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "rajat19",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 1272,
+  "limit": 512,
+  "kept": [
+   512,
+   0
+  ],
+  "pairs": [
+   564.92,
+   0.21,
+   18.76,
+   27.28
+  ],
+  "random, as pairs": [
+   608.44,
+   0.585,
+   85.96,
+   25.375
+  ],
+  "triples": [
+   511.88,
+   0.015,
+   0.12,
+   38.805
+  ],
+  "random, as triples": [
+   536.16,
+   0.29,
+   15.52,
+   50.525
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "rajat19",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 1664,
+  "limit": 960,
+  "pairs": [
+   744.64,
+   0.54,
+   43.84,
+   24.675
+  ],
+  "random, as pairs": [
+   759.92,
+   0.685,
+   110.48,
+   24.065
+  ],
+  "triples": [
+   596.96,
+   0.195,
+   12.32,
+   41.835
+  ],
+  "random, as triples": [
+   622.24,
+   0.31,
+   24.16,
+   51.97
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "rajat19",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 328,
+  "limit": 128,
+  "pairs": [
+   126.88,
+   0.18,
+   4.0,
+   69.455
+  ],
+  "random, as pairs": [
+   131.32,
+   0.3,
+   13.0,
+   44.86
+  ],
+  "triples": [
+   124.8,
+   0.0,
+   0.0,
+   67.425
+  ],
+  "random, as triples": [
+   120.56,
+   0.065,
+   2.0,
+   71.9
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "tumorAntiAngiogenesis_2",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 1280,
+  "limit": 512,
+  "kept": [
+   512,
+   0
+  ],
+  "pairs": [
+   567.68,
+   0.295,
+   30.08,
+   27.84
+  ],
+  "random, as pairs": [
+   576.16,
+   0.525,
+   81.76,
+   26.71
+  ],
+  "triples": [
+   505.6,
+   0.0,
+   0.0,
+   40.38
+  ],
+  "random, as triples": [
+   516.0,
+   0.14,
+   13.92,
+   53.875
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "tumorAntiAngiogenesis_2",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 1696,
+  "limit": 512,
+  "pairs": [
+   742.08,
+   0.675,
+   59.2,
+   25.54
+  ],
+  "random, as pairs": [
+   758.32,
+   0.73,
+   110.8,
+   24.605
+  ],
+  "triples": [
+   558.88,
+   0.215,
+   14.56,
+   44.2
+  ],
+  "random, as triples": [
+   613.04,
+   0.35,
+   30.8,
+   54.08
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "tumorAntiAngiogenesis_2",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 384,
+  "limit": 128,
+  "pairs": [
+   126.4,
+   0.26,
+   6.08,
+   67.09
+  ],
+  "random, as pairs": [
+   117.98,
+   0.385,
+   15.14,
+   46.695
+  ],
+  "triples": [
+   120.32,
+   0.0,
+   0.0,
+   71.79
+  ],
+  "random, as triples": [
+   113.68,
+   0.08,
+   1.84,
+   77.36
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "west0067",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 2380,
+  "limit": 1024,
+  "kept": [
+   1024,
+   0
+  ],
+  "pairs": [
+   1130.48,
+   0.34,
+   44.56,
+   16.18
+  ],
+  "random, as pairs": [
+   1262.83,
+   0.74,
+   186.13,
+   19.55
+  ],
+  "triples": [
+   1074.72,
+   0.3,
+   28.64,
+   30.12
+  ],
+  "random, as triples": [
+   1012.79,
+   0.48,
+   39.37,
+   46.845
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "west0067",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 2600,
+  "limit": 1024,
+  "pairs": [
+   1736.64,
+   0.77,
+   50.24,
+   12.895
+  ],
+  "random, as pairs": [
+   1676.28,
+   0.875,
+   164.36,
+   16.53
+  ],
+  "triples": [
+   1618.36,
+   0.645,
+   40.52,
+   25.02
+  ],
+  "random, as triples": [
+   1399.46,
+   0.585,
+   34.14,
+   39.0
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "west0067",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 632,
+  "limit": 128,
+  "pairs": [
+   219.15,
+   0.8,
+   7.41,
+   50.915
+  ],
+  "random, as pairs": [
+   211.66,
+   0.795,
+   28.34,
+   38.975
+  ],
+  "triples": [
+   211.625,
+   0.71,
+   5.335,
+   59.715
+  ],
+  "random, as triples": [
+   190.15,
+   0.575,
+   5.05,
+   70.01
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "west0497",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 1472,
+  "limit": 512,
+  "kept": [
+   512,
+   0
+  ],
+  "pairs": [
+   473.44,
+   0.365,
+   25.76,
+   33.435
+  ],
+  "random, as pairs": [
+   480.04,
+   0.48,
+   76.76,
+   30.445
+  ],
+  "triples": [
+   448.0,
+   0.12,
+   3.84,
+   47.39
+  ],
+  "random, as triples": [
+   427.44,
+   0.195,
+   12.88,
+   60.325
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "west0497",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 2252,
+  "limit": 960,
+  "pairs": [
+   716.28,
+   0.62,
+   63.24,
+   31.31
+  ],
+  "random, as pairs": [
+   870.76,
+   0.83,
+   187.8,
+   25.845
+  ],
+  "triples": [
+   693.48,
+   0.475,
+   31.0,
+   45.82
+  ],
+  "random, as triples": [
+   607.05,
+   0.415,
+   32.95,
+   60.26
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "west0497",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 448,
+  "limit": 128,
+  "pairs": [
+   108.28,
+   0.295,
+   5.32,
+   75.03
+  ],
+  "random, as pairs": [
+   109.24,
+   0.495,
+   17.0,
+   49.14
+  ],
+  "triples": [
+   104.92,
+   0.045,
+   0.36,
+   73.565
+  ],
+  "random, as triples": [
+   99.26,
+   0.11,
+   1.7,
+   80.845
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "494_bus",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 1976,
+  "limit": 1024,
+  "kept": [
+   1024,
+   0
+  ],
+  "pairs": [
+   1008.52,
+   0.08,
+   5.24,
+   24.845
+  ],
+  "random, as pairs": [
+   959.08,
+   0.375,
+   73.24,
+   23.175
+  ],
+  "triples": [
+   1020.4,
+   0.05,
+   3.6,
+   36.64
+  ],
+  "random, as triples": [
+   976.3,
+   0.16,
+   14.42,
+   42.24
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "494_bus",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 3432,
+  "limit": 2048,
+  "pairs": [
+   2147.36,
+   0.53,
+   146.4,
+   15.1
+  ],
+  "random, as pairs": [
+   2405.9,
+   0.68,
+   305.14,
+   12.605
+  ],
+  "triples": [
+   2041.92,
+   0.14,
+   26.56,
+   26.56
+  ],
+  "random, as triples": [
+   2054.76,
+   0.265,
+   80.28,
+   35.16
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "494_bus",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 988,
+  "limit": 512,
+  "pairs": [
+   486.36,
+   0.17,
+   5.16,
+   37.005
+  ],
+  "random, as pairs": [
+   487.86,
+   0.34,
+   36.3,
+   29.51
+  ],
+  "triples": [
+   501.76,
+   0.04,
+   1.28,
+   41.58
+  ],
+  "random, as triples": [
+   474.55,
+   0.155,
+   5.45,
+   52.345
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "adder_dcop_05",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 384,
+  "limit": 128,
+  "kept": [
+   128,
+   0
+  ],
+  "pairs": [
+   122.8,
+   0.205,
+   5.2,
+   73.065
+  ],
+  "random, as pairs": [
+   117.52,
+   0.385,
+   15.92,
+   48.26
+  ],
+  "triples": [
+   112.96,
+   0.0,
+   0.0,
+   71.09
+  ],
+  "random, as triples": [
+   109.6,
+   0.06,
+   1.44,
+   75.485
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "adder_dcop_05",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 512,
+  "limit": 128,
+  "pairs": [
+   143.36,
+   0.16,
+   5.12,
+   62.27
+  ],
+  "random, as pairs": [
+   163.88,
+   0.415,
+   27.16,
+   40.925
+  ],
+  "triples": [
+   128.0,
+   0.0,
+   0.0,
+   63.955
+  ],
+  "random, as triples": [
+   133.0,
+   0.095,
+   3.0,
+   72.91
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "bcsstk13",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 1247,
+  "limit": 256,
+  "kept": [
+   256,
+   0
+  ],
+  "pairs": [
+   438.59,
+   0.745,
+   37.57,
+   34.14
+  ],
+  "random, as pairs": [
+   414.375,
+   0.745,
+   72.665,
+   32.605
+  ],
+  "triples": [
+   328.51,
+   0.365,
+   10.69,
+   53.215
+  ],
+  "random, as triples": [
+   319.435,
+   0.405,
+   15.285,
+   65.555
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "bcsstk13",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 1289,
+  "limit": 256,
+  "pairs": [
+   407.76,
+   0.64,
+   30.0,
+   38.11
+  ],
+  "random, as pairs": [
+   410.89,
+   0.705,
+   65.91,
+   32.015
+  ],
+  "triples": [
+   320.96,
+   0.29,
+   9.28,
+   54.92
+  ],
+  "random, as triples": [
+   335.76,
+   0.395,
+   18.8,
+   64.86
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "bcsstk13",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 424,
+  "limit": 128,
+  "pairs": [
+   142.68,
+   0.365,
+   7.4,
+   73.785
+  ],
+  "random, as pairs": [
+   150.78,
+   0.525,
+   25.06,
+   45.175
+  ],
+  "triples": [
+   125.8,
+   0.115,
+   0.92,
+   72.66
+  ],
+  "random, as triples": [
+   128.19,
+   0.2,
+   3.49,
+   76.275
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "bfwa62",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 2206,
+  "limit": 1024,
+  "kept": [
+   1024,
+   0
+  ],
+  "pairs": [
+   1024.0,
+   0.0,
+   0.0,
+   25.595
+  ],
+  "random, as pairs": [
+   1083.35,
+   0.215,
+   117.29,
+   20.87
+  ],
+  "triples": [
+   1024.0,
+   0.0,
+   0.0,
+   33.875
+  ],
+  "random, as triples": [
+   1023.04,
+   0.02,
+   6.08,
+   39.9
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "bfwa62",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "bfwa62",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 1024,
+  "limit": 512,
+  "pairs": [
+   512.0,
+   0.0,
+   0.0,
+   33.8
+  ],
+  "random, as pairs": [
+   525.76,
+   0.145,
+   31.04,
+   27.73
+  ],
+  "triples": [
+   512.0,
+   0.0,
+   0.0,
+   41.41
+  ],
+  "random, as triples": [
+   512.0,
+   0.0,
+   0.0,
+   47.02
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "cryg2500",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 984,
+  "limit": 124,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   219.915,
+   0.98,
+   57.205,
+   65.36
+  ],
+  "random, as pairs": [
+   190.875,
+   0.91,
+   58.405,
+   47.63
+  ],
+  "triples": [
+   112.42,
+   0.595,
+   12.22,
+   94.855
+  ],
+  "random, as triples": [
+   97.68,
+   0.605,
+   9.52,
+   99.475
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "cryg2500",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 1312,
+  "limit": 256,
+  "pairs": [
+   488.88,
+   0.89,
+   29.52,
+   44.895
+  ],
+  "random, as pairs": [
+   499.26,
+   0.9,
+   80.26,
+   31.46
+  ],
+  "triples": [
+   446.4,
+   0.79,
+   9.28,
+   47.065
+  ],
+  "random, as triples": [
+   434.32,
+   0.73,
+   18.8,
+   59.985
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "hangGlider_2",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 424,
+  "limit": 128,
+  "kept": [
+   128,
+   0
+  ],
+  "pairs": [
+   127.96,
+   0.185,
+   4.52,
+   65.99
+  ],
+  "random, as pairs": [
+   134.71,
+   0.35,
+   20.17,
+   45.19
+  ],
+  "triples": [
+   126.72,
+   0.0,
+   0.0,
+   64.755
+  ],
+  "random, as triples": [
+   123.96,
+   0.04,
+   1.16,
+   73.17
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "hangGlider_2",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 464,
+  "limit": 128,
+  "pairs": [
+   136.1,
+   0.38,
+   7.9,
+   61.795
+  ],
+  "random, as pairs": [
+   149.58,
+   0.53,
+   29.3,
+   44.845
+  ],
+  "triples": [
+   123.44,
+   0.09,
+   0.72,
+   69.335
+  ],
+  "random, as triples": [
+   125.39,
+   0.155,
+   2.29,
+   76.545
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "hangGlider_2",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 152,
+  "limit": 64,
+  "pairs": [
+   62.12,
+   0.21,
+   2.28,
+   102.33
+  ],
+  "random, as pairs": [
+   61.1,
+   0.335,
+   5.06,
+   52.08
+  ],
+  "triples": [
+   62.24,
+   0.0,
+   0.0,
+   78.875
+  ],
+  "random, as triples": [
+   59.74,
+   0.045,
+   0.58,
+   80.045
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "impcol_a",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 1320,
+  "limit": 256,
+  "kept": [
+   500,
+   12
+  ],
+  "pairs": [
+   393.2,
+   0.745,
+   16.4,
+   41.555
+  ],
+  "random, as pairs": [
+   414.18,
+   0.83,
+   63.9,
+   33.15
+  ],
+  "triples": [
+   376.5,
+   0.57,
+   6.86,
+   50.995
+  ],
+  "random, as triples": [
+   362.46,
+   0.54,
+   10.02,
+   65.125
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "impcol_a",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 1380,
+  "limit": 256,
+  "pairs": [
+   400.82,
+   0.74,
+   19.66,
+   41.06
+  ],
+  "random, as pairs": [
+   421.51,
+   0.86,
+   85.37,
+   33.21
+  ],
+  "triples": [
+   383.04,
+   0.615,
+   8.0,
+   52.26
+  ],
+  "random, as triples": [
+   362.6,
+   0.56,
+   9.88,
+   64.635
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "impcol_a",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 658,
+  "limit": 128,
+  "pairs": [
+   204.45,
+   0.76,
+   9.95,
+   55.475
+  ],
+  "random, as pairs": [
+   200.15,
+   0.75,
+   30.57,
+   41.62
+  ],
+  "triples": [
+   170.71,
+   0.515,
+   4.65,
+   65.4
+  ],
+  "random, as triples": [
+   165.155,
+   0.435,
+   5.405,
+   75.645
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "olm1000",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 1984,
+  "limit": 1024,
+  "kept": [
+   1024,
+   0
+  ],
+  "pairs": [
+   1009.6,
+   0.105,
+   6.72,
+   24.67
+  ],
+  "random, as pairs": [
+   981.28,
+   0.375,
+   83.68,
+   23.385
+  ],
+  "triples": [
+   1019.52,
+   0.07,
+   4.48,
+   36.32
+  ],
+  "random, as triples": [
+   968.8,
+   0.15,
+   14.24,
+   42.245
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "olm1000",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 3840,
+  "limit": 2048,
+  "pairs": [
+   2675.2,
+   0.35,
+   89.6,
+   12.64
+  ],
+  "random, as pairs": [
+   3285.44,
+   0.795,
+   191.04,
+   9.215
+  ],
+  "triples": [
+   2576.64,
+   0.295,
+   75.52,
+   22.085
+  ],
+  "random, as triples": [
+   2679.04,
+   0.47,
+   106.24,
+   25.885
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "olm1000",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 992,
+  "limit": 512,
+  "pairs": [
+   481.76,
+   0.145,
+   4.64,
+   36.23
+  ],
+  "random, as pairs": [
+   492.04,
+   0.33,
+   39.8,
+   29.46
+  ],
+  "triples": [
+   495.04,
+   0.05,
+   1.6,
+   41.85
+  ],
+  "random, as triples": [
+   474.56,
+   0.15,
+   8.0,
+   52.265
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "olm500",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 1984,
+  "limit": 1024,
+  "kept": [
+   1024,
+   0
+  ],
+  "pairs": [
+   1009.6,
+   0.105,
+   6.72,
+   24.67
+  ],
+  "random, as pairs": [
+   981.28,
+   0.375,
+   83.68,
+   23.385
+  ],
+  "triples": [
+   1019.52,
+   0.07,
+   4.48,
+   36.32
+  ],
+  "random, as triples": [
+   968.8,
+   0.15,
+   14.24,
+   42.245
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "olm500",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 3840,
+  "limit": 2048,
+  "pairs": [
+   2675.2,
+   0.35,
+   89.6,
+   12.64
+  ],
+  "random, as pairs": [
+   3285.44,
+   0.795,
+   191.04,
+   9.215
+  ],
+  "triples": [
+   2576.64,
+   0.295,
+   75.52,
+   22.085
+  ],
+  "random, as triples": [
+   2679.04,
+   0.47,
+   106.24,
+   25.885
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "olm500",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 992,
+  "limit": 512,
+  "pairs": [
+   481.76,
+   0.145,
+   4.64,
+   36.23
+  ],
+  "random, as pairs": [
+   492.04,
+   0.33,
+   39.8,
+   29.46
+  ],
+  "triples": [
+   495.04,
+   0.05,
+   1.6,
+   41.85
+  ],
+  "random, as triples": [
+   474.56,
+   0.15,
+   8.0,
+   52.265
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "rajat19",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 640,
+  "limit": 256,
+  "kept": [
+   256,
+   0
+  ],
+  "pairs": [
+   258.72,
+   0.185,
+   10.08,
+   51.135
+  ],
+  "random, as pairs": [
+   257.32,
+   0.36,
+   26.52,
+   35.99
+  ],
+  "triples": [
+   253.44,
+   0.0,
+   0.0,
+   53.59
+  ],
+  "random, as triples": [
+   244.4,
+   0.065,
+   3.92,
+   61.205
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "rajat19",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 696,
+  "limit": 256,
+  "pairs": [
+   255.28,
+   0.17,
+   8.4,
+   50.455
+  ],
+  "random, as pairs": [
+   259.24,
+   0.365,
+   29.4,
+   36.42
+  ],
+  "triples": [
+   254.08,
+   0.0,
+   0.0,
+   54.07
+  ],
+  "random, as triples": [
+   248.4,
+   0.1,
+   6.32,
+   61.865
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "rajat19",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 188,
+  "limit": 64,
+  "pairs": [
+   71.38,
+   0.235,
+   3.5,
+   92.21
+  ],
+  "random, as pairs": [
+   73.645,
+   0.345,
+   7.155,
+   50.345
+  ],
+  "triples": [
+   63.2,
+   0.0,
+   0.0,
+   76.27
+  ],
+  "random, as triples": [
+   64.86,
+   0.08,
+   1.22,
+   80.495
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "tumorAntiAngiogenesis_2",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 768,
+  "limit": 256,
+  "kept": [
+   256,
+   0
+  ],
+  "pairs": [
+   250.88,
+   0.21,
+   8.96,
+   50.695
+  ],
+  "random, as pairs": [
+   251.84,
+   0.53,
+   41.92,
+   37.84
+  ],
+  "triples": [
+   243.2,
+   0.0,
+   0.0,
+   58.66
+  ],
+  "random, as triples": [
+   231.8,
+   0.11,
+   5.64,
+   68.31
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "tumorAntiAngiogenesis_2",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 1336,
+  "limit": 512,
+  "pairs": [
+   592.99,
+   0.525,
+   36.77,
+   29.23
+  ],
+  "random, as pairs": [
+   572.75,
+   0.77,
+   90.29,
+   27.725
+  ],
+  "triples": [
+   507.66,
+   0.445,
+   1.78,
+   41.385
+  ],
+  "random, as triples": [
+   514.75,
+   0.465,
+   13.89,
+   56.06
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "tumorAntiAngiogenesis_2",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 384,
+  "limit": 128,
+  "pairs": [
+   126.4,
+   0.26,
+   6.08,
+   67.09
+  ],
+  "random, as pairs": [
+   117.98,
+   0.385,
+   15.14,
+   46.695
+  ],
+  "triples": [
+   120.32,
+   0.0,
+   0.0,
+   71.79
+  ],
+  "random, as triples": [
+   113.68,
+   0.08,
+   1.84,
+   77.36
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "west0067",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 1548,
+  "limit": 508,
+  "kept": [
+   256,
+   0
+  ],
+  "pairs": [
+   492.98,
+   0.95,
+   15.18,
+   31.905
+  ],
+  "random, as pairs": [
+   473.62,
+   0.93,
+   65.26,
+   31.48
+  ],
+  "triples": [
+   468.11,
+   0.875,
+   9.33,
+   46.31
+  ],
+  "random, as triples": [
+   419.24,
+   0.74,
+   10.2,
+   59.65
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "west0067",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 2528,
+  "limit": 1024,
+  "pairs": [
+   1581.92,
+   0.665,
+   59.04,
+   13.535
+  ],
+  "random, as pairs": [
+   1592.3,
+   0.815,
+   171.54,
+   16.675
+  ],
+  "triples": [
+   1365.28,
+   0.475,
+   37.6,
+   27.505
+  ],
+  "random, as triples": [
+   1293.28,
+   0.66,
+   45.6,
+   40.01
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "west0067",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 630,
+  "limit": 128,
+  "pairs": [
+   213.83,
+   0.785,
+   8.25,
+   50.22
+  ],
+  "random, as pairs": [
+   208.41,
+   0.785,
+   33.83,
+   39.56
+  ],
+  "triples": [
+   198.855,
+   0.64,
+   5.945,
+   60.74
+  ],
+  "random, as triples": [
+   180.26,
+   0.525,
+   5.34,
+   71.87
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "west0497",
+  "set": "first",
+  "tol": 1e-06,
+  "accurate": 896,
+  "limit": 256,
+  "kept": [
+   128,
+   0
+  ],
+  "pairs": [
+   223.08,
+   0.34,
+   12.12,
+   48.73
+  ],
+  "random, as pairs": [
+   248.6,
+   0.46,
+   47.08,
+   39.13
+  ],
+  "triples": [
+   216.72,
+   0.055,
+   0.88,
+   61.26
+  ],
+  "random, as triples": [
+   190.4,
+   0.085,
+   3.52,
+   74.765
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "west0497",
+  "set": "first",
+  "tol": 0.001,
+  "accurate": 896,
+  "limit": 256,
+  "pairs": [
+   223.08,
+   0.34,
+   12.12,
+   48.73
+  ],
+  "random, as pairs": [
+   248.6,
+   0.46,
+   47.08,
+   39.13
+  ],
+  "triples": [
+   216.72,
+   0.055,
+   0.88,
+   61.26
+  ],
+  "random, as triples": [
+   190.4,
+   0.085,
+   3.52,
+   74.765
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "west0497",
+  "set": "first",
+  "tol": 1e-09,
+  "accurate": 442,
+  "limit": 128,
+  "pairs": [
+   109.615,
+   0.345,
+   5.265,
+   73.045
+  ],
+  "random, as pairs": [
+   113.485,
+   0.59,
+   20.435,
+   48.865
+  ],
+  "triples": [
+   107.09,
+   0.095,
+   0.43,
+   73.785
+  ],
+  "random, as triples": [
+   97.31,
+   0.14,
+   1.73,
+   81.17
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "airfoil",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "airfoil",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "airfoil",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "airfoil_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "airfoil_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "airfoil_scaled",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "bar",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "bar",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "bar",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "bar_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "bar_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "bar_scaled",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "g20",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "g20",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "g20",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "g20_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "g20_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "g20_scaled",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "knot",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "knot",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "knot",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "knot_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "knot_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "knot_scaled",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "local_galerkin",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "local_galerkin",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "local_galerkin",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "local_galerkin_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "local_galerkin_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "local_galerkin_scaled",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "recirc_flow",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "recirc_flow",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "recirc_flow",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "recirc_flow_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "recirc_flow_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "recirc_flow_scaled",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 40,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.375
+  ],
+  "random, as pairs": [
+   31.22,
+   0.15,
+   3.02,
+   10.17
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   30.6,
+   0.005,
+   0.12,
+   18.865
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "unit_cube",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "unit_cube",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "unit_cube",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "unit_cube_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "unit_cube_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "backward",
+  "name": "unit_cube_scaled",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "airfoil",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "airfoil",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "airfoil",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "airfoil_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "airfoil_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "bar",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "bar",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "bar",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "bar_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "g20",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "g20",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "g20",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "g20_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "g20_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "knot",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "knot",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "knot",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "knot_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 54,
+  "limit": 54,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   45.64,
+   0.62,
+   6.2,
+   7.14
+  ],
+  "random, as pairs": [
+   40.775,
+   0.49,
+   4.505,
+   8.635
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   36.115,
+   0.235,
+   2.205,
+   17.635
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "knot_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "local_galerkin",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "local_galerkin",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "local_galerkin",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "local_galerkin_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "recirc_flow",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "recirc_flow",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "recirc_flow",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "recirc_flow_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 40,
+  "limit": 32,
+  "kept": [
+   32,
+   0
+  ],
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.375
+  ],
+  "random, as pairs": [
+   31.22,
+   0.15,
+   3.02,
+   10.17
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   30.6,
+   0.005,
+   0.12,
+   18.865
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "recirc_flow_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 40,
+  "limit": 32,
+  "pairs": [
+   32.0,
+   0.0,
+   0.0,
+   9.375
+  ],
+  "random, as pairs": [
+   31.22,
+   0.15,
+   3.02,
+   10.17
+  ],
+  "triples": [
+   32.0,
+   0.0,
+   0.0,
+   18.0
+  ],
+  "random, as triples": [
+   30.6,
+   0.005,
+   0.12,
+   18.865
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "unit_cube",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "unit_cube",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "unit_cube",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "unit_cube_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 64,
+  "limit": 64,
+  "kept": [
+   64,
+   0
+  ],
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "PARDISO",
+  "measure": "forward",
+  "name": "unit_cube_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 64,
+  "limit": 64,
+  "pairs": [
+   64.0,
+   0.0,
+   0.0,
+   6.0
+  ],
+  "random, as pairs": [
+   64.0,
+   0.0,
+   0.0,
+   5.79
+  ],
+  "triples": [
+   64.0,
+   0.0,
+   0.0,
+   12.0
+  ],
+  "random, as triples": [
+   64.0,
+   0.0,
+   0.0,
+   10.915
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "airfoil",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 4096,
+  "limit": 4096,
+  "kept": [
+   4096,
+   0
+  ],
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "airfoil",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "airfoil",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 1024,
+  "limit": 512,
+  "pairs": [
+   512.0,
+   0.0,
+   0.0,
+   33.8
+  ],
+  "random, as pairs": [
+   525.76,
+   0.145,
+   31.04,
+   27.73
+  ],
+  "triples": [
+   512.0,
+   0.0,
+   0.0,
+   41.41
+  ],
+  "random, as triples": [
+   512.0,
+   0.0,
+   0.0,
+   47.02
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "airfoil_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 1194,
+  "limit": 512,
+  "kept": [
+   512,
+   0
+  ],
+  "pairs": [
+   508.015,
+   0.25,
+   20.625,
+   29.31
+  ],
+  "random, as pairs": [
+   519.205,
+   0.365,
+   56.155,
+   28.92
+  ],
+  "triples": [
+   501.09,
+   0.075,
+   3.23,
+   40.84
+  ],
+  "random, as triples": [
+   501.65,
+   0.105,
+   8.43,
+   50.955
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "airfoil_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 1442,
+  "limit": 512,
+  "pairs": [
+   592.58,
+   0.435,
+   38.46,
+   28.865
+  ],
+  "random, as pairs": [
+   645.33,
+   0.705,
+   100.91,
+   26.12
+  ],
+  "triples": [
+   507.205,
+   0.305,
+   3.515,
+   41.62
+  ],
+  "random, as triples": [
+   545.665,
+   0.34,
+   18.815,
+   55.49
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "airfoil_scaled",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 379,
+  "limit": 128,
+  "pairs": [
+   125.615,
+   0.085,
+   1.425,
+   76.835
+  ],
+  "random, as pairs": [
+   126.695,
+   0.38,
+   14.745,
+   46.57
+  ],
+  "triples": [
+   124.08,
+   0.06,
+   0.08,
+   72.03
+  ],
+  "random, as triples": [
+   120.375,
+   0.105,
+   0.425,
+   74.375
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "bar",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 4096,
+  "limit": 4096,
+  "kept": [
+   4096,
+   0
+  ],
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "bar",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "bar",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 1024,
+  "limit": 512,
+  "pairs": [
+   512.0,
+   0.0,
+   0.0,
+   33.8
+  ],
+  "random, as pairs": [
+   525.76,
+   0.145,
+   31.04,
+   27.73
+  ],
+  "triples": [
+   512.0,
+   0.0,
+   0.0,
+   41.41
+  ],
+  "random, as triples": [
+   512.0,
+   0.0,
+   0.0,
+   47.02
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "bar_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 1411,
+  "limit": 976,
+  "kept": [
+   512,
+   0
+  ],
+  "pairs": [
+   713.19,
+   0.575,
+   31.77,
+   30.13
+  ],
+  "random, as pairs": [
+   710.945,
+   0.75,
+   75.615,
+   25.72
+  ],
+  "triples": [
+   683.445,
+   0.485,
+   20.555,
+   38.015
+  ],
+  "random, as triples": [
+   645.755,
+   0.46,
+   22.405,
+   50.9
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "bar_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 1648,
+  "limit": 1024,
+  "pairs": [
+   1032.42,
+   0.235,
+   41.5,
+   21.425
+  ],
+  "random, as pairs": [
+   1020.34,
+   0.39,
+   108.62,
+   21.045
+  ],
+  "triples": [
+   1016.8,
+   0.09,
+   7.2,
+   33.31
+  ],
+  "random, as triples": [
+   956.19,
+   0.155,
+   16.61,
+   42.38
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "bar_scaled",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 374,
+  "limit": 128,
+  "pairs": [
+   123.915,
+   0.11,
+   1.525,
+   76.72
+  ],
+  "random, as pairs": [
+   131.435,
+   0.28,
+   17.205,
+   45.28
+  ],
+  "triples": [
+   126.22,
+   0.02,
+   0.02,
+   68.935
+  ],
+  "random, as triples": [
+   125.29,
+   0.04,
+   0.47,
+   72.89
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "g20",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 4096,
+  "limit": 4096,
+  "kept": [
+   4096,
+   0
+  ],
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "g20",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "g20",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 1024,
+  "limit": 512,
+  "pairs": [
+   512.0,
+   0.0,
+   0.0,
+   33.8
+  ],
+  "random, as pairs": [
+   525.76,
+   0.145,
+   31.04,
+   27.73
+  ],
+  "triples": [
+   512.0,
+   0.0,
+   0.0,
+   41.41
+  ],
+  "random, as triples": [
+   512.0,
+   0.0,
+   0.0,
+   47.02
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "g20_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 1146,
+  "limit": 512,
+  "kept": [
+   512,
+   0
+  ],
+  "pairs": [
+   491.53,
+   0.135,
+   8.31,
+   30.355
+  ],
+  "random, as pairs": [
+   503.755,
+   0.315,
+   49.205,
+   28.685
+  ],
+  "triples": [
+   509.41,
+   0.005,
+   0.03,
+   39.545
+  ],
+  "random, as triples": [
+   499.56,
+   0.035,
+   3.48,
+   52.435
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "g20_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 1356,
+  "limit": 512,
+  "pairs": [
+   567.52,
+   0.335,
+   34.08,
+   30.65
+  ],
+  "random, as pairs": [
+   613.87,
+   0.485,
+   76.05,
+   27.17
+  ],
+  "triples": [
+   508.88,
+   0.06,
+   1.84,
+   41.005
+  ],
+  "random, as triples": [
+   526.06,
+   0.185,
+   19.22,
+   52.36
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "g20_scaled",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 379,
+  "limit": 128,
+  "pairs": [
+   124.96,
+   0.09,
+   1.76,
+   75.985
+  ],
+  "random, as pairs": [
+   125.04,
+   0.32,
+   12.4,
+   45.99
+  ],
+  "triples": [
+   124.07,
+   0.06,
+   0.09,
+   70.935
+  ],
+  "random, as triples": [
+   123.69,
+   0.05,
+   0.47,
+   74.625
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "knot",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 4096,
+  "limit": 4096,
+  "kept": [
+   4096,
+   0
+  ],
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "knot",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "knot",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 1024,
+  "limit": 512,
+  "pairs": [
+   512.0,
+   0.0,
+   0.0,
+   33.8
+  ],
+  "random, as pairs": [
+   525.76,
+   0.145,
+   31.04,
+   27.73
+  ],
+  "triples": [
+   512.0,
+   0.0,
+   0.0,
+   41.41
+  ],
+  "random, as triples": [
+   512.0,
+   0.0,
+   0.0,
+   47.02
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "knot_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 1192,
+  "limit": 512,
+  "kept": [
+   512,
+   0
+  ],
+  "pairs": [
+   510.335,
+   0.215,
+   18.945,
+   29.93
+  ],
+  "random, as pairs": [
+   538.1,
+   0.42,
+   73.1,
+   29.155
+  ],
+  "triples": [
+   504.3,
+   0.07,
+   2.58,
+   41.98
+  ],
+  "random, as triples": [
+   487.785,
+   0.145,
+   6.295,
+   54.045
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "knot_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 1480,
+  "limit": 920,
+  "pairs": [
+   618.52,
+   0.555,
+   49.64,
+   30.21
+  ],
+  "random, as pairs": [
+   700.97,
+   0.765,
+   123.35,
+   26.315
+  ],
+  "triples": [
+   512.42,
+   0.39,
+   9.82,
+   41.66
+  ],
+  "random, as triples": [
+   542.42,
+   0.395,
+   20.78,
+   57.16
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "knot_scaled",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 382,
+  "limit": 128,
+  "pairs": [
+   123.135,
+   0.125,
+   1.665,
+   77.015
+  ],
+  "random, as pairs": [
+   129.875,
+   0.395,
+   20.205,
+   46.045
+  ],
+  "triples": [
+   125.42,
+   0.02,
+   0.02,
+   71.1
+  ],
+  "random, as triples": [
+   119.605,
+   0.095,
+   1.035,
+   72.94
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "local_galerkin",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 4096,
+  "limit": 4096,
+  "kept": [
+   4096,
+   0
+  ],
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "local_galerkin",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "local_galerkin",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 768,
+  "limit": 512,
+  "pairs": [
+   492.8,
+   0.0,
+   0.0,
+   31.035
+  ],
+  "random, as pairs": [
+   474.24,
+   0.09,
+   19.84,
+   28.005
+  ],
+  "triples": [
+   486.4,
+   0.0,
+   0.0,
+   43.53
+  ],
+  "random, as triples": [
+   466.24,
+   0.01,
+   0.96,
+   46.745
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "local_galerkin_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 1556,
+  "limit": 1024,
+  "kept": [
+   1024,
+   0
+  ],
+  "pairs": [
+   991.155,
+   0.115,
+   14.925,
+   22.34
+  ],
+  "random, as pairs": [
+   983.175,
+   0.285,
+   86.905,
+   22.295
+  ],
+  "triples": [
+   1021.24,
+   0.02,
+   2.76,
+   31.585
+  ],
+  "random, as triples": [
+   996.66,
+   0.06,
+   5.58,
+   40.185
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "local_galerkin_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 1656,
+  "limit": 1024,
+  "pairs": [
+   1040.44,
+   0.265,
+   47.56,
+   21.32
+  ],
+  "random, as pairs": [
+   1041.12,
+   0.43,
+   118.56,
+   20.455
+  ],
+  "triples": [
+   1016.44,
+   0.105,
+   7.56,
+   33.385
+  ],
+  "random, as triples": [
+   951.4,
+   0.21,
+   18.84,
+   42.205
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "local_galerkin_scaled",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 380,
+  "limit": 128,
+  "pairs": [
+   123.72,
+   0.085,
+   1.72,
+   75.285
+  ],
+  "random, as pairs": [
+   129.45,
+   0.325,
+   19.51,
+   45.8
+  ],
+  "triples": [
+   124.1,
+   0.015,
+   0.06,
+   70.03
+  ],
+  "random, as triples": [
+   122.4,
+   0.03,
+   0.64,
+   73.46
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "recirc_flow",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 4096,
+  "limit": 4096,
+  "kept": [
+   4096,
+   0
+  ],
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "recirc_flow",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "recirc_flow",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 1024,
+  "limit": 512,
+  "pairs": [
+   512.0,
+   0.0,
+   0.0,
+   33.8
+  ],
+  "random, as pairs": [
+   525.76,
+   0.145,
+   31.04,
+   27.73
+  ],
+  "triples": [
+   512.0,
+   0.0,
+   0.0,
+   41.41
+  ],
+  "random, as triples": [
+   512.0,
+   0.0,
+   0.0,
+   47.02
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "recirc_flow_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 1208,
+  "limit": 512,
+  "kept": [
+   512,
+   0
+  ],
+  "pairs": [
+   522.04,
+   0.25,
+   21.96,
+   29.975
+  ],
+  "random, as pairs": [
+   536.985,
+   0.465,
+   81.895,
+   28.27
+  ],
+  "triples": [
+   500.71,
+   0.11,
+   3.61,
+   40.75
+  ],
+  "random, as triples": [
+   493.445,
+   0.165,
+   10.875,
+   53.115
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "recirc_flow_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 1640,
+  "limit": 1024,
+  "pairs": [
+   1006.96,
+   0.24,
+   41.36,
+   21.405
+  ],
+  "random, as pairs": [
+   1024.48,
+   0.415,
+   122.4,
+   20.845
+  ],
+  "triples": [
+   1018.72,
+   0.06,
+   5.28,
+   34.355
+  ],
+  "random, as triples": [
+   956.17,
+   0.145,
+   16.63,
+   42.105
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "recirc_flow_scaled",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 380,
+  "limit": 128,
+  "pairs": [
+   124.32,
+   0.065,
+   1.12,
+   76.75
+  ],
+  "random, as pairs": [
+   129.22,
+   0.36,
+   22.14,
+   45.885
+  ],
+  "triples": [
+   125.12,
+   0.0,
+   0.0,
+   71.15
+  ],
+  "random, as triples": [
+   122.14,
+   0.03,
+   0.74,
+   72.915
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "unit_cube",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 4096,
+  "limit": 4096,
+  "kept": [
+   4096,
+   0
+  ],
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "unit_cube",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "unit_cube",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 1024,
+  "limit": 512,
+  "pairs": [
+   512.0,
+   0.0,
+   0.0,
+   33.8
+  ],
+  "random, as pairs": [
+   525.76,
+   0.145,
+   31.04,
+   27.73
+  ],
+  "triples": [
+   512.0,
+   0.0,
+   0.0,
+   41.41
+  ],
+  "random, as triples": [
+   512.0,
+   0.0,
+   0.0,
+   47.02
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "unit_cube_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 1248,
+  "limit": 512,
+  "kept": [
+   512,
+   0
+  ],
+  "pairs": [
+   518.56,
+   0.285,
+   17.76,
+   29.56
+  ],
+  "random, as pairs": [
+   556.92,
+   0.475,
+   78.6,
+   29.02
+  ],
+  "triples": [
+   503.36,
+   0.29,
+   6.08,
+   41.265
+  ],
+  "random, as triples": [
+   492.24,
+   0.265,
+   13.36,
+   51.86
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "unit_cube_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 1648,
+  "limit": 1024,
+  "pairs": [
+   1029.04,
+   0.26,
+   46.16,
+   21.36
+  ],
+  "random, as pairs": [
+   1028.36,
+   0.41,
+   118.52,
+   20.63
+  ],
+  "triples": [
+   1017.2,
+   0.085,
+   6.8,
+   33.435
+  ],
+  "random, as triples": [
+   959.9,
+   0.185,
+   19.3,
+   41.68
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "backward",
+  "name": "unit_cube_scaled",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 420,
+  "limit": 128,
+  "pairs": [
+   131.19,
+   0.41,
+   6.41,
+   78.025
+  ],
+  "random, as pairs": [
+   132.0,
+   0.47,
+   13.92,
+   46.12
+  ],
+  "triples": [
+   124.6,
+   0.21,
+   0.84,
+   71.325
+  ],
+  "random, as triples": [
+   122.6,
+   0.235,
+   2.84,
+   74.71
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "airfoil",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 4096,
+  "limit": 4096,
+  "kept": [
+   4096,
+   0
+  ],
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "airfoil",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "airfoil",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 1024,
+  "limit": 512,
+  "pairs": [
+   512.0,
+   0.0,
+   0.0,
+   33.8
+  ],
+  "random, as pairs": [
+   525.76,
+   0.145,
+   31.04,
+   27.73
+  ],
+  "triples": [
+   512.0,
+   0.0,
+   0.0,
+   41.41
+  ],
+  "random, as triples": [
+   512.0,
+   0.0,
+   0.0,
+   47.02
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "airfoil_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 732,
+  "limit": 256,
+  "kept": [
+   256,
+   0
+  ],
+  "pairs": [
+   252.3,
+   0.38,
+   4.98,
+   53.425
+  ],
+  "random, as pairs": [
+   250.32,
+   0.575,
+   30.64,
+   38.035
+  ],
+  "triples": [
+   247.075,
+   0.34,
+   1.885,
+   59.215
+  ],
+  "random, as triples": [
+   241.225,
+   0.29,
+   2.295,
+   66.29
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "airfoil_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 765,
+  "limit": 256,
+  "pairs": [
+   247.675,
+   0.105,
+   3.845,
+   54.355
+  ],
+  "random, as pairs": [
+   251.885,
+   0.37,
+   32.915,
+   38.195
+  ],
+  "triples": [
+   250.865,
+   0.005,
+   0.015,
+   56.35
+  ],
+  "random, as triples": [
+   245.73,
+   0.03,
+   1.95,
+   63.175
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "bar",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 2048,
+  "limit": 1024,
+  "kept": [
+   1024,
+   0
+  ],
+  "pairs": [
+   1024.0,
+   0.0,
+   0.0,
+   24.585
+  ],
+  "random, as pairs": [
+   1067.52,
+   0.215,
+   104.96,
+   20.91
+  ],
+  "triples": [
+   1024.0,
+   0.0,
+   0.0,
+   34.015
+  ],
+  "random, as triples": [
+   1019.52,
+   0.01,
+   1.92,
+   38.895
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "bar",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "bar",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 1024,
+  "limit": 512,
+  "pairs": [
+   512.0,
+   0.0,
+   0.0,
+   33.8
+  ],
+  "random, as pairs": [
+   525.76,
+   0.145,
+   31.04,
+   27.73
+  ],
+  "triples": [
+   512.0,
+   0.0,
+   0.0,
+   41.41
+  ],
+  "random, as triples": [
+   512.0,
+   0.0,
+   0.0,
+   47.02
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "bar_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 740,
+  "limit": 256,
+  "pairs": [
+   250.63,
+   0.07,
+   2.17,
+   50.085
+  ],
+  "random, as pairs": [
+   260.33,
+   0.245,
+   27.03,
+   37.78
+  ],
+  "triples": [
+   251.98,
+   0.03,
+   0.18,
+   56.865
+  ],
+  "random, as triples": [
+   253.43,
+   0.04,
+   2.25,
+   63.335
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "g20",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 3896,
+  "limit": 3896,
+  "kept": [
+   2040,
+   8
+  ],
+  "pairs": [
+   3106.92,
+   0.98,
+   118.68,
+   8.82
+  ],
+  "random, as pairs": [
+   3415.88,
+   0.91,
+   157.88,
+   8.62
+  ],
+  "triples": [
+   2717.16,
+   0.745,
+   78.36,
+   22.135
+  ],
+  "random, as triples": [
+   3008.64,
+   0.77,
+   119.68,
+   22.6
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "g20",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "g20",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 1024,
+  "limit": 512,
+  "pairs": [
+   512.0,
+   0.0,
+   0.0,
+   33.8
+  ],
+  "random, as pairs": [
+   525.76,
+   0.145,
+   31.04,
+   27.73
+  ],
+  "triples": [
+   512.0,
+   0.0,
+   0.0,
+   41.41
+  ],
+  "random, as triples": [
+   512.0,
+   0.0,
+   0.0,
+   47.02
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "g20_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 732,
+  "limit": 256,
+  "kept": [
+   256,
+   0
+  ],
+  "pairs": [
+   253.85,
+   0.055,
+   2.79,
+   52.99
+  ],
+  "random, as pairs": [
+   259.4,
+   0.265,
+   27.32,
+   37.495
+  ],
+  "triples": [
+   254.64,
+   0.01,
+   0.08,
+   56.84
+  ],
+  "random, as triples": [
+   254.3,
+   0.04,
+   2.34,
+   60.99
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "g20_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 768,
+  "limit": 256,
+  "pairs": [
+   248.64,
+   0.1,
+   4.16,
+   53.635
+  ],
+  "random, as pairs": [
+   255.84,
+   0.33,
+   34.08,
+   37.815
+  ],
+  "triples": [
+   246.4,
+   0.0,
+   0.0,
+   57.015
+  ],
+  "random, as triples": [
+   244.88,
+   0.05,
+   3.44,
+   62.855
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "knot",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 2208,
+  "limit": 1024,
+  "kept": [
+   1024,
+   0
+  ],
+  "pairs": [
+   1024.0,
+   0.0,
+   0.0,
+   23.885
+  ],
+  "random, as pairs": [
+   1063.36,
+   0.21,
+   134.72,
+   20.88
+  ],
+  "triples": [
+   1024.0,
+   0.0,
+   0.0,
+   34.225
+  ],
+  "random, as triples": [
+   1019.52,
+   0.01,
+   1.92,
+   39.375
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "knot",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "knot",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 1024,
+  "limit": 512,
+  "pairs": [
+   512.0,
+   0.0,
+   0.0,
+   33.8
+  ],
+  "random, as pairs": [
+   525.76,
+   0.145,
+   31.04,
+   27.73
+  ],
+  "triples": [
+   512.0,
+   0.0,
+   0.0,
+   41.41
+  ],
+  "random, as triples": [
+   512.0,
+   0.0,
+   0.0,
+   47.02
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "knot_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 651,
+  "limit": 256,
+  "kept": [
+   256,
+   0
+  ],
+  "pairs": [
+   244.53,
+   0.085,
+   2.83,
+   57.335
+  ],
+  "random, as pairs": [
+   237.54,
+   0.27,
+   24.22,
+   38.835
+  ],
+  "triples": [
+   242.455,
+   0.015,
+   0.105,
+   59.82
+  ],
+  "random, as triples": [
+   234.405,
+   0.055,
+   0.795,
+   64.05
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "knot_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 766,
+  "limit": 256,
+  "pairs": [
+   250.13,
+   0.11,
+   4.59,
+   51.09
+  ],
+  "random, as pairs": [
+   259.66,
+   0.335,
+   32.82,
+   37.505
+  ],
+  "triples": [
+   250.86,
+   0.01,
+   0.02,
+   56.705
+  ],
+  "random, as triples": [
+   243.24,
+   0.05,
+   1.88,
+   63.745
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "local_galerkin",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 1536,
+  "limit": 1024,
+  "kept": [
+   1024,
+   0
+  ],
+  "pairs": [
+   954.88,
+   0.0,
+   0.0,
+   21.165
+  ],
+  "random, as pairs": [
+   924.48,
+   0.1,
+   40.64,
+   21.67
+  ],
+  "triples": [
+   985.6,
+   0.0,
+   0.0,
+   29.97
+  ],
+  "random, as triples": [
+   936.96,
+   0.015,
+   2.56,
+   37.24
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "local_galerkin",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "local_galerkin",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 768,
+  "limit": 512,
+  "pairs": [
+   492.8,
+   0.0,
+   0.0,
+   31.035
+  ],
+  "random, as pairs": [
+   474.24,
+   0.09,
+   19.84,
+   28.005
+  ],
+  "triples": [
+   486.4,
+   0.0,
+   0.0,
+   43.53
+  ],
+  "random, as triples": [
+   466.24,
+   0.01,
+   0.96,
+   46.745
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "local_galerkin_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 756,
+  "limit": 256,
+  "pairs": [
+   251.4,
+   0.085,
+   3.32,
+   52.74
+  ],
+  "random, as pairs": [
+   253.21,
+   0.28,
+   25.51,
+   37.865
+  ],
+  "triples": [
+   251.52,
+   0.0,
+   0.0,
+   56.8
+  ],
+  "random, as triples": [
+   244.0,
+   0.025,
+   1.76,
+   63.155
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "recirc_flow",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 2848,
+  "limit": 2048,
+  "kept": [
+   2048,
+   0
+  ],
+  "pairs": [
+   2042.16,
+   0.03,
+   16.08,
+   14.28
+  ],
+  "random, as pairs": [
+   1976.16,
+   0.225,
+   181.92,
+   15.33
+  ],
+  "triples": [
+   2046.08,
+   0.005,
+   1.92,
+   23.4
+  ],
+  "random, as triples": [
+   1973.0,
+   0.015,
+   13.56,
+   30.96
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "recirc_flow",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "recirc_flow",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 1024,
+  "limit": 512,
+  "pairs": [
+   512.0,
+   0.0,
+   0.0,
+   33.8
+  ],
+  "random, as pairs": [
+   525.76,
+   0.145,
+   31.04,
+   27.73
+  ],
+  "triples": [
+   512.0,
+   0.0,
+   0.0,
+   41.41
+  ],
+  "random, as triples": [
+   512.0,
+   0.0,
+   0.0,
+   47.02
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "recirc_flow_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 632,
+  "limit": 248,
+  "kept": [
+   128,
+   0
+  ],
+  "pairs": [
+   214.27,
+   0.765,
+   6.85,
+   60.285
+  ],
+  "random, as pairs": [
+   198.095,
+   0.725,
+   21.105,
+   43.115
+  ],
+  "triples": [
+   182.01,
+   0.46,
+   3.91,
+   66.175
+  ],
+  "random, as triples": [
+   175.06,
+   0.47,
+   4.14,
+   71.795
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "recirc_flow_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 762,
+  "limit": 256,
+  "pairs": [
+   250.51,
+   0.1,
+   4.21,
+   52.22
+  ],
+  "random, as pairs": [
+   253.99,
+   0.325,
+   31.45,
+   38.51
+  ],
+  "triples": [
+   247.62,
+   0.01,
+   0.06,
+   56.365
+  ],
+  "random, as triples": [
+   244.87,
+   0.03,
+   1.53,
+   63.815
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "unit_cube",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 4096,
+  "limit": 4096,
+  "kept": [
+   4096,
+   0
+  ],
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "unit_cube",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 4096,
+  "limit": 4096,
+  "pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   7.0
+  ],
+  "random, as pairs": [
+   4096.0,
+   0.0,
+   0.0,
+   6.99
+  ],
+  "triples": [
+   4096.0,
+   0.0,
+   0.0,
+   15.0
+  ],
+  "random, as triples": [
+   4096.0,
+   0.0,
+   0.0,
+   14.945
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "unit_cube",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 1024,
+  "limit": 512,
+  "pairs": [
+   512.0,
+   0.0,
+   0.0,
+   33.8
+  ],
+  "random, as pairs": [
+   525.76,
+   0.145,
+   31.04,
+   27.73
+  ],
+  "triples": [
+   512.0,
+   0.0,
+   0.0,
+   41.41
+  ],
+  "random, as triples": [
+   512.0,
+   0.0,
+   0.0,
+   47.02
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "unit_cube_scaled",
+  "set": "new",
+  "tol": 1e-06,
+  "accurate": 804,
+  "limit": 256,
+  "kept": [
+   256,
+   0
+  ],
+  "pairs": [
+   259.37,
+   0.255,
+   11.99,
+   50.745
+  ],
+  "random, as pairs": [
+   263.34,
+   0.445,
+   34.26,
+   38.075
+  ],
+  "triples": [
+   251.02,
+   0.09,
+   1.78,
+   58.46
+  ],
+  "random, as triples": [
+   240.26,
+   0.15,
+   3.9,
+   66.735
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "unit_cube_scaled",
+  "set": "new",
+  "tol": 0.001,
+  "accurate": 840,
+  "limit": 256,
+  "pairs": [
+   259.1,
+   0.32,
+   9.06,
+   52.24
+  ],
+  "random, as pairs": [
+   276.59,
+   0.56,
+   42.77,
+   37.49
+  ],
+  "triples": [
+   249.22,
+   0.265,
+   2.3,
+   57.41
+  ],
+  "random, as triples": [
+   246.22,
+   0.155,
+   4.66,
+   68.455
+  ]
+ },
+ {
+  "program": "MUMPS",
+  "measure": "forward",
+  "name": "unit_cube_scaled",
+  "set": "new",
+  "tol": 1e-09,
+  "accurate": 147,
+  "limit": 32,
+  "pairs": [
+   37.505,
+   0.495,
+   5.935,
+   130.415
+  ],
+  "random, as pairs": [
+   35.12,
+   0.33,
+   4.32,
+   64.055
+  ],
+  "triples": [
+   31.625,
+   0.15,
+   0.295,
+   101.975
+  ],
+  "random, as triples": [
+   31.985,
+   0.08,
+   0.415,
+   92.0
+  ]
+ }
+]

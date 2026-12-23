@@ -9,6 +9,8 @@ def add(software, name, measure, s, to=cases, **more):
                       **{q: {r: s[r][q] for r in RULES} for q in ("exceeded", "ratio", "path", "full sum", "too large", "runs", "figures")}, **more))
 for cc in ("gcc", "clang"):
     for name, s in json.load(open(F + "/%s.json" % cc))["cases"].items(): add({"gcc": "GCC", "clang": "Clang"}[cc], name, "", s, group=s["one group"])
+if glob.glob(F + "/gcc-more.json"):
+    for name, s in json.load(open(F + "/gcc-more.json"))["cases"].items(): add("GCC, ten flags", name, "", s)
 S = {}
 for f in glob.glob(F + "/solver-*.json"): S.update(json.load(open(f))["cases"])
 for prog in ("PARDISO", "MUMPS"):

@@ -1,8 +1,9 @@
-# When do the errors of numerical options add up?
+# When do the errors of options in numerical software add up?
 
-Every program tested here has options that trade accuracy for speed. The tests run all combinations of six options, or of twelve
-for the solver MUMPS, and compare the true errors with the sum of the errors measured one option at a time, with the sums of
-other short tests, and with the best sums that are possible at all.
+Every program tested here has options that trade accuracy for speed. The tests run all combinations of six options, of ten for a second test of GCC,
+or of twelve for the solver MUMPS, and compare the true errors with the sum of the errors measured one option at a time, with the sums of
+other short tests, and with the best sums that are possible at all. They also test a simpler rule: some options keep their base values and
+all others are free.
 
 | folder or file | contents |
 | --- | --- |
@@ -11,6 +12,8 @@ other short tests, and with the best sums that are possible at all.
 | `solver/more_matrices.py` | writes the additional systems |
 | `solver/procedure.py` | protective options found from short tests, the limit for any numbers, and the optimum (PARDISO) |
 | `solver/transfer.py` | whether numbers found with some matrices hold for others, and the same procedure with random settings |
+| `solver/keep.py`, `lists.py` | protective options found from short lists alone, without sums |
+| `solver/together.py` | one short list of protective options for many matrices, size of the remaining errors, and a final check with random settings |
 | `solver/least.py` | the bound that needs the smallest number of runs |
 | `chemistry/` | options of PySCF for the energies of small molecules |
 | `boys/` | options of the library boys, version 5.5.0 |
@@ -45,6 +48,10 @@ QD the source tree of QD 2.3.23 after `./configure`.
 
     python3 compiler/run.py MUSL QD out/gcc.json
     python3 compiler/run.py MUSL QD out/clang.json clang
+    MORE=1 python3 compiler/run.py MUSL QD out/gcc-more.json
+
+The last command uses ten flags and builds the codes 1,024 times, which takes about half an hour on four cores. The file
+`out/gcc-more-sizes.npz` holds the largest error of every setting.
 
 Linear solvers. MATRICES is a folder with the files `*.mtx` listed in `solver/matrices.py`. They are in the source tree of
 SuiteSparse 7.6.1 and at https://sparse.tamu.edu. Names after the output file select matrices, and `ONLY=PARDISO` or
@@ -78,6 +85,8 @@ Tables and figure:
 
     python3 overestimate.py out
     python3 collect.py out
+    python3 solver/keep.py out/all.json out/keep.json      # some minutes
+    python3 solver/together.py out/all.json out/together.json      # two minutes
     python3 tables.py out/all.json FOLDER
     python3 figure.py out/all.json FIGURE.png
     python3 solver/least.py out/all.json
