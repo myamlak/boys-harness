@@ -1,3 +1,6 @@
-l = 2: largest difference relative to the largest integral 2.5e-07
-l = 3: largest difference relative to the largest integral 1.0e-06
-l = 4: largest difference relative to the largest integral 2.3e-06
+l = 2, 2 derivatives: largest difference relative to the largest integral 2.5e-07
+l = 2, 4 derivatives: largest difference relative to the largest integral 7.1e-07
+l = 3, 2 derivatives: largest difference relative to the largest integral 1.0e-06
+l = 3, 4 derivatives: largest difference relative to the largest integral 2.9e-06
+l = 4, 2 derivatives: largest difference relative to the largest integral 2.3e-06
+l = 4, 4 derivatives: largest difference relative to the largest integral 3.0e-06

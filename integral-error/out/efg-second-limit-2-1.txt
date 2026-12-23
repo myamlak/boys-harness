@@ -1,0 +1,8 @@
+l 2 derivatives 4 triples 12500 seed 1 from 28.9893 to 31
+amplification largest 74.3 typical 10.5 count 12500
+libcint absolute 1.38e-16 relative 2.71e-15 typical 4.48e-16 count 12500
+libint2 absolute 1.62e-16 relative 4.19e-15 typical 5.7e-16 count 12500
+boys-recurrence absolute 1.1e-16 relative 2.63e-15 typical 2.84e-16 count 12500
+boys-no-exponential absolute 3.26e-07 relative 6.33e-06 typical 1.19e-07 count 12500
+exact-rounded absolute 1.31e-16 relative 1.62e-15 typical 2.34e-16 count 12500
+libcint-random-signs absolute 2.14e-15 relative 3.88e-14 typical 1.16e-15 count 12500

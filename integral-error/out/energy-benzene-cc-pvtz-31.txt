@@ -1,0 +1,7 @@
+benzene cc-pvtz functions 264 limit 31.0
+HF energy -230.7798997266
+largest change of a nuclear attraction integral 6.59e-11
+largest change of a two-electron integral       1.24e-11
+first order change of the HF energy: two-electron 8.09e-14  nuclear attraction -2.22e-13
+electronic field gradient at C, largest component 1.386028, largest change 6.16e-13
+electronic field gradient at H, largest component 1.398413, largest change 6.02e-13
