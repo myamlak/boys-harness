@@ -1,0 +1,9 @@
+l 3 quartets 250 seed 1 from 0 to 32 largest integral 0.309
+amplification largest 12.5 typical 1.37 count 250
+table absolute 5.08e-17 relative 4.49e-16 typical 4.92e-17 count 250
+mostdigits absolute 5.08e-17 relative 4.49e-16 typical 4.92e-17 count 250
+fit-recursion absolute 6.67e-17 relative 1.04e-15 typical 2.17e-16 count 250
+fit-each absolute 1.16e-16 relative 6.01e-16 typical 7e-17 count 250
+float-table absolute 4.39e-08 relative 1.42e-07 typical 1.99e-08 count 250
+exact-rounded absolute 6.5e-17 relative 2.31e-16 typical 3.52e-17 count 250
+table-random-signs absolute 4.96e-17 relative 4.97e-16 typical 4.87e-17 count 250

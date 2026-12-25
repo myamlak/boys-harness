@@ -1,0 +1,453 @@
+Intel(R) Core(TM) i7-9850H CPU @ 2.60GHz, compiled for AVX2 by GCC 15.2
+100001 arguments, 35 % of them from 32 on, where the default options do the same. Mean order 4.5, known only at run time. 3 together
+
+one order at one argument, double
+  option                                                   ns per x table KiB   change
+  function table                                               5.07       160      2 % <- best
+  function table, most digits                                  5.51       160      3 %
+  uniform horner orders                                        5.93      1008      5 %
+  uniform rational orders                                      6.05      1008      5 %
+  uniform split-clenshaw orders                                6.25      1008     10 %
+  narrow horner orders fast-exp                                7.52       180      3 %
+  narrow rational orders fast-exp                              7.63       162      1 %
+  coarsest rational orders fast-exp                            7.69        54      2 %
+  coarsest horner orders fast-exp                              8.27        63      2 %
+  narrow split-clenshaw orders fast-exp                        8.29       180      6 %
+  narrow rational orders library-exp                           8.58       162      5 %
+  narrow horner orders library-exp                             8.65       180      3 %
+  coarsest split-clenshaw orders fast-exp                      8.78        63      3 %
+  coarsest rational orders library-exp                         9.07        54      2 %
+  coarsest horner orders library-exp                           9.19        63      1 %
+  narrow split-clenshaw orders library-exp                     9.24       180      5 %
+  coarsest split-clenshaw orders library-exp                  10.26        63      3 %
+
+all orders at one argument, double
+  option                                                   ns per x table KiB   change
+  function table                                               8.02       160      7 % <- best
+  function table, most digits                                  8.89       160      4 %
+  uniform horner orders                                        9.36      1008      9 %
+  uniform rational orders                                      9.64      1008      8 %
+  uniform rational arguments                                   9.90      1008      7 %
+  uniform horner arguments                                    10.06      1008      3 %
+  uniform split-clenshaw orders                               10.72      1008      1 %
+  uniform split-clenshaw arguments                            10.74      1008      5 %
+  narrow rational orders fast-exp                             10.95       162      2 %
+  narrow horner orders fast-exp                               11.35       180      4 %
+  coarsest rational orders fast-exp                           11.55        54      3 %
+  coarsest horner orders fast-exp                             12.27        63      3 %
+  narrow rational arguments reciprocal fast-exp               12.65       162      4 %
+  coarsest rational arguments reciprocal fast-exp             12.73        54      6 %
+  narrow split-clenshaw orders fast-exp                       12.84       180      1 %
+  narrow horner arguments reciprocal fast-exp                 12.87       180      0 %
+  narrow split-clenshaw arguments reciprocal fast-exp         13.18       180      4 %
+  narrow horner orders library-exp                            13.31       180      0 %
+  coarsest horner arguments reciprocal fast-exp               13.35        63      1 %
+  coarsest split-clenshaw orders fast-exp                     13.45        63      1 %
+  coarsest rational orders library-exp                        13.46        54      1 %
+  narrow rational orders library-exp                          13.72       162      1 %
+  coarsest split-clenshaw arguments reciprocal fast-exp       13.88        63      2 %
+  coarsest horner orders library-exp                          14.48        63      1 %
+  narrow split-clenshaw orders library-exp                    14.50       180      3 %
+  narrow horner arguments exact fast-exp                      14.59       180      3 %
+  narrow rational arguments exact fast-exp                    14.67       162      1 %
+  coarsest rational arguments exact fast-exp                  15.04        54      1 %
+  coarsest split-clenshaw orders library-exp                  15.34        63      3 %
+  coarsest horner arguments exact fast-exp                    15.55        63      2 %
+  narrow split-clenshaw arguments exact fast-exp              15.77       180      1 %
+  coarsest split-clenshaw arguments exact fast-exp            15.84        63      3 %
+  narrow rational arguments reciprocal library-exp            16.18       162      2 %
+  coarsest rational arguments reciprocal library-exp          16.86        54      0 %
+  coarsest horner arguments reciprocal library-exp            17.11        63      4 %
+  narrow horner arguments reciprocal library-exp              17.17       180      2 %
+  narrow rational arguments refined fast-exp                  17.28       162      3 %
+  narrow split-clenshaw arguments reciprocal library-exp      17.32       180      1 %
+  coarsest rational arguments refined fast-exp                17.53        54      2 %
+  coarsest split-clenshaw arguments reciprocal library-exp    17.54        63      1 %
+  narrow split-clenshaw arguments refined fast-exp            17.71       180      5 %
+  narrow horner arguments refined fast-exp                    17.80       180      0 %
+  coarsest horner arguments refined fast-exp                  17.94        63      1 %
+  narrow rational arguments exact library-exp                 18.48       162      1 %
+  coarsest split-clenshaw arguments refined fast-exp          18.95        63      0 %
+  coarsest rational arguments exact library-exp               18.99        54      1 %
+  narrow horner arguments exact library-exp                   19.23       180      3 %
+  coarsest horner arguments exact library-exp                 19.60        63      3 %
+  narrow split-clenshaw arguments exact library-exp           19.69       180      2 %
+  coarsest split-clenshaw arguments exact library-exp         20.45        63      2 %
+  narrow rational arguments refined library-exp               20.82       162      4 %
+  narrow horner arguments refined library-exp                 21.42       180      2 %
+  coarsest rational arguments refined library-exp             21.46        54      4 %
+  narrow split-clenshaw arguments refined library-exp         21.62       180      0 %
+  coarsest split-clenshaw arguments refined library-exp       22.25        63      1 %
+  coarsest horner arguments refined library-exp               22.44        63      1 %
+
+one order at many arguments, double
+  option                                                   ns per x table KiB   change
+  function table                                               5.74       160      4 % <- best
+  function table, most digits                                  5.86       160      6 %
+  uniform horner orders                                        8.80      1008      1 %
+  uniform split-clenshaw orders                                8.90      1008      1 %
+  uniform rational orders                                      8.96      1008      8 %
+  narrow split-clenshaw orders fast-exp                        9.57       180      1 %
+  narrow horner orders fast-exp                                9.60       180      3 %
+  narrow rational orders fast-exp                              9.60       162      0 %
+  coarsest rational orders fast-exp                            9.64        54      1 %
+  coarsest split-clenshaw orders fast-exp                     10.21        63      2 %
+  coarsest horner orders fast-exp                             10.37        63      0 %
+  narrow rational orders library-exp                          11.82       162      2 %
+  narrow split-clenshaw orders library-exp                    12.07       180      1 %
+  coarsest rational orders library-exp                        12.20        54      1 %
+  narrow horner orders library-exp                            12.25       180      0 %
+  coarsest split-clenshaw orders library-exp                  12.55        63      3 %
+  coarsest horner orders library-exp                          13.08        63      0 %
+
+all orders at many arguments, double
+  option                                                   ns per x table KiB   change
+  function table                                              11.23       160      0 % <- best
+  function table, most digits                                 11.32       160      2 %
+  narrow rational arguments reciprocal fast-exp               15.79       162      3 %
+  uniform horner orders                                       16.21      1008      2 %
+  uniform rational orders                                     16.22      1008      2 %
+  narrow split-clenshaw arguments reciprocal fast-exp         16.28       180      1 %
+  coarsest rational arguments reciprocal fast-exp             16.30        54      1 %
+  narrow horner arguments reciprocal fast-exp                 16.62       180      0 %
+  uniform horner arguments                                    16.68      1008      2 %
+  coarsest split-clenshaw arguments reciprocal fast-exp       16.72        63      1 %
+  uniform rational arguments                                  16.82      1008      6 %
+  narrow rational orders fast-exp                             17.16       162      1 %
+  coarsest rational orders fast-exp                           17.31        54      2 %
+  uniform split-clenshaw orders                               17.31      1008      1 %
+  uniform split-clenshaw arguments                            17.40      1008      1 %
+  coarsest horner arguments reciprocal fast-exp               17.46        63      1 %
+  narrow horner orders fast-exp                               17.71       180      1 %
+  narrow rational arguments exact fast-exp                    17.76       162      1 %
+  narrow split-clenshaw arguments exact fast-exp              17.93       180      3 %
+  coarsest horner orders fast-exp                             18.20        63      2 %
+  coarsest rational arguments exact fast-exp                  18.27        54      0 %
+  narrow split-clenshaw orders fast-exp                       18.45       180      0 %
+  narrow horner arguments exact fast-exp                      18.74       180      0 %
+  coarsest split-clenshaw arguments exact fast-exp            18.94        63      1 %
+  coarsest horner arguments exact fast-exp                    19.15        63      2 %
+  narrow rational orders library-exp                          19.23       162      1 %
+  narrow rational arguments reciprocal library-exp            19.30       162      0 %
+  coarsest rational orders library-exp                        19.47        54      1 %
+  coarsest rational arguments refined fast-exp                19.50        54      1 %
+  narrow rational arguments refined fast-exp                  19.55       162      0 %
+  narrow horner orders library-exp                            19.60       180      1 %
+  narrow split-clenshaw arguments reciprocal library-exp      19.70       180      1 %
+  coarsest split-clenshaw orders fast-exp                     19.73        63      5 %
+  coarsest rational arguments reciprocal library-exp          19.78        54      0 %
+  narrow horner arguments refined fast-exp                    19.88       180      2 %
+  narrow split-clenshaw arguments refined fast-exp            19.92       180      1 %
+  narrow horner arguments reciprocal library-exp              20.08       180      2 %
+  narrow split-clenshaw orders library-exp                    20.21       180      3 %
+  coarsest horner orders library-exp                          20.22        63      2 %
+  coarsest horner arguments reciprocal library-exp            20.46        63      1 %
+  coarsest split-clenshaw arguments refined fast-exp          20.52        63      1 %
+  coarsest split-clenshaw arguments reciprocal library-exp    20.70        63      1 %
+  coarsest horner arguments refined fast-exp                  20.98        63      2 %
+  coarsest split-clenshaw orders library-exp                  21.46        63      1 %
+  narrow rational arguments exact library-exp                 22.10       162      1 %
+  narrow split-clenshaw arguments exact library-exp           22.63       180      0 %
+  coarsest split-clenshaw arguments exact library-exp         22.64        63      2 %
+  narrow horner arguments exact library-exp                   22.68       180      0 %
+  coarsest rational arguments exact library-exp               22.72        54      0 %
+  coarsest rational arguments refined library-exp             23.40        54      1 %
+  narrow rational arguments refined library-exp               23.55       162      0 %
+  coarsest horner arguments exact library-exp                 23.57        63      2 %
+  narrow split-clenshaw arguments refined library-exp         23.60       180      2 %
+  narrow horner arguments refined library-exp                 24.22       180      2 %
+  coarsest split-clenshaw arguments refined library-exp       24.34        63      0 %
+  coarsest horner arguments refined library-exp               24.46        63      3 %
+
+all orders at many arguments, an order for each, double
+  option                                                   ns per x table KiB   change
+  function table                                              12.82       160      2 % <- best
+  function table, most digits                                 13.11       160      2 %
+  uniform rational orders                                     14.03      1008      5 %
+  uniform rational arguments                                  14.11      1008      1 %
+  uniform horner arguments                                    14.21      1008      2 %
+  uniform horner orders                                       14.40      1008      1 %
+  uniform split-clenshaw arguments                            14.54      1008      1 %
+  uniform split-clenshaw orders                               14.60      1008      1 %
+  narrow horner orders fast-exp                               15.86       180      1 %
+  narrow rational orders fast-exp                             16.26       162      4 %
+  narrow horner arguments reciprocal fast-exp                 16.29       180      3 %
+  narrow split-clenshaw arguments reciprocal fast-exp         16.32       180      0 %
+  coarsest horner orders fast-exp                             16.36        63      0 %
+  coarsest rational arguments exact fast-exp                  16.38        54      3 %
+  narrow rational arguments exact fast-exp                    16.44       162      0 %
+  coarsest rational orders fast-exp                           16.47        54      4 %
+  coarsest rational arguments reciprocal fast-exp             16.57        54      2 %
+  narrow rational arguments reciprocal fast-exp               16.62       162      1 %
+  coarsest horner arguments reciprocal fast-exp               16.65        63      4 %
+  narrow horner arguments exact fast-exp                      16.71       180      0 %
+  narrow split-clenshaw orders fast-exp                       16.78       180      1 %
+  narrow split-clenshaw arguments exact fast-exp              16.83       180      3 %
+  coarsest horner arguments exact fast-exp                    16.90        63      1 %
+  coarsest split-clenshaw orders fast-exp                     17.19        63      2 %
+  narrow horner orders library-exp                            17.49       180      1 %
+  coarsest split-clenshaw arguments reciprocal fast-exp       17.51        63      2 %
+  narrow rational orders library-exp                          17.62       162      2 %
+  coarsest split-clenshaw arguments exact fast-exp            17.65        63      4 %
+  narrow split-clenshaw orders library-exp                    17.83       180      4 %
+  coarsest horner orders library-exp                          17.88        63      2 %
+  narrow rational arguments refined fast-exp                  18.01       162      4 %
+  coarsest rational orders library-exp                        18.27        54      0 %
+  coarsest rational arguments refined fast-exp                18.33        54      1 %
+  narrow split-clenshaw arguments refined fast-exp            18.54       180      1 %
+  coarsest split-clenshaw orders library-exp                  18.63        63      1 %
+  coarsest horner arguments refined fast-exp                  18.82        63      4 %
+  narrow horner arguments refined fast-exp                    18.87       180      1 %
+  narrow horner arguments reciprocal library-exp              19.48       180      3 %
+  coarsest rational arguments reciprocal library-exp          20.00        54      1 %
+  coarsest rational arguments exact library-exp               20.00        54      2 %
+  coarsest horner arguments reciprocal library-exp            20.12        63      2 %
+  narrow rational arguments exact library-exp                 20.25       162      5 %
+  narrow rational arguments reciprocal library-exp            20.26       162      1 %
+  coarsest split-clenshaw arguments refined fast-exp          20.38        63      1 %
+  coarsest horner arguments exact library-exp                 20.40        63      1 %
+  narrow horner arguments exact library-exp                   20.48       180      0 %
+  narrow split-clenshaw arguments reciprocal library-exp      20.64       180      2 %
+  narrow split-clenshaw arguments exact library-exp           20.84       180      1 %
+  narrow horner arguments refined library-exp                 21.22       180      3 %
+  narrow rational arguments refined library-exp               21.40       162      3 %
+  coarsest split-clenshaw arguments reciprocal library-exp    21.43        63      2 %
+  coarsest rational arguments refined library-exp             21.63        54      1 %
+  coarsest split-clenshaw arguments exact library-exp         21.86        63      2 %
+  coarsest horner arguments refined library-exp               22.15        63      1 %
+  coarsest split-clenshaw arguments refined library-exp       22.25        63      1 %
+  narrow split-clenshaw arguments refined library-exp         22.42       180      0 %
+
+one order at one argument, float
+  option                                                   ns per x table KiB   change
+  function table                                               4.26        80      5 % <- best
+  uniform horner orders                                        5.50       320      0 %
+  uniform rational orders                                      5.64       320      2 %
+  uniform split-clenshaw orders                                5.73       320      1 %
+  function table, most digits                                  5.81        80      2 %
+  narrow horner orders fast-exp                                7.07        50      1 %
+  narrow rational orders fast-exp                              7.20        50      2 %
+  coarsest rational orders fast-exp                            7.75        20      2 %
+  narrow split-clenshaw orders fast-exp                        7.86        50      0 %
+  coarsest horner orders fast-exp                              7.98        22      2 %
+  narrow horner orders library-exp                             8.28        50      2 %
+  narrow split-clenshaw orders library-exp                     8.64        50      2 %
+  narrow rational orders library-exp                           8.65        50      0 %
+  coarsest split-clenshaw orders fast-exp                      8.72        22      1 %
+  coarsest horner orders library-exp                           8.89        22      1 %
+  coarsest rational orders library-exp                         8.92        20      7 %
+  coarsest split-clenshaw orders library-exp                  10.02        22      0 %
+
+all orders at one argument, float
+  option                                                   ns per x table KiB   change
+  function table                                               7.48        80      6 % <- best
+  uniform horner arguments                                    10.21       320      0 %
+  uniform horner orders                                       10.36       320      0 %
+  uniform rational arguments                                  10.67       320      1 %
+  uniform rational orders                                     10.70       320      1 %
+  uniform split-clenshaw arguments                            10.83       320      0 %
+  uniform split-clenshaw orders                               10.83       320      3 %
+  function table, most digits                                 11.55        80      3 %
+  narrow horner orders fast-exp                               12.39        50      3 %
+  narrow rational orders fast-exp                             12.87        50      4 %
+  narrow split-clenshaw orders fast-exp                       13.09        50      6 %
+  narrow horner orders library-exp                            13.30        50      4 %
+  coarsest rational orders fast-exp                           13.57        20      2 %
+  narrow rational orders library-exp                          13.70        50      0 %
+  coarsest horner orders fast-exp                             13.76        22      1 %
+  coarsest split-clenshaw orders fast-exp                     14.15        22      2 %
+  narrow split-clenshaw orders library-exp                    14.17        50      0 %
+  coarsest horner orders library-exp                          14.51        22      2 %
+  coarsest rational orders library-exp                        14.60        20      1 %
+  narrow horner arguments reciprocal fast-exp                 14.86        50      1 %
+  narrow rational arguments reciprocal fast-exp               15.14        50      3 %
+  narrow split-clenshaw arguments reciprocal fast-exp         15.24        50      5 %
+  coarsest split-clenshaw orders library-exp                  15.56        22      0 %
+  coarsest horner arguments reciprocal fast-exp               15.79        22      0 %
+  coarsest rational arguments reciprocal fast-exp             15.89        20      0 %
+  coarsest split-clenshaw arguments reciprocal fast-exp       16.56        22      1 %
+  narrow horner arguments exact fast-exp                      17.20        50      0 %
+  narrow horner arguments reciprocal library-exp              17.42        50      2 %
+  coarsest rational arguments exact fast-exp                  17.53        20      3 %
+  coarsest horner arguments exact fast-exp                    17.64        22      2 %
+  narrow split-clenshaw arguments exact fast-exp              17.81        50      1 %
+  narrow rational arguments exact fast-exp                    17.92        50      0 %
+  narrow rational arguments reciprocal library-exp            18.19        50      5 %
+  coarsest split-clenshaw arguments exact fast-exp            18.26        22      0 %
+  narrow split-clenshaw arguments reciprocal library-exp      18.59        50      0 %
+  coarsest rational arguments reciprocal library-exp          18.68        20      0 %
+  coarsest horner arguments reciprocal library-exp            18.77        22      2 %
+  coarsest split-clenshaw arguments reciprocal library-exp    19.24        22      2 %
+  narrow horner arguments exact library-exp                   19.77        50      2 %
+  narrow horner arguments refined fast-exp                    20.38        50      3 %
+  coarsest rational arguments refined fast-exp                20.40        20      3 %
+  narrow rational arguments refined fast-exp                  20.48        50      0 %
+  narrow rational arguments exact library-exp                 20.50        50      3 %
+  narrow split-clenshaw arguments refined fast-exp            20.81        50      3 %
+  narrow split-clenshaw arguments exact library-exp           20.99        50      1 %
+  coarsest split-clenshaw arguments refined fast-exp          21.07        22      1 %
+  coarsest horner arguments refined fast-exp                  21.13        22      0 %
+  coarsest rational arguments exact library-exp               21.29        20      1 %
+  coarsest horner arguments exact library-exp                 21.38        22      2 %
+  narrow horner arguments refined library-exp                 21.47        50      1 %
+  coarsest split-clenshaw arguments exact library-exp         22.22        22      2 %
+  narrow split-clenshaw arguments refined library-exp         22.34        50      4 %
+  narrow rational arguments refined library-exp               22.78        50      0 %
+  coarsest rational arguments refined library-exp             23.01        20      0 %
+  coarsest horner arguments refined library-exp               23.06        22      0 %
+  coarsest split-clenshaw arguments refined library-exp       23.27        22      1 %
+
+one order at many arguments, float
+  option                                                   ns per x table KiB   change
+  function table                                               5.16        80      2 % <- best
+  function table, most digits                                  6.40        80      1 %
+  uniform horner orders                                        6.90       320      1 %
+  uniform rational orders                                      7.20       320      3 %
+  uniform split-clenshaw orders                                7.39       320      0 %
+  narrow rational orders fast-exp                              8.54        50      0 %
+  narrow split-clenshaw orders fast-exp                        8.60        50      3 %
+  narrow horner orders fast-exp                                8.79        50      0 %
+  coarsest rational orders fast-exp                            8.96        20      2 %
+  coarsest horner orders fast-exp                              9.29        22      3 %
+  coarsest split-clenshaw orders fast-exp                      9.89        22      2 %
+  narrow horner orders library-exp                            10.47        50      3 %
+  narrow split-clenshaw orders library-exp                    10.88        50      1 %
+  narrow rational orders library-exp                          10.98        50      1 %
+  coarsest rational orders library-exp                        11.45        20      1 %
+  coarsest split-clenshaw orders library-exp                  11.64        22      5 %
+  coarsest horner orders library-exp                          11.84        22      2 %
+
+all orders at many arguments, float
+  option                                                   ns per x table KiB   change
+  function table                                              10.86        80      1 % <- best
+  function table, most digits                                 12.45        80      0 %
+  uniform horner arguments                                    13.56       320      0 %
+  uniform rational arguments                                  14.07       320      1 %
+  uniform split-clenshaw arguments                            14.21       320      3 %
+  uniform horner orders                                       14.25       320      1 %
+  uniform rational orders                                     14.80       320      4 %
+  uniform split-clenshaw orders                               14.84       320      1 %
+  narrow rational arguments reciprocal fast-exp               15.90        50      2 %
+  narrow horner arguments reciprocal fast-exp                 15.93        50      0 %
+  narrow split-clenshaw arguments reciprocal fast-exp         16.12        50      4 %
+  coarsest rational arguments reciprocal fast-exp             16.16        20      2 %
+  narrow rational orders fast-exp                             16.88        50      2 %
+  coarsest horner arguments reciprocal fast-exp               16.90        22      1 %
+  coarsest split-clenshaw arguments reciprocal fast-exp       17.00        22      0 %
+  narrow horner orders fast-exp                               17.17        50      1 %
+  coarsest rational arguments exact fast-exp                  17.76        20      3 %
+  narrow split-clenshaw orders fast-exp                       17.85        50      5 %
+  coarsest rational orders fast-exp                           17.87        20      0 %
+  narrow horner arguments exact fast-exp                      17.93        50      0 %
+  coarsest horner orders fast-exp                             18.10        22      6 %
+  narrow split-clenshaw arguments reciprocal library-exp      18.13        50      0 %
+  narrow split-clenshaw arguments exact fast-exp              18.14        50      0 %
+  narrow rational arguments exact fast-exp                    18.15        50      2 %
+  narrow horner arguments reciprocal library-exp              18.18        50      1 %
+  coarsest split-clenshaw arguments exact fast-exp            18.42        22      6 %
+  narrow rational arguments reciprocal library-exp            18.48        50      2 %
+  narrow horner orders library-exp                            18.53        50      3 %
+  narrow rational orders library-exp                          18.59        50      3 %
+  narrow split-clenshaw orders library-exp                    18.64        50      3 %
+  coarsest horner arguments exact fast-exp                    18.64        22      0 %
+  coarsest split-clenshaw orders fast-exp                     18.95        22      5 %
+  narrow horner arguments refined fast-exp                    19.24        50      2 %
+  narrow split-clenshaw arguments refined fast-exp            19.28        50      2 %
+  narrow rational arguments refined fast-exp                  19.38        50      4 %
+  coarsest rational arguments reciprocal library-exp          19.51        20      2 %
+  coarsest split-clenshaw arguments reciprocal library-exp    19.59        22      0 %
+  coarsest rational arguments refined fast-exp                19.65        20      0 %
+  coarsest rational orders library-exp                        19.73        20      5 %
+  narrow horner arguments exact library-exp                   19.80        50      2 %
+  coarsest horner orders library-exp                          19.90        22      4 %
+  coarsest split-clenshaw arguments refined fast-exp          19.93        22      1 %
+  coarsest horner arguments refined fast-exp                  20.08        22      2 %
+  coarsest horner arguments reciprocal library-exp            20.20        22      0 %
+  coarsest split-clenshaw orders library-exp                  20.23        22      1 %
+  narrow split-clenshaw arguments exact library-exp           20.72        50      1 %
+  narrow rational arguments exact library-exp                 20.89        50      1 %
+  narrow horner arguments refined library-exp                 21.50        50      2 %
+  narrow split-clenshaw arguments refined library-exp         21.54        50      1 %
+  coarsest split-clenshaw arguments exact library-exp         21.83        22      2 %
+  coarsest rational arguments exact library-exp               21.93        20      0 %
+  narrow rational arguments refined library-exp               22.11        50      2 %
+  coarsest horner arguments exact library-exp                 22.52        22      1 %
+  coarsest rational arguments refined library-exp             23.41        20      2 %
+  coarsest split-clenshaw arguments refined library-exp       23.60        22      1 %
+  coarsest horner arguments refined library-exp               23.93        22      1 %
+
+all orders at many arguments, an order for each, float
+  option                                                   ns per x table KiB   change
+  function table                                              12.35        80      2 % <- best
+  function table, most digits                                 13.40        80      2 %
+  uniform horner orders                                       13.80       320      3 %
+  uniform split-clenshaw arguments                            14.15       320      2 %
+  uniform horner arguments                                    14.21       320      0 %
+  uniform rational arguments                                  14.28       320      1 %
+  uniform split-clenshaw orders                               14.38       320      0 %
+  uniform rational orders                                     14.40       320      0 %
+  narrow horner arguments reciprocal fast-exp                 16.35        50      3 %
+  narrow rational orders fast-exp                             16.55        50      0 %
+  narrow split-clenshaw orders fast-exp                       16.76        50      1 %
+  narrow horner orders fast-exp                               16.78        50      1 %
+  coarsest horner orders fast-exp                             16.90        22      1 %
+  narrow rational arguments reciprocal fast-exp               17.01        50      0 %
+  narrow horner arguments exact fast-exp                      17.11        50      3 %
+  coarsest rational orders fast-exp                           17.15        20      3 %
+  narrow rational arguments exact fast-exp                    17.34        50      3 %
+  coarsest horner arguments exact fast-exp                    17.36        22      2 %
+  narrow split-clenshaw arguments reciprocal fast-exp         17.41        50      3 %
+  coarsest split-clenshaw orders fast-exp                     17.42        22      2 %
+  coarsest split-clenshaw arguments reciprocal fast-exp       17.49        22      2 %
+  coarsest horner arguments reciprocal fast-exp               17.53        22      2 %
+  coarsest rational arguments reciprocal fast-exp             17.53        20      2 %
+  narrow split-clenshaw arguments exact fast-exp              17.59        50      2 %
+  narrow rational orders library-exp                          17.68        50      2 %
+  coarsest horner orders library-exp                          17.73        22      1 %
+  narrow horner orders library-exp                            17.75        50      1 %
+  coarsest rational arguments exact fast-exp                  17.84        20      0 %
+  narrow split-clenshaw orders library-exp                    17.89        50      1 %
+  coarsest rational orders library-exp                        18.12        20      3 %
+  coarsest split-clenshaw orders library-exp                  18.28        22      3 %
+  coarsest split-clenshaw arguments exact fast-exp            18.45        22      1 %
+  coarsest horner arguments refined fast-exp                  19.01        22      4 %
+  narrow split-clenshaw arguments reciprocal library-exp      19.21        50      3 %
+  narrow split-clenshaw arguments refined fast-exp            19.43        50      1 %
+  coarsest rational arguments refined fast-exp                19.46        20      3 %
+  narrow horner arguments refined fast-exp                    19.66        50      1 %
+  coarsest split-clenshaw arguments refined fast-exp          19.76        22      0 %
+  narrow rational arguments reciprocal library-exp            19.80        50      1 %
+  narrow rational arguments refined fast-exp                  19.84        50      0 %
+  coarsest horner arguments reciprocal library-exp            19.95        22      3 %
+  narrow horner arguments exact library-exp                   20.04        50      3 %
+  narrow horner arguments reciprocal library-exp              20.17        50      1 %
+  coarsest split-clenshaw arguments reciprocal library-exp    20.35        22      3 %
+  narrow rational arguments exact library-exp                 20.55        50      1 %
+  coarsest rational arguments reciprocal library-exp          20.57        20      0 %
+  narrow split-clenshaw arguments exact library-exp           20.66        50      1 %
+  coarsest horner arguments exact library-exp                 21.04        22      0 %
+  coarsest split-clenshaw arguments exact library-exp         21.05        22      1 %
+  narrow horner arguments refined library-exp                 21.58        50      1 %
+  coarsest rational arguments exact library-exp               21.63        20      2 %
+  narrow split-clenshaw arguments refined library-exp         21.69        50      0 %
+  narrow rational arguments refined library-exp               21.73        50      1 %
+  coarsest horner arguments refined library-exp               22.12        22      1 %
+  coarsest rational arguments refined library-exp             22.23        20      0 %
+  coarsest split-clenshaw arguments refined library-exp       22.94        22      1 %
+
+change: between the first and the second half of the time measured
+table KiB: the memory of the coefficients for x below 32
+
+call                    best option                                   ns per x  function table
+single          double  function table                                    5.07            5.07
+all-orders      double  function table                                    8.02            8.02
+fixed-n         double  function table                                    5.74            5.74
+all-n           double  function table                                   11.23           11.23
+all-n-at-orders double  function table                                   12.82           12.82
+single          float   function table                                    4.26            4.26
+all-orders      float   function table                                    7.48            7.48
+fixed-n         float   function table                                    5.16            5.16
+all-n           float   function table                                   10.86           10.86
+all-n-at-orders float   function table                                   12.35           12.35
+
+Nothing is written. --write boys_own_defaults.hpp makes these your defaults.

@@ -1,0 +1,697 @@
+option,x_from,derivatives,error,error_of_rounded_values,amplification_seen
+function table,0,4,1.8671e-15,1.2774e-15,15.69
+function table,0,8,4.4853e-14,2.5549e-14,373.5
+function table,0,12,8.8542e-13,5.5051e-13,1.006e+04
+function table,0,16,1.7968e-11,1.1292e-11,2.128e+05
+function table,32,4,1.5173e-15,8.1132e-16,8.5
+function table,32,8,2.8516e-14,1.6718e-14,208.4
+function table,32,12,7.6526e-13,4.5688e-13,5853
+function table,32,16,2.2963e-11,1.5985e-11,3.015e+05
+function table,106,4,2.4483e-15,7.8829e-16,8.5
+function table,106,8,5.4157e-14,1.7815e-14,208.4
+function table,106,12,1.1963e-12,4.1982e-13,5819
+function table,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow horner orders fast-exp,0,4,4.9826e-15,1.2774e-15,15.69
+narrow horner orders fast-exp,0,8,5.5985e-14,2.5549e-14,373.5
+narrow horner orders fast-exp,0,12,1.2156e-12,5.5051e-13,1.006e+04
+narrow horner orders fast-exp,0,16,2.0413e-11,1.1292e-11,2.128e+05
+narrow horner orders fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow horner orders fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow horner orders fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow horner orders fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow horner orders fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow horner orders fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow horner orders fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow horner orders fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow horner arguments refined fast-exp,0,4,1.3233e-15,1.2774e-15,15.69
+narrow horner arguments refined fast-exp,0,8,1.8134e-14,2.5549e-14,373.5
+narrow horner arguments refined fast-exp,0,12,5.0212e-13,5.5051e-13,1.006e+04
+narrow horner arguments refined fast-exp,0,16,9.9166e-12,1.1292e-11,2.128e+05
+narrow horner arguments refined fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow horner arguments refined fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow horner arguments refined fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow horner arguments refined fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow horner arguments refined fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow horner arguments refined fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow horner arguments refined fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow horner arguments refined fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest horner orders fast-exp,0,4,4.9826e-15,1.2774e-15,15.69
+coarsest horner orders fast-exp,0,8,5.7436e-14,2.5549e-14,373.5
+coarsest horner orders fast-exp,0,12,1.5165e-12,5.5051e-13,1.006e+04
+coarsest horner orders fast-exp,0,16,2.7077e-11,1.1292e-11,2.128e+05
+coarsest horner orders fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest horner orders fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest horner orders fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest horner orders fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest horner orders fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest horner orders fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest horner orders fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest horner orders fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest horner arguments refined fast-exp,0,4,1.3233e-15,1.2774e-15,15.69
+coarsest horner arguments refined fast-exp,0,8,1.8134e-14,2.5549e-14,373.5
+coarsest horner arguments refined fast-exp,0,12,5.1905e-13,5.5051e-13,1.006e+04
+coarsest horner arguments refined fast-exp,0,16,9.9166e-12,1.1292e-11,2.128e+05
+coarsest horner arguments refined fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest horner arguments refined fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest horner arguments refined fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest horner arguments refined fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest horner arguments refined fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest horner arguments refined fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest horner arguments refined fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest horner arguments refined fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+uniform split-clenshaw orders,0,4,1.8422e-15,1.2774e-15,15.69
+uniform split-clenshaw orders,0,8,4.5464e-14,2.5549e-14,373.5
+uniform split-clenshaw orders,0,12,1.2184e-12,5.5051e-13,1.006e+04
+uniform split-clenshaw orders,0,16,2.1209e-11,1.1292e-11,2.128e+05
+uniform split-clenshaw orders,32,4,1.5173e-15,8.1132e-16,8.5
+uniform split-clenshaw orders,32,8,2.8516e-14,1.6718e-14,208.4
+uniform split-clenshaw orders,32,12,7.6526e-13,4.5688e-13,5853
+uniform split-clenshaw orders,32,16,2.2963e-11,1.5985e-11,3.015e+05
+uniform split-clenshaw orders,106,4,2.4483e-15,7.8829e-16,8.5
+uniform split-clenshaw orders,106,8,5.4157e-14,1.7815e-14,208.4
+uniform split-clenshaw orders,106,12,1.1963e-12,4.1982e-13,5819
+uniform split-clenshaw orders,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow split-clenshaw arguments reciprocal fast-exp,0,4,1.6502e-15,1.2774e-15,15.69
+narrow split-clenshaw arguments reciprocal fast-exp,0,8,2.8215e-14,2.5549e-14,373.5
+narrow split-clenshaw arguments reciprocal fast-exp,0,12,5.1970e-13,5.5051e-13,1.006e+04
+narrow split-clenshaw arguments reciprocal fast-exp,0,16,1.1011e-11,1.1292e-11,2.128e+05
+narrow split-clenshaw arguments reciprocal fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow split-clenshaw arguments reciprocal fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow split-clenshaw arguments reciprocal fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow split-clenshaw arguments reciprocal fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow split-clenshaw arguments reciprocal fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow split-clenshaw arguments reciprocal fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow split-clenshaw arguments reciprocal fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow split-clenshaw arguments reciprocal fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow split-clenshaw arguments exact library-exp,0,4,1.0983e-15,1.2774e-15,15.69
+narrow split-clenshaw arguments exact library-exp,0,8,1.9460e-14,2.5549e-14,373.5
+narrow split-clenshaw arguments exact library-exp,0,12,5.1905e-13,5.5051e-13,1.006e+04
+narrow split-clenshaw arguments exact library-exp,0,16,8.5508e-12,1.1292e-11,2.128e+05
+narrow split-clenshaw arguments exact library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow split-clenshaw arguments exact library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow split-clenshaw arguments exact library-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow split-clenshaw arguments exact library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow split-clenshaw arguments exact library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow split-clenshaw arguments exact library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow split-clenshaw arguments exact library-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow split-clenshaw arguments exact library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest split-clenshaw arguments reciprocal fast-exp,0,4,1.6502e-15,1.2774e-15,15.69
+coarsest split-clenshaw arguments reciprocal fast-exp,0,8,2.8215e-14,2.5549e-14,373.5
+coarsest split-clenshaw arguments reciprocal fast-exp,0,12,5.1179e-13,5.5051e-13,1.006e+04
+coarsest split-clenshaw arguments reciprocal fast-exp,0,16,9.6078e-12,1.1292e-11,2.128e+05
+coarsest split-clenshaw arguments reciprocal fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest split-clenshaw arguments reciprocal fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest split-clenshaw arguments reciprocal fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest split-clenshaw arguments reciprocal fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest split-clenshaw arguments reciprocal fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest split-clenshaw arguments reciprocal fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest split-clenshaw arguments reciprocal fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest split-clenshaw arguments reciprocal fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest split-clenshaw arguments exact library-exp,0,4,1.0983e-15,1.2774e-15,15.69
+coarsest split-clenshaw arguments exact library-exp,0,8,2.1037e-14,2.5549e-14,373.5
+coarsest split-clenshaw arguments exact library-exp,0,12,5.3945e-13,5.5051e-13,1.006e+04
+coarsest split-clenshaw arguments exact library-exp,0,16,8.5508e-12,1.1292e-11,2.128e+05
+coarsest split-clenshaw arguments exact library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest split-clenshaw arguments exact library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest split-clenshaw arguments exact library-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest split-clenshaw arguments exact library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest split-clenshaw arguments exact library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest split-clenshaw arguments exact library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest split-clenshaw arguments exact library-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest split-clenshaw arguments exact library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow rational orders fast-exp,0,4,3.8133e-15,1.2774e-15,15.69
+narrow rational orders fast-exp,0,8,6.5427e-14,2.5549e-14,373.5
+narrow rational orders fast-exp,0,12,1.4726e-12,5.5051e-13,1.006e+04
+narrow rational orders fast-exp,0,16,2.7129e-11,1.1292e-11,2.128e+05
+narrow rational orders fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow rational orders fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow rational orders fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow rational orders fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow rational orders fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow rational orders fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow rational orders fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow rational orders fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow rational arguments refined fast-exp,0,4,1.3808e-15,1.2774e-15,15.69
+narrow rational arguments refined fast-exp,0,8,1.8774e-14,2.5549e-14,373.5
+narrow rational arguments refined fast-exp,0,12,5.0212e-13,5.5051e-13,1.006e+04
+narrow rational arguments refined fast-exp,0,16,9.9166e-12,1.1292e-11,2.128e+05
+narrow rational arguments refined fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow rational arguments refined fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow rational arguments refined fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow rational arguments refined fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow rational arguments refined fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow rational arguments refined fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow rational arguments refined fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow rational arguments refined fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest rational orders fast-exp,0,4,2.9997e-15,1.2774e-15,15.69
+coarsest rational orders fast-exp,0,8,6.1030e-14,2.5549e-14,373.5
+coarsest rational orders fast-exp,0,12,1.3477e-12,5.5051e-13,1.006e+04
+coarsest rational orders fast-exp,0,16,2.9431e-11,1.1292e-11,2.128e+05
+coarsest rational orders fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest rational orders fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest rational orders fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest rational orders fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest rational orders fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest rational orders fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest rational orders fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest rational orders fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest rational arguments refined fast-exp,0,4,1.2682e-15,1.2774e-15,15.69
+coarsest rational arguments refined fast-exp,0,8,1.9312e-14,2.5549e-14,373.5
+coarsest rational arguments refined fast-exp,0,12,5.1905e-13,5.5051e-13,1.006e+04
+coarsest rational arguments refined fast-exp,0,16,9.9166e-12,1.1292e-11,2.128e+05
+coarsest rational arguments refined fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest rational arguments refined fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest rational arguments refined fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest rational arguments refined fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest rational arguments refined fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest rational arguments refined fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest rational arguments refined fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest rational arguments refined fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+float,0,4,6.5068e-07,6.2882e-07,15.69
+float,0,8,1.5869e-05,1.5869e-05,373.5
+float,0,12,3.1413e-04,2.9017e-04,1.006e+04
+float,0,16,6.1567e-03,6.1567e-03,2.128e+05
+float,32,4,4.2903e-07,4.0525e-07,8.5
+float,32,8,9.6669e-06,9.6669e-06,208.4
+float,32,12,2.6618e-04,2.4413e-04,5853
+float,32,16,9.7532e-03,9.2255e-03,3.015e+05
+float,106,4,4.1779e-07,4.1779e-07,8.5
+float,106,8,9.2032e-06,9.2032e-06,208.4
+float,106,12,2.4725e-04,2.4725e-04,5819
+float,106,16,6.8291e-03,6.8291e-03,1.718e+05
+"function table, most digits",0,4,1.8671e-15,1.2774e-15,15.69
+"function table, most digits",0,8,4.4853e-14,2.5549e-14,373.5
+"function table, most digits",0,12,8.8542e-13,5.5051e-13,1.006e+04
+"function table, most digits",0,16,1.7968e-11,1.1292e-11,2.128e+05
+"function table, most digits",32,4,1.5173e-15,8.1132e-16,8.5
+"function table, most digits",32,8,2.8516e-14,1.6718e-14,208.4
+"function table, most digits",32,12,7.6526e-13,4.5688e-13,5853
+"function table, most digits",32,16,2.2963e-11,1.5985e-11,3.015e+05
+"function table, most digits",106,4,7.8829e-16,7.8829e-16,8.5
+"function table, most digits",106,8,1.7815e-14,1.7815e-14,208.4
+"function table, most digits",106,12,4.1982e-13,4.1982e-13,5819
+"function table, most digits",106,16,1.3462e-11,1.3462e-11,1.718e+05
+narrow horner orders library-exp,0,4,2.2801e-15,1.2774e-15,15.69
+narrow horner orders library-exp,0,8,4.1278e-14,2.5549e-14,373.5
+narrow horner orders library-exp,0,12,1.0104e-12,5.5051e-13,1.006e+04
+narrow horner orders library-exp,0,16,1.9181e-11,1.1292e-11,2.128e+05
+narrow horner orders library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow horner orders library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow horner orders library-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow horner orders library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow horner orders library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow horner orders library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow horner orders library-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow horner orders library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow horner arguments reciprocal library-exp,0,4,1.5994e-15,1.2774e-15,15.69
+narrow horner arguments reciprocal library-exp,0,8,2.4265e-14,2.5549e-14,373.5
+narrow horner arguments reciprocal library-exp,0,12,4.3851e-13,5.5051e-13,1.006e+04
+narrow horner arguments reciprocal library-exp,0,16,9.6078e-12,1.1292e-11,2.128e+05
+narrow horner arguments reciprocal library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow horner arguments reciprocal library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow horner arguments reciprocal library-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow horner arguments reciprocal library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow horner arguments reciprocal library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow horner arguments reciprocal library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow horner arguments reciprocal library-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow horner arguments reciprocal library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest horner orders library-exp,0,4,2.6032e-15,1.2774e-15,15.69
+coarsest horner orders library-exp,0,8,3.8423e-14,2.5549e-14,373.5
+coarsest horner orders library-exp,0,12,8.8449e-13,5.5051e-13,1.006e+04
+coarsest horner orders library-exp,0,16,1.8659e-11,1.1292e-11,2.128e+05
+coarsest horner orders library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest horner orders library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest horner orders library-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest horner orders library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest horner orders library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest horner orders library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest horner orders library-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest horner orders library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest horner arguments reciprocal library-exp,0,4,1.5994e-15,1.2774e-15,15.69
+coarsest horner arguments reciprocal library-exp,0,8,2.4265e-14,2.5549e-14,373.5
+coarsest horner arguments reciprocal library-exp,0,12,4.2783e-13,5.5051e-13,1.006e+04
+coarsest horner arguments reciprocal library-exp,0,16,9.5531e-12,1.1292e-11,2.128e+05
+coarsest horner arguments reciprocal library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest horner arguments reciprocal library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest horner arguments reciprocal library-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest horner arguments reciprocal library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest horner arguments reciprocal library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest horner arguments reciprocal library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest horner arguments reciprocal library-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest horner arguments reciprocal library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+uniform split-clenshaw arguments,0,4,1.8422e-15,1.2774e-15,15.69
+uniform split-clenshaw arguments,0,8,4.5464e-14,2.5549e-14,373.5
+uniform split-clenshaw arguments,0,12,1.2184e-12,5.5051e-13,1.006e+04
+uniform split-clenshaw arguments,0,16,2.1209e-11,1.1292e-11,2.128e+05
+uniform split-clenshaw arguments,32,4,1.5173e-15,8.1132e-16,8.5
+uniform split-clenshaw arguments,32,8,2.8516e-14,1.6718e-14,208.4
+uniform split-clenshaw arguments,32,12,7.6526e-13,4.5688e-13,5853
+uniform split-clenshaw arguments,32,16,2.2963e-11,1.5985e-11,3.015e+05
+uniform split-clenshaw arguments,106,4,2.4483e-15,7.8829e-16,8.5
+uniform split-clenshaw arguments,106,8,5.4157e-14,1.7815e-14,208.4
+uniform split-clenshaw arguments,106,12,1.1963e-12,4.1982e-13,5819
+uniform split-clenshaw arguments,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow split-clenshaw arguments exact fast-exp,0,4,1.3233e-15,1.2774e-15,15.69
+narrow split-clenshaw arguments exact fast-exp,0,8,1.7785e-14,2.5549e-14,373.5
+narrow split-clenshaw arguments exact fast-exp,0,12,5.0212e-13,5.5051e-13,1.006e+04
+narrow split-clenshaw arguments exact fast-exp,0,16,9.9166e-12,1.1292e-11,2.128e+05
+narrow split-clenshaw arguments exact fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow split-clenshaw arguments exact fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow split-clenshaw arguments exact fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow split-clenshaw arguments exact fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow split-clenshaw arguments exact fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow split-clenshaw arguments exact fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow split-clenshaw arguments exact fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow split-clenshaw arguments exact fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow split-clenshaw arguments refined library-exp,0,4,1.0983e-15,1.2774e-15,15.69
+narrow split-clenshaw arguments refined library-exp,0,8,1.9460e-14,2.5549e-14,373.5
+narrow split-clenshaw arguments refined library-exp,0,12,5.1905e-13,5.5051e-13,1.006e+04
+narrow split-clenshaw arguments refined library-exp,0,16,8.5508e-12,1.1292e-11,2.128e+05
+narrow split-clenshaw arguments refined library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow split-clenshaw arguments refined library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow split-clenshaw arguments refined library-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow split-clenshaw arguments refined library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow split-clenshaw arguments refined library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow split-clenshaw arguments refined library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow split-clenshaw arguments refined library-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow split-clenshaw arguments refined library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest split-clenshaw arguments exact fast-exp,0,4,1.3233e-15,1.2774e-15,15.69
+coarsest split-clenshaw arguments exact fast-exp,0,8,1.7360e-14,2.5549e-14,373.5
+coarsest split-clenshaw arguments exact fast-exp,0,12,5.3945e-13,5.5051e-13,1.006e+04
+coarsest split-clenshaw arguments exact fast-exp,0,16,7.5410e-12,1.1292e-11,2.128e+05
+coarsest split-clenshaw arguments exact fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest split-clenshaw arguments exact fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest split-clenshaw arguments exact fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest split-clenshaw arguments exact fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest split-clenshaw arguments exact fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest split-clenshaw arguments exact fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest split-clenshaw arguments exact fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest split-clenshaw arguments exact fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest split-clenshaw arguments refined library-exp,0,4,1.0983e-15,1.2774e-15,15.69
+coarsest split-clenshaw arguments refined library-exp,0,8,2.1037e-14,2.5549e-14,373.5
+coarsest split-clenshaw arguments refined library-exp,0,12,5.3945e-13,5.5051e-13,1.006e+04
+coarsest split-clenshaw arguments refined library-exp,0,16,8.5508e-12,1.1292e-11,2.128e+05
+coarsest split-clenshaw arguments refined library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest split-clenshaw arguments refined library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest split-clenshaw arguments refined library-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest split-clenshaw arguments refined library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest split-clenshaw arguments refined library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest split-clenshaw arguments refined library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest split-clenshaw arguments refined library-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest split-clenshaw arguments refined library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow rational orders library-exp,0,4,3.9729e-15,1.2774e-15,15.69
+narrow rational orders library-exp,0,8,5.5181e-14,2.5549e-14,373.5
+narrow rational orders library-exp,0,12,1.4358e-12,5.5051e-13,1.006e+04
+narrow rational orders library-exp,0,16,2.5798e-11,1.1292e-11,2.128e+05
+narrow rational orders library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow rational orders library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow rational orders library-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow rational orders library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow rational orders library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow rational orders library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow rational orders library-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow rational orders library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow rational arguments reciprocal library-exp,0,4,1.5994e-15,1.2774e-15,15.69
+narrow rational arguments reciprocal library-exp,0,8,2.3895e-14,2.5549e-14,373.5
+narrow rational arguments reciprocal library-exp,0,12,4.1946e-13,5.5051e-13,1.006e+04
+narrow rational arguments reciprocal library-exp,0,16,1.0765e-11,1.1292e-11,2.128e+05
+narrow rational arguments reciprocal library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow rational arguments reciprocal library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow rational arguments reciprocal library-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow rational arguments reciprocal library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow rational arguments reciprocal library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow rational arguments reciprocal library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow rational arguments reciprocal library-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow rational arguments reciprocal library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest rational orders library-exp,0,4,2.3266e-15,1.2774e-15,15.69
+coarsest rational orders library-exp,0,8,6.0329e-14,2.5549e-14,373.5
+coarsest rational orders library-exp,0,12,1.2569e-12,5.5051e-13,1.006e+04
+coarsest rational orders library-exp,0,16,2.5670e-11,1.1292e-11,2.128e+05
+coarsest rational orders library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest rational orders library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest rational orders library-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest rational orders library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest rational orders library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest rational orders library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest rational orders library-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest rational orders library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest rational arguments reciprocal library-exp,0,4,1.5994e-15,1.2774e-15,15.69
+coarsest rational arguments reciprocal library-exp,0,8,2.3993e-14,2.5549e-14,373.5
+coarsest rational arguments reciprocal library-exp,0,12,4.2783e-13,5.5051e-13,1.006e+04
+coarsest rational arguments reciprocal library-exp,0,16,1.0765e-11,1.1292e-11,2.128e+05
+coarsest rational arguments reciprocal library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest rational arguments reciprocal library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest rational arguments reciprocal library-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest rational arguments reciprocal library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest rational arguments reciprocal library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest rational arguments reciprocal library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest rational arguments reciprocal library-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest rational arguments reciprocal library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+Rough,0,4,2.8530e-08,1.2774e-15,15.69
+Rough,0,8,6.5729e-08,2.5549e-14,373.5
+Rough,0,12,1.2929e-07,5.5051e-13,1.006e+04
+Rough,0,16,1.7925e-07,1.1292e-11,2.128e+05
+Rough,32,4,1.2302e-10,8.1132e-16,8.5
+Rough,32,8,3.2136e-09,1.6718e-14,208.4
+Rough,32,12,3.1547e-08,4.5688e-13,5853
+Rough,32,16,2.3953e-07,1.5985e-11,3.015e+05
+Rough,106,4,2.4483e-15,7.8829e-16,8.5
+Rough,106,8,5.4157e-14,1.7815e-14,208.4
+Rough,106,12,1.1963e-12,4.1982e-13,5819
+Rough,106,16,3.7309e-11,1.3462e-11,1.718e+05
+uniform horner orders,0,4,2.2196e-15,1.2774e-15,15.69
+uniform horner orders,0,8,4.7338e-14,2.5549e-14,373.5
+uniform horner orders,0,12,8.7926e-13,5.5051e-13,1.006e+04
+uniform horner orders,0,16,1.7968e-11,1.1292e-11,2.128e+05
+uniform horner orders,32,4,1.5173e-15,8.1132e-16,8.5
+uniform horner orders,32,8,2.8516e-14,1.6718e-14,208.4
+uniform horner orders,32,12,7.6526e-13,4.5688e-13,5853
+uniform horner orders,32,16,2.2963e-11,1.5985e-11,3.015e+05
+uniform horner orders,106,4,2.4483e-15,7.8829e-16,8.5
+uniform horner orders,106,8,5.4157e-14,1.7815e-14,208.4
+uniform horner orders,106,12,1.1963e-12,4.1982e-13,5819
+uniform horner orders,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow horner arguments reciprocal fast-exp,0,4,1.6811e-15,1.2774e-15,15.69
+narrow horner arguments reciprocal fast-exp,0,8,2.8215e-14,2.5549e-14,373.5
+narrow horner arguments reciprocal fast-exp,0,12,5.1970e-13,5.5051e-13,1.006e+04
+narrow horner arguments reciprocal fast-exp,0,16,1.1011e-11,1.1292e-11,2.128e+05
+narrow horner arguments reciprocal fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow horner arguments reciprocal fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow horner arguments reciprocal fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow horner arguments reciprocal fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow horner arguments reciprocal fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow horner arguments reciprocal fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow horner arguments reciprocal fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow horner arguments reciprocal fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow horner arguments exact library-exp,0,4,1.0983e-15,1.2774e-15,15.69
+narrow horner arguments exact library-exp,0,8,2.1037e-14,2.5549e-14,373.5
+narrow horner arguments exact library-exp,0,12,5.1905e-13,5.5051e-13,1.006e+04
+narrow horner arguments exact library-exp,0,16,8.5508e-12,1.1292e-11,2.128e+05
+narrow horner arguments exact library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow horner arguments exact library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow horner arguments exact library-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow horner arguments exact library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow horner arguments exact library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow horner arguments exact library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow horner arguments exact library-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow horner arguments exact library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest horner arguments reciprocal fast-exp,0,4,1.6811e-15,1.2774e-15,15.69
+coarsest horner arguments reciprocal fast-exp,0,8,2.8215e-14,2.5549e-14,373.5
+coarsest horner arguments reciprocal fast-exp,0,12,4.2904e-13,5.5051e-13,1.006e+04
+coarsest horner arguments reciprocal fast-exp,0,16,1.1011e-11,1.1292e-11,2.128e+05
+coarsest horner arguments reciprocal fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest horner arguments reciprocal fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest horner arguments reciprocal fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest horner arguments reciprocal fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest horner arguments reciprocal fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest horner arguments reciprocal fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest horner arguments reciprocal fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest horner arguments reciprocal fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest horner arguments exact library-exp,0,4,1.2386e-15,1.2774e-15,15.69
+coarsest horner arguments exact library-exp,0,8,1.8774e-14,2.5549e-14,373.5
+coarsest horner arguments exact library-exp,0,12,5.1905e-13,5.5051e-13,1.006e+04
+coarsest horner arguments exact library-exp,0,16,8.5508e-12,1.1292e-11,2.128e+05
+coarsest horner arguments exact library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest horner arguments exact library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest horner arguments exact library-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest horner arguments exact library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest horner arguments exact library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest horner arguments exact library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest horner arguments exact library-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest horner arguments exact library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow split-clenshaw orders fast-exp,0,4,4.8977e-15,1.2774e-15,15.69
+narrow split-clenshaw orders fast-exp,0,8,7.6074e-14,2.5549e-14,373.5
+narrow split-clenshaw orders fast-exp,0,12,1.1449e-12,5.5051e-13,1.006e+04
+narrow split-clenshaw orders fast-exp,0,16,3.1610e-11,1.1292e-11,2.128e+05
+narrow split-clenshaw orders fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow split-clenshaw orders fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow split-clenshaw orders fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow split-clenshaw orders fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow split-clenshaw orders fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow split-clenshaw orders fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow split-clenshaw orders fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow split-clenshaw orders fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow split-clenshaw arguments refined fast-exp,0,4,1.3233e-15,1.2774e-15,15.69
+narrow split-clenshaw arguments refined fast-exp,0,8,1.7785e-14,2.5549e-14,373.5
+narrow split-clenshaw arguments refined fast-exp,0,12,5.0212e-13,5.5051e-13,1.006e+04
+narrow split-clenshaw arguments refined fast-exp,0,16,9.9166e-12,1.1292e-11,2.128e+05
+narrow split-clenshaw arguments refined fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow split-clenshaw arguments refined fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow split-clenshaw arguments refined fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow split-clenshaw arguments refined fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow split-clenshaw arguments refined fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow split-clenshaw arguments refined fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow split-clenshaw arguments refined fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow split-clenshaw arguments refined fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest split-clenshaw orders fast-exp,0,4,4.3052e-15,1.2774e-15,15.69
+coarsest split-clenshaw orders fast-exp,0,8,7.6436e-14,2.5549e-14,373.5
+coarsest split-clenshaw orders fast-exp,0,12,1.6954e-12,5.5051e-13,1.006e+04
+coarsest split-clenshaw orders fast-exp,0,16,3.4130e-11,1.1292e-11,2.128e+05
+coarsest split-clenshaw orders fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest split-clenshaw orders fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest split-clenshaw orders fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest split-clenshaw orders fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest split-clenshaw orders fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest split-clenshaw orders fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest split-clenshaw orders fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest split-clenshaw orders fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest split-clenshaw arguments refined fast-exp,0,4,1.3233e-15,1.2774e-15,15.69
+coarsest split-clenshaw arguments refined fast-exp,0,8,1.7360e-14,2.5549e-14,373.5
+coarsest split-clenshaw arguments refined fast-exp,0,12,5.3945e-13,5.5051e-13,1.006e+04
+coarsest split-clenshaw arguments refined fast-exp,0,16,7.5410e-12,1.1292e-11,2.128e+05
+coarsest split-clenshaw arguments refined fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest split-clenshaw arguments refined fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest split-clenshaw arguments refined fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest split-clenshaw arguments refined fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest split-clenshaw arguments refined fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest split-clenshaw arguments refined fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest split-clenshaw arguments refined fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest split-clenshaw arguments refined fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+uniform rational orders,0,4,2.8490e-15,1.2774e-15,15.69
+uniform rational orders,0,8,4.8826e-14,2.5549e-14,373.5
+uniform rational orders,0,12,1.2907e-12,5.5051e-13,1.006e+04
+uniform rational orders,0,16,2.7462e-11,1.1292e-11,2.128e+05
+uniform rational orders,32,4,1.5173e-15,8.1132e-16,8.5
+uniform rational orders,32,8,2.8516e-14,1.6718e-14,208.4
+uniform rational orders,32,12,7.6526e-13,4.5688e-13,5853
+uniform rational orders,32,16,2.2963e-11,1.5985e-11,3.015e+05
+uniform rational orders,106,4,2.4483e-15,7.8829e-16,8.5
+uniform rational orders,106,8,5.4157e-14,1.7815e-14,208.4
+uniform rational orders,106,12,1.1963e-12,4.1982e-13,5819
+uniform rational orders,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow rational arguments reciprocal fast-exp,0,4,1.8810e-15,1.2774e-15,15.69
+narrow rational arguments reciprocal fast-exp,0,8,2.8215e-14,2.5549e-14,373.5
+narrow rational arguments reciprocal fast-exp,0,12,5.1970e-13,5.5051e-13,1.006e+04
+narrow rational arguments reciprocal fast-exp,0,16,9.9217e-12,1.1292e-11,2.128e+05
+narrow rational arguments reciprocal fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow rational arguments reciprocal fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow rational arguments reciprocal fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow rational arguments reciprocal fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow rational arguments reciprocal fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow rational arguments reciprocal fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow rational arguments reciprocal fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow rational arguments reciprocal fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow rational arguments exact library-exp,0,4,1.2536e-15,1.2774e-15,15.69
+narrow rational arguments exact library-exp,0,8,1.8728e-14,2.5549e-14,373.5
+narrow rational arguments exact library-exp,0,12,5.1905e-13,5.5051e-13,1.006e+04
+narrow rational arguments exact library-exp,0,16,7.3609e-12,1.1292e-11,2.128e+05
+narrow rational arguments exact library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow rational arguments exact library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow rational arguments exact library-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow rational arguments exact library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow rational arguments exact library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow rational arguments exact library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow rational arguments exact library-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow rational arguments exact library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest rational arguments reciprocal fast-exp,0,4,1.8810e-15,1.2774e-15,15.69
+coarsest rational arguments reciprocal fast-exp,0,8,2.8215e-14,2.5549e-14,373.5
+coarsest rational arguments reciprocal fast-exp,0,12,4.2904e-13,5.5051e-13,1.006e+04
+coarsest rational arguments reciprocal fast-exp,0,16,1.2548e-11,1.1292e-11,2.128e+05
+coarsest rational arguments reciprocal fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest rational arguments reciprocal fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest rational arguments reciprocal fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest rational arguments reciprocal fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest rational arguments reciprocal fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest rational arguments reciprocal fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest rational arguments reciprocal fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest rational arguments reciprocal fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest rational arguments exact library-exp,0,4,1.0983e-15,1.2774e-15,15.69
+coarsest rational arguments exact library-exp,0,8,2.1037e-14,2.5549e-14,373.5
+coarsest rational arguments exact library-exp,0,12,5.1905e-13,5.5051e-13,1.006e+04
+coarsest rational arguments exact library-exp,0,16,8.5508e-12,1.1292e-11,2.128e+05
+coarsest rational arguments exact library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest rational arguments exact library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest rational arguments exact library-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest rational arguments exact library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest rational arguments exact library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest rational arguments exact library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest rational arguments exact library-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest rational arguments exact library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+uniform horner arguments,0,4,2.2196e-15,1.2774e-15,15.69
+uniform horner arguments,0,8,4.7338e-14,2.5549e-14,373.5
+uniform horner arguments,0,12,8.7926e-13,5.5051e-13,1.006e+04
+uniform horner arguments,0,16,1.7968e-11,1.1292e-11,2.128e+05
+uniform horner arguments,32,4,1.5173e-15,8.1132e-16,8.5
+uniform horner arguments,32,8,2.8516e-14,1.6718e-14,208.4
+uniform horner arguments,32,12,7.6526e-13,4.5688e-13,5853
+uniform horner arguments,32,16,2.2963e-11,1.5985e-11,3.015e+05
+uniform horner arguments,106,4,2.4483e-15,7.8829e-16,8.5
+uniform horner arguments,106,8,5.4157e-14,1.7815e-14,208.4
+uniform horner arguments,106,12,1.1963e-12,4.1982e-13,5819
+uniform horner arguments,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow horner arguments exact fast-exp,0,4,1.3233e-15,1.2774e-15,15.69
+narrow horner arguments exact fast-exp,0,8,1.8134e-14,2.5549e-14,373.5
+narrow horner arguments exact fast-exp,0,12,5.0212e-13,5.5051e-13,1.006e+04
+narrow horner arguments exact fast-exp,0,16,9.9166e-12,1.1292e-11,2.128e+05
+narrow horner arguments exact fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow horner arguments exact fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow horner arguments exact fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow horner arguments exact fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow horner arguments exact fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow horner arguments exact fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow horner arguments exact fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow horner arguments exact fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow horner arguments refined library-exp,0,4,1.0983e-15,1.2774e-15,15.69
+narrow horner arguments refined library-exp,0,8,2.1037e-14,2.5549e-14,373.5
+narrow horner arguments refined library-exp,0,12,5.1905e-13,5.5051e-13,1.006e+04
+narrow horner arguments refined library-exp,0,16,8.5508e-12,1.1292e-11,2.128e+05
+narrow horner arguments refined library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow horner arguments refined library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow horner arguments refined library-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow horner arguments refined library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow horner arguments refined library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow horner arguments refined library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow horner arguments refined library-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow horner arguments refined library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest horner arguments exact fast-exp,0,4,1.3233e-15,1.2774e-15,15.69
+coarsest horner arguments exact fast-exp,0,8,1.8134e-14,2.5549e-14,373.5
+coarsest horner arguments exact fast-exp,0,12,5.1905e-13,5.5051e-13,1.006e+04
+coarsest horner arguments exact fast-exp,0,16,9.9166e-12,1.1292e-11,2.128e+05
+coarsest horner arguments exact fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest horner arguments exact fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest horner arguments exact fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest horner arguments exact fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest horner arguments exact fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest horner arguments exact fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest horner arguments exact fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest horner arguments exact fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest horner arguments refined library-exp,0,4,1.2386e-15,1.2774e-15,15.69
+coarsest horner arguments refined library-exp,0,8,1.8774e-14,2.5549e-14,373.5
+coarsest horner arguments refined library-exp,0,12,5.1905e-13,5.5051e-13,1.006e+04
+coarsest horner arguments refined library-exp,0,16,8.5508e-12,1.1292e-11,2.128e+05
+coarsest horner arguments refined library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest horner arguments refined library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest horner arguments refined library-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest horner arguments refined library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest horner arguments refined library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest horner arguments refined library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest horner arguments refined library-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest horner arguments refined library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow split-clenshaw orders library-exp,0,4,2.2621e-15,1.2774e-15,15.69
+narrow split-clenshaw orders library-exp,0,8,4.9962e-14,2.5549e-14,373.5
+narrow split-clenshaw orders library-exp,0,12,1.1201e-12,5.5051e-13,1.006e+04
+narrow split-clenshaw orders library-exp,0,16,3.4048e-11,1.1292e-11,2.128e+05
+narrow split-clenshaw orders library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow split-clenshaw orders library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow split-clenshaw orders library-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow split-clenshaw orders library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow split-clenshaw orders library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow split-clenshaw orders library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow split-clenshaw orders library-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow split-clenshaw orders library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow split-clenshaw arguments reciprocal library-exp,0,4,1.5994e-15,1.2774e-15,15.69
+narrow split-clenshaw arguments reciprocal library-exp,0,8,2.2814e-14,2.5549e-14,373.5
+narrow split-clenshaw arguments reciprocal library-exp,0,12,4.2783e-13,5.5051e-13,1.006e+04
+narrow split-clenshaw arguments reciprocal library-exp,0,16,9.5531e-12,1.1292e-11,2.128e+05
+narrow split-clenshaw arguments reciprocal library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow split-clenshaw arguments reciprocal library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow split-clenshaw arguments reciprocal library-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow split-clenshaw arguments reciprocal library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow split-clenshaw arguments reciprocal library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow split-clenshaw arguments reciprocal library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow split-clenshaw arguments reciprocal library-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow split-clenshaw arguments reciprocal library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest split-clenshaw orders library-exp,0,4,2.8688e-15,1.2774e-15,15.69
+coarsest split-clenshaw orders library-exp,0,8,5.5738e-14,2.5549e-14,373.5
+coarsest split-clenshaw orders library-exp,0,12,1.5028e-12,5.5051e-13,1.006e+04
+coarsest split-clenshaw orders library-exp,0,16,3.4130e-11,1.1292e-11,2.128e+05
+coarsest split-clenshaw orders library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest split-clenshaw orders library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest split-clenshaw orders library-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest split-clenshaw orders library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest split-clenshaw orders library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest split-clenshaw orders library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest split-clenshaw orders library-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest split-clenshaw orders library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest split-clenshaw arguments reciprocal library-exp,0,4,1.4351e-15,1.2774e-15,15.69
+coarsest split-clenshaw arguments reciprocal library-exp,0,8,2.3993e-14,2.5549e-14,373.5
+coarsest split-clenshaw arguments reciprocal library-exp,0,12,4.1552e-13,5.5051e-13,1.006e+04
+coarsest split-clenshaw arguments reciprocal library-exp,0,16,9.5531e-12,1.1292e-11,2.128e+05
+coarsest split-clenshaw arguments reciprocal library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest split-clenshaw arguments reciprocal library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest split-clenshaw arguments reciprocal library-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest split-clenshaw arguments reciprocal library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest split-clenshaw arguments reciprocal library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest split-clenshaw arguments reciprocal library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest split-clenshaw arguments reciprocal library-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest split-clenshaw arguments reciprocal library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+uniform rational arguments,0,4,2.8490e-15,1.2774e-15,15.69
+uniform rational arguments,0,8,4.8826e-14,2.5549e-14,373.5
+uniform rational arguments,0,12,1.2907e-12,5.5051e-13,1.006e+04
+uniform rational arguments,0,16,2.7462e-11,1.1292e-11,2.128e+05
+uniform rational arguments,32,4,1.5173e-15,8.1132e-16,8.5
+uniform rational arguments,32,8,2.8516e-14,1.6718e-14,208.4
+uniform rational arguments,32,12,7.6526e-13,4.5688e-13,5853
+uniform rational arguments,32,16,2.2963e-11,1.5985e-11,3.015e+05
+uniform rational arguments,106,4,2.4483e-15,7.8829e-16,8.5
+uniform rational arguments,106,8,5.4157e-14,1.7815e-14,208.4
+uniform rational arguments,106,12,1.1963e-12,4.1982e-13,5819
+uniform rational arguments,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow rational arguments exact fast-exp,0,4,1.3808e-15,1.2774e-15,15.69
+narrow rational arguments exact fast-exp,0,8,1.8774e-14,2.5549e-14,373.5
+narrow rational arguments exact fast-exp,0,12,5.0212e-13,5.5051e-13,1.006e+04
+narrow rational arguments exact fast-exp,0,16,9.9166e-12,1.1292e-11,2.128e+05
+narrow rational arguments exact fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow rational arguments exact fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow rational arguments exact fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow rational arguments exact fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow rational arguments exact fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow rational arguments exact fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow rational arguments exact fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow rational arguments exact fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+narrow rational arguments refined library-exp,0,4,1.2536e-15,1.2774e-15,15.69
+narrow rational arguments refined library-exp,0,8,1.8728e-14,2.5549e-14,373.5
+narrow rational arguments refined library-exp,0,12,5.1905e-13,5.5051e-13,1.006e+04
+narrow rational arguments refined library-exp,0,16,7.3609e-12,1.1292e-11,2.128e+05
+narrow rational arguments refined library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+narrow rational arguments refined library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+narrow rational arguments refined library-exp,32,12,7.6526e-13,4.5688e-13,5853
+narrow rational arguments refined library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+narrow rational arguments refined library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+narrow rational arguments refined library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+narrow rational arguments refined library-exp,106,12,1.1963e-12,4.1982e-13,5819
+narrow rational arguments refined library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest rational arguments exact fast-exp,0,4,1.2682e-15,1.2774e-15,15.69
+coarsest rational arguments exact fast-exp,0,8,1.9312e-14,2.5549e-14,373.5
+coarsest rational arguments exact fast-exp,0,12,5.1905e-13,5.5051e-13,1.006e+04
+coarsest rational arguments exact fast-exp,0,16,9.9166e-12,1.1292e-11,2.128e+05
+coarsest rational arguments exact fast-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest rational arguments exact fast-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest rational arguments exact fast-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest rational arguments exact fast-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest rational arguments exact fast-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest rational arguments exact fast-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest rational arguments exact fast-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest rational arguments exact fast-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05
+coarsest rational arguments refined library-exp,0,4,1.0983e-15,1.2774e-15,15.69
+coarsest rational arguments refined library-exp,0,8,2.1037e-14,2.5549e-14,373.5
+coarsest rational arguments refined library-exp,0,12,5.1905e-13,5.5051e-13,1.006e+04
+coarsest rational arguments refined library-exp,0,16,8.5508e-12,1.1292e-11,2.128e+05
+coarsest rational arguments refined library-exp,32,4,1.5173e-15,8.1132e-16,8.5
+coarsest rational arguments refined library-exp,32,8,2.8516e-14,1.6718e-14,208.4
+coarsest rational arguments refined library-exp,32,12,7.6526e-13,4.5688e-13,5853
+coarsest rational arguments refined library-exp,32,16,2.2963e-11,1.5985e-11,3.015e+05
+coarsest rational arguments refined library-exp,106,4,2.4483e-15,7.8829e-16,8.5
+coarsest rational arguments refined library-exp,106,8,5.4157e-14,1.7815e-14,208.4
+coarsest rational arguments refined library-exp,106,12,1.1963e-12,4.1982e-13,5819
+coarsest rational arguments refined library-exp,106,16,3.7309e-11,1.3462e-11,1.718e+05

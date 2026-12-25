@@ -1,0 +1,29 @@
+fp64, largest relative error for x in, and ns per argument for all orders to 4, 8 and 16 with x in 0-31, and to 8 with x in 32-106 and in 0-200
+option                                            0-2     2-12    12-32   32-106  106-1e4 1e4-1e30 |
+the default                                   2.9e-16  2.9e-16  2.8e-16  2.8e-16  1.1e-16  1.1e-16 |   1.305   2.042   3.498   2.017   4.418
+own::OnlyThere                                2.3e-16  2.3e-16  2.2e-16  2.2e-16  1.1e-16  1.1e-16 |   6.491  11.519  21.602  11.520  13.868
+function table                                2.9e-16  2.9e-16  2.8e-16  2.8e-16  1.1e-16  1.1e-16 |   1.304   2.041   3.459   2.021   4.411
+uniform horner orders                         2.8e-16  2.8e-16  2.7e-16  2.8e-16  1.1e-16  1.1e-16 |   2.752   5.051  11.766   2.052   6.261
+uniform horner arguments                      2.8e-16  2.8e-16  2.7e-16  2.8e-16  1.1e-16  1.1e-16 |   2.743   5.061  11.795   2.051   6.260
+narrow horner orders fast-exp                 3.7e-16  3.9e-16  3.7e-16  2.8e-16  1.1e-16  1.1e-16 |   3.680   6.758  13.365   2.053   7.633
+narrow horner arguments reciprocal fast-exp   3.8e-16  9.7e-16  1.3e-15  2.8e-16  1.1e-16  1.1e-16 |   1.466   1.949   2.883   2.051   6.068
+narrow horner arguments exact fast-exp        3.4e-16  7.6e-16  1.1e-15  2.8e-16  1.1e-16  1.1e-16 |   2.028   3.234   5.657   2.051   7.332
+narrow horner arguments refined fast-exp      3.4e-16  7.6e-16  1.1e-15  2.8e-16  1.1e-16  1.1e-16 |   1.847   2.653   4.279   2.052   6.804
+coarsest horner orders fast-exp               3.9e-16  3.7e-16  4.1e-16  2.8e-16  1.1e-16  1.1e-16 |   3.294   5.938  11.514   2.050   8.506
+coarsest horner arguments reciprocal fast-exp  3.8e-16  9.7e-16  1.3e-15  2.8e-16  1.1e-16  1.1e-16 |   1.571   2.032   2.970   2.050   6.175
+coarsest horner arguments exact fast-exp      3.3e-16  8.3e-16  1.2e-15  2.8e-16  1.1e-16  1.1e-16 |   2.130   3.334   5.757   2.053   7.438
+coarsest horner arguments refined fast-exp    3.3e-16  8.3e-16  1.2e-15  2.8e-16  1.1e-16  1.1e-16 |   1.946   2.753   4.372   2.053   6.909
+fp32, largest relative error for x in, and ns per argument for all orders to 4, 8 and 16 with x in 0-31, and to 8 with x in 32-106 and in 0-200
+option                                            0-2     2-12    12-32   32-106  106-1e4 1e4-1e30 |
+the default                                   1.2e-07  1.2e-07  1.2e-07  1.2e-07  5.9e-08  5.9e-08 |   0.464   0.697   1.159   0.755   0.427
+function table                                1.2e-07  1.2e-07  1.2e-07  1.2e-07  5.9e-08  5.9e-08 |   0.462   0.701   1.158   0.756   0.428
+uniform horner orders                         1.2e-07  1.2e-07  1.2e-07  1.2e-07  5.9e-08  5.9e-08 |   1.964   3.542   6.692   0.733   0.885
+uniform horner arguments                      1.2e-07  1.2e-07  1.2e-07  1.2e-07  5.9e-08  5.9e-08 |   1.964   3.540   6.695   0.734   0.885
+narrow horner orders fast-exp                 1.6e-07  1.7e-07  1.3e-07  1.2e-07  5.9e-08  5.9e-08 |   1.125   1.991   3.700   0.744   0.786
+narrow horner arguments reciprocal fast-exp   1.5e-07  1.6e-07  1.3e-07  1.2e-07  5.9e-08  5.9e-08 |   0.299   0.324   0.309   0.764   0.392
+narrow horner arguments exact fast-exp        1.5e-07  1.6e-07  1.3e-07  1.2e-07  5.9e-08  5.9e-08 |   0.315   0.339   0.329   0.770   0.401
+narrow horner arguments refined fast-exp      1.5e-07  1.6e-07  1.3e-07  1.2e-07  5.9e-08  5.9e-08 |   0.298   0.354   0.328   0.766   0.398
+coarsest horner orders fast-exp               1.4e-07  1.4e-07  1.6e-07  1.2e-07  5.9e-08  5.9e-08 |   1.086   1.938   3.697   0.733   1.039
+coarsest horner arguments reciprocal fast-exp  1.2e-07  1.2e-07  1.5e-07  1.2e-07  5.9e-08  5.9e-08 |   0.293   0.316   0.309   0.756   0.412
+coarsest horner arguments exact fast-exp      1.2e-07  1.2e-07  1.5e-07  1.2e-07  5.9e-08  5.9e-08 |   0.288   0.332   0.329   0.766   0.418
+coarsest horner arguments refined fast-exp    1.2e-07  1.2e-07  1.5e-07  1.2e-07  5.9e-08  5.9e-08 |   0.300   0.337   0.330   0.763   0.425

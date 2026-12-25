@@ -1,0 +1,9 @@
+l 3 derivatives 4 triples 1000 seed 1 from 106 to 200
+amplification largest 16 typical 5.62 count 1000
+table absolute 9.99e-18 relative 1.92e-15 typical 3.66e-16 count 1000
+vsr absolute 2.01e-18 relative 9.76e-16 typical 2.72e-16 count 1000
+libint-default absolute 4.21e-18 relative 1.14e-15 typical 2.58e-16 count 1000
+libint-taylor absolute 2.46e-18 relative 1.14e-15 typical 2.51e-16 count 1000
+float-table absolute 8.72e-10 relative 5.78e-07 typical 6.61e-08 count 1000
+exact-rounded absolute 4.68e-18 relative 6.46e-16 typical 1.23e-16 count 1000
+table-random-signs absolute 1.21e-17 relative 8.89e-15 typical 5.47e-16 count 1000

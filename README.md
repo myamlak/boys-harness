@@ -34,6 +34,8 @@ named there is that record's history, not a current reference.
 | `boys-crossover/` | The route-comparison study's exact-tag replays at boys v5.3.1 and v5.3.2 and the two reconstructed input lists. |
 | `chemistry-bridge/` | The integral-engine bridge: the same host tensor built through two Boys evaluation routes, compared at the floating-point contract and in total energy. |
 | `option-errors/` | Whether the errors of accuracy options add up: all combinations of the options of two compilers, two sparse solvers, a quantum chemistry program and boys v5.5.0. |
+| `boys-function-timings/` | Times and errors of boys 6.0.1 and of seven other implementations of the Boys function, on two processors and one graphics processor. |
+| `boys-function-comparison/` | The programs of this comparison. They download the other implementations from their own repositories. |
 
 Each campaign folder has its own README with build and run commands. For each
 record those READMEs say whether the deposit regenerates it, only verifies it,
