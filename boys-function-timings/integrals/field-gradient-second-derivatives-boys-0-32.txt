@@ -1,0 +1,9 @@
+l 3 derivatives 4 triples 1000 seed 1 from 0 to 32
+amplification largest 845 typical 19.4 count 1000
+table absolute 6.34e-14 relative 3.49e-14 typical 5.58e-16 count 1000
+mostdigits absolute 6.34e-14 relative 3.49e-14 typical 5.58e-16 count 1000
+fit-recursion absolute 1.6e-14 relative 1.65e-14 typical 5.53e-16 count 1000
+fit-each absolute 1.18e-13 relative 5.47e-14 typical 8.23e-16 count 1000
+float-table absolute 1.39e-05 relative 1.34e-05 typical 2.25e-07 count 1000
+exact-rounded absolute 1.6e-14 relative 3.36e-14 typical 3.96e-16 count 1000
+table-random-signs absolute 6.68e-14 relative 1.85e-14 typical 6.32e-16 count 1000

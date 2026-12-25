@@ -1,0 +1,9 @@
+l 3 quartets 250 seed 1 from 106 to 200 largest integral 0.129
+amplification largest 1.17 typical 1.01 count 250
+table absolute 1.5e-17 relative 2.09e-16 typical 4.27e-17 count 250
+vsr absolute 1.47e-17 relative 1.92e-16 typical 4.36e-17 count 250
+libint-default absolute 2.74e-17 relative 2.45e-16 typical 4.63e-17 count 250
+libint-taylor absolute 1.51e-17 relative 2.13e-16 typical 4.17e-17 count 250
+float-table absolute 4.24e-09 relative 5.42e-08 typical 1.79e-08 count 250
+exact-rounded absolute 7.9e-18 relative 9.56e-17 typical 2.88e-17 count 250
+table-random-signs absolute 1.51e-17 relative 2.09e-16 typical 4.07e-17 count 250

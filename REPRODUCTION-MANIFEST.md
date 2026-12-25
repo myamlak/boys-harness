@@ -558,6 +558,15 @@ Missing artifacts:
   and PySCF installations: external inputs named in `option-errors/README.md`;
   the test programs and results are deposited.
 
+## Times and errors of implementations
+
+Records: `boys-function-timings/`. `sha256sum -c SHA256SUMS` in the folder
+checks the files. Programs: `boys-function-comparison/`, for boys v6.0.1.
+`python3 measure.py ~/boys` repeats the measurements of `laptop/`, except
+`gpu-order-known.txt`, which `tests/accuracy_cuda.cu` of boys writes. A rerun
+gives other times. The programs that computed the complete integrals are not
+deposited.
+
 ## Consumers
 
 The study-side gates that consume these records are campaign tools, not part

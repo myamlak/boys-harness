@@ -1,0 +1,649 @@
+run,order,x,method,relative,absolute
+1,0,0-32,"boys, function table",2.262e-16,1.280e-16
+1,0,0-32,"boys, uniform horner orders",2.065e-16,1.082e-16
+1,0,0-32,FABO,1.288e-16,6.861e-17
+1,0,0-32,Vikhamar-Sandberg,5.886e-14,1.532e-14
+1,0,0-32,Laikov,2.009e-16,1.644e-16
+1,0,0-32,Libint 2,3.831e-16,1.903e-16
+1,0,0-32,"Libint 2, Taylor",1.572e-15,5.578e-16
+1,0,0-32,libcint,3.151e-16,2.417e-16
+1,0,0-32,LibintX,5.080e-16,2.633e-16
+1,2,0-32,"boys, function table",2.666e-16,1.280e-16
+1,2,0-32,"boys, uniform horner orders",2.114e-16,1.082e-16
+1,2,0-32,FABO,1.378e-16,5.566e-17
+1,2,0-32,Vikhamar-Sandberg,3.171e-11,4.370e-14
+1,2,0-32,Laikov,1.627e-15,3.221e-16
+1,2,0-32,Libint 2,6.104e-16,1.903e-16
+1,2,0-32,"Libint 2, Taylor",1.803e-15,5.419e-16
+1,2,0-32,libcint,1.731e-15,1.800e-16
+1,2,0-32,LibintX,1.194e-15,2.633e-16
+1,4,0-32,"boys, function table",2.666e-16,1.280e-16
+1,4,0-32,"boys, uniform horner orders",2.181e-16,1.082e-16
+1,4,0-32,FABO,1.378e-16,5.566e-17
+1,4,0-32,Vikhamar-Sandberg,3.275e-09,1.294e-14
+1,4,0-32,Laikov,3.410e-15,4.857e-16
+1,4,0-32,Libint 2,7.432e-16,1.903e-16
+1,4,0-32,"Libint 2, Taylor",1.912e-15,5.419e-16
+1,4,0-32,libcint,6.722e-15,1.869e-16
+1,4,0-32,LibintX,1.864e-15,2.633e-16
+1,8,0-32,"boys, function table",2.785e-16,1.280e-16
+1,8,0-32,"boys, uniform horner orders",2.366e-16,1.082e-16
+1,8,0-32,FABO,1.303e-16,6.134e-17
+1,8,0-32,Vikhamar-Sandberg,2.253e-06,2.948e-14
+1,8,0-32,Laikov,9.857e-15,5.552e-16
+1,8,0-32,Libint 2,1.119e-15,1.903e-16
+1,8,0-32,"Libint 2, Taylor",2.177e-15,5.419e-16
+1,8,0-32,libcint,4.502e-14,1.990e-16
+1,8,0-32,LibintX,3.725e-15,2.633e-16
+1,16,0-32,"boys, function table",2.829e-16,1.280e-16
+1,16,0-32,"boys, uniform horner orders",2.587e-16,1.082e-16
+1,16,0-32,FABO,1.380e-16,5.566e-17
+1,16,0-32,Vikhamar-Sandberg,4.623e-03,9.504e-15
+1,16,0-32,Laikov,4.639e-14,1.245e-15
+1,16,0-32,Libint 2,1.822e-15,1.903e-16
+1,16,0-32,"Libint 2, Taylor",2.202e-15,5.419e-16
+1,16,0-32,libcint,1.294e-12,2.062e-16
+1,16,0-32,LibintX,6.373e-15,2.633e-16
+1,24,0-32,"boys, function table",2.889e-16,1.280e-16
+1,24,0-32,"boys, uniform horner orders",2.740e-16,1.082e-16
+1,24,0-32,FABO,1.731e-16,7.209e-17
+1,24,0-32,Vikhamar-Sandberg,2.163e-01,1.674e-14
+1,24,0-32,Laikov,1.115e-13,1.900e-15
+1,24,0-32,Libint 2,2.158e-15,1.903e-16
+1,24,0-32,"Libint 2, Taylor",3.014e-15,5.419e-16
+1,24,0-32,libcint,3.153e-11,2.062e-16
+1,24,0-32,LibintX,7.240e-15,2.633e-16
+1,32,0-32,"boys, function table",2.889e-16,1.280e-16
+1,32,0-32,"boys, uniform horner orders",2.773e-16,1.082e-16
+1,32,0-32,Libint 2,2.224e-15,1.903e-16
+1,32,0-32,"Libint 2, Taylor",3.216e-15,5.419e-16
+1,32,0-32,libcint,9.352e-10,2.062e-16
+1,32,0-32,LibintX,7.643e-15,2.633e-16
+1,0,32-106,"boys, function table",2.171e-16,2.804e-17
+1,0,32-106,"boys, uniform horner orders",2.171e-16,2.804e-17
+1,0,32-106,FABO,1.786e-16,2.692e-17
+1,0,32-106,Vikhamar-Sandberg,1.355e-15,2.123e-16
+1,0,32-106,Laikov,1.985e-16,2.989e-17
+1,0,32-106,Libint 2,3.924e-16,5.103e-17
+1,0,32-106,"Libint 2, Taylor",1.117e-15,1.744e-16
+1,0,32-106,libcint,3.072e-16,4.744e-17
+1,0,32-106,LibintX,4.051e-16,6.216e-17
+1,2,32-106,"boys, function table",2.297e-16,2.804e-17
+1,2,32-106,"boys, uniform horner orders",2.297e-16,2.804e-17
+1,2,32-106,FABO,1.183e-16,1.396e-17
+1,2,32-106,Vikhamar-Sandberg,1.805e-12,2.123e-16
+1,2,32-106,Laikov,6.020e-16,9.252e-17
+1,2,32-106,Libint 2,5.644e-16,5.103e-17
+1,2,32-106,"Libint 2, Taylor",1.443e-12,1.744e-16
+1,2,32-106,libcint,4.960e-16,4.744e-17
+1,2,32-106,LibintX,3.909e-14,6.216e-17
+1,4,32-106,"boys, function table",2.318e-16,2.804e-17
+1,4,32-106,"boys, uniform horner orders",2.318e-16,2.804e-17
+1,4,32-106,FABO,1.642e-16,1.396e-17
+1,4,32-106,Vikhamar-Sandberg,2.255e-10,2.211e-16
+1,4,32-106,Laikov,1.517e-15,2.171e-16
+1,4,32-106,Libint 2,7.319e-16,5.103e-17
+1,4,32-106,"Libint 2, Taylor",1.829e-10,1.744e-16
+1,4,32-106,libcint,8.697e-16,4.744e-17
+1,4,32-106,LibintX,6.109e-12,6.216e-17
+1,8,32-106,"boys, function table",2.775e-16,2.804e-17
+1,8,32-106,"boys, uniform horner orders",2.775e-16,2.804e-17
+1,8,32-106,FABO,1.187e-16,1.421e-17
+1,8,32-106,Vikhamar-Sandberg,2.264e-07,2.553e-16
+1,8,32-106,Laikov,2.688e-15,4.049e-16
+1,8,32-106,Libint 2,1.231e-15,5.103e-17
+1,8,32-106,"Libint 2, Taylor",1.888e-07,2.001e-16
+1,8,32-106,libcint,1.343e-15,4.744e-17
+1,8,32-106,LibintX,9.656e-09,6.216e-17
+1,16,32-106,"boys, function table",2.775e-16,2.804e-17
+1,16,32-106,"boys, uniform horner orders",2.775e-16,2.804e-17
+1,16,32-106,FABO,1.537e-16,1.393e-17
+1,16,32-106,Vikhamar-Sandberg,9.661e-04,3.661e-16
+1,16,32-106,Laikov,6.500e-15,8.825e-16
+1,16,32-106,Libint 2,2.117e-15,5.103e-17
+1,16,32-106,"Libint 2, Taylor",8.508e-04,2.858e-16
+1,16,32-106,libcint,2.182e-15,4.744e-17
+1,16,32-106,LibintX,6.572e-15,7.071e-17
+1,24,32-106,"boys, function table",2.850e-16,2.804e-17
+1,24,32-106,"boys, uniform horner orders",2.850e-16,2.804e-17
+1,24,32-106,FABO,1.367e-16,1.397e-17
+1,24,32-106,Vikhamar-Sandberg,7.946e-02,6.163e-16
+1,24,32-106,Laikov,7.552e-15,1.002e-15
+1,24,32-106,Libint 2,2.898e-15,5.103e-17
+1,24,32-106,"Libint 2, Taylor",7.324e-02,4.778e-16
+1,24,32-106,libcint,3.193e-15,4.744e-17
+1,24,32-106,LibintX,9.655e-15,7.071e-17
+1,32,32-106,"boys, function table",2.850e-16,2.804e-17
+1,32,32-106,"boys, uniform horner orders",2.850e-16,2.804e-17
+1,32,32-106,Libint 2,3.794e-15,5.103e-17
+1,32,32-106,"Libint 2, Taylor",9.811e-01,1.094e-15
+1,32,32-106,libcint,4.500e-15,4.744e-17
+1,32,32-106,LibintX,1.282e-14,7.071e-17
+1,0,106-1000,"boys, function table",2.583e-16,1.917e-17
+1,0,106-1000,"boys, uniform horner orders",2.583e-16,1.917e-17
+1,0,106-1000,FABO,1.108e-16,6.954e-18
+1,0,106-1000,Vikhamar-Sandberg,2.095e-16,1.712e-17
+1,0,106-1000,Laikov,2.143e-16,1.353e-17
+1,0,106-1000,Libint 2,2.610e-16,2.225e-17
+1,0,106-1000,"Libint 2, Taylor",2.583e-16,1.917e-17
+1,0,106-1000,libcint,2.095e-16,1.712e-17
+1,0,106-1000,LibintX,2.583e-16,1.917e-17
+1,2,106-1000,"boys, function table",5.548e-16,1.917e-17
+1,2,106-1000,"boys, uniform horner orders",5.548e-16,1.917e-17
+1,2,106-1000,FABO,1.108e-16,6.962e-18
+1,2,106-1000,Vikhamar-Sandberg,5.381e-16,1.712e-17
+1,2,106-1000,Laikov,5.218e-16,1.353e-17
+1,2,106-1000,Libint 2,5.848e-16,2.225e-17
+1,2,106-1000,"Libint 2, Taylor",5.848e-16,1.917e-17
+1,2,106-1000,libcint,5.125e-16,1.712e-17
+1,2,106-1000,LibintX,5.848e-16,1.917e-17
+1,4,106-1000,"boys, function table",8.813e-16,1.917e-17
+1,4,106-1000,"boys, uniform horner orders",8.813e-16,1.917e-17
+1,4,106-1000,FABO,1.108e-16,6.962e-18
+1,4,106-1000,Vikhamar-Sandberg,8.156e-16,1.712e-17
+1,4,106-1000,Laikov,7.930e-16,1.353e-17
+1,4,106-1000,Libint 2,8.423e-16,2.225e-17
+1,4,106-1000,"Libint 2, Taylor",8.423e-16,1.917e-17
+1,4,106-1000,libcint,7.811e-16,1.712e-17
+1,4,106-1000,LibintX,8.423e-16,1.917e-17
+1,8,106-1000,"boys, function table",1.557e-15,1.917e-17
+1,8,106-1000,"boys, uniform horner orders",1.557e-15,1.917e-17
+1,8,106-1000,FABO,1.157e-16,6.954e-18
+1,8,106-1000,Vikhamar-Sandberg,1.397e-15,1.712e-17
+1,8,106-1000,Laikov,1.298e-15,1.353e-17
+1,8,106-1000,Libint 2,1.432e-15,2.225e-17
+1,8,106-1000,"Libint 2, Taylor",1.432e-15,1.917e-17
+1,8,106-1000,libcint,1.374e-15,1.712e-17
+1,8,106-1000,LibintX,1.432e-15,1.917e-17
+1,16,106-1000,"boys, function table",3.038e-15,1.917e-17
+1,16,106-1000,"boys, uniform horner orders",3.038e-15,1.917e-17
+1,16,106-1000,FABO,1.113e-16,6.954e-18
+1,16,106-1000,Vikhamar-Sandberg,2.241e-15,1.712e-17
+1,16,106-1000,Laikov,2.241e-15,1.353e-17
+1,16,106-1000,Libint 2,2.489e-15,2.225e-17
+1,16,106-1000,"Libint 2, Taylor",2.489e-15,1.917e-17
+1,16,106-1000,libcint,2.328e-15,1.712e-17
+1,16,106-1000,LibintX,4.587e-15,2.994e-17
+1,24,106-1000,"boys, function table",4.460e-15,1.917e-17
+1,24,106-1000,"boys, uniform horner orders",4.460e-15,1.917e-17
+1,24,106-1000,FABO,1.343e-16,6.945e-18
+1,24,106-1000,Vikhamar-Sandberg,3.245e-15,1.712e-17
+1,24,106-1000,Laikov,3.435e-15,1.353e-17
+1,24,106-1000,Libint 2,3.489e-15,2.225e-17
+1,24,106-1000,"Libint 2, Taylor",3.489e-15,1.917e-17
+1,24,106-1000,libcint,3.334e-15,1.712e-17
+1,24,106-1000,LibintX,6.633e-15,2.994e-17
+1,32,106-1000,"boys, function table",5.842e-15,1.917e-17
+1,32,106-1000,"boys, uniform horner orders",5.842e-15,1.917e-17
+1,32,106-1000,Libint 2,4.408e-15,2.225e-17
+1,32,106-1000,"Libint 2, Taylor",4.408e-15,1.917e-17
+1,32,106-1000,libcint,4.390e-15,1.712e-17
+1,32,106-1000,LibintX,8.959e-15,2.994e-17
+1,-1,one,"boys, function table",1.621e-15,1.377e-16
+1,-1,one,"boys, uniform horner orders",1.621e-15,1.117e-16
+1,-1,one,FABO,1.634e-16,7.423e-17
+1,-1,one,Vikhamar-Sandberg,3.150e-04,4.369e-14
+1,-1,one,Laikov,2.228e-14,8.577e-16
+1,-1,one,Libint 2,1.456e-15,1.881e-16
+1,-1,one,"Libint 2, Taylor",2.393e-05,5.680e-16
+1,-1,one,libcint,1.363e+16,4.544e+15
+1,-1,one,LibintX,4.807e-15,2.591e-16
+1,-1,many,"boys, function table",1.476e-15,1.380e-16
+1,-1,many,"boys, uniform horner orders",1.476e-15,1.116e-16
+1,-1,many,FABO,1.547e-16,7.420e-17
+1,-1,many,Vikhamar-Sandberg,6.504e-05,4.370e-14
+1,-1,many,Laikov,3.448e-14,1.171e-15
+1,-1,many,Libint 2,1.401e-15,1.865e-16
+1,-1,many,"Libint 2, Taylor",6.504e-05,5.514e-16
+1,-1,many,libcint,1.909e+14,6.364e+13
+1,-1,many,LibintX,3.639e-15,2.503e-16
+1,-1,libint_one,"boys, function table",1.402e-15,1.425e-16
+1,-1,libint_one,"boys, uniform horner orders",1.402e-15,1.120e-16
+1,-1,libint_one,FABO,1.527e-16,6.904e-17
+1,-1,libint_one,Vikhamar-Sandberg,2.287e-04,4.369e-14
+1,-1,libint_one,Laikov,2.321e-14,7.096e-16
+1,-1,libint_one,Libint 2,1.351e-15,2.049e-16
+1,-1,libint_one,"Libint 2, Taylor",3.794e-06,5.409e-16
+1,-1,libint_one,libcint,9.305e-07,3.102e-07
+1,-1,libint_one,LibintX,3.376e-15,2.963e-16
+1,-1,libint_many,"boys, function table",1.130e-15,1.435e-16
+1,-1,libint_many,"boys, uniform horner orders",1.130e-15,1.093e-16
+1,-1,libint_many,FABO,1.484e-16,7.094e-17
+1,-1,libint_many,Vikhamar-Sandberg,8.854e-05,4.369e-14
+1,-1,libint_many,Laikov,2.731e-14,1.080e-15
+1,-1,libint_many,Libint 2,1.537e-15,2.089e-16
+1,-1,libint_many,"Libint 2, Taylor",8.778e-05,5.166e-16
+1,-1,libint_many,libcint,8.923e-06,2.974e-06
+1,-1,libint_many,LibintX,3.508e-15,2.963e-16
+2,0,0-32,"boys, function table",2.262e-16,1.280e-16
+2,0,0-32,"boys, uniform horner orders",2.065e-16,1.082e-16
+2,0,0-32,FABO,1.288e-16,6.861e-17
+2,0,0-32,Vikhamar-Sandberg,5.886e-14,1.532e-14
+2,0,0-32,Laikov,2.009e-16,1.644e-16
+2,0,0-32,Libint 2,3.831e-16,1.903e-16
+2,0,0-32,"Libint 2, Taylor",1.572e-15,5.578e-16
+2,0,0-32,libcint,3.151e-16,2.417e-16
+2,0,0-32,LibintX,5.080e-16,2.633e-16
+2,2,0-32,"boys, function table",2.666e-16,1.280e-16
+2,2,0-32,"boys, uniform horner orders",2.114e-16,1.082e-16
+2,2,0-32,FABO,1.378e-16,5.566e-17
+2,2,0-32,Vikhamar-Sandberg,3.171e-11,4.370e-14
+2,2,0-32,Laikov,1.627e-15,3.221e-16
+2,2,0-32,Libint 2,6.104e-16,1.903e-16
+2,2,0-32,"Libint 2, Taylor",1.803e-15,5.419e-16
+2,2,0-32,libcint,1.731e-15,1.800e-16
+2,2,0-32,LibintX,1.194e-15,2.633e-16
+2,4,0-32,"boys, function table",2.666e-16,1.280e-16
+2,4,0-32,"boys, uniform horner orders",2.181e-16,1.082e-16
+2,4,0-32,FABO,1.378e-16,5.566e-17
+2,4,0-32,Vikhamar-Sandberg,3.275e-09,1.294e-14
+2,4,0-32,Laikov,3.410e-15,4.857e-16
+2,4,0-32,Libint 2,7.432e-16,1.903e-16
+2,4,0-32,"Libint 2, Taylor",1.912e-15,5.419e-16
+2,4,0-32,libcint,6.722e-15,1.869e-16
+2,4,0-32,LibintX,1.864e-15,2.633e-16
+2,8,0-32,"boys, function table",2.785e-16,1.280e-16
+2,8,0-32,"boys, uniform horner orders",2.366e-16,1.082e-16
+2,8,0-32,FABO,1.303e-16,6.134e-17
+2,8,0-32,Vikhamar-Sandberg,2.253e-06,2.948e-14
+2,8,0-32,Laikov,9.857e-15,5.552e-16
+2,8,0-32,Libint 2,1.119e-15,1.903e-16
+2,8,0-32,"Libint 2, Taylor",2.177e-15,5.419e-16
+2,8,0-32,libcint,4.502e-14,1.990e-16
+2,8,0-32,LibintX,3.725e-15,2.633e-16
+2,16,0-32,"boys, function table",2.829e-16,1.280e-16
+2,16,0-32,"boys, uniform horner orders",2.587e-16,1.082e-16
+2,16,0-32,FABO,1.380e-16,5.566e-17
+2,16,0-32,Vikhamar-Sandberg,4.623e-03,9.504e-15
+2,16,0-32,Laikov,4.639e-14,1.245e-15
+2,16,0-32,Libint 2,1.822e-15,1.903e-16
+2,16,0-32,"Libint 2, Taylor",2.202e-15,5.419e-16
+2,16,0-32,libcint,1.294e-12,2.062e-16
+2,16,0-32,LibintX,6.373e-15,2.633e-16
+2,24,0-32,"boys, function table",2.889e-16,1.280e-16
+2,24,0-32,"boys, uniform horner orders",2.740e-16,1.082e-16
+2,24,0-32,FABO,1.731e-16,7.209e-17
+2,24,0-32,Vikhamar-Sandberg,2.163e-01,1.674e-14
+2,24,0-32,Laikov,1.115e-13,1.900e-15
+2,24,0-32,Libint 2,2.158e-15,1.903e-16
+2,24,0-32,"Libint 2, Taylor",3.014e-15,5.419e-16
+2,24,0-32,libcint,3.153e-11,2.062e-16
+2,24,0-32,LibintX,7.240e-15,2.633e-16
+2,32,0-32,"boys, function table",2.889e-16,1.280e-16
+2,32,0-32,"boys, uniform horner orders",2.773e-16,1.082e-16
+2,32,0-32,Libint 2,2.224e-15,1.903e-16
+2,32,0-32,"Libint 2, Taylor",3.216e-15,5.419e-16
+2,32,0-32,libcint,9.352e-10,2.062e-16
+2,32,0-32,LibintX,7.643e-15,2.633e-16
+2,0,32-106,"boys, function table",2.171e-16,2.804e-17
+2,0,32-106,"boys, uniform horner orders",2.171e-16,2.804e-17
+2,0,32-106,FABO,1.786e-16,2.692e-17
+2,0,32-106,Vikhamar-Sandberg,1.355e-15,2.123e-16
+2,0,32-106,Laikov,1.985e-16,2.989e-17
+2,0,32-106,Libint 2,3.924e-16,5.103e-17
+2,0,32-106,"Libint 2, Taylor",1.117e-15,1.744e-16
+2,0,32-106,libcint,3.072e-16,4.744e-17
+2,0,32-106,LibintX,4.051e-16,6.216e-17
+2,2,32-106,"boys, function table",2.297e-16,2.804e-17
+2,2,32-106,"boys, uniform horner orders",2.297e-16,2.804e-17
+2,2,32-106,FABO,1.183e-16,1.396e-17
+2,2,32-106,Vikhamar-Sandberg,1.805e-12,2.123e-16
+2,2,32-106,Laikov,6.020e-16,9.252e-17
+2,2,32-106,Libint 2,5.644e-16,5.103e-17
+2,2,32-106,"Libint 2, Taylor",1.443e-12,1.744e-16
+2,2,32-106,libcint,4.960e-16,4.744e-17
+2,2,32-106,LibintX,3.909e-14,6.216e-17
+2,4,32-106,"boys, function table",2.318e-16,2.804e-17
+2,4,32-106,"boys, uniform horner orders",2.318e-16,2.804e-17
+2,4,32-106,FABO,1.642e-16,1.396e-17
+2,4,32-106,Vikhamar-Sandberg,2.255e-10,2.211e-16
+2,4,32-106,Laikov,1.517e-15,2.171e-16
+2,4,32-106,Libint 2,7.319e-16,5.103e-17
+2,4,32-106,"Libint 2, Taylor",1.829e-10,1.744e-16
+2,4,32-106,libcint,8.697e-16,4.744e-17
+2,4,32-106,LibintX,6.109e-12,6.216e-17
+2,8,32-106,"boys, function table",2.775e-16,2.804e-17
+2,8,32-106,"boys, uniform horner orders",2.775e-16,2.804e-17
+2,8,32-106,FABO,1.187e-16,1.421e-17
+2,8,32-106,Vikhamar-Sandberg,2.264e-07,2.553e-16
+2,8,32-106,Laikov,2.688e-15,4.049e-16
+2,8,32-106,Libint 2,1.231e-15,5.103e-17
+2,8,32-106,"Libint 2, Taylor",1.888e-07,2.001e-16
+2,8,32-106,libcint,1.343e-15,4.744e-17
+2,8,32-106,LibintX,9.656e-09,6.216e-17
+2,16,32-106,"boys, function table",2.775e-16,2.804e-17
+2,16,32-106,"boys, uniform horner orders",2.775e-16,2.804e-17
+2,16,32-106,FABO,1.537e-16,1.393e-17
+2,16,32-106,Vikhamar-Sandberg,9.661e-04,3.661e-16
+2,16,32-106,Laikov,6.500e-15,8.825e-16
+2,16,32-106,Libint 2,2.117e-15,5.103e-17
+2,16,32-106,"Libint 2, Taylor",8.508e-04,2.858e-16
+2,16,32-106,libcint,2.182e-15,4.744e-17
+2,16,32-106,LibintX,6.572e-15,7.071e-17
+2,24,32-106,"boys, function table",2.850e-16,2.804e-17
+2,24,32-106,"boys, uniform horner orders",2.850e-16,2.804e-17
+2,24,32-106,FABO,1.367e-16,1.397e-17
+2,24,32-106,Vikhamar-Sandberg,7.946e-02,6.163e-16
+2,24,32-106,Laikov,7.552e-15,1.002e-15
+2,24,32-106,Libint 2,2.898e-15,5.103e-17
+2,24,32-106,"Libint 2, Taylor",7.324e-02,4.778e-16
+2,24,32-106,libcint,3.193e-15,4.744e-17
+2,24,32-106,LibintX,9.655e-15,7.071e-17
+2,32,32-106,"boys, function table",2.850e-16,2.804e-17
+2,32,32-106,"boys, uniform horner orders",2.850e-16,2.804e-17
+2,32,32-106,Libint 2,3.794e-15,5.103e-17
+2,32,32-106,"Libint 2, Taylor",9.811e-01,1.094e-15
+2,32,32-106,libcint,4.500e-15,4.744e-17
+2,32,32-106,LibintX,1.282e-14,7.071e-17
+2,0,106-1000,"boys, function table",2.583e-16,1.917e-17
+2,0,106-1000,"boys, uniform horner orders",2.583e-16,1.917e-17
+2,0,106-1000,FABO,1.108e-16,6.954e-18
+2,0,106-1000,Vikhamar-Sandberg,2.095e-16,1.712e-17
+2,0,106-1000,Laikov,2.143e-16,1.353e-17
+2,0,106-1000,Libint 2,2.610e-16,2.225e-17
+2,0,106-1000,"Libint 2, Taylor",2.583e-16,1.917e-17
+2,0,106-1000,libcint,2.095e-16,1.712e-17
+2,0,106-1000,LibintX,2.583e-16,1.917e-17
+2,2,106-1000,"boys, function table",5.548e-16,1.917e-17
+2,2,106-1000,"boys, uniform horner orders",5.548e-16,1.917e-17
+2,2,106-1000,FABO,1.108e-16,6.962e-18
+2,2,106-1000,Vikhamar-Sandberg,5.381e-16,1.712e-17
+2,2,106-1000,Laikov,5.218e-16,1.353e-17
+2,2,106-1000,Libint 2,5.848e-16,2.225e-17
+2,2,106-1000,"Libint 2, Taylor",5.848e-16,1.917e-17
+2,2,106-1000,libcint,5.125e-16,1.712e-17
+2,2,106-1000,LibintX,5.848e-16,1.917e-17
+2,4,106-1000,"boys, function table",8.813e-16,1.917e-17
+2,4,106-1000,"boys, uniform horner orders",8.813e-16,1.917e-17
+2,4,106-1000,FABO,1.108e-16,6.962e-18
+2,4,106-1000,Vikhamar-Sandberg,8.156e-16,1.712e-17
+2,4,106-1000,Laikov,7.930e-16,1.353e-17
+2,4,106-1000,Libint 2,8.423e-16,2.225e-17
+2,4,106-1000,"Libint 2, Taylor",8.423e-16,1.917e-17
+2,4,106-1000,libcint,7.811e-16,1.712e-17
+2,4,106-1000,LibintX,8.423e-16,1.917e-17
+2,8,106-1000,"boys, function table",1.557e-15,1.917e-17
+2,8,106-1000,"boys, uniform horner orders",1.557e-15,1.917e-17
+2,8,106-1000,FABO,1.157e-16,6.954e-18
+2,8,106-1000,Vikhamar-Sandberg,1.397e-15,1.712e-17
+2,8,106-1000,Laikov,1.298e-15,1.353e-17
+2,8,106-1000,Libint 2,1.432e-15,2.225e-17
+2,8,106-1000,"Libint 2, Taylor",1.432e-15,1.917e-17
+2,8,106-1000,libcint,1.374e-15,1.712e-17
+2,8,106-1000,LibintX,1.432e-15,1.917e-17
+2,16,106-1000,"boys, function table",3.038e-15,1.917e-17
+2,16,106-1000,"boys, uniform horner orders",3.038e-15,1.917e-17
+2,16,106-1000,FABO,1.113e-16,6.954e-18
+2,16,106-1000,Vikhamar-Sandberg,2.241e-15,1.712e-17
+2,16,106-1000,Laikov,2.241e-15,1.353e-17
+2,16,106-1000,Libint 2,2.489e-15,2.225e-17
+2,16,106-1000,"Libint 2, Taylor",2.489e-15,1.917e-17
+2,16,106-1000,libcint,2.328e-15,1.712e-17
+2,16,106-1000,LibintX,4.587e-15,2.994e-17
+2,24,106-1000,"boys, function table",4.460e-15,1.917e-17
+2,24,106-1000,"boys, uniform horner orders",4.460e-15,1.917e-17
+2,24,106-1000,FABO,1.343e-16,6.945e-18
+2,24,106-1000,Vikhamar-Sandberg,3.245e-15,1.712e-17
+2,24,106-1000,Laikov,3.435e-15,1.353e-17
+2,24,106-1000,Libint 2,3.489e-15,2.225e-17
+2,24,106-1000,"Libint 2, Taylor",3.489e-15,1.917e-17
+2,24,106-1000,libcint,3.334e-15,1.712e-17
+2,24,106-1000,LibintX,6.633e-15,2.994e-17
+2,32,106-1000,"boys, function table",5.842e-15,1.917e-17
+2,32,106-1000,"boys, uniform horner orders",5.842e-15,1.917e-17
+2,32,106-1000,Libint 2,4.408e-15,2.225e-17
+2,32,106-1000,"Libint 2, Taylor",4.408e-15,1.917e-17
+2,32,106-1000,libcint,4.390e-15,1.712e-17
+2,32,106-1000,LibintX,8.959e-15,2.994e-17
+2,-1,one,"boys, function table",1.621e-15,1.377e-16
+2,-1,one,"boys, uniform horner orders",1.621e-15,1.117e-16
+2,-1,one,FABO,1.634e-16,7.423e-17
+2,-1,one,Vikhamar-Sandberg,3.150e-04,4.369e-14
+2,-1,one,Laikov,2.228e-14,8.577e-16
+2,-1,one,Libint 2,1.456e-15,1.881e-16
+2,-1,one,"Libint 2, Taylor",2.393e-05,5.680e-16
+2,-1,one,libcint,1.363e+16,4.544e+15
+2,-1,one,LibintX,4.807e-15,2.591e-16
+2,-1,many,"boys, function table",1.476e-15,1.380e-16
+2,-1,many,"boys, uniform horner orders",1.476e-15,1.116e-16
+2,-1,many,FABO,1.547e-16,7.420e-17
+2,-1,many,Vikhamar-Sandberg,6.504e-05,4.370e-14
+2,-1,many,Laikov,3.448e-14,1.171e-15
+2,-1,many,Libint 2,1.401e-15,1.865e-16
+2,-1,many,"Libint 2, Taylor",6.504e-05,5.514e-16
+2,-1,many,libcint,1.909e+14,6.364e+13
+2,-1,many,LibintX,3.639e-15,2.503e-16
+2,-1,libint_one,"boys, function table",1.402e-15,1.425e-16
+2,-1,libint_one,"boys, uniform horner orders",1.402e-15,1.120e-16
+2,-1,libint_one,FABO,1.527e-16,6.904e-17
+2,-1,libint_one,Vikhamar-Sandberg,2.287e-04,4.369e-14
+2,-1,libint_one,Laikov,2.321e-14,7.096e-16
+2,-1,libint_one,Libint 2,1.351e-15,2.049e-16
+2,-1,libint_one,"Libint 2, Taylor",3.794e-06,5.409e-16
+2,-1,libint_one,libcint,9.305e-07,3.102e-07
+2,-1,libint_one,LibintX,3.376e-15,2.963e-16
+2,-1,libint_many,"boys, function table",1.130e-15,1.435e-16
+2,-1,libint_many,"boys, uniform horner orders",1.130e-15,1.093e-16
+2,-1,libint_many,FABO,1.484e-16,7.094e-17
+2,-1,libint_many,Vikhamar-Sandberg,8.854e-05,4.369e-14
+2,-1,libint_many,Laikov,2.731e-14,1.080e-15
+2,-1,libint_many,Libint 2,1.537e-15,2.089e-16
+2,-1,libint_many,"Libint 2, Taylor",8.778e-05,5.166e-16
+2,-1,libint_many,libcint,8.923e-06,2.974e-06
+2,-1,libint_many,LibintX,3.508e-15,2.963e-16
+3,0,0-32,"boys, function table",2.262e-16,1.280e-16
+3,0,0-32,"boys, uniform horner orders",2.065e-16,1.082e-16
+3,0,0-32,FABO,1.288e-16,6.861e-17
+3,0,0-32,Vikhamar-Sandberg,5.886e-14,1.532e-14
+3,0,0-32,Laikov,2.009e-16,1.644e-16
+3,0,0-32,Libint 2,3.831e-16,1.903e-16
+3,0,0-32,"Libint 2, Taylor",1.572e-15,5.578e-16
+3,0,0-32,libcint,3.151e-16,2.417e-16
+3,0,0-32,LibintX,5.080e-16,2.633e-16
+3,2,0-32,"boys, function table",2.666e-16,1.280e-16
+3,2,0-32,"boys, uniform horner orders",2.114e-16,1.082e-16
+3,2,0-32,FABO,1.378e-16,5.566e-17
+3,2,0-32,Vikhamar-Sandberg,3.171e-11,4.370e-14
+3,2,0-32,Laikov,1.627e-15,3.221e-16
+3,2,0-32,Libint 2,6.104e-16,1.903e-16
+3,2,0-32,"Libint 2, Taylor",1.803e-15,5.419e-16
+3,2,0-32,libcint,1.731e-15,1.800e-16
+3,2,0-32,LibintX,1.194e-15,2.633e-16
+3,4,0-32,"boys, function table",2.666e-16,1.280e-16
+3,4,0-32,"boys, uniform horner orders",2.181e-16,1.082e-16
+3,4,0-32,FABO,1.378e-16,5.566e-17
+3,4,0-32,Vikhamar-Sandberg,3.275e-09,1.294e-14
+3,4,0-32,Laikov,3.410e-15,4.857e-16
+3,4,0-32,Libint 2,7.432e-16,1.903e-16
+3,4,0-32,"Libint 2, Taylor",1.912e-15,5.419e-16
+3,4,0-32,libcint,6.722e-15,1.869e-16
+3,4,0-32,LibintX,1.864e-15,2.633e-16
+3,8,0-32,"boys, function table",2.785e-16,1.280e-16
+3,8,0-32,"boys, uniform horner orders",2.366e-16,1.082e-16
+3,8,0-32,FABO,1.303e-16,6.134e-17
+3,8,0-32,Vikhamar-Sandberg,2.253e-06,2.948e-14
+3,8,0-32,Laikov,9.857e-15,5.552e-16
+3,8,0-32,Libint 2,1.119e-15,1.903e-16
+3,8,0-32,"Libint 2, Taylor",2.177e-15,5.419e-16
+3,8,0-32,libcint,4.502e-14,1.990e-16
+3,8,0-32,LibintX,3.725e-15,2.633e-16
+3,16,0-32,"boys, function table",2.829e-16,1.280e-16
+3,16,0-32,"boys, uniform horner orders",2.587e-16,1.082e-16
+3,16,0-32,FABO,1.380e-16,5.566e-17
+3,16,0-32,Vikhamar-Sandberg,4.623e-03,9.504e-15
+3,16,0-32,Laikov,4.639e-14,1.245e-15
+3,16,0-32,Libint 2,1.822e-15,1.903e-16
+3,16,0-32,"Libint 2, Taylor",2.202e-15,5.419e-16
+3,16,0-32,libcint,1.294e-12,2.062e-16
+3,16,0-32,LibintX,6.373e-15,2.633e-16
+3,24,0-32,"boys, function table",2.889e-16,1.280e-16
+3,24,0-32,"boys, uniform horner orders",2.740e-16,1.082e-16
+3,24,0-32,FABO,1.731e-16,7.209e-17
+3,24,0-32,Vikhamar-Sandberg,2.163e-01,1.674e-14
+3,24,0-32,Laikov,1.115e-13,1.900e-15
+3,24,0-32,Libint 2,2.158e-15,1.903e-16
+3,24,0-32,"Libint 2, Taylor",3.014e-15,5.419e-16
+3,24,0-32,libcint,3.153e-11,2.062e-16
+3,24,0-32,LibintX,7.240e-15,2.633e-16
+3,32,0-32,"boys, function table",2.889e-16,1.280e-16
+3,32,0-32,"boys, uniform horner orders",2.773e-16,1.082e-16
+3,32,0-32,Libint 2,2.224e-15,1.903e-16
+3,32,0-32,"Libint 2, Taylor",3.216e-15,5.419e-16
+3,32,0-32,libcint,9.352e-10,2.062e-16
+3,32,0-32,LibintX,7.643e-15,2.633e-16
+3,0,32-106,"boys, function table",2.171e-16,2.804e-17
+3,0,32-106,"boys, uniform horner orders",2.171e-16,2.804e-17
+3,0,32-106,FABO,1.786e-16,2.692e-17
+3,0,32-106,Vikhamar-Sandberg,1.355e-15,2.123e-16
+3,0,32-106,Laikov,1.985e-16,2.989e-17
+3,0,32-106,Libint 2,3.924e-16,5.103e-17
+3,0,32-106,"Libint 2, Taylor",1.117e-15,1.744e-16
+3,0,32-106,libcint,3.072e-16,4.744e-17
+3,0,32-106,LibintX,4.051e-16,6.216e-17
+3,2,32-106,"boys, function table",2.297e-16,2.804e-17
+3,2,32-106,"boys, uniform horner orders",2.297e-16,2.804e-17
+3,2,32-106,FABO,1.183e-16,1.396e-17
+3,2,32-106,Vikhamar-Sandberg,1.805e-12,2.123e-16
+3,2,32-106,Laikov,6.020e-16,9.252e-17
+3,2,32-106,Libint 2,5.644e-16,5.103e-17
+3,2,32-106,"Libint 2, Taylor",1.443e-12,1.744e-16
+3,2,32-106,libcint,4.960e-16,4.744e-17
+3,2,32-106,LibintX,3.909e-14,6.216e-17
+3,4,32-106,"boys, function table",2.318e-16,2.804e-17
+3,4,32-106,"boys, uniform horner orders",2.318e-16,2.804e-17
+3,4,32-106,FABO,1.642e-16,1.396e-17
+3,4,32-106,Vikhamar-Sandberg,2.255e-10,2.211e-16
+3,4,32-106,Laikov,1.517e-15,2.171e-16
+3,4,32-106,Libint 2,7.319e-16,5.103e-17
+3,4,32-106,"Libint 2, Taylor",1.829e-10,1.744e-16
+3,4,32-106,libcint,8.697e-16,4.744e-17
+3,4,32-106,LibintX,6.109e-12,6.216e-17
+3,8,32-106,"boys, function table",2.775e-16,2.804e-17
+3,8,32-106,"boys, uniform horner orders",2.775e-16,2.804e-17
+3,8,32-106,FABO,1.187e-16,1.421e-17
+3,8,32-106,Vikhamar-Sandberg,2.264e-07,2.553e-16
+3,8,32-106,Laikov,2.688e-15,4.049e-16
+3,8,32-106,Libint 2,1.231e-15,5.103e-17
+3,8,32-106,"Libint 2, Taylor",1.888e-07,2.001e-16
+3,8,32-106,libcint,1.343e-15,4.744e-17
+3,8,32-106,LibintX,9.656e-09,6.216e-17
+3,16,32-106,"boys, function table",2.775e-16,2.804e-17
+3,16,32-106,"boys, uniform horner orders",2.775e-16,2.804e-17
+3,16,32-106,FABO,1.537e-16,1.393e-17
+3,16,32-106,Vikhamar-Sandberg,9.661e-04,3.661e-16
+3,16,32-106,Laikov,6.500e-15,8.825e-16
+3,16,32-106,Libint 2,2.117e-15,5.103e-17
+3,16,32-106,"Libint 2, Taylor",8.508e-04,2.858e-16
+3,16,32-106,libcint,2.182e-15,4.744e-17
+3,16,32-106,LibintX,6.572e-15,7.071e-17
+3,24,32-106,"boys, function table",2.850e-16,2.804e-17
+3,24,32-106,"boys, uniform horner orders",2.850e-16,2.804e-17
+3,24,32-106,FABO,1.367e-16,1.397e-17
+3,24,32-106,Vikhamar-Sandberg,7.946e-02,6.163e-16
+3,24,32-106,Laikov,7.552e-15,1.002e-15
+3,24,32-106,Libint 2,2.898e-15,5.103e-17
+3,24,32-106,"Libint 2, Taylor",7.324e-02,4.778e-16
+3,24,32-106,libcint,3.193e-15,4.744e-17
+3,24,32-106,LibintX,9.655e-15,7.071e-17
+3,32,32-106,"boys, function table",2.850e-16,2.804e-17
+3,32,32-106,"boys, uniform horner orders",2.850e-16,2.804e-17
+3,32,32-106,Libint 2,3.794e-15,5.103e-17
+3,32,32-106,"Libint 2, Taylor",9.811e-01,1.094e-15
+3,32,32-106,libcint,4.500e-15,4.744e-17
+3,32,32-106,LibintX,1.282e-14,7.071e-17
+3,0,106-1000,"boys, function table",2.583e-16,1.917e-17
+3,0,106-1000,"boys, uniform horner orders",2.583e-16,1.917e-17
+3,0,106-1000,FABO,1.108e-16,6.954e-18
+3,0,106-1000,Vikhamar-Sandberg,2.095e-16,1.712e-17
+3,0,106-1000,Laikov,2.143e-16,1.353e-17
+3,0,106-1000,Libint 2,2.610e-16,2.225e-17
+3,0,106-1000,"Libint 2, Taylor",2.583e-16,1.917e-17
+3,0,106-1000,libcint,2.095e-16,1.712e-17
+3,0,106-1000,LibintX,2.583e-16,1.917e-17
+3,2,106-1000,"boys, function table",5.548e-16,1.917e-17
+3,2,106-1000,"boys, uniform horner orders",5.548e-16,1.917e-17
+3,2,106-1000,FABO,1.108e-16,6.962e-18
+3,2,106-1000,Vikhamar-Sandberg,5.381e-16,1.712e-17
+3,2,106-1000,Laikov,5.218e-16,1.353e-17
+3,2,106-1000,Libint 2,5.848e-16,2.225e-17
+3,2,106-1000,"Libint 2, Taylor",5.848e-16,1.917e-17
+3,2,106-1000,libcint,5.125e-16,1.712e-17
+3,2,106-1000,LibintX,5.848e-16,1.917e-17
+3,4,106-1000,"boys, function table",8.813e-16,1.917e-17
+3,4,106-1000,"boys, uniform horner orders",8.813e-16,1.917e-17
+3,4,106-1000,FABO,1.108e-16,6.962e-18
+3,4,106-1000,Vikhamar-Sandberg,8.156e-16,1.712e-17
+3,4,106-1000,Laikov,7.930e-16,1.353e-17
+3,4,106-1000,Libint 2,8.423e-16,2.225e-17
+3,4,106-1000,"Libint 2, Taylor",8.423e-16,1.917e-17
+3,4,106-1000,libcint,7.811e-16,1.712e-17
+3,4,106-1000,LibintX,8.423e-16,1.917e-17
+3,8,106-1000,"boys, function table",1.557e-15,1.917e-17
+3,8,106-1000,"boys, uniform horner orders",1.557e-15,1.917e-17
+3,8,106-1000,FABO,1.157e-16,6.954e-18
+3,8,106-1000,Vikhamar-Sandberg,1.397e-15,1.712e-17
+3,8,106-1000,Laikov,1.298e-15,1.353e-17
+3,8,106-1000,Libint 2,1.432e-15,2.225e-17
+3,8,106-1000,"Libint 2, Taylor",1.432e-15,1.917e-17
+3,8,106-1000,libcint,1.374e-15,1.712e-17
+3,8,106-1000,LibintX,1.432e-15,1.917e-17
+3,16,106-1000,"boys, function table",3.038e-15,1.917e-17
+3,16,106-1000,"boys, uniform horner orders",3.038e-15,1.917e-17
+3,16,106-1000,FABO,1.113e-16,6.954e-18
+3,16,106-1000,Vikhamar-Sandberg,2.241e-15,1.712e-17
+3,16,106-1000,Laikov,2.241e-15,1.353e-17
+3,16,106-1000,Libint 2,2.489e-15,2.225e-17
+3,16,106-1000,"Libint 2, Taylor",2.489e-15,1.917e-17
+3,16,106-1000,libcint,2.328e-15,1.712e-17
+3,16,106-1000,LibintX,4.587e-15,2.994e-17
+3,24,106-1000,"boys, function table",4.460e-15,1.917e-17
+3,24,106-1000,"boys, uniform horner orders",4.460e-15,1.917e-17
+3,24,106-1000,FABO,1.343e-16,6.945e-18
+3,24,106-1000,Vikhamar-Sandberg,3.245e-15,1.712e-17
+3,24,106-1000,Laikov,3.435e-15,1.353e-17
+3,24,106-1000,Libint 2,3.489e-15,2.225e-17
+3,24,106-1000,"Libint 2, Taylor",3.489e-15,1.917e-17
+3,24,106-1000,libcint,3.334e-15,1.712e-17
+3,24,106-1000,LibintX,6.633e-15,2.994e-17
+3,32,106-1000,"boys, function table",5.842e-15,1.917e-17
+3,32,106-1000,"boys, uniform horner orders",5.842e-15,1.917e-17
+3,32,106-1000,Libint 2,4.408e-15,2.225e-17
+3,32,106-1000,"Libint 2, Taylor",4.408e-15,1.917e-17
+3,32,106-1000,libcint,4.390e-15,1.712e-17
+3,32,106-1000,LibintX,8.959e-15,2.994e-17
+3,-1,one,"boys, function table",1.621e-15,1.377e-16
+3,-1,one,"boys, uniform horner orders",1.621e-15,1.117e-16
+3,-1,one,FABO,1.634e-16,7.423e-17
+3,-1,one,Vikhamar-Sandberg,3.150e-04,4.369e-14
+3,-1,one,Laikov,2.228e-14,8.577e-16
+3,-1,one,Libint 2,1.456e-15,1.881e-16
+3,-1,one,"Libint 2, Taylor",2.393e-05,5.680e-16
+3,-1,one,libcint,1.363e+16,4.544e+15
+3,-1,one,LibintX,4.807e-15,2.591e-16
+3,-1,many,"boys, function table",1.476e-15,1.380e-16
+3,-1,many,"boys, uniform horner orders",1.476e-15,1.116e-16
+3,-1,many,FABO,1.547e-16,7.420e-17
+3,-1,many,Vikhamar-Sandberg,6.504e-05,4.370e-14
+3,-1,many,Laikov,3.448e-14,1.171e-15
+3,-1,many,Libint 2,1.401e-15,1.865e-16
+3,-1,many,"Libint 2, Taylor",6.504e-05,5.514e-16
+3,-1,many,libcint,1.909e+14,6.364e+13
+3,-1,many,LibintX,3.639e-15,2.503e-16
+3,-1,libint_one,"boys, function table",1.402e-15,1.425e-16
+3,-1,libint_one,"boys, uniform horner orders",1.402e-15,1.120e-16
+3,-1,libint_one,FABO,1.527e-16,6.904e-17
+3,-1,libint_one,Vikhamar-Sandberg,2.287e-04,4.369e-14
+3,-1,libint_one,Laikov,2.321e-14,7.096e-16
+3,-1,libint_one,Libint 2,1.351e-15,2.049e-16
+3,-1,libint_one,"Libint 2, Taylor",3.794e-06,5.409e-16
+3,-1,libint_one,libcint,9.305e-07,3.102e-07
+3,-1,libint_one,LibintX,3.376e-15,2.963e-16
+3,-1,libint_many,"boys, function table",1.130e-15,1.435e-16
+3,-1,libint_many,"boys, uniform horner orders",1.130e-15,1.093e-16
+3,-1,libint_many,FABO,1.484e-16,7.094e-17
+3,-1,libint_many,Vikhamar-Sandberg,8.854e-05,4.369e-14
+3,-1,libint_many,Laikov,2.731e-14,1.080e-15
+3,-1,libint_many,Libint 2,1.537e-15,2.089e-16
+3,-1,libint_many,"Libint 2, Taylor",8.778e-05,5.166e-16
+3,-1,libint_many,libcint,8.923e-06,2.974e-06
+3,-1,libint_many,LibintX,3.508e-15,2.963e-16

@@ -1,0 +1,121 @@
+derivatives,x,method,error
+4,0-32,"exact values, rounded",1.277e-15
+4,0-32,"boys, function table",1.867e-15
+8,0-32,"exact values, rounded",2.555e-14
+8,0-32,"boys, function table",4.485e-14
+12,0-32,"exact values, rounded",5.505e-13
+12,0-32,"boys, function table",8.854e-13
+16,0-32,"exact values, rounded",1.129e-11
+16,0-32,"boys, function table",1.797e-11
+4,32-106,"exact values, rounded",8.113e-16
+4,32-106,"boys, function table",1.517e-15
+8,32-106,"exact values, rounded",1.672e-14
+8,32-106,"boys, function table",2.852e-14
+12,32-106,"exact values, rounded",4.569e-13
+12,32-106,"boys, function table",7.653e-13
+16,32-106,"exact values, rounded",1.598e-11
+16,32-106,"boys, function table",2.296e-11
+4,106-1000,"exact values, rounded",7.883e-16
+4,106-1000,"boys, function table",2.448e-15
+8,106-1000,"exact values, rounded",1.782e-14
+8,106-1000,"boys, function table",5.416e-14
+12,106-1000,"exact values, rounded",4.198e-13
+12,106-1000,"boys, function table",1.196e-12
+16,106-1000,"exact values, rounded",1.346e-11
+16,106-1000,"boys, function table",3.731e-11
+4,0-32,"boys, uniform horner orders",2.220e-15
+8,0-32,"boys, uniform horner orders",4.734e-14
+12,0-32,"boys, uniform horner orders",8.793e-13
+16,0-32,"boys, uniform horner orders",1.797e-11
+4,32-106,"boys, uniform horner orders",1.517e-15
+8,32-106,"boys, uniform horner orders",2.852e-14
+12,32-106,"boys, uniform horner orders",7.653e-13
+16,32-106,"boys, uniform horner orders",2.296e-11
+4,106-1000,"boys, uniform horner orders",2.448e-15
+8,106-1000,"boys, uniform horner orders",5.416e-14
+12,106-1000,"boys, uniform horner orders",1.196e-12
+16,106-1000,"boys, uniform horner orders",3.731e-11
+4,0-32,FABO,1.277e-15
+8,0-32,FABO,2.480e-14
+12,0-32,FABO,5.505e-13
+16,0-32,FABO,1.129e-11
+4,32-106,FABO,8.113e-16
+8,32-106,FABO,1.672e-14
+12,32-106,FABO,4.569e-13
+16,32-106,FABO,1.598e-11
+4,106-1000,FABO,7.883e-16
+8,106-1000,FABO,1.782e-14
+12,106-1000,FABO,4.198e-13
+16,106-1000,FABO,1.346e-11
+4,0-32,Vikhamar-Sandberg,1.289e-08
+8,0-32,Vikhamar-Sandberg,6.707e-05
+12,0-32,Vikhamar-Sandberg,3.499e-02
+16,0-32,Vikhamar-Sandberg,1.324e+00
+4,32-106,Vikhamar-Sandberg,8.986e-10
+8,32-106,Vikhamar-Sandberg,7.116e-06
+12,32-106,Vikhamar-Sandberg,5.758e-03
+16,32-106,Vikhamar-Sandberg,9.907e-01
+4,106-1000,Vikhamar-Sandberg,1.560e-15
+8,106-1000,Vikhamar-Sandberg,1.770e-14
+12,106-1000,Vikhamar-Sandberg,4.546e-13
+16,106-1000,Vikhamar-Sandberg,1.208e-11
+4,0-32,Laikov,2.544e-15
+8,0-32,Laikov,2.070e-14
+12,0-32,Laikov,4.940e-13
+16,0-32,Laikov,8.083e-12
+4,32-106,Laikov,1.683e-15
+8,32-106,Laikov,1.547e-14
+12,32-106,Laikov,3.797e-13
+16,32-106,Laikov,1.192e-11
+4,106-1000,Laikov,1.538e-15
+8,106-1000,Laikov,1.770e-14
+12,106-1000,Laikov,4.546e-13
+16,106-1000,Laikov,1.208e-11
+4,0-32,Libint 2,2.521e-15
+8,0-32,Libint 2,6.540e-14
+12,0-32,Libint 2,1.426e-12
+16,0-32,Libint 2,2.997e-11
+4,32-106,Libint 2,2.119e-15
+8,32-106,Libint 2,4.140e-14
+12,32-106,Libint 2,1.156e-12
+16,32-106,Libint 2,4.923e-11
+4,106-1000,Libint 2,1.828e-15
+8,106-1000,Libint 2,3.359e-14
+12,106-1000,Libint 2,8.627e-13
+16,106-1000,Libint 2,2.344e-11
+4,0-32,"Libint 2, Taylor",9.592e-15
+8,0-32,"Libint 2, Taylor",2.244e-13
+12,0-32,"Libint 2, Taylor",5.530e-12
+16,0-32,"Libint 2, Taylor",9.553e-11
+4,32-106,"Libint 2, Taylor",7.190e-10
+8,32-106,"Libint 2, Taylor",5.885e-06
+12,32-106,"Libint 2, Taylor",4.935e-03
+16,32-106,"Libint 2, Taylor",9.526e-01
+4,106-1000,"Libint 2, Taylor",1.828e-15
+8,106-1000,"Libint 2, Taylor",1.483e-14
+12,106-1000,"Libint 2, Taylor",3.825e-13
+16,106-1000,"Libint 2, Taylor",9.707e-12
+4,0-32,libcint,2.325e-15
+8,0-32,libcint,2.222e-14
+12,0-32,libcint,4.796e-13
+16,0-32,libcint,9.162e-12
+4,32-106,libcint,1.381e-15
+8,32-106,libcint,1.652e-14
+12,32-106,libcint,3.655e-13
+16,32-106,libcint,1.181e-11
+4,106-1000,libcint,1.828e-15
+8,106-1000,libcint,1.469e-14
+12,106-1000,libcint,3.825e-13
+16,106-1000,libcint,9.749e-12
+4,0-32,LibintX,5.194e-15
+8,0-32,LibintX,6.894e-14
+12,0-32,LibintX,1.836e-12
+16,0-32,LibintX,2.497e-11
+4,32-106,LibintX,3.764e-15
+8,32-106,LibintX,6.181e-14
+12,32-106,LibintX,1.272e-12
+16,32-106,LibintX,3.714e-11
+4,106-1000,LibintX,4.014e-15
+8,106-1000,LibintX,4.445e-14
+12,106-1000,LibintX,1.087e-12
+16,106-1000,LibintX,2.359e-11
