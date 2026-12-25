@@ -567,6 +567,29 @@ checks the files. Programs: `boys-function-comparison/`, for boys v6.0.1.
 gives other times. The programs that computed the complete integrals are not
 deposited.
 
+## Errors of combined options from calculation steps
+
+Records: `step-errors/` (results only). `sha256sum -c SHA256SUMS` in the
+folder checks the files. The boys records are for boys v6.0.1; the bounds
+follow from `tools/fit_bounds.py` and `tools/function_table.py` of boys at tag
+`v6.0.1`. MUMPS 5.6.2 and PySCF 2.15.1 give the solver and molecular-energy
+records. `step-errors/README.md` describes the files and the conventions of the
+stored arrays.
+
+Reproduced and re-serialised:
+
+- Delivered as measured: the result files are the recorded outputs. The boys
+  measured errors are summaries over the 26,038 arguments described in the
+  article and Supplement; the deposit does not carry the argument list, the
+  measurement program or the seed. The finite-difference and timing values
+  quoted in the article and the random sample of Fig. 2 are not deposited.
+  The bounds can be checked with the two boys programs at tag `v6.0.1`.
+
+Missing artifacts:
+
+- The programs that generated the records, the argument list and seed of the
+  boys measured errors, and the timing logs: results only are deposited.
+
 ## Consumers
 
 The study-side gates that consume these records are campaign tools, not part
