@@ -1,0 +1,427 @@
+[
+ {
+  "name": "ammonia",
+  "not_converged": 0,
+  "not_converged_inside": 0,
+  "lowest": 0.8265581642122535,
+  "largest": 0.005564299058789857,
+  "median": 0.0001395578715062129,
+  "outside": 0,
+  "outside_alone": 0,
+  "outside_by": -5.389629228226762e-12,
+  "outside_thresholds": [],
+  "nearest": 5.389629228226762e-12,
+  "difference": 1.122599737160817e-05,
+  "over": 924.9258450691193,
+  "over_median": 1.0034063390414079,
+  "width": 8.077382468405121e-05,
+  "usual_failed": 127,
+  "usual_ratio": 514.8577021570579,
+  "usual_at": [
+   0,
+   2,
+   0,
+   1,
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1
+  ],
+  "all_largest": 0.005729290024595034,
+  "runs": 226,
+  "small": {
+   "accurate": 87,
+   "usual": [
+    74,
+    86
+   ],
+   "steps": [
+    84,
+    0
+   ]
+  }
+ },
+ {
+  "name": "chlorine-fluoride",
+  "not_converged": 0,
+  "not_converged_inside": 0,
+  "lowest": 0.7446910369987079,
+  "largest": 0.7963481635572407,
+  "median": 0.0010820428149713734,
+  "outside": 0,
+  "outside_alone": 0,
+  "outside_by": -3.9114244896079305e-12,
+  "outside_thresholds": [],
+  "nearest": 3.9114244896079305e-12,
+  "difference": 0.001177572059221088,
+  "over": 197.18746702685436,
+  "over_median": 1.0014855640980893,
+  "width": 0.003963568236018511,
+  "usual_failed": 102,
+  "usual_ratio": 7218.141544127707,
+  "usual_at": [
+   1,
+   2,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   2,
+   2,
+   0,
+   0,
+   2
+  ],
+  "all_largest": 0.7993528311976055,
+  "runs": 226,
+  "small": {
+   "accurate": 42,
+   "usual": [
+    20,
+    4
+   ],
+   "steps": [
+    41,
+    0
+   ]
+  }
+ },
+ {
+  "name": "ethene",
+  "not_converged": 1,
+  "not_converged_inside": 1,
+  "lowest": 0.8135127508648035,
+  "largest": 0.007120233272559062,
+  "median": 0.0001654431148523372,
+  "outside": 0,
+  "outside_alone": 0,
+  "outside_by": -5.2815222881171854e-14,
+  "outside_thresholds": [],
+  "nearest": 5.2815222881171854e-14,
+  "difference": 1.941101795578399e-05,
+  "over": 21.86802500489567,
+  "over_median": 1.0067347043743713,
+  "width": 9.745484860695843e-05,
+  "usual_failed": 85,
+  "usual_ratio": 452.21573700109377,
+  "usual_at": [
+   0,
+   2,
+   0,
+   1,
+   2,
+   1,
+   2,
+   1,
+   2,
+   2,
+   1,
+   2,
+   1
+  ],
+  "all_largest": 0.007429910535785286,
+  "runs": 226,
+  "small": {
+   "accurate": 72,
+   "usual": [
+    44,
+    57
+   ],
+   "steps": [
+    65,
+    0
+   ]
+  }
+ },
+ {
+  "name": "formaldehyde",
+  "not_converged": 0,
+  "not_converged_inside": 0,
+  "lowest": 0.6925037407873409,
+  "largest": 0.012264951355376752,
+  "median": 0.0001723791227448146,
+  "outside": 0,
+  "outside_alone": 0,
+  "outside_by": -4.1096968946397036e-13,
+  "outside_thresholds": [],
+  "nearest": 4.1096968946397036e-13,
+  "difference": 2.0221289984918844e-05,
+  "over": 68.65198965837128,
+  "over_median": 1.003544945653775,
+  "width": 0.00015047955489842432,
+  "usual_failed": 131,
+  "usual_ratio": 398.1964361831422,
+  "usual_at": [
+   0,
+   2,
+   0,
+   1,
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1
+  ],
+  "all_largest": 0.012485163118134801,
+  "runs": 226,
+  "small": {
+   "accurate": 87,
+   "usual": [
+    77,
+    80
+   ],
+   "steps": [
+    82,
+    0
+   ]
+  }
+ },
+ {
+  "name": "hydrogen-sulfide",
+  "not_converged": 0,
+  "not_converged_inside": 0,
+  "lowest": 0.8187110060297015,
+  "largest": 0.7004911675116432,
+  "median": 0.0008583013766383374,
+  "outside": 0,
+  "outside_alone": 0,
+  "outside_by": -1.5919864592763062e-11,
+  "outside_thresholds": [],
+  "nearest": 1.5919864592763062e-11,
+  "difference": 0.0011436795447743453,
+  "over": 44.65386391043357,
+  "over_median": 1.0016100685789633,
+  "width": 0.0035329164691580983,
+  "usual_failed": 108,
+  "usual_ratio": 24575.204018337434,
+  "usual_at": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   0,
+   1,
+   0,
+   2
+  ],
+  "all_largest": 0.7019594751352768,
+  "runs": 226,
+  "small": {
+   "accurate": 58,
+   "usual": [
+    44,
+    20
+   ],
+   "steps": [
+    56,
+    0
+   ]
+  }
+ },
+ {
+  "name": "lithium-fluoride",
+  "not_converged": 0,
+  "not_converged_inside": 0,
+  "lowest": 0.7911394246136179,
+  "largest": 0.0228706480140346,
+  "median": 0.000527026786279805,
+  "outside": 0,
+  "outside_alone": 0,
+  "outside_by": -5.362271292128133e-12,
+  "outside_thresholds": [],
+  "nearest": 5.362271292128133e-12,
+  "difference": 0.00011621682039358872,
+  "over": 34.146681466632685,
+  "over_median": 1.0048940794765864,
+  "width": 0.0003642769946274743,
+  "usual_failed": 97,
+  "usual_ratio": 249.34848921306053,
+  "usual_at": [
+   0,
+   2,
+   0,
+   1,
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1
+  ],
+  "all_largest": 0.029220761610612635,
+  "runs": 226,
+  "small": {
+   "accurate": 62,
+   "usual": [
+    6,
+    3
+   ],
+   "steps": [
+    59,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nitrogen",
+  "not_converged": 0,
+  "not_converged_inside": 0,
+  "lowest": 0.7927316643971539,
+  "largest": 0.010757981328083588,
+  "median": 0.00016281328348100033,
+  "outside": 0,
+  "outside_alone": 0,
+  "outside_by": 1.871315110402018e-13,
+  "outside_thresholds": [],
+  "nearest": -1.871315110402018e-13,
+  "difference": 1.6115711479804465e-05,
+  "over": 99.87022165812718,
+  "over_median": 1.0015259760766182,
+  "width": 8.226005315051417e-05,
+  "usual_failed": 112,
+  "usual_ratio": 432.747235090017,
+  "usual_at": [
+   0,
+   2,
+   0,
+   1,
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1
+  ],
+  "all_largest": 0.010794294737466905,
+  "runs": 226,
+  "small": {
+   "accurate": 91,
+   "usual": [
+    83,
+    77
+   ],
+   "steps": [
+    90,
+    0
+   ]
+  }
+ },
+ {
+  "name": "water-dimer",
+  "not_converged": 0,
+  "not_converged_inside": 0,
+  "lowest": 0.8281848454600711,
+  "largest": 0.017549855129459502,
+  "median": 0.00023317802444466906,
+  "outside": 20,
+  "outside_alone": 1,
+  "outside_by": 1.71306186519854e-06,
+  "outside_thresholds": [
+   1
+  ],
+  "nearest": -1.71306186519854e-06,
+  "difference": 3.128900289165598e-05,
+  "over": 300.56967162292966,
+  "over_median": 1.0033606940549957,
+  "width": 0.00017097210423883819,
+  "usual_failed": 131,
+  "usual_ratio": 383.1102162686289,
+  "usual_at": [
+   0,
+   2,
+   0,
+   1,
+   2,
+   1,
+   2,
+   1,
+   2,
+   2,
+   1,
+   2,
+   1
+  ],
+  "all_largest": 0.0176655012374851,
+  "runs": 226,
+  "small": {
+   "accurate": 69,
+   "usual": [
+    62,
+    59
+   ],
+   "steps": [
+    67,
+    0
+   ]
+  }
+ },
+ {
+  "name": "water",
+  "not_converged": 0,
+  "not_converged_inside": 0,
+  "lowest": 0.830801705973712,
+  "largest": 0.008788086253971983,
+  "median": 0.00011280040492778198,
+  "outside": 0,
+  "outside_alone": 0,
+  "outside_by": -3.4275431185751952e-12,
+  "outside_thresholds": [],
+  "nearest": 3.4275431185751952e-12,
+  "difference": 1.5135762775361425e-05,
+  "over": 3110.9016361092713,
+  "over_median": 1.002709883454342,
+  "width": 9.856439302702823e-05,
+  "usual_failed": 148,
+  "usual_ratio": 491.670547848471,
+  "usual_at": [
+   0,
+   2,
+   0,
+   1,
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1
+  ],
+  "all_largest": 0.008889947388255283,
+  "runs": 226,
+  "small": {
+   "accurate": 92,
+   "usual": [
+    92,
+    104
+   ],
+   "steps": [
+    88,
+    0
+   ]
+  }
+ }
+]

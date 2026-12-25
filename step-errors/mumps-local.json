@@ -1,0 +1,188 @@
+[
+ {
+  "name": "494_bus",
+  "accurate": 1976,
+  "accepted": 1464,
+  "wrong": 440
+ },
+ {
+  "name": "adder_dcop_05",
+  "accurate": 448,
+  "accepted": 352,
+  "wrong": 160
+ },
+ {
+  "name": "bfwa62",
+  "accurate": 3130,
+  "accepted": 3130,
+  "wrong": 966
+ },
+ {
+  "name": "bcsstk13",
+  "accurate": 1248,
+  "accepted": 1024,
+  "wrong": 576
+ },
+ {
+  "name": "cryg2500",
+  "accurate": 1282,
+  "accepted": 858,
+  "wrong": 22
+ },
+ {
+  "name": "hangGlider_2",
+  "accurate": 426,
+  "accepted": 330,
+  "wrong": 138
+ },
+ {
+  "name": "impcol_a",
+  "accurate": 1324,
+  "accepted": 984,
+  "wrong": 304
+ },
+ {
+  "name": "olm1000",
+  "accurate": 1984,
+  "accepted": 1472,
+  "wrong": 448
+ },
+ {
+  "name": "olm500",
+  "accurate": 1984,
+  "accepted": 1472,
+  "wrong": 448
+ },
+ {
+  "name": "rajat19",
+  "accurate": 640,
+  "accepted": 448,
+  "wrong": 64
+ },
+ {
+  "name": "tumorAntiAngiogenesis_2",
+  "accurate": 768,
+  "accepted": 576,
+  "wrong": 192
+ },
+ {
+  "name": "west0067",
+  "accurate": 2158,
+  "accepted": 2156,
+  "wrong": 668
+ },
+ {
+  "name": "west0497",
+  "accurate": 896,
+  "accepted": 736,
+  "wrong": 416
+ },
+ {
+  "name": "airfoil_scaled",
+  "accurate": 744,
+  "accepted": 560,
+  "wrong": 200
+ },
+ {
+  "name": "bar",
+  "accurate": 2048,
+  "accepted": 1536,
+  "wrong": 512
+ },
+ {
+  "name": "g20_scaled",
+  "accurate": 753,
+  "accepted": 565,
+  "wrong": 199
+ },
+ {
+  "name": "knot",
+  "accurate": 2232,
+  "accepted": 1536,
+  "wrong": 512
+ },
+ {
+  "name": "knot_scaled",
+  "accurate": 700,
+  "accepted": 516,
+  "wrong": 248
+ },
+ {
+  "name": "local_galerkin",
+  "accurate": 2048,
+  "accepted": 1536,
+  "wrong": 512
+ },
+ {
+  "name": "local_galerkin_scaled",
+  "accurate": 670,
+  "accepted": 490,
+  "wrong": 246
+ },
+ {
+  "name": "recirc_flow",
+  "accurate": 3008,
+  "accepted": 3008,
+  "wrong": 1088
+ },
+ {
+  "name": "recirc_flow_scaled",
+  "accurate": 714,
+  "accepted": 532,
+  "wrong": 208
+ },
+ {
+  "name": "unit_cube_scaled",
+  "accurate": 828,
+  "accepted": 616,
+  "wrong": 200
+ },
+ {
+  "name": "arc130",
+  "accurate": 1348,
+  "accepted": 1108,
+  "wrong": 628
+ },
+ {
+  "name": "convection_scaled",
+  "accurate": 663,
+  "accepted": 501,
+  "wrong": 179
+ },
+ {
+  "name": "diffusion",
+  "accurate": 2048,
+  "accepted": 1536,
+  "wrong": 512
+ },
+ {
+  "name": "diffusion_scaled",
+  "accurate": 724,
+  "accepted": 546,
+  "wrong": 190
+ },
+ {
+  "name": "elasticity_scaled",
+  "accurate": 747,
+  "accepted": 559,
+  "wrong": 189
+ },
+ {
+  "name": "fs_183_1",
+  "accurate": 188,
+  "accepted": 164,
+  "wrong": 0
+ },
+ {
+  "name": "fs_183_6",
+  "accurate": 1238,
+  "accepted": 1014,
+  "wrong": 590
+ },
+ {
+  "name": "west0479",
+  "accurate": 896,
+  "accepted": 736,
+  "wrong": 416
+ }
+]
