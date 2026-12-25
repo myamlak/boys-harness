@@ -36,6 +36,7 @@ named there is that record's history, not a current reference.
 | `option-errors/` | Whether the errors of accuracy options add up: all combinations of the options of two compilers, two sparse solvers, a quantum chemistry program and boys v5.5.0. |
 | `boys-function-timings/` | Times and errors of boys 6.0.1 and of seven other implementations of the Boys function, on two processors and one graphics processor. |
 | `boys-function-comparison/` | The programs of this comparison. They download the other implementations from their own repositories. |
+| `step-errors/` | Bounds and measured errors for all combinations of options from the errors of the calculation steps, for boys 6.0.1, the solver MUMPS and molecular energies with PySCF. |
 
 Each campaign folder has its own README with build and run commands. For each
 record those READMEs say whether the deposit regenerates it, only verifies it,
