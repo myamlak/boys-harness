@@ -1,0 +1,11 @@
+second derivatives of field gradients, l 3, 1000 combinations, seed 1, x from 32 to 106
+amplification 46.9
+exact values, rounded                absolute 3.068e-17  relative 1.493e-15
+boys, default option                 absolute 2.062e-17  relative 2.396e-15
+boys, fit with recursion             absolute 2.062e-17  relative 2.396e-15
+boys, fit for every order            absolute 2.062e-17  relative 2.396e-15
+boys::MostDigits                     absolute 2.062e-17  relative 2.396e-15
+Libint, default                      absolute 3.567e-17  relative 3.679e-15
+Libint, Taylor                       absolute 5.602e-09  relative 1.549e-06
+Vikhamar-Sandberg and Repisky        absolute 5.602e-09  relative 1.549e-06
+boys, default option, single         absolute 1.010e-08  relative 1.026e-06

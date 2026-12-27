@@ -21,6 +21,85 @@ namespace {
 using namespace compare;
 using Clock = std::chrono::steady_clock;
 
+// Bytes of other data that the program reads between two groups of calls, and the time of the calls
+// alone. 0: the calls follow each other, and the clock is read before the first and after the last.
+std::size_t otherData = 0;
+std::size_t otherDataEvery = 64; // the fewest arguments of a group
+double nsOfCalls = 0.0;
+
+// The time of two looks at the clock, which is not part of the calls.
+double NsOfClock() {
+    double best = 1e300;
+
+    for (int round = 0; round < 100; ++round)
+    {
+        std::chrono::duration<double, std::nano> took{};
+
+        for (int i = 0; i < 100; ++i)
+        {
+            const auto start = Clock::now();
+            took += Clock::now() - start;
+        }
+
+        best = std::min(best, took.count() / 100.0);
+    }
+
+    return best;
+}
+
+void ReadOtherData() {
+    static std::vector<double> data(otherData / sizeof(double), 1.0);
+    double sum = 0.0;
+
+    for (std::size_t i = 0; i < data.size(); i += 8) // one number from each cache line
+    {
+        sum += data[i];
+    }
+
+    static volatile double seen;
+    seen = sum;
+}
+
+// Runs all calls of a program, one(begin, end, order) for each. With other data between them, calls
+// that have together otherDataEvery arguments or more are one group.
+template <typename One> void RunCalls(const Work& work, const One& one) {
+    if (otherData == 0)
+    {
+        std::size_t begin = 0;
+
+        for (const auto& [end, order] : work.calls)
+        {
+            one(begin, end, order);
+            begin = end;
+        }
+
+        return;
+    }
+
+    static const double clock = NsOfClock();
+    double groups = 0.0;
+    std::chrono::duration<double, std::nano> took{};
+    std::size_t begin = 0;
+
+    for (std::size_t call = 0; call < work.calls.size();)
+    {
+        ReadOtherData();
+        const std::size_t first = begin;
+        const auto start = Clock::now();
+
+        for (; call < work.calls.size() && begin < first + otherDataEvery; ++call)
+        {
+            one(begin, work.calls[call].first, work.calls[call].second);
+            begin = work.calls[call].first;
+        }
+
+        took += Clock::now() - start;
+        groups += 1.0;
+    }
+
+    nsOfCalls = took.count() - groups * clock;
+}
+
 // The calls of a program, each with its order.
 template <typename Method> void AddRunTime(const Work& work, std::vector<Row>& rows) {
     int highest = 0;
@@ -42,15 +121,12 @@ template <typename Method> void AddRunTime(const Work& work, std::vector<Row>& r
                     Name<Method>(),
                     [&work] {
                         double* const out = Out(1);
-                        std::size_t i = 0;
-
-                        for (const auto& [end, order] : work.calls)
-                        {
+                        RunCalls(work, [&](std::size_t i, std::size_t end, int order) {
                             for (std::size_t at = 0; i < end; ++i, at += order + 1)
                             {
                                 boys::AllOrders<Method>(order, work.x[i], out + at);
                             }
-                        }
+                        });
                     },
                     false});
     rows.push_back({"all orders, many x",
@@ -58,14 +134,10 @@ template <typename Method> void AddRunTime(const Work& work, std::vector<Row>& r
                     &work,
                     Name<Method>(),
                     [&work] {
-                        std::size_t begin = 0;
-
-                        for (const auto& [end, order] : work.calls)
-                        {
+                        RunCalls(work, [&](std::size_t begin, std::size_t end, int order) {
                             boys::AllN<Method>(
                                 order, work.x.data() + begin, Out(1), end - begin, ByOrder{});
-                            begin = end;
-                        }
+                        });
                     },
                     !kHasAllN<Method>});
 }
@@ -168,6 +240,12 @@ double NsPerArgument(const Row& row) {
     // So often that the clock's own steps do not count.
     int times = 1;
     double ns = 0.0;
+
+    if (otherData > 0 && row.order < 0)
+    {
+        row.run();
+        return nsOfCalls / static_cast<double>(row.work->x.size());
+    }
 
     while (true)
     {
@@ -329,12 +407,24 @@ Work File(const std::string& name, const std::string& path) {
 
 } // namespace
 
-// compare SECONDS COUNT RANGES [NAME FILE]...: the ranges as 0-32,32-106, and files of calls.
+// compare SECONDS COUNT RANGES [NAME FILE]...: the ranges as 0-32,32-106, and files of calls. The
+// environment variables COMPARE_OTHER_DATA and COMPARE_OTHER_DATA_EVERY have the bytes that are
+// read between groups of calls of a file, and the fewest arguments of a group.
 int main(int count, char** values) {
     if (count < 4 || count % 2 != 0)
     {
         std::fputs("compare_libraries.py runs this program\n", stderr);
         return 2;
+    }
+
+    if (const char* const bytes = std::getenv("COMPARE_OTHER_DATA"))
+    {
+        otherData = static_cast<std::size_t>(std::atoll(bytes));
+    }
+
+    if (const char* const every = std::getenv("COMPARE_OTHER_DATA_EVERY"))
+    {
+        otherDataEvery = static_cast<std::size_t>(std::atoll(every));
     }
 
     const double seconds = std::atof(values[1]);

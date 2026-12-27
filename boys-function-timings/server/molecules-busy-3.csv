@@ -1,0 +1,73 @@
+call,calls,method,ns_per_argument,change_percent,own_version
+"all orders, one x",dimer-quartets,"boys, function table",14.703,17.2,yes
+"all orders, many x",dimer-quartets,"boys, function table",20.939,8.3,yes
+"all orders, one x",dimer-quartets,"boys, uniform horner orders",23.580,6.1,yes
+"all orders, many x",dimer-quartets,"boys, uniform horner orders",31.544,2.5,yes
+"all orders, one x",dimer-quartets,FABO,77.119,4.0,yes
+"all orders, many x",dimer-quartets,FABO,69.398,8.4,yes
+"all orders, one x",dimer-quartets,Vikhamar-Sandberg,21.000,0.2,yes
+"all orders, many x",dimer-quartets,Vikhamar-Sandberg,27.097,0.3,yes
+"all orders, one x",dimer-quartets,Laikov,25.246,3.2,yes
+"all orders, many x",dimer-quartets,Laikov,28.488,2.8,yes
+"all orders, one x",dimer-quartets,Libint 2,23.850,3.7,yes
+"all orders, many x",dimer-quartets,Libint 2,27.616,2.6,no
+"all orders, one x",dimer-quartets,"Libint 2, Taylor",22.158,0.1,yes
+"all orders, many x",dimer-quartets,"Libint 2, Taylor",24.729,2.6,no
+"all orders, one x",dimer-quartets,libcint,33.094,4.0,yes
+"all orders, many x",dimer-quartets,libcint,38.451,3.9,no
+"all orders, one x",dimer-quartets,LibintX,29.667,1.6,yes
+"all orders, many x",dimer-quartets,LibintX,57.244,2.5,yes
+"all orders, one x",dimer-collected,"boys, function table",15.531,4.0,yes
+"all orders, many x",dimer-collected,"boys, function table",14.686,7.6,yes
+"all orders, one x",dimer-collected,"boys, uniform horner orders",24.148,10.3,yes
+"all orders, many x",dimer-collected,"boys, uniform horner orders",29.633,1.4,yes
+"all orders, one x",dimer-collected,FABO,74.848,4.7,yes
+"all orders, many x",dimer-collected,FABO,31.972,4.6,yes
+"all orders, one x",dimer-collected,Vikhamar-Sandberg,17.614,2.5,yes
+"all orders, many x",dimer-collected,Vikhamar-Sandberg,13.140,1.2,yes
+"all orders, one x",dimer-collected,Laikov,23.026,0.4,yes
+"all orders, many x",dimer-collected,Laikov,12.559,10.6,yes
+"all orders, one x",dimer-collected,Libint 2,23.681,1.4,yes
+"all orders, many x",dimer-collected,Libint 2,20.904,13.4,no
+"all orders, one x",dimer-collected,"Libint 2, Taylor",21.439,0.1,yes
+"all orders, many x",dimer-collected,"Libint 2, Taylor",22.107,3.0,no
+"all orders, one x",dimer-collected,libcint,30.831,4.3,yes
+"all orders, many x",dimer-collected,libcint,36.235,0.1,no
+"all orders, one x",dimer-collected,LibintX,26.668,0.4,yes
+"all orders, many x",dimer-collected,LibintX,22.367,8.1,yes
+"all orders, one x",benzene-quartets,"boys, function table",11.965,0.8,yes
+"all orders, many x",benzene-quartets,"boys, function table",12.469,11.5,yes
+"all orders, one x",benzene-quartets,"boys, uniform horner orders",17.359,4.4,yes
+"all orders, many x",benzene-quartets,"boys, uniform horner orders",22.669,6.0,yes
+"all orders, one x",benzene-quartets,FABO,34.375,5.3,yes
+"all orders, many x",benzene-quartets,FABO,20.282,4.6,yes
+"all orders, one x",benzene-quartets,Vikhamar-Sandberg,11.954,2.6,yes
+"all orders, many x",benzene-quartets,Vikhamar-Sandberg,8.590,14.7,yes
+"all orders, one x",benzene-quartets,Laikov,14.862,2.3,yes
+"all orders, many x",benzene-quartets,Laikov,8.839,8.4,yes
+"all orders, one x",benzene-quartets,Libint 2,12.711,15.1,yes
+"all orders, many x",benzene-quartets,Libint 2,14.638,4.0,no
+"all orders, one x",benzene-quartets,"Libint 2, Taylor",14.324,0.4,yes
+"all orders, many x",benzene-quartets,"Libint 2, Taylor",14.457,1.9,no
+"all orders, one x",benzene-quartets,libcint,23.852,1.6,yes
+"all orders, many x",benzene-quartets,libcint,26.507,3.8,no
+"all orders, one x",benzene-quartets,LibintX,14.777,2.4,yes
+"all orders, many x",benzene-quartets,LibintX,13.590,15.3,yes
+"all orders, one x",benzene-collected,"boys, function table",14.710,3.4,yes
+"all orders, many x",benzene-collected,"boys, function table",12.427,12.7,yes
+"all orders, one x",benzene-collected,"boys, uniform horner orders",22.096,2.0,yes
+"all orders, many x",benzene-collected,"boys, uniform horner orders",25.637,4.9,yes
+"all orders, one x",benzene-collected,FABO,34.595,8.8,yes
+"all orders, many x",benzene-collected,FABO,20.490,3.5,yes
+"all orders, one x",benzene-collected,Vikhamar-Sandberg,13.480,1.9,yes
+"all orders, many x",benzene-collected,Vikhamar-Sandberg,9.720,2.2,yes
+"all orders, one x",benzene-collected,Laikov,15.739,1.5,yes
+"all orders, many x",benzene-collected,Laikov,10.016,3.6,yes
+"all orders, one x",benzene-collected,Libint 2,15.682,4.1,yes
+"all orders, many x",benzene-collected,Libint 2,16.259,12.0,no
+"all orders, one x",benzene-collected,"Libint 2, Taylor",14.492,2.5,yes
+"all orders, many x",benzene-collected,"Libint 2, Taylor",15.761,5.7,no
+"all orders, one x",benzene-collected,libcint,26.055,2.4,yes
+"all orders, many x",benzene-collected,libcint,27.837,1.6,no
+"all orders, one x",benzene-collected,LibintX,15.668,1.3,yes
+"all orders, many x",benzene-collected,LibintX,14.652,5.1,yes

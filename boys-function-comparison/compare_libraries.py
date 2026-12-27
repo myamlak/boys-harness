@@ -333,6 +333,9 @@ def report(arguments, libraries, lines, into, files):
     unrest = max((float(row[5]) for row in times), default=0.0)
     text += ["", "Times are nanoseconds for one argument x with all the orders the call computes, the shortest of "
              f"many. The first and the second half of the runs differ by up to {unrest:.0f} %.", ""]
+    if arguments.other_data:
+        text += [f"In the calls of a program, {arguments.other_data} KiB of other data are read before each group of calls "
+                 f"with {arguments.other_data_every} arguments or more. The time for reading them does not count.", ""]
     if derived:
         text += ["\\* The method has no version for this call. It is made from its call for all orders at one "
                  "x, so one order costs as much as all, and many x as much as a loop over them.", ""]
@@ -410,7 +413,7 @@ def order_list(text):
 
 # What only the CPU's part of the comparison uses, with the defaults.
 CPU_ONLY = {"count": 1000, "cc": "gcc", "cxx": "g++", "flags": "-O3 -march=native",
-            "link": "", "jobs": None, "cpu": None}
+            "link": "", "jobs": None, "cpu": None, "other_data": 0, "other_data_every": 64}
 # What only the CUDA part of the comparison uses, with the defaults.
 CUDA_ONLY = {"nvcc": "nvcc", "cuda_flags": "-arch=native"}
 
@@ -430,6 +433,10 @@ def main():
     add("--calls-file", type=pathlib.Path, action="append", default=[], help="the calls of a program, a line \"order x\" "
         "for each argument and an empty line after each call; on the CPU also several times, for several files "
         "(default: those of a water dimer from tools/molecule_calls.py of boys)")
+    add("--other-data", type=whole(0), help="CPU: KiB of other data that are read between groups of calls, in the calls "
+        "of a program only. They push the tables of the libraries out of the first caches (default 0)")
+    add("--other-data-every", type=whole(1), help="CPU: the fewest arguments of such a group; with 1 the data are read "
+        "before every call (default 64)")
     add("--seconds", type=positive, help="measuring time: of all together on the CPU (default 120), of each kernel "
         "on a CUDA device (default 0.5)")
     add("--cpu", type=whole(0), help="run on this processor core alone")
@@ -506,8 +513,10 @@ def main():
     else:
         command = [program, arguments.seconds or 120, arguments.count, arguments.x]
     command += [each for file in files for each in file]
+    environment = dict(os.environ, COMPARE_OTHER_DATA=str(1024 * (arguments.other_data or 0)),
+                       COMPARE_OTHER_DATA_EVERY=str(arguments.other_data_every or 64))
     with open(into / "output.txt", "w", encoding="utf-8") as output:
-        run(*command, stdout=output)
+        run(*command, stdout=output, env=environment)
     lines = [line.split(";") for line in (into / "output.txt").read_text(encoding="utf-8").splitlines() if line]
     report(arguments, libraries, lines, into, files)
     return 0

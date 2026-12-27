@@ -7,6 +7,7 @@
 // call together.
 
 #include "fewer_corrections.hpp"
+#include "rough.hpp"
 
 #include <algorithm>
 #include <chrono>
@@ -121,6 +122,7 @@ int main(int count, char** arguments) {
     Add<Four>("four corrections", quartets, collected, out.data(), all);
     Add<Five>("five corrections", quartets, collected, out.data(), all);
     Add<boys::FunctionTable>("the default", quartets, collected, out.data(), all);
+    Add<Rough>("Rough", quartets, collected, out.data(), all);
     Add<boys::MostDigits>("boys::MostDigits", quartets, collected, out.data(), all);
 
     std::mt19937 random(1);

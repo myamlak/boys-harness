@@ -1,6 +1,6 @@
 # Speed and errors of implementations of the Boys function
 
-Measured times and errors of [boys](https://github.com/myamlak/boys) 6.0.1, with all its options, and of seven other
+Measured times and errors of [boys](https://github.com/myamlak/boys) 6.0.1, with all its options (the calculations of 6.0.2 are the same), and of seven other
 implementations: FABO, Libint (two methods), libcint, LibintX, and the methods of Vikhamar-Sandberg and Repisky and of Laikov
 as written by the authors of FABO. The programs of the comparison are in `../boys-function-comparison/`, and
 `laptop/report.md` names the exact versions.
@@ -33,7 +33,11 @@ All times are nanoseconds for one argument x with all the orders that the call c
 | --- | --- |
 | `molecules-1.csv` to `molecules-3.csv`, `molecules-errors.csv` | all implementations with the calls of `laptop/`, three runs with AVX-512 |
 | `molecules-aligned.csv`, `molecules-unaligned.csv` | the same with two other builds: functions and loops aligned to 64 bytes, and without alignment |
+| `molecules-busy-1.csv` to `molecules-busy-3.csv` | the same calls with 2 MB of other data read before each group of 64 arguments (`--other-data 2048`), three runs with AVX-512 |
+| `molecules-warm-1.csv` to `molecules-warm-3.csv` | the same program without other data, run in turn with the former |
+| `molecules-busy-each-*.csv` | the first 5000 quartets of the water dimer, with 32, 256 or 2048 KiB of other data read before every quartet (`--other-data 32 --other-data-every 1`), three runs each |
 | `price-1.txt` to `price-3.txt` | as `price.txt`, with AVX-512 |
+| `price-rough-1.txt` to `price-rough-3.txt` | the same with AVX2, and with the method `rough.hpp` |
 | `times-*.csv`, `errors-*.csv` | all implementations for seven highest orders in three ranges of x, three runs with AVX-512, with AVX2, and with Clang. The rows with order -1 are for calls of the water dimer: from another random choice of shell quartets (`one`, `many`), and recorded in Libint (`libint_one`, `libint_many`) |
 | `probe-*.csv` | all options of boys, three runs each |
 
@@ -45,6 +49,6 @@ All times are nanoseconds for one argument x with all the orders that the call c
 | `integrals/hermite-*.csv` | the largest errors that the values cause in Hermite integrals with 4 to 16 derivatives |
 | `integrals/electron-repulsion-*`, `integrals/field-gradient-*` | errors of complete integrals over f functions, for three ranges of x |
 
-The programs that computed the complete integrals are available from the author on request.
+`../boys-function-comparison/complete_integrals/run.sh` computes the complete integrals.
 
 A rerun gives other times. The errors do not depend on the machine, except in the last digits.
