@@ -1,0 +1,12 @@
+three corrections, one       6.17   7.16
+three corrections, many      4.71   5.50
+four corrections, one        6.78   7.71
+four corrections, many       4.95   5.94
+five corrections, one        7.51   8.73
+five corrections, many       5.35   6.40
+the default, one             8.12   9.29
+the default, many            6.11   7.12
+Rough, one                   8.53   9.83
+Rough, many                  5.76   6.72
+boys::MostDigits, one        9.81  11.11
+boys::MostDigits, many       6.30   7.30

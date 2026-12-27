@@ -1,0 +1,11 @@
+electron repulsion, l 3, 250 quartets, seed 1, x from 0 to 32
+amplification 12.5
+exact values, rounded                absolute 6.495e-17  relative 2.309e-16
+boys, default option                 absolute 5.081e-17  relative 4.494e-16
+boys, fit with recursion             absolute 6.673e-17  relative 1.040e-15
+boys, fit for every order            absolute 1.159e-16  relative 6.006e-16
+boys::MostDigits                     absolute 5.081e-17  relative 4.494e-16
+Libint, default                      absolute 7.704e-17  relative 3.928e-16
+Libint, Taylor                       absolute 5.066e-16  relative 1.641e-15
+Vikhamar-Sandberg and Repisky        absolute 1.316e-10  relative 5.681e-09
+boys, default option, single         absolute 4.399e-08  relative 1.425e-07

@@ -8,7 +8,8 @@ with these programs.
 | File | Content |
 | --- | --- |
 | `compare_libraries.py`, `sources/` | the comparison, on a CPU and on a CUDA device |
-| `price_of_accuracy.cpp`, `fewer_corrections.hpp` | the time that the default of boys needs, compared with less accurate sums |
+| `price_of_accuracy.cpp`, `fewer_corrections.hpp`, `rough.hpp` | the time that the default of boys needs, compared with less accurate sums |
+| `complete_integrals/` | the errors that the implementations cause in complete integrals over f functions |
 | `measure.py` | makes all measurements of `../boys-function-timings/laptop/` in one run |
 
 The author of boys wrote these programs. Comments on the setup, and better ways to call one of the other libraries, are
@@ -16,10 +17,10 @@ welcome as an issue.
 
 ## Usage
 
-The script needs Linux or WSL on x86-64, Python 3, git, GCC, and the repository of boys, version 6.0.1 or newer:
+The script needs Linux or WSL on x86-64, Python 3, git, GCC, and the repository of boys, version 6.0.1 or newer. Version 6.0.2 has the same calculations:
 
 ```
-git clone --branch v6.0.1 https://github.com/myamlak/boys.git ~/boys
+git clone --branch v6.0.2 https://github.com/myamlak/boys.git ~/boys
 python3 compare_libraries.py --boys ~/boys --into ~/comparison
 ```
 
@@ -67,6 +68,18 @@ The second command measures for about 30 minutes and compiles before that, which
 
 `--only cpu` leaves the CUDA device out, `--nvcc PATH` names the compiler for it, and `--cpu N` chooses the processor core. It
 also needs CMake 3.25 and `taskset`.
+
+## Errors in complete integrals
+
+```
+complete_integrals/run.sh ~/boys ~/comparison
+```
+
+`run.sh` computes electron repulsion integrals and second derivatives of electric field gradients over f functions of a
+benzene molecule, in three ranges of x, once with the values of each implementation and once with exact values. It needs the
+folder that `compare_libraries.py` made (`--into`, or `boys-measurements/compare` of `measure.py`), GCC and libquadmath,
+and takes less than a minute. The results go into `complete_integrals/out/`, which git ignores. `../boys-function-timings/integrals/`
+has the results of the author.
 
 ## Libraries and methods
 
@@ -118,6 +131,7 @@ of all these licenses. The reports and tables have no such conditions.
 | only some libraries | `--libraries fabo,libint2` |
 | more reliable times | `--seconds 600`, and `--cpu 2` to stay on one core |
 | CPU: other numbers of x in one call | `--count 64` |
+| CPU: a program that needs the caches for other data | `--other-data 2048` reads 2 MB between groups of 64 arguments, in the calls of a file only; `--other-data-every 1` reads them before every call |
 | the calls of another molecule or program | `--calls-file calls.txt`, on the CPU also several times for several files |
 | CPU: another compiler, other options | `--cxx g++-14 --cc gcc-14 --flags "-O3 -march=x86-64-v3 -maes -mpclmul"` |
 | CUDA: another compiler, other options | `--nvcc /path/to/nvcc --cuda-flags=-arch=sm_90` |
@@ -172,3 +186,4 @@ examples. `libcint.hpp` is the shortest one.
 - **All methods are compiled into the loop** where their authors allow it. The orders are known when compiling, except in
   the tables for the calls of a molecule or a program on the CPU.
 - **The times are not those of a complete program.** There, the integrals around the Boys function also need the caches.
+  `--other-data` shows how the times and the order of the methods change then.
