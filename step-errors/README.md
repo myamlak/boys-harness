@@ -41,17 +41,18 @@ The first digit belongs to option 1, and 1 means the alternative value:
 | `mumps-outputs.npz` | for every system the relative errors of all 4,096 settings (1 for errors above 1) |
 | `mumps-steps.npz` | for every system 512 rows, one for each combination of the options 2, 3, 4, 5, 6, 8, 10, 11, 12 (option 2 in the highest digit). Columns 1 to 4: norm of v - MAv for four random vectors v. Columns 5 to 8: norm of Md for four random vectors d with the size of the rounding errors of the residual in double precision. Column 9: 1 if MUMPS reported an error |
 | `mumps-compare.json` | for the 31 systems with an accurate default setting and some inaccurate settings: settings accepted correctly and wrongly for an error of at most 1e-6, by the usual estimate (`sum`) and by the bound (`steps`) |
+| `mumps-table.csv` | the numbers of Table S2 for all 44 systems, written by `mumps/compare.py` |
 | `mumps-pairs.json` | the same for the usual estimate (`single`), with the joint effects of all pairs of options (`pairs`), and for the bound (`steps`) |
 | `mumps-local.json` | the same if all combinations of the options of one step are run |
 | `mumps-solutions.json`, `mumps-solutions.npz` | four other exact solutions for 42 systems: summary, and arrays with the errors (first row) and bounds (second row) of all settings |
 | `mumps-steps-computed-solution.npz` | the same as `mumps-steps.npz`, with the solution computed in the default setting in place of the exact solution |
 
 The per-system columns "Model estimate", "Below 1", "Ratio" and "Confirmed" of Table S2 of the article are derived from `mumps-steps.npz` and
-`mumps-outputs.npz` with the estimator of Section S3.3 and are not stored as separate arrays.
+`mumps-outputs.npz` with the estimator of Section S3.3, and are stored in `mumps-table.csv`.
 
 ## Molecular energies
 
-PySCF 2.15.1, B3LYP, def2-SVP, energies in hartree. `molecules.json` holds the positions of the atoms in angstrom. A setting has thirteen numbers, one for each option, counted from 0:
+PySCF 2.15.1, B3LYP, def2-SVP, energies in hartree. `molecules.json` holds the positions of the atoms in angstrom; it is written by `energies/molecules.py` from `MOLECULES` in `energies/calculation.py`. A setting has thirteen numbers, one for each option, counted from 0:
 
 1. Coulomb energy: exact, density fitting
 2. auxiliary functions: def2-universal-jkfit, def2-universal-jfit, ahlrichs
@@ -67,16 +68,17 @@ PySCF 2.15.1, B3LYP, def2-SVP, energies in hartree. `molecules.json` holds the p
 
 | file | contents |
 | --- | --- |
-| `dft-steps-MOLECULE.npz` | reference `energy`; errors of the steps at the density of the reference: Coulomb `dJ`, exchange `dK` (six variants: three thresholds, then three sets of auxiliary functions), integration `dX` (864 variants, options 7 to 12 with the last one running fastest), and the errors of the gradient `gJ`, `gK`, `gX`; differences of the orbital energies `gap`; second derivative `hessian` and its smallest eigenvalue `lowest`. `hessian` is stored with a factor 1/2 relative to the second derivative in the paper's norm: with the weights 4(eps_a - eps_i) its smallest generalized eigenvalue is `lowest`/2, while `lowest` is the smallest generalized eigenvalue with the weights 2(eps_a - eps_i). The bounds use mu = `lowest`/2 |
+| `dft-steps-MOLECULE.npz` | reference `energy`; errors of the steps at the density of the reference: Coulomb `dJ`, exchange `dK` (six variants: three thresholds, then three sets of auxiliary functions), integration `dX` (864 variants, options 7 to 12 with the last one running fastest), and the errors of the gradient `gJ`, `gK`, `gX`; differences of the orbital energies `gap`; `norm_check`, the PySCF norm of the final gradient of the reference calculation; second derivative `hessian` and its smallest eigenvalue `lowest`. `hessian` is stored with a factor 1/2 relative to the second derivative in the paper's norm: with the weights 4(eps_a - eps_i) its smallest generalized eigenvalue is `lowest`/2, while `lowest` is the smallest generalized eigenvalue with the weights 2(eps_a - eps_i). The bounds use mu = `lowest`/2 |
 | `dft-runs-MOLECULE.npz` | `settings`, `energies`, `converged` and `gradient` (norm of the gradient of PySCF at the end of the calculation) for the default setting, all changes of one option, and 200 random settings (the last 200) |
+| `dft-steps-benzene.npz`, `dft-runs-benzene.npz` | the raw step data and the 86 complete calculations (default, 25 single changes, 60 random settings) for benzene; `dft-steps-benzene.npz` has `lowest` without the dense `hessian` |
 | `dft-other-MOLECULE.npz` | the same for all changes among the options of one step and all changes of two options |
 | `dft-moved-MOLECULE.npz` | the settings of `dft-runs` with moved atoms (`atoms`), and the reference `energy` for these positions |
 | `dft-random-MOLECULE.npz` | `settings`, `energies` and `converged` for 876 other random settings |
 | `dft-curvature.json` | for 16 random settings of each molecule (`setting` counts the last 200 rows of `dft-runs-MOLECULE.npz` from 0): smallest eigenvalue of the second derivative for the reference (`reference`) and for the approximate energy at the density matrix at which the calculation stopped (`approximate`), and the `distance` of this density matrix from that of the reference, all in the norm with the weights 4(eps_a - eps_i) |
 | `dft-compare.json` | comparison of the random settings with the two-sided bounds and with the usual estimate |
 | `dft-other.json` | settings with an error of at most 1e-4 hartree by each method: accepted correctly, accepted wrongly, all accurate settings |
-| `dft-fixed-water-dimer.json` | the 21 settings outside the bounds, repeated with a fixed set of omitted integrals. `before` and `after` are the distances from the bounds, negative if inside |
-| `dft-larger.json`, `dft-larger-fixed.json` | the tests for benzene. `dft-larger.json` holds 86 calculations: the default setting, the 25 single changes and the 60 random settings; each entry of `energies` holds the error, the lower and the upper bound, and the usual estimate. `dft-larger-fixed.json` holds the 15 calculations outside the bounds, repeated with a fixed set of omitted integrals |
+| `dft-fixed-water-dimer.json` | the 32 settings outside the bounds, repeated with a fixed set of omitted integrals. `before` and `after` are the distances from the bounds, negative if inside |
+| `dft-larger.json`, `dft-larger-fixed.json` | the summary of the 86 benzene calculations (default, 25 single changes, 60 random settings): error, lower and upper bound, usual estimate, and the accuracy counts; `dft-larger-fixed.json` holds the 12 calculations outside the bounds repeated with a fixed set of omitted integrals |
 
 ## Fits to random settings
 
@@ -84,6 +86,5 @@ PySCF 2.15.1, B3LYP, def2-SVP, energies in hartree. `molecules.json` holds the p
 
 ## Remarks
 
-The `seconds` field of `dft-larger.json` is a list of three wall-clock times in seconds; the file does not label the stages they time. The other
-timing statements of the article were measured on the stated Xeon/Ubuntu machine and are not stored in this deposit. The 30,000 marks sampled
+The timing statements of the article were measured on the stated Xeon/Ubuntu machine and are not stored in this deposit. The 30,000 marks sampled
 for Fig. 3 are not stored either; `mumps-outputs.npz` holds the outputs of all settings, from which a sample can be drawn.
