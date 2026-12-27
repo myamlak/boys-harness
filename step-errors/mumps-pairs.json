@@ -160,13 +160,13 @@
    "accepted": 1472,
    "wrong": 576,
    "exceeded": 1160,
-   "ratio": 1948914798345.1455
+   "ratio": 1948914798345.1448
   },
   "pairs": {
    "accepted": 1472,
    "wrong": 64,
    "exceeded": 592,
-   "ratio": 1720841698808.6711
+   "ratio": 1720841698808.6704
   },
   "steps": {
    "accepted": 1536,
@@ -210,7 +210,7 @@
    "accepted": 320,
    "wrong": 0,
    "exceeded": 88,
-   "ratio": 1.0956435620532805
+   "ratio": 1.0956435620532803
   },
   "steps": {
    "accepted": 416,
@@ -314,7 +314,7 @@
    "accepted": 1536,
    "wrong": 512,
    "exceeded": 1004,
-   "ratio": 684345799.7099338
+   "ratio": 684345799.7099336
   },
   "pairs": {
    "accepted": 1536,
@@ -326,7 +326,7 @@
    "accepted": 2048,
    "wrong": 0,
    "exceeded": 0,
-   "ratio": 0.4462071909266938
+   "ratio": 0.44620719092669386
   }
  },
  {
@@ -358,7 +358,7 @@
    "accepted": 1536,
    "wrong": 512,
    "exceeded": 1672,
-   "ratio": 1249473701.730405
+   "ratio": 1249473701.7304053
   },
   "pairs": {
    "accepted": 1536,
@@ -370,7 +370,7 @@
    "accepted": 2048,
    "wrong": 0,
    "exceeded": 0,
-   "ratio": 0.4563177366777423
+   "ratio": 0.45631773667774217
   }
  },
  {
@@ -380,7 +380,7 @@
    "accepted": 516,
    "wrong": 508,
    "exceeded": 539,
-   "ratio": 4444694.176924692
+   "ratio": 4444694.1769246925
   },
   "pairs": {
    "accepted": 268,
@@ -600,13 +600,13 @@
    "accepted": 559,
    "wrong": 465,
    "exceeded": 567,
-   "ratio": 75989289.75375308
+   "ratio": 75989289.7537531
   },
   "pairs": {
    "accepted": 463,
    "wrong": 17,
    "exceeded": 75,
-   "ratio": 4519.377823125048
+   "ratio": 4519.377823125047
   },
   "steps": {
    "accepted": 192,
