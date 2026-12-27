@@ -1,0 +1,1154 @@
+[
+ {
+  "molecule": "ammonia",
+  "setting": 0,
+  "reference": 0.8265581642389279,
+  "approximate": 0.8240883389479323,
+  "distance": 0.001057501467726523,
+  "converged": true
+ },
+ {
+  "molecule": "ammonia",
+  "setting": 1,
+  "reference": 0.8265581642389279,
+  "approximate": 0.8265558607730337,
+  "distance": 2.6820244850273555e-05,
+  "converged": true
+ },
+ {
+  "molecule": "ammonia",
+  "setting": 2,
+  "reference": 0.8265581642389279,
+  "approximate": 0.824115188140132,
+  "distance": 0.0010015958492641003,
+  "converged": true
+ },
+ {
+  "molecule": "ammonia",
+  "setting": 3,
+  "reference": 0.8265581642389279,
+  "approximate": 0.8264491266825642,
+  "distance": 0.0002422220130135786,
+  "converged": true
+ },
+ {
+  "molecule": "ammonia",
+  "setting": 4,
+  "reference": 0.8265581642389279,
+  "approximate": 0.8263449819332379,
+  "distance": 0.00026893997046038994,
+  "converged": true
+ },
+ {
+  "molecule": "ammonia",
+  "setting": 5,
+  "reference": 0.8265581642389279,
+  "approximate": 0.8242502331713909,
+  "distance": 0.0009962230249357835,
+  "converged": true
+ },
+ {
+  "molecule": "ammonia",
+  "setting": 6,
+  "reference": 0.8265581642389279,
+  "approximate": 0.8270626468010286,
+  "distance": 0.0038232355462297692,
+  "converged": true
+ },
+ {
+  "molecule": "ammonia",
+  "setting": 7,
+  "reference": 0.8265581642389279,
+  "approximate": 0.8266035429542123,
+  "distance": 0.0003041904011173409,
+  "converged": true
+ },
+ {
+  "molecule": "ammonia",
+  "setting": 8,
+  "reference": 0.8265581642389279,
+  "approximate": 0.8242825902086596,
+  "distance": 0.0010066532560923814,
+  "converged": true
+ },
+ {
+  "molecule": "ammonia",
+  "setting": 9,
+  "reference": 0.8265581642389279,
+  "approximate": 0.8263287469818483,
+  "distance": 0.00024025239600446638,
+  "converged": true
+ },
+ {
+  "molecule": "ammonia",
+  "setting": 10,
+  "reference": 0.8265581642389279,
+  "approximate": 0.8254548177748013,
+  "distance": 0.0010943292247006335,
+  "converged": true
+ },
+ {
+  "molecule": "ammonia",
+  "setting": 11,
+  "reference": 0.8265581642389279,
+  "approximate": 0.824801717831109,
+  "distance": 0.004026052643473183,
+  "converged": true
+ },
+ {
+  "molecule": "ammonia",
+  "setting": 12,
+  "reference": 0.8265581642389279,
+  "approximate": 0.8265636946995961,
+  "distance": 5.639100343365297e-06,
+  "converged": true
+ },
+ {
+  "molecule": "ammonia",
+  "setting": 13,
+  "reference": 0.8265581642389279,
+  "approximate": 0.8264624192602188,
+  "distance": 0.00041656700176238365,
+  "converged": true
+ },
+ {
+  "molecule": "ammonia",
+  "setting": 14,
+  "reference": 0.8265581642389279,
+  "approximate": 0.8271402437601999,
+  "distance": 0.003933350748348457,
+  "converged": true
+ },
+ {
+  "molecule": "ammonia",
+  "setting": 15,
+  "reference": 0.8265581642389279,
+  "approximate": 0.8243095375334165,
+  "distance": 0.0010889447325174136,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 0,
+  "reference": 0.7446910369987111,
+  "approximate": 0.7418095202846446,
+  "distance": 0.0012555164353194846,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 1,
+  "reference": 0.7446910369987111,
+  "approximate": 0.7446718527611745,
+  "distance": 3.557529820157549e-05,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 2,
+  "reference": 0.7446910369987111,
+  "approximate": 0.7428680624319653,
+  "distance": 0.026722783137519347,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 3,
+  "reference": 0.7446910369987111,
+  "approximate": 0.7448157295002897,
+  "distance": 0.025912298018488933,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 4,
+  "reference": 0.7446910369987111,
+  "approximate": 0.7447023507973958,
+  "distance": 0.00040488426026110335,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 5,
+  "reference": 0.7446910369987111,
+  "approximate": 0.7428611280094776,
+  "distance": 0.0011232027156282734,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 6,
+  "reference": 0.7446910369987111,
+  "approximate": 0.7450562877047813,
+  "distance": 0.043380709288772634,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 7,
+  "reference": 0.7446910369987111,
+  "approximate": 0.744810740116684,
+  "distance": 0.025930582167360147,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 8,
+  "reference": 0.7446910369987111,
+  "approximate": 0.74362397603524,
+  "distance": 0.0013902251805362066,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 9,
+  "reference": 0.7446910369987111,
+  "approximate": 0.7445180405138505,
+  "distance": 0.0003964735201259634,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 10,
+  "reference": 0.7446910369987111,
+  "approximate": 0.7460863697651329,
+  "distance": 0.0031771794682941405,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 11,
+  "reference": 0.7446910369987111,
+  "approximate": 0.7432988580006006,
+  "distance": 0.0444390365220609,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 12,
+  "reference": 0.7446910369987111,
+  "approximate": 0.7445887727464823,
+  "distance": 9.765684413318493e-05,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 13,
+  "reference": 0.7446910369987111,
+  "approximate": 0.7471301762784103,
+  "distance": 0.002619521883026492,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 14,
+  "reference": 0.7446910369987111,
+  "approximate": 0.7450283610136557,
+  "distance": 0.04340228522708958,
+  "converged": true
+ },
+ {
+  "molecule": "chlorine-fluoride",
+  "setting": 15,
+  "reference": 0.7446910369987111,
+  "approximate": 0.7402940126859424,
+  "distance": 0.026687039642361857,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 0,
+  "reference": 0.8135156524616383,
+  "approximate": 0.8133976513732204,
+  "distance": 0.0011280404179820416,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 1,
+  "reference": 0.8135156524616383,
+  "approximate": 0.8135449822423158,
+  "distance": 5.344142398137978e-05,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 2,
+  "reference": 0.8135156524616383,
+  "approximate": 0.8135399985759445,
+  "distance": 0.0010628171311470587,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 3,
+  "reference": 0.8135156524616383,
+  "approximate": 0.8135214119877212,
+  "distance": 0.00012833194107828873,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 4,
+  "reference": 0.8135156524616383,
+  "approximate": 0.8137841650833899,
+  "distance": 0.002526343922230163,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 5,
+  "reference": 0.8135156524616383,
+  "approximate": 0.8134714972413132,
+  "distance": 0.0011006010551168454,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 6,
+  "reference": 0.8135156524616383,
+  "approximate": 0.8157905914392318,
+  "distance": 0.005453882663062262,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 7,
+  "reference": 0.8135156524616383,
+  "approximate": 0.8135142882718503,
+  "distance": 0.0001268911666195827,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 8,
+  "reference": 0.8135156524616383,
+  "approximate": 0.8135561237826304,
+  "distance": 0.0011234392437123393,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 9,
+  "reference": 0.8135156524616383,
+  "approximate": 0.8134775363042521,
+  "distance": 0.0003612102252405192,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 10,
+  "reference": 0.8135156524616383,
+  "approximate": 0.8137490852440137,
+  "distance": 0.0007466129236081235,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 11,
+  "reference": 0.8135156524616383,
+  "approximate": 0.815212769926922,
+  "distance": 0.004625055867466772,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 12,
+  "reference": 0.8135156524616383,
+  "approximate": 0.8135049074053301,
+  "distance": 1.851263721944673e-05,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 13,
+  "reference": 0.8135156524616383,
+  "approximate": 0.813753192079194,
+  "distance": 0.0006614765795343757,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 14,
+  "reference": 0.8135156524616383,
+  "approximate": 0.8152171930887553,
+  "distance": 0.0045675870775306925,
+  "converged": true
+ },
+ {
+  "molecule": "ethene",
+  "setting": 15,
+  "reference": 0.8135156524616383,
+  "approximate": 0.813437403344912,
+  "distance": 0.0011055360354710994,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 0,
+  "reference": 0.6925037407894598,
+  "approximate": 0.6915753411553863,
+  "distance": 0.0014308294382857298,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 1,
+  "reference": 0.6925037407894598,
+  "approximate": 0.6925242226334815,
+  "distance": 2.339032319391931e-05,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 2,
+  "reference": 0.6925037407894598,
+  "approximate": 0.6916229800281086,
+  "distance": 0.0013980396716804702,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 3,
+  "reference": 0.6925037407894598,
+  "approximate": 0.6924295429057454,
+  "distance": 0.00025621966497174013,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 4,
+  "reference": 0.6925037407894598,
+  "approximate": 0.6923443460470748,
+  "distance": 0.0005620633925082277,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 5,
+  "reference": 0.6925037407894598,
+  "approximate": 0.6916961590687648,
+  "distance": 0.0014078649712324781,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 6,
+  "reference": 0.6925037407894598,
+  "approximate": 0.6943101212725383,
+  "distance": 0.005491173928690712,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 7,
+  "reference": 0.6925037407894598,
+  "approximate": 0.6925510412763909,
+  "distance": 0.00024807143263245177,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 8,
+  "reference": 0.6925037407894598,
+  "approximate": 0.6916987014685647,
+  "distance": 0.0014362438873417307,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 9,
+  "reference": 0.6925037407894598,
+  "approximate": 0.6922762416488398,
+  "distance": 0.00016265350427052206,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 10,
+  "reference": 0.6925037407894598,
+  "approximate": 0.6922259174251936,
+  "distance": 0.0007151475175471787,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 11,
+  "reference": 0.6925037407894598,
+  "approximate": 0.69356181783732,
+  "distance": 0.005489872908936883,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 12,
+  "reference": 0.6925037407894598,
+  "approximate": 0.6924805918499145,
+  "distance": 1.4909977343753026e-05,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 13,
+  "reference": 0.6925037407894598,
+  "approximate": 0.6923225893580173,
+  "distance": 0.0005342957234356423,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 14,
+  "reference": 0.6925037407894598,
+  "approximate": 0.6944336781962823,
+  "distance": 0.005451132087085051,
+  "converged": true
+ },
+ {
+  "molecule": "formaldehyde",
+  "setting": 15,
+  "reference": 0.6925037407894598,
+  "approximate": 0.6917274206135383,
+  "distance": 0.001526240980155395,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 0,
+  "reference": 0.8187110060435318,
+  "approximate": 0.8167483875667534,
+  "distance": 0.0008477620740069793,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 1,
+  "reference": 0.8187110060435318,
+  "approximate": 0.8187121105245087,
+  "distance": 2.143535569868528e-05,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 2,
+  "reference": 0.8187110060435318,
+  "approximate": 0.8134099840536141,
+  "distance": 0.0346567208471146,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 3,
+  "reference": 0.8187110060435318,
+  "approximate": 0.815494387587215,
+  "distance": 0.033938493450585465,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 4,
+  "reference": 0.8187110060435318,
+  "approximate": 0.8187003476024046,
+  "distance": 0.00044677766027702244,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 5,
+  "reference": 0.8187110060435318,
+  "approximate": 0.8167835576769434,
+  "distance": 0.0006282112359364595,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 6,
+  "reference": 0.8187110060435318,
+  "approximate": 0.8148896294205094,
+  "distance": 0.04325166231295814,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 7,
+  "reference": 0.8187110060435318,
+  "approximate": 0.8155330166912237,
+  "distance": 0.03398356048342105,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 8,
+  "reference": 0.8187110060435318,
+  "approximate": 0.8168424822926705,
+  "distance": 0.0005935077244321383,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 9,
+  "reference": 0.8187110060435318,
+  "approximate": 0.818624226253819,
+  "distance": 0.00024678139525809265,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 10,
+  "reference": 0.8187110060435318,
+  "approximate": 0.8180417478779457,
+  "distance": 0.0013816309248353244,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 11,
+  "reference": 0.8187110060435318,
+  "approximate": 0.8128173239930423,
+  "distance": 0.04390456715417727,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 12,
+  "reference": 0.8187110060435318,
+  "approximate": 0.8187077888214304,
+  "distance": 3.606715195317548e-05,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 13,
+  "reference": 0.8187110060435318,
+  "approximate": 0.8185675948629155,
+  "distance": 0.0009990322566520112,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 14,
+  "reference": 0.8187110060435318,
+  "approximate": 0.81492427059008,
+  "distance": 0.04304317325703363,
+  "converged": true
+ },
+ {
+  "molecule": "hydrogen-sulfide",
+  "setting": 15,
+  "reference": 0.8187110060435318,
+  "approximate": 0.8134149901147038,
+  "distance": 0.034788746329666984,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 0,
+  "reference": 0.7911394246349372,
+  "approximate": 0.7867191311604844,
+  "distance": 0.006938395295486265,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 1,
+  "reference": 0.7911394246349372,
+  "approximate": 0.7888921807219698,
+  "distance": 6.505655329768648e-05,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 2,
+  "reference": 0.7911394246349372,
+  "approximate": 0.7847043868144121,
+  "distance": 0.0035024397770252974,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 3,
+  "reference": 0.7911394246349372,
+  "approximate": 0.788036690798426,
+  "distance": 0.0005916652643930941,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 4,
+  "reference": 0.7911394246349372,
+  "approximate": 0.7585418487922395,
+  "distance": 0.000417371401043958,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 5,
+  "reference": 0.7911394246349372,
+  "approximate": 0.7904182572949129,
+  "distance": 0.00375784089248364,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 6,
+  "reference": 0.7911394246349372,
+  "approximate": 0.7778521278607259,
+  "distance": 0.007541751076161862,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 7,
+  "reference": 0.7911394246349372,
+  "approximate": 0.7896088040504382,
+  "distance": 0.0006162464602316782,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 8,
+  "reference": 0.7911394246349372,
+  "approximate": 0.7899720360134624,
+  "distance": 0.0036065463702067563,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 9,
+  "reference": 0.7911394246349372,
+  "approximate": 0.787699621838097,
+  "distance": 0.002633548821136957,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 10,
+  "reference": 0.7911394246349372,
+  "approximate": 0.7792265424599395,
+  "distance": 0.006655378330046901,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 11,
+  "reference": 0.7911394246349372,
+  "approximate": 0.7887930674370722,
+  "distance": 0.008093032471670912,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 12,
+  "reference": 0.7911394246349372,
+  "approximate": 0.7894119615037345,
+  "distance": 0.0008356491252355955,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 13,
+  "reference": 0.7911394246349372,
+  "approximate": 0.7688268033830858,
+  "distance": 0.005496018425353964,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 14,
+  "reference": 0.7911394246349372,
+  "approximate": 0.7856414642888239,
+  "distance": 0.007439531685574337,
+  "converged": true
+ },
+ {
+  "molecule": "lithium-fluoride",
+  "setting": 15,
+  "reference": 0.7911394246349372,
+  "approximate": 0.7869472961191042,
+  "distance": 0.008532836444172343,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 0,
+  "reference": 0.7927316697108554,
+  "approximate": 0.7926126982641127,
+  "distance": 0.0012509199338324322,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 1,
+  "reference": 0.7927316697108554,
+  "approximate": 0.792731909425961,
+  "distance": 7.204511882652258e-06,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 2,
+  "reference": 0.7927316697108554,
+  "approximate": 0.7929189355570331,
+  "distance": 0.0012189597360823309,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 3,
+  "reference": 0.7927316697108554,
+  "approximate": 0.792856931477291,
+  "distance": 0.0005327472165474557,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 4,
+  "reference": 0.7927316697108554,
+  "approximate": 0.7927229399524356,
+  "distance": 0.0002119540522276837,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 5,
+  "reference": 0.7927316697108554,
+  "approximate": 0.792760428040486,
+  "distance": 0.0012528437380582512,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 6,
+  "reference": 0.7927316697108554,
+  "approximate": 0.7939458382466322,
+  "distance": 0.0050951028682502545,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 7,
+  "reference": 0.7927316697108554,
+  "approximate": 0.7928820152139876,
+  "distance": 0.000387940664928061,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 8,
+  "reference": 0.7927316697108554,
+  "approximate": 0.7926881874792769,
+  "distance": 0.0012500059121122319,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 9,
+  "reference": 0.7927316697108554,
+  "approximate": 0.7927408653259821,
+  "distance": 0.00021246050567011497,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 10,
+  "reference": 0.7927316697108554,
+  "approximate": 0.7904947373365676,
+  "distance": 0.000585534616598553,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 11,
+  "reference": 0.7927316697108554,
+  "approximate": 0.7944782379591304,
+  "distance": 0.0050190207354850695,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 12,
+  "reference": 0.7927316697108554,
+  "approximate": 0.7927229010631138,
+  "distance": 6.182569989664392e-06,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 13,
+  "reference": 0.7927316697108554,
+  "approximate": 0.7922177883575279,
+  "distance": 0.0003123155408276299,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 14,
+  "reference": 0.7927316697108554,
+  "approximate": 0.7944379573118571,
+  "distance": 0.00508442259551194,
+  "converged": true
+ },
+ {
+  "molecule": "nitrogen",
+  "setting": 15,
+  "reference": 0.7927316697108554,
+  "approximate": 0.7927931948578532,
+  "distance": 0.0012422551861914963,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 0,
+  "reference": 0.830801881678007,
+  "approximate": 0.8276665100655507,
+  "distance": 0.0011653129039814049,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 1,
+  "reference": 0.830801881678007,
+  "approximate": 0.8308011829296676,
+  "distance": 1.2606924002429963e-05,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 2,
+  "reference": 0.830801881678007,
+  "approximate": 0.82784307904739,
+  "distance": 0.0011923624743371206,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 3,
+  "reference": 0.830801881678007,
+  "approximate": 0.8307020961952086,
+  "distance": 0.00030565592716478603,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 4,
+  "reference": 0.830801881678007,
+  "approximate": 0.8304221817623775,
+  "distance": 0.00034216181336993147,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 5,
+  "reference": 0.830801881678007,
+  "approximate": 0.8279538459832413,
+  "distance": 0.0011651587550987825,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 6,
+  "reference": 0.830801881678007,
+  "approximate": 0.8307442517625592,
+  "distance": 0.004329248627674694,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 7,
+  "reference": 0.830801881678007,
+  "approximate": 0.8309688583795908,
+  "distance": 0.00024447906258416867,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 8,
+  "reference": 0.830801881678007,
+  "approximate": 0.8278767703564147,
+  "distance": 0.0011684157240285636,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 9,
+  "reference": 0.830801881678007,
+  "approximate": 0.8305122731485245,
+  "distance": 0.0002362161123577198,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 10,
+  "reference": 0.830801881678007,
+  "approximate": 0.8298929674098092,
+  "distance": 0.000853093342455575,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 11,
+  "reference": 0.830801881678007,
+  "approximate": 0.8281865064722478,
+  "distance": 0.0044632897271819376,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 12,
+  "reference": 0.830801881678007,
+  "approximate": 0.8308097289085264,
+  "distance": 6.467572834862378e-06,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 13,
+  "reference": 0.830801881678007,
+  "approximate": 0.8304458469179645,
+  "distance": 0.00043319143494010084,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 14,
+  "reference": 0.830801881678007,
+  "approximate": 0.8310772288927636,
+  "distance": 0.004388831469901617,
+  "converged": true
+ },
+ {
+  "molecule": "water",
+  "setting": 15,
+  "reference": 0.830801881678007,
+  "approximate": 0.8280955903909923,
+  "distance": 0.0011382710091896973,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 0,
+  "reference": 0.8281894201260162,
+  "approximate": 0.8259585956238062,
+  "distance": 0.0016138929568109642,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 1,
+  "reference": 0.8281894201260162,
+  "approximate": 0.8281822642267023,
+  "distance": 3.008533147844867e-05,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 2,
+  "reference": 0.8281894201260162,
+  "approximate": 0.8260570375177214,
+  "distance": 0.001654304687466558,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 3,
+  "reference": 0.8281894201260162,
+  "approximate": 0.8282255277155668,
+  "distance": 0.0003558932962160457,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 4,
+  "reference": 0.8281894201260162,
+  "approximate": 0.8280092562890756,
+  "distance": 0.0019021382599598092,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 5,
+  "reference": 0.8281894201260162,
+  "approximate": 0.8260421295549696,
+  "distance": 0.0016347681502242174,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 6,
+  "reference": 0.8281894201260162,
+  "approximate": 0.8285428530653133,
+  "distance": 0.006440141192654575,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 7,
+  "reference": 0.8281894201260162,
+  "approximate": 0.8283033710520766,
+  "distance": 0.000337197066651969,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 8,
+  "reference": 0.8281894201260162,
+  "approximate": 0.8259847630200954,
+  "distance": 0.001641485201499116,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 9,
+  "reference": 0.8281894201260162,
+  "approximate": 0.8280975893516171,
+  "distance": 0.0002566400239842889,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 10,
+  "reference": 0.8281894201260162,
+  "approximate": 0.8276947804314175,
+  "distance": 0.0011362087340777128,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 11,
+  "reference": 0.8281894201260162,
+  "approximate": 0.8264932280950588,
+  "distance": 0.006284764019658267,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 12,
+  "reference": 0.8281894201260162,
+  "approximate": 0.8281876350745198,
+  "distance": 1.8080613414676787e-05,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 13,
+  "reference": 0.8281894201260162,
+  "approximate": 0.8281106254983065,
+  "distance": 0.0005545167408065325,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 14,
+  "reference": 0.8281894201260162,
+  "approximate": 0.828703932073654,
+  "distance": 0.006194720205282518,
+  "converged": true
+ },
+ {
+  "molecule": "water-dimer",
+  "setting": 15,
+  "reference": 0.8281894201260162,
+  "approximate": 0.8261224970194129,
+  "distance": 0.0015996126545534907,
+  "converged": true
+ }
+]

@@ -10,22 +10,22 @@ In all files the *usual estimate* is the error of the default setting plus the s
 
 ## Library boys
 
-Double precision, GCC 13.3.0 with `-std=c++23 -O2 -mavx2 -mfma -ffp-contract=off`. The bounds for version 6.0.1 follow from the programs
-`tools/fit_bounds.py` and `tools/function_table.py` in the source of boys at the tag `v6.0.1`, and were checked against them at that tag. The
-measured errors are maxima over the arguments described in the Supplement (Section S1.6), compared with values of 40 digits; the deposit
-carries the maxima, not the list of arguments or the measurement program.
+Double precision, GCC 13.3.0 with `-std=c++23 -O2 -mavx2 -mfma -ffp-contract=off`. The bounds for version 6.0.2 follow from the programs
+`tools/fit_bounds.py` and `tools/function_table.py` in the source of boys at the tag `v6.0.2`, and were checked against them at that tag. The
+measured errors are maxima over the arguments in `boys-arguments.txt`, compared with values of 40 digits. Version 6.0.1 gives the same bounds and errors.
 
 | file | contents |
 | --- | --- |
-| `boys-steps.json` | version 6.0.1: bounds for the steps (`function_table`, `short_formula` and `carried_formula` for x >= 106, `exponential`, `library_exponential`, `fits`) and for every combination of steps (`bounds`; `no restart`: without the restart of the recursion). `restart` is 16, the largest number of recursion steps before the recursion starts again from a fit. The two recursion bounds of Table 2 of the article are 4u and 3u with u = 2^-53, rounded upwards to 4.5e-16 and 3.4e-16 |
-| `boys-settings.json` | version 6.0.1: largest measured errors and bounds for all 432 settings, named by the options that they read; see below |
+| `boys-steps.json` | version 6.0.2: bounds for the steps (`function_table`, `short_formula` and `carried_formula` for x >= 106, `exponential`, `library_exponential`, `fits`) and for every combination of steps (`bounds`; `no restart`: without the restart of the recursion). `restart` is 16, the largest number of recursion steps before the recursion starts again from a fit. The two recursion bounds of Table 2 of the article are 4u and 3u with u = 2^-53, rounded upwards to 4.5e-16 and 3.4e-16 |
+| `boys-arguments.txt` | the 26,038 arguments of the tests, with 17 digits |
+| `boys-settings.json` | version 6.0.2: largest measured errors and bounds for all 432 settings, named by the options that they read; see below |
 
 `boys-settings.json` holds results for the 432 settings, which give 104 different calculations (`kinds`): 52 calculation classes for
 x < 106, named by the options that they read (`bounds` and `errors`; `None` is the function table), each combined with the two values of the
 large-argument option. For x >= 106 the calculation depends only on the large-argument option, so `large_arguments` gives the two bounds and
 errors for that range (simple products, and products with corrections). `different_results` is the number of distinct results among the 104
 calculations; `largest` and `largest_bound` are the largest measured error and the largest bound; `above` is the number of calculations with
-an error above the bound; `arguments` is the number of arguments tested (26,038); `attained` lists three error-to-bound ratios found among
+an error above the bound; `arguments` is the number of arguments tested (26,038); `largest_at_zero` is the largest error for the argument 0, which was tested separately; `attained` lists three error-to-bound ratios found among
 the settings. `runs` gives the number of settings with at most 1, 2 or 3 options changed from the default (11, 53 and 149), and `reached`
 gives the number of different calculations reached by those settings (4, 11 and 26).
 
@@ -44,8 +44,9 @@ The first digit belongs to option 1, and 1 means the alternative value:
 | `mumps-pairs.json` | the same for the usual estimate (`single`), with the joint effects of all pairs of options (`pairs`), and for the bound (`steps`) |
 | `mumps-local.json` | the same if all combinations of the options of one step are run |
 | `mumps-solutions.json`, `mumps-solutions.npz` | four other exact solutions for 42 systems: summary, and arrays with the errors (first row) and bounds (second row) of all settings |
+| `mumps-steps-computed-solution.npz` | the same as `mumps-steps.npz`, with the solution computed in the default setting in place of the exact solution |
 
-The per-system columns "Bound", "Below 1", "Ratio" and "Confirmed" of Table S3 of the article are derived from `mumps-steps.npz` and
+The per-system columns "Model estimate", "Below 1", "Ratio" and "Confirmed" of Table S2 of the article are derived from `mumps-steps.npz` and
 `mumps-outputs.npz` with the estimator of Section S3.3 and are not stored as separate arrays.
 
 ## Molecular energies
@@ -67,14 +68,22 @@ PySCF 2.15.1, B3LYP, def2-SVP, energies in hartree. `molecules.json` holds the p
 | file | contents |
 | --- | --- |
 | `dft-steps-MOLECULE.npz` | reference `energy`; errors of the steps at the density of the reference: Coulomb `dJ`, exchange `dK` (six variants: three thresholds, then three sets of auxiliary functions), integration `dX` (864 variants, options 7 to 12 with the last one running fastest), and the errors of the gradient `gJ`, `gK`, `gX`; differences of the orbital energies `gap`; second derivative `hessian` and its smallest eigenvalue `lowest`. `hessian` is stored with a factor 1/2 relative to the second derivative in the paper's norm: with the weights 4(eps_a - eps_i) its smallest generalized eigenvalue is `lowest`/2, while `lowest` is the smallest generalized eigenvalue with the weights 2(eps_a - eps_i). The bounds use mu = `lowest`/2 |
-| `dft-runs-MOLECULE.npz` | `settings`, `energies` and `converged` for the default setting, all changes of one option, and 200 random settings (the last 200) |
+| `dft-runs-MOLECULE.npz` | `settings`, `energies`, `converged` and `gradient` (norm of the gradient of PySCF at the end of the calculation) for the default setting, all changes of one option, and 200 random settings (the last 200) |
 | `dft-other-MOLECULE.npz` | the same for all changes among the options of one step and all changes of two options |
 | `dft-moved-MOLECULE.npz` | the settings of `dft-runs` with moved atoms (`atoms`), and the reference `energy` for these positions |
+| `dft-random-MOLECULE.npz` | `settings`, `energies` and `converged` for 876 other random settings |
+| `dft-curvature.json` | for 16 random settings of each molecule (`setting` counts the last 200 rows of `dft-runs-MOLECULE.npz` from 0): smallest eigenvalue of the second derivative for the reference (`reference`) and for the approximate energy at the density matrix at which the calculation stopped (`approximate`), and the `distance` of this density matrix from that of the reference, all in the norm with the weights 4(eps_a - eps_i) |
 | `dft-compare.json` | comparison of the random settings with the two-sided bounds and with the usual estimate |
 | `dft-other.json` | settings with an error of at most 1e-4 hartree by each method: accepted correctly, accepted wrongly, all accurate settings |
 | `dft-fixed-water-dimer.json` | the 21 settings outside the bounds, repeated with a fixed set of omitted integrals. `before` and `after` are the distances from the bounds, negative if inside |
 | `dft-larger.json`, `dft-larger-fixed.json` | the tests for benzene. `dft-larger.json` holds 86 calculations: the default setting, the 25 single changes and the 60 random settings; each entry of `energies` holds the error, the lower and the upper bound, and the usual estimate. `dft-larger-fixed.json` holds the 15 calculations outside the bounds, repeated with a fixed set of omitted integrals |
 
+## Fits to random settings
+
+`random-fit.json` holds the shares of accurate settings that are accepted (`confirmed`) and of accepted settings that are inaccurate (`wrong`) if the effects of all single options and pairs are fitted by least squares to random settings: for the energies with the 876 settings of `dft-random-MOLECULE.npz`, tested on the 200 random settings of `dft-runs-MOLECULE.npz`, and for MUMPS with 515 settings and the logarithm of the error, for 20 random choices.
+
+## Remarks
+
 The `seconds` field of `dft-larger.json` is a list of three wall-clock times in seconds; the file does not label the stages they time. The other
 timing statements of the article were measured on the stated Xeon/Ubuntu machine and are not stored in this deposit. The 30,000 marks sampled
-for Fig. 2 are not stored either; `mumps-outputs.npz` holds the outputs of all settings, from which a sample can be drawn.
+for Fig. 3 are not stored either; `mumps-outputs.npz` holds the outputs of all settings, from which a sample can be drawn.
