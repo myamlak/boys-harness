@@ -37,6 +37,7 @@ named there is that record's history, not a current reference.
 | `boys-function-timings/` | Times and errors of boys 6.0.1 and of seven other implementations of the Boys function, on two processors and one graphics processor. |
 | `boys-function-comparison/` | The programs of this comparison, also for the errors of complete integrals. They download the other implementations from their own repositories. |
 | `step-errors/` | Bounds and measured errors for all combinations of options from the errors of the calculation steps, for boys 6.0.3, the solver MUMPS and molecular energies with PySCF. |
+| `fit-lengths/` | Minimal polynomial and quotient lengths of Boys-function fits with proved bounds, and proof data at one published interval. |
 
 Each campaign folder has its own README with build and run commands. For each
 record those READMEs say whether the deposit regenerates it, only verifies it,

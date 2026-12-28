@@ -1,0 +1,196 @@
+exp(-x): fp64 7.55e-16, fp32 on a device 5.03e-08
+wide     device chebyshev arguments exact      fast    1.24e-06  ABOVE 3e-07
+wide     device chebyshev arguments reciprocal fast    1.24e-06  ABOVE 3e-07
+wide     device chebyshev arguments refined    fast    1.24e-06  ABOVE 3e-07
+wide     device chebyshev orders               fast    1.24e-06  ABOVE 3e-07
+wide     device powers    arguments exact      fast    1.03e-06  ABOVE 3e-07
+wide     device powers    arguments reciprocal fast    1.03e-06  ABOVE 3e-07
+wide     device powers    arguments refined    fast    1.03e-06  ABOVE 3e-07
+wide     device powers    orders               fast    1.03e-06  ABOVE 3e-07
+wide     device quotient  arguments exact      fast    4.38e-07  ABOVE 3e-07
+wide     device quotient  arguments reciprocal fast    4.38e-07  ABOVE 3e-07
+wide     device quotient  arguments refined    fast    4.38e-07  ABOVE 3e-07
+wide     device quotient  orders               fast    4.38e-07  ABOVE 3e-07
+wide     fp32   chebyshev arguments exact      fast    9.77e-07  ABOVE 3e-07
+wide     fp32   chebyshev arguments reciprocal fast    9.77e-07  ABOVE 3e-07
+wide     fp32   chebyshev arguments refined    fast    9.77e-07  ABOVE 3e-07
+wide     fp32   chebyshev arguments exact      library 9.77e-07  ABOVE 3e-07
+wide     fp32   chebyshev arguments reciprocal library 9.77e-07  ABOVE 3e-07
+wide     fp32   chebyshev arguments refined    library 9.77e-07  ABOVE 3e-07
+wide     fp32   chebyshev orders               fast    9.77e-07  ABOVE 3e-07
+wide     fp32   chebyshev orders               library 9.77e-07  ABOVE 3e-07
+wide     fp32   powers    arguments exact      fast    8.93e-07  ABOVE 3e-07
+wide     fp32   powers    arguments reciprocal fast    8.93e-07  ABOVE 3e-07
+wide     fp32   powers    arguments refined    fast    8.93e-07  ABOVE 3e-07
+wide     fp32   powers    arguments exact      library 8.93e-07  ABOVE 3e-07
+wide     fp32   powers    arguments reciprocal library 8.93e-07  ABOVE 3e-07
+wide     fp32   powers    arguments refined    library 8.93e-07  ABOVE 3e-07
+wide     fp32   powers    orders               fast    8.93e-07  ABOVE 3e-07
+wide     fp32   powers    orders               library 8.93e-07  ABOVE 3e-07
+wide     fp32   quotient  arguments exact      fast    2.78e-07
+wide     fp32   quotient  arguments reciprocal fast    2.78e-07
+wide     fp32   quotient  arguments refined    fast    2.78e-07
+wide     fp32   quotient  arguments exact      library 2.78e-07
+wide     fp32   quotient  arguments reciprocal library 2.78e-07
+wide     fp32   quotient  arguments refined    library 2.78e-07
+wide     fp32   quotient  orders               fast    2.78e-07
+wide     fp32   quotient  orders               library 2.78e-07
+wide     fp64   chebyshev arguments exact      fast    8.16e-15
+wide     fp64   chebyshev arguments reciprocal fast    8.71e-15
+wide     fp64   chebyshev arguments refined    fast    8.16e-15
+wide     fp64   chebyshev arguments exact      library 7.85e-15
+wide     fp64   chebyshev arguments reciprocal library 8.40e-15
+wide     fp64   chebyshev arguments refined    library 7.85e-15
+wide     fp64   chebyshev orders               fast    3.90e-15
+wide     fp64   chebyshev orders               library 3.67e-15
+wide     fp64   powers    arguments exact      fast    6.83e-15
+wide     fp64   powers    arguments reciprocal fast    7.42e-15
+wide     fp64   powers    arguments refined    fast    6.83e-15
+wide     fp64   powers    arguments exact      library 6.52e-15
+wide     fp64   powers    arguments reciprocal library 7.11e-15
+wide     fp64   powers    arguments refined    library 6.52e-15
+wide     fp64   powers    orders               fast    1.69e-15
+wide     fp64   powers    orders               library 1.38e-15
+wide     fp64   quotient  arguments exact      fast    6.86e-15
+wide     fp64   quotient  arguments reciprocal fast    7.45e-15
+wide     fp64   quotient  arguments refined    fast    6.86e-15
+wide     fp64   quotient  arguments exact      library 6.55e-15
+wide     fp64   quotient  arguments reciprocal library 7.14e-15
+wide     fp64   quotient  arguments refined    library 6.55e-15
+wide     fp64   quotient  orders               fast    5.41e-15
+wide     fp64   quotient  orders               library 5.41e-15
+coarsest device chebyshev arguments exact      fast    2.60e-07
+coarsest device chebyshev arguments reciprocal fast    2.60e-07
+coarsest device chebyshev arguments refined    fast    2.60e-07
+coarsest device chebyshev orders               fast    2.60e-07
+coarsest device powers    arguments exact      fast    2.53e-07
+coarsest device powers    arguments reciprocal fast    2.53e-07
+coarsest device powers    arguments refined    fast    2.53e-07
+coarsest device powers    orders               fast    2.53e-07
+coarsest device quotient  arguments exact      fast    2.05e-07
+coarsest device quotient  arguments reciprocal fast    2.05e-07
+coarsest device quotient  arguments refined    fast    2.05e-07
+coarsest device quotient  orders               fast    2.05e-07
+coarsest fp32   chebyshev arguments exact      fast    1.83e-07
+coarsest fp32   chebyshev arguments reciprocal fast    1.83e-07
+coarsest fp32   chebyshev arguments refined    fast    1.83e-07
+coarsest fp32   chebyshev arguments exact      library 1.83e-07
+coarsest fp32   chebyshev arguments reciprocal library 1.83e-07
+coarsest fp32   chebyshev arguments refined    library 1.83e-07
+coarsest fp32   chebyshev orders               fast    1.83e-07
+coarsest fp32   chebyshev orders               library 1.83e-07
+coarsest fp32   powers    arguments exact      fast    1.60e-07
+coarsest fp32   powers    arguments reciprocal fast    1.60e-07
+coarsest fp32   powers    arguments refined    fast    1.60e-07
+coarsest fp32   powers    arguments exact      library 1.60e-07
+coarsest fp32   powers    arguments reciprocal library 1.60e-07
+coarsest fp32   powers    arguments refined    library 1.60e-07
+coarsest fp32   powers    orders               fast    1.60e-07
+coarsest fp32   powers    orders               library 1.60e-07
+coarsest fp32   quotient  arguments exact      fast    1.23e-07
+coarsest fp32   quotient  arguments reciprocal fast    1.23e-07
+coarsest fp32   quotient  arguments refined    fast    1.23e-07
+coarsest fp32   quotient  arguments exact      library 1.23e-07
+coarsest fp32   quotient  arguments reciprocal library 1.23e-07
+coarsest fp32   quotient  arguments refined    library 1.23e-07
+coarsest fp32   quotient  orders               fast    1.23e-07
+coarsest fp32   quotient  orders               library 1.23e-07
+coarsest fp64   chebyshev arguments exact      fast    7.07e-15
+coarsest fp64   chebyshev arguments reciprocal fast    7.66e-15
+coarsest fp64   chebyshev arguments refined    fast    7.07e-15
+coarsest fp64   chebyshev arguments exact      library 6.76e-15
+coarsest fp64   chebyshev arguments reciprocal library 7.35e-15
+coarsest fp64   chebyshev arguments refined    library 6.76e-15
+coarsest fp64   chebyshev orders               fast    7.06e-15
+coarsest fp64   chebyshev orders               library 6.75e-15
+coarsest fp64   powers    arguments exact      fast    6.55e-15
+coarsest fp64   powers    arguments reciprocal fast    7.14e-15
+coarsest fp64   powers    arguments refined    fast    6.55e-15
+coarsest fp64   powers    arguments exact      library 6.24e-15
+coarsest fp64   powers    arguments reciprocal library 6.83e-15
+coarsest fp64   powers    arguments refined    library 6.24e-15
+coarsest fp64   powers    orders               fast    6.37e-15
+coarsest fp64   powers    orders               library 6.06e-15
+coarsest fp64   quotient  arguments exact      fast    7.84e-15
+coarsest fp64   quotient  arguments reciprocal fast    7.84e-15
+coarsest fp64   quotient  arguments refined    fast    7.84e-15
+coarsest fp64   quotient  arguments exact      library 7.52e-15
+coarsest fp64   quotient  arguments reciprocal library 7.52e-15
+coarsest fp64   quotient  arguments refined    library 7.52e-15
+coarsest fp64   quotient  orders               fast    7.84e-15
+coarsest fp64   quotient  orders               library 7.52e-15
+narrow   device chebyshev arguments exact      fast    2.14e-07
+narrow   device chebyshev arguments reciprocal fast    2.14e-07
+narrow   device chebyshev arguments refined    fast    2.14e-07
+narrow   device chebyshev orders               fast    2.14e-07
+narrow   device powers    arguments exact      fast    2.34e-07
+narrow   device powers    arguments reciprocal fast    2.34e-07
+narrow   device powers    arguments refined    fast    2.34e-07
+narrow   device powers    orders               fast    2.34e-07
+narrow   device quotient  arguments exact      fast    1.77e-07
+narrow   device quotient  arguments reciprocal fast    1.77e-07
+narrow   device quotient  arguments refined    fast    1.77e-07
+narrow   device quotient  orders               fast    1.77e-07
+narrow   fp32   chebyshev arguments exact      fast    2.08e-07
+narrow   fp32   chebyshev arguments reciprocal fast    2.08e-07
+narrow   fp32   chebyshev arguments refined    fast    2.08e-07
+narrow   fp32   chebyshev arguments exact      library 2.08e-07
+narrow   fp32   chebyshev arguments reciprocal library 2.08e-07
+narrow   fp32   chebyshev arguments refined    library 2.08e-07
+narrow   fp32   chebyshev orders               fast    2.08e-07
+narrow   fp32   chebyshev orders               library 2.08e-07
+narrow   fp32   powers    arguments exact      fast    1.77e-07
+narrow   fp32   powers    arguments reciprocal fast    1.77e-07
+narrow   fp32   powers    arguments refined    fast    1.77e-07
+narrow   fp32   powers    arguments exact      library 1.77e-07
+narrow   fp32   powers    arguments reciprocal library 1.77e-07
+narrow   fp32   powers    arguments refined    library 1.77e-07
+narrow   fp32   powers    orders               fast    1.77e-07
+narrow   fp32   powers    orders               library 1.77e-07
+narrow   fp32   quotient  arguments exact      fast    1.23e-07
+narrow   fp32   quotient  arguments reciprocal fast    1.23e-07
+narrow   fp32   quotient  arguments refined    fast    1.23e-07
+narrow   fp32   quotient  arguments exact      library 1.23e-07
+narrow   fp32   quotient  arguments reciprocal library 1.23e-07
+narrow   fp32   quotient  arguments refined    library 1.23e-07
+narrow   fp32   quotient  orders               fast    1.23e-07
+narrow   fp32   quotient  orders               library 1.23e-07
+narrow   fp64   chebyshev arguments exact      fast    1.12e-14  ABOVE 1e-14
+narrow   fp64   chebyshev arguments reciprocal fast    1.12e-14  ABOVE 1e-14
+narrow   fp64   chebyshev arguments refined    fast    1.12e-14  ABOVE 1e-14
+narrow   fp64   chebyshev arguments exact      library 1.09e-14  ABOVE 1e-14
+narrow   fp64   chebyshev arguments reciprocal library 1.09e-14  ABOVE 1e-14
+narrow   fp64   chebyshev arguments refined    library 1.09e-14  ABOVE 1e-14
+narrow   fp64   chebyshev orders               fast    1.12e-14  ABOVE 1e-14
+narrow   fp64   chebyshev orders               library 1.09e-14  ABOVE 1e-14
+narrow   fp64   powers    arguments exact      fast    1.09e-14  ABOVE 1e-14
+narrow   fp64   powers    arguments reciprocal fast    1.09e-14  ABOVE 1e-14
+narrow   fp64   powers    arguments refined    fast    1.09e-14  ABOVE 1e-14
+narrow   fp64   powers    arguments exact      library 1.08e-14  ABOVE 1e-14
+narrow   fp64   powers    arguments reciprocal library 1.08e-14  ABOVE 1e-14
+narrow   fp64   powers    arguments refined    library 1.08e-14  ABOVE 1e-14
+narrow   fp64   powers    orders               fast    1.09e-14  ABOVE 1e-14
+narrow   fp64   powers    orders               library 1.08e-14  ABOVE 1e-14
+narrow   fp64   quotient  arguments exact      fast    9.12e-15
+narrow   fp64   quotient  arguments reciprocal fast    9.19e-15
+narrow   fp64   quotient  arguments refined    fast    9.12e-15
+narrow   fp64   quotient  arguments exact      library 8.81e-15
+narrow   fp64   quotient  arguments reciprocal library 8.88e-15
+narrow   fp64   quotient  arguments refined    library 8.81e-15
+narrow   fp64   quotient  orders               fast    9.12e-15
+narrow   fp64   quotient  orders               library 8.81e-15
+uniform  device chebyshev orders               fast    1.33e-07
+uniform  device powers    orders               fast    1.35e-07
+uniform  device quotient  orders               fast    1.26e-07
+uniform  fp32   chebyshev orders               fast    1.33e-07
+uniform  fp32   chebyshev orders               library 1.33e-07
+uniform  fp32   powers    orders               fast    1.34e-07
+uniform  fp32   powers    orders               library 1.34e-07
+uniform  fp32   quotient  orders               fast    1.25e-07
+uniform  fp32   quotient  orders               library 1.25e-07
+uniform  fp64   chebyshev orders               fast    1.04e-15
+uniform  fp64   chebyshev orders               library 1.04e-15
+uniform  fp64   powers    orders               fast    9.20e-16
+uniform  fp64   powers    orders               library 9.20e-16
+uniform  fp64   quotient  orders               fast    1.82e-14  ABOVE 1e-14
+uniform  fp64   quotient  orders               library 1.82e-14  ABOVE 1e-14

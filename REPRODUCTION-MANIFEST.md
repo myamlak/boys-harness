@@ -590,6 +590,15 @@ Missing artifacts:
 - The programs that generated the records, the seed of the boys measured
   errors, and the timing logs: results only are deposited.
 
+## Minimal fit lengths
+
+Records: `fit-lengths/` (results only). `sha256sum -c SHA256SUMS` in the folder checks the
+files. The records give the shortest polynomial and quotient fits in the construction of
+`tools/fits.py` at boys v6.0.3, their proved bounds and the failing one-shorter candidates,
+with the scan locating the orders and intervals that set the length. `published-interval/`
+holds the certificates at the interval [11.90,28.99] for absolute error 5e-14 copied from the
+earlier `coefficient-count-sweep` records. `fit-lengths/README.md` describes the files.
+
 ## Consumers
 
 The study-side gates that consume these records are campaign tools, not part
