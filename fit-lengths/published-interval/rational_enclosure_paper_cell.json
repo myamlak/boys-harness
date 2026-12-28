@@ -1,0 +1,62 @@
+{
+ "schema": "paper-c-rational-uniform-enclosure-1",
+ "cell": {
+  "a": "2974962038027121/250000000000000",
+  "b": "1449466886941037/50000000000000",
+  "width": "267023274792379/15625000000000",
+  "target": "5e-14 absolute"
+ },
+ "certificate_sha256": "a637b30929623e4651910c0e397e6dc81d85b9c611732127a5a53bdf8629870e",
+ "widths": {
+  "exact": "267023274792379/15625000000000",
+  "exact_float": 17.089489586712254,
+  "binary64": "2405131841708415/140737488355328",
+  "binary64_float": 17.089489586712254,
+  "difference_ulp": 0.488240440999936
+ },
+ "method": {
+  "argument": "fixed-point interval Taylor expansion, outward rounding",
+  "scale_digits": 100,
+  "degree": 5,
+  "subintervals": 2000,
+  "samples_per_subinterval": 101,
+  "f0_terms": 260,
+  "exp_terms": 260,
+  "coordinate": "t = 2(x - x0)/W - 1"
+ },
+ "results": [
+  {
+   "coefficients": "stored_coefficients",
+   "bound": {
+    "upper_decimal": "0.0000000000000102954108695147607081286924",
+    "float": 1.0295410869514761e-14,
+    "rounding": "ceiling to 40 decimal places"
+   },
+   "worst_t": -0.971,
+   "sample_max_float": 1.0234660957688333e-14,
+   "slack_float": 2.6230248399261812e-19,
+   "remainder_float": 6.048760934243576e-17,
+   "denominator_min_float": 0.13611729117445093,
+   "meets": true,
+   "grid_upper_float": 1.0233241267845908e-14,
+   "grid_upper_binary64_width_float": 1.0232969251764524e-14
+  },
+  {
+   "coefficients": "binary64_coefficients",
+   "bound": {
+    "upper_decimal": "0.0000000000000098310080558887385100120266",
+    "float": 9.831008055888739e-15,
+    "rounding": "ceiling to 40 decimal places"
+   },
+   "worst_t": -0.971,
+   "sample_max_float": 9.770248763194549e-15,
+   "slack_float": 2.716833517568832e-19,
+   "remainder_float": 6.048760934243259e-17,
+   "denominator_min_float": 0.13611729117445107,
+   "meets": true,
+   "grid_upper_float": 9.76934599056004e-15,
+   "grid_upper_binary64_width_float": 9.769073974478655e-15
+  }
+ ],
+ "conclusion": "the count-12 [5/6] fit meets the 5e-14 target over the whole cell, for the stored coefficients and their binary64 roundings"
+}
