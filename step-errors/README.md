@@ -75,10 +75,10 @@ PySCF 2.15.1, B3LYP, def2-SVP, energies in hartree. `molecules.json` holds the p
 | `dft-moved-MOLECULE.npz` | the settings of `dft-runs` with moved atoms (`atoms`), and the reference `energy` for these positions |
 | `dft-random-MOLECULE.npz` | `settings`, `energies` and `converged` for 876 other random settings |
 | `dft-curvature.json` | for 16 random settings of each molecule (`setting` counts the last 200 rows of `dft-runs-MOLECULE.npz` from 0): smallest eigenvalue of the second derivative for the reference (`reference`) and for the approximate energy at the density matrix at which the calculation stopped (`approximate`), and the `distance` of this density matrix from that of the reference, all in the norm with the weights 4(eps_a - eps_i) |
-| `dft-compare.json` | comparison of the random settings with the two-sided bounds and with the usual estimate |
+| `dft-compare.json` | comparison of the random settings with the usual estimate and with the two-sided bounds. The bounds are predictions, with an allowance for the final gradient that follows from the stopping rule; entries with `measured` in the name use the measured final gradient instead |
 | `dft-other.json` | settings with an error of at most 1e-4 hartree by each method: accepted correctly, accepted wrongly, all accurate settings |
-| `dft-fixed-water-dimer.json` | the 32 settings outside the bounds, repeated with a fixed set of omitted integrals. `before` and `after` are the distances from the bounds, negative if inside |
-| `dft-larger.json`, `dft-larger-fixed.json` | the summary of the 86 benzene calculations (default, 25 single changes, 60 random settings): error, lower and upper bound, usual estimate, and the accuracy counts; `dft-larger-fixed.json` holds the 12 calculations outside the bounds repeated with a fixed set of omitted integrals |
+| `dft-fixed-water-dimer.json` | the settings outside the bounds, repeated with a fixed set of omitted integrals. `before` and `after` are the distances from the predicted bounds, `before_measured` and `after_measured` those from the bounds with the measured final gradient; negative if inside |
+| `dft-larger.json`, `dft-larger-fixed.json` | the summary of the 86 benzene calculations (default, 25 single changes, 60 random settings): error, lower and upper predicted bound, usual estimate, and the accuracy counts; entries with `measured` in the name use the measured final gradient. `dft-larger-fixed.json` holds the calculations outside the bounds, repeated with a fixed set of omitted integrals |
 
 ## Fits to random settings
 
