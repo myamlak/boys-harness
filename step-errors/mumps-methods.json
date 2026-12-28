@@ -1,0 +1,5505 @@
+{
+ "limit": 1e-06,
+ "accurate": {
+  "494_bus": 1976,
+  "adder_dcop_05": 448,
+  "bfwa62": 3130,
+  "bcsstk13": 1248,
+  "cryg2500": 1282,
+  "hangGlider_2": 426,
+  "impcol_a": 1324,
+  "nnc1374": 0,
+  "olm1000": 1984,
+  "olm500": 1984,
+  "rajat19": 640,
+  "tumorAntiAngiogenesis_2": 768,
+  "west0067": 2158,
+  "west0497": 896,
+  "airfoil_scaled": 744,
+  "bar": 2048,
+  "bar_scaled": 263,
+  "g20_scaled": 753,
+  "knot": 2232,
+  "knot_scaled": 700,
+  "local_galerkin": 2048,
+  "local_galerkin_scaled": 670,
+  "recirc_flow": 3008,
+  "recirc_flow_scaled": 714,
+  "unit_cube_scaled": 828,
+  "unit_square": 0,
+  "unit_square_scaled": 0,
+  "arc130": 1348,
+  "arc130_scaled": 0,
+  "convection_scaled": 663,
+  "diffusion": 2048,
+  "diffusion_scaled": 724,
+  "elasticity_scaled": 747,
+  "fs_183_1": 188,
+  "fs_183_1_scaled": 0,
+  "fs_183_6": 1238,
+  "fs_183_6_scaled": 0,
+  "west0479": 896,
+  "west0479_scaled": 0
+ },
+ "inaccurate_default": [
+  "nnc1374",
+  "bar_scaled",
+  "unit_square",
+  "unit_square_scaled",
+  "arc130_scaled",
+  "fs_183_1_scaled",
+  "fs_183_6_scaled",
+  "west0479_scaled"
+ ],
+ "methods": {
+  "usual estimate": {
+   "confirmed": 0.7536322855597481,
+   "wrong": 0.40451068223204995,
+   "mistakes": 31,
+   "mistakes_inaccurate_default": 8,
+   "accepted": {
+    "494_bus": [
+     1464,
+     584
+    ],
+    "adder_dcop_05": [
+     320,
+     192
+    ],
+    "bfwa62": [
+     3130,
+     966
+    ],
+    "bcsstk13": [
+     1024,
+     1024
+    ],
+    "cryg2500": [
+     848,
+     176
+    ],
+    "hangGlider_2": [
+     328,
+     696
+    ],
+    "impcol_a": [
+     984,
+     1064
+    ],
+    "nnc1374": [
+     0,
+     2
+    ],
+    "olm1000": [
+     1472,
+     576
+    ],
+    "olm500": [
+     1472,
+     576
+    ],
+    "rajat19": [
+     416,
+     96
+    ],
+    "tumorAntiAngiogenesis_2": [
+     544,
+     480
+    ],
+    "west0067": [
+     2158,
+     1938
+    ],
+    "west0497": [
+     736,
+     1312
+    ],
+    "airfoil_scaled": [
+     560,
+     464
+    ],
+    "bar": [
+     1536,
+     512
+    ],
+    "bar_scaled": [
+     0,
+     12
+    ],
+    "g20_scaled": [
+     565,
+     459
+    ],
+    "knot": [
+     1536,
+     512
+    ],
+    "knot_scaled": [
+     516,
+     508
+    ],
+    "local_galerkin": [
+     1536,
+     512
+    ],
+    "local_galerkin_scaled": [
+     484,
+     508
+    ],
+    "recirc_flow": [
+     3008,
+     1088
+    ],
+    "recirc_flow_scaled": [
+     532,
+     492
+    ],
+    "unit_cube_scaled": [
+     616,
+     408
+    ],
+    "unit_square": [
+     0,
+     2
+    ],
+    "unit_square_scaled": [
+     0,
+     1
+    ],
+    "arc130": [
+     1108,
+     940
+    ],
+    "arc130_scaled": [
+     0,
+     32
+    ],
+    "convection_scaled": [
+     501,
+     523
+    ],
+    "diffusion": [
+     1536,
+     512
+    ],
+    "diffusion_scaled": [
+     546,
+     478
+    ],
+    "elasticity_scaled": [
+     559,
+     465
+    ],
+    "fs_183_1": [
+     26,
+     14
+    ],
+    "fs_183_1_scaled": [
+     0,
+     8
+    ],
+    "fs_183_6": [
+     1014,
+     1034
+    ],
+    "fs_183_6_scaled": [
+     0,
+     8
+    ],
+    "west0479": [
+     736,
+     1312
+    ],
+    "west0479_scaled": [
+     0,
+     128
+    ]
+   }
+  },
+  "single options and pairs": {
+   "confirmed": 0.6150719920363592,
+   "wrong": 0.03274977688699246,
+   "mistakes": 19,
+   "mistakes_inaccurate_default": 8,
+   "accepted": {
+    "494_bus": [
+     1464,
+     72
+    ],
+    "adder_dcop_05": [
+     256,
+     0
+    ],
+    "bfwa62": [
+     1792,
+     0
+    ],
+    "bcsstk13": [
+     800,
+     32
+    ],
+    "cryg2500": [
+     532,
+     8
+    ],
+    "hangGlider_2": [
+     240,
+     0
+    ],
+    "impcol_a": [
+     892,
+     68
+    ],
+    "nnc1374": [
+     0,
+     2
+    ],
+    "olm1000": [
+     1472,
+     64
+    ],
+    "olm500": [
+     1472,
+     64
+    ],
+    "rajat19": [
+     320,
+     0
+    ],
+    "tumorAntiAngiogenesis_2": [
+     416,
+     32
+    ],
+    "west0067": [
+     1932,
+     500
+    ],
+    "west0497": [
+     608,
+     32
+    ],
+    "airfoil_scaled": [
+     464,
+     16
+    ],
+    "bar": [
+     1536,
+     0
+    ],
+    "bar_scaled": [
+     0,
+     12
+    ],
+    "g20_scaled": [
+     469,
+     11
+    ],
+    "knot": [
+     1536,
+     0
+    ],
+    "knot_scaled": [
+     325,
+     23
+    ],
+    "local_galerkin": [
+     1536,
+     0
+    ],
+    "local_galerkin_scaled": [
+     228,
+     0
+    ],
+    "recirc_flow": [
+     2560,
+     0
+    ],
+    "recirc_flow_scaled": [
+     407,
+     16
+    ],
+    "unit_cube_scaled": [
+     544,
+     32
+    ],
+    "unit_square": [
+     0,
+     2
+    ],
+    "unit_square_scaled": [
+     0,
+     1
+    ],
+    "arc130": [
+     928,
+     32
+    ],
+    "arc130_scaled": [
+     0,
+     32
+    ],
+    "convection_scaled": [
+     325,
+     27
+    ],
+    "diffusion": [
+     1536,
+     0
+    ],
+    "diffusion_scaled": [
+     407,
+     0
+    ],
+    "elasticity_scaled": [
+     463,
+     17
+    ],
+    "fs_183_1": [
+     24,
+     0
+    ],
+    "fs_183_1_scaled": [
+     0,
+     8
+    ],
+    "fs_183_6": [
+     688,
+     16
+    ],
+    "fs_183_6_scaled": [
+     0,
+     8
+    ],
+    "west0479": [
+     608,
+     32
+    ],
+    "west0479_scaled": [
+     0,
+     49
+    ]
+   }
+  },
+  "local prediction": {
+   "confirmed": 0.7818615819246474,
+   "wrong": 0.2607179247568278,
+   "mistakes": 31,
+   "mistakes_inaccurate_default": 8,
+   "accepted": {
+    "494_bus": [
+     1464,
+     440
+    ],
+    "adder_dcop_05": [
+     352,
+     160
+    ],
+    "bfwa62": [
+     3130,
+     966
+    ],
+    "bcsstk13": [
+     1024,
+     576
+    ],
+    "cryg2500": [
+     858,
+     22
+    ],
+    "hangGlider_2": [
+     330,
+     138
+    ],
+    "impcol_a": [
+     984,
+     304
+    ],
+    "nnc1374": [
+     0,
+     3
+    ],
+    "olm1000": [
+     1472,
+     448
+    ],
+    "olm500": [
+     1472,
+     448
+    ],
+    "rajat19": [
+     448,
+     64
+    ],
+    "tumorAntiAngiogenesis_2": [
+     576,
+     192
+    ],
+    "west0067": [
+     2156,
+     668
+    ],
+    "west0497": [
+     736,
+     416
+    ],
+    "airfoil_scaled": [
+     560,
+     200
+    ],
+    "bar": [
+     1536,
+     512
+    ],
+    "bar_scaled": [
+     26,
+     42
+    ],
+    "g20_scaled": [
+     565,
+     199
+    ],
+    "knot": [
+     1536,
+     512
+    ],
+    "knot_scaled": [
+     516,
+     248
+    ],
+    "local_galerkin": [
+     1536,
+     512
+    ],
+    "local_galerkin_scaled": [
+     490,
+     246
+    ],
+    "recirc_flow": [
+     3008,
+     1088
+    ],
+    "recirc_flow_scaled": [
+     532,
+     208
+    ],
+    "unit_cube_scaled": [
+     616,
+     200
+    ],
+    "unit_square": [
+     0,
+     2
+    ],
+    "unit_square_scaled": [
+     0,
+     1
+    ],
+    "arc130": [
+     1108,
+     628
+    ],
+    "arc130_scaled": [
+     0,
+     32
+    ],
+    "convection_scaled": [
+     501,
+     179
+    ],
+    "diffusion": [
+     1536,
+     512
+    ],
+    "diffusion_scaled": [
+     546,
+     190
+    ],
+    "elasticity_scaled": [
+     559,
+     189
+    ],
+    "fs_183_1": [
+     156,
+     19
+    ],
+    "fs_183_1_scaled": [
+     0,
+     8
+    ],
+    "fs_183_6": [
+     1014,
+     590
+    ],
+    "fs_183_6_scaled": [
+     0,
+     8
+    ],
+    "west0479": [
+     736,
+     416
+    ],
+    "west0479_scaled": [
+     0,
+     89
+    ]
+   }
+  },
+  "local prediction, joined step": {
+   "confirmed": 0.7808729729036941,
+   "wrong": 0.017269108814830333,
+   "mistakes": 13,
+   "mistakes_inaccurate_default": 8,
+   "accepted": {
+    "494_bus": [
+     1464,
+     0
+    ],
+    "adder_dcop_05": [
+     352,
+     0
+    ],
+    "bfwa62": [
+     2998,
+     206
+    ],
+    "bcsstk13": [
+     1024,
+     0
+    ],
+    "cryg2500": [
+     858,
+     6
+    ],
+    "hangGlider_2": [
+     330,
+     0
+    ],
+    "impcol_a": [
+     984,
+     0
+    ],
+    "nnc1374": [
+     0,
+     3
+    ],
+    "olm1000": [
+     1472,
+     0
+    ],
+    "olm500": [
+     1472,
+     0
+    ],
+    "rajat19": [
+     448,
+     0
+    ],
+    "tumorAntiAngiogenesis_2": [
+     576,
+     0
+    ],
+    "west0067": [
+     2112,
+     0
+    ],
+    "west0497": [
+     736,
+     0
+    ],
+    "airfoil_scaled": [
+     560,
+     4
+    ],
+    "bar": [
+     1536,
+     0
+    ],
+    "bar_scaled": [
+     49,
+     66
+    ],
+    "g20_scaled": [
+     565,
+     5
+    ],
+    "knot": [
+     1536,
+     0
+    ],
+    "knot_scaled": [
+     516,
+     50
+    ],
+    "local_galerkin": [
+     1536,
+     0
+    ],
+    "local_galerkin_scaled": [
+     490,
+     58
+    ],
+    "recirc_flow": [
+     3008,
+     288
+    ],
+    "recirc_flow_scaled": [
+     532,
+     20
+    ],
+    "unit_cube_scaled": [
+     616,
+     4
+    ],
+    "unit_square": [
+     0,
+     2
+    ],
+    "unit_square_scaled": [
+     0,
+     1
+    ],
+    "arc130": [
+     1108,
+     0
+    ],
+    "arc130_scaled": [
+     0,
+     32
+    ],
+    "convection_scaled": [
+     501,
+     1
+    ],
+    "diffusion": [
+     1536,
+     0
+    ],
+    "diffusion_scaled": [
+     546,
+     0
+    ],
+    "elasticity_scaled": [
+     559,
+     3
+    ],
+    "fs_183_1": [
+     162,
+     19
+    ],
+    "fs_183_1_scaled": [
+     0,
+     8
+    ],
+    "fs_183_6": [
+     1014,
+     12
+    ],
+    "fs_183_6_scaled": [
+     0,
+     8
+    ],
+    "west0479": [
+     736,
+     0
+    ],
+    "west0479_scaled": [
+     0,
+     89
+    ]
+   }
+  },
+  "all settings": {
+   "confirmed": 0.9984828773087207,
+   "wrong": 0.003871847587528232,
+   "mistakes": 4,
+   "mistakes_inaccurate_default": 8,
+   "accepted": {
+    "494_bus": [
+     1976,
+     0
+    ],
+    "adder_dcop_05": [
+     448,
+     0
+    ],
+    "bfwa62": [
+     3130,
+     0
+    ],
+    "bcsstk13": [
+     1248,
+     0
+    ],
+    "cryg2500": [
+     1282,
+     0
+    ],
+    "hangGlider_2": [
+     426,
+     0
+    ],
+    "impcol_a": [
+     1324,
+     0
+    ],
+    "nnc1374": [
+     0,
+     3
+    ],
+    "olm1000": [
+     1984,
+     0
+    ],
+    "olm500": [
+     1984,
+     0
+    ],
+    "rajat19": [
+     640,
+     0
+    ],
+    "tumorAntiAngiogenesis_2": [
+     768,
+     0
+    ],
+    "west0067": [
+     2158,
+     0
+    ],
+    "west0497": [
+     896,
+     0
+    ],
+    "airfoil_scaled": [
+     744,
+     0
+    ],
+    "bar": [
+     2048,
+     0
+    ],
+    "bar_scaled": [
+     123,
+     176
+    ],
+    "g20_scaled": [
+     753,
+     0
+    ],
+    "knot": [
+     2232,
+     0
+    ],
+    "knot_scaled": [
+     700,
+     8
+    ],
+    "local_galerkin": [
+     2048,
+     0
+    ],
+    "local_galerkin_scaled": [
+     667,
+     8
+    ],
+    "recirc_flow": [
+     3008,
+     0
+    ],
+    "recirc_flow_scaled": [
+     714,
+     1
+    ],
+    "unit_cube_scaled": [
+     828,
+     0
+    ],
+    "unit_square": [
+     0,
+     2
+    ],
+    "unit_square_scaled": [
+     0,
+     1
+    ],
+    "arc130": [
+     1348,
+     0
+    ],
+    "arc130_scaled": [
+     0,
+     32
+    ],
+    "convection_scaled": [
+     663,
+     0
+    ],
+    "diffusion": [
+     2048,
+     0
+    ],
+    "diffusion_scaled": [
+     724,
+     0
+    ],
+    "elasticity_scaled": [
+     747,
+     0
+    ],
+    "fs_183_1": [
+     180,
+     19
+    ],
+    "fs_183_1_scaled": [
+     0,
+     8
+    ],
+    "fs_183_6": [
+     1238,
+     0
+    ],
+    "fs_183_6_scaled": [
+     0,
+     8
+    ],
+    "west0479": [
+     896,
+     0
+    ],
+    "west0479_scaled": [
+     0,
+     89
+    ]
+   }
+  },
+  "model estimate": {
+   "confirmed": 0.49348090982821036,
+   "wrong": 0.0,
+   "mistakes": 0,
+   "mistakes_inaccurate_default": 0,
+   "accepted": {
+    "494_bus": [
+     1536,
+     0
+    ],
+    "adder_dcop_05": [
+     128,
+     0
+    ],
+    "bfwa62": [
+     2048,
+     0
+    ],
+    "bcsstk13": [
+     672,
+     0
+    ],
+    "cryg2500": [
+     0,
+     0
+    ],
+    "hangGlider_2": [
+     296,
+     0
+    ],
+    "impcol_a": [
+     1020,
+     0
+    ],
+    "nnc1374": [
+     0,
+     0
+    ],
+    "olm1000": [
+     1536,
+     0
+    ],
+    "olm500": [
+     1936,
+     0
+    ],
+    "rajat19": [
+     416,
+     0
+    ],
+    "tumorAntiAngiogenesis_2": [
+     640,
+     0
+    ],
+    "west0067": [
+     1120,
+     0
+    ],
+    "west0497": [
+     480,
+     0
+    ],
+    "airfoil_scaled": [
+     262,
+     0
+    ],
+    "bar": [
+     2048,
+     0
+    ],
+    "bar_scaled": [
+     0,
+     0
+    ],
+    "g20_scaled": [
+     192,
+     0
+    ],
+    "knot": [
+     2048,
+     0
+    ],
+    "knot_scaled": [
+     0,
+     0
+    ],
+    "local_galerkin": [
+     1536,
+     0
+    ],
+    "local_galerkin_scaled": [
+     0,
+     0
+    ],
+    "recirc_flow": [
+     2048,
+     0
+    ],
+    "recirc_flow_scaled": [
+     0,
+     0
+    ],
+    "unit_cube_scaled": [
+     616,
+     0
+    ],
+    "unit_square": [
+     0,
+     0
+    ],
+    "unit_square_scaled": [
+     0,
+     0
+    ],
+    "arc130": [
+     720,
+     0
+    ],
+    "arc130_scaled": [
+     0,
+     0
+    ],
+    "convection_scaled": [
+     174,
+     0
+    ],
+    "diffusion": [
+     2048,
+     0
+    ],
+    "diffusion_scaled": [
+     0,
+     0
+    ],
+    "elasticity_scaled": [
+     192,
+     0
+    ],
+    "fs_183_1": [
+     0,
+     0
+    ],
+    "fs_183_1_scaled": [
+     0,
+     0
+    ],
+    "fs_183_6": [
+     0,
+     0
+    ],
+    "fs_183_6_scaled": [
+     0,
+     0
+    ],
+    "west0479": [
+     480,
+     0
+    ],
+    "west0479_scaled": [
+     0,
+     0
+    ]
+   }
+  },
+  "all settings and model estimate": {
+   "confirmed": 0.7733353841188341,
+   "wrong": 0.0,
+   "mistakes": 0,
+   "mistakes_inaccurate_default": 0,
+   "accepted": {
+    "494_bus": [
+     1976,
+     0
+    ],
+    "adder_dcop_05": [
+     448,
+     0
+    ],
+    "bfwa62": [
+     3130,
+     0
+    ],
+    "bcsstk13": [
+     1248,
+     0
+    ],
+    "cryg2500": [
+     0,
+     0
+    ],
+    "hangGlider_2": [
+     426,
+     0
+    ],
+    "impcol_a": [
+     1324,
+     0
+    ],
+    "nnc1374": [
+     0,
+     0
+    ],
+    "olm1000": [
+     1984,
+     0
+    ],
+    "olm500": [
+     1984,
+     0
+    ],
+    "rajat19": [
+     640,
+     0
+    ],
+    "tumorAntiAngiogenesis_2": [
+     768,
+     0
+    ],
+    "west0067": [
+     2158,
+     0
+    ],
+    "west0497": [
+     896,
+     0
+    ],
+    "airfoil_scaled": [
+     744,
+     0
+    ],
+    "bar": [
+     2048,
+     0
+    ],
+    "bar_scaled": [
+     0,
+     0
+    ],
+    "g20_scaled": [
+     737,
+     0
+    ],
+    "knot": [
+     2232,
+     0
+    ],
+    "knot_scaled": [
+     0,
+     0
+    ],
+    "local_galerkin": [
+     2048,
+     0
+    ],
+    "local_galerkin_scaled": [
+     0,
+     0
+    ],
+    "recirc_flow": [
+     3008,
+     0
+    ],
+    "recirc_flow_scaled": [
+     0,
+     0
+    ],
+    "unit_cube_scaled": [
+     828,
+     0
+    ],
+    "unit_square": [
+     0,
+     0
+    ],
+    "unit_square_scaled": [
+     0,
+     0
+    ],
+    "arc130": [
+     1348,
+     0
+    ],
+    "arc130_scaled": [
+     0,
+     0
+    ],
+    "convection_scaled": [
+     663,
+     0
+    ],
+    "diffusion": [
+     2048,
+     0
+    ],
+    "diffusion_scaled": [
+     0,
+     0
+    ],
+    "elasticity_scaled": [
+     743,
+     0
+    ],
+    "fs_183_1": [
+     0,
+     0
+    ],
+    "fs_183_1_scaled": [
+     0,
+     0
+    ],
+    "fs_183_6": [
+     0,
+     0
+    ],
+    "fs_183_6_scaled": [
+     0,
+     0
+    ],
+    "west0479": [
+     896,
+     0
+    ],
+    "west0479_scaled": [
+     0,
+     0
+    ]
+   }
+  },
+  "all settings and error analysis of MUMPS": {
+   "confirmed": 0.7411585594565251,
+   "wrong": 0.0,
+   "mistakes": 0,
+   "mistakes_inaccurate_default": 0,
+   "accepted": {
+    "494_bus": [
+     1976,
+     0
+    ],
+    "adder_dcop_05": [
+     448,
+     0
+    ],
+    "bfwa62": [
+     3130,
+     0
+    ],
+    "bcsstk13": [
+     1248,
+     0
+    ],
+    "cryg2500": [
+     0,
+     0
+    ],
+    "hangGlider_2": [
+     426,
+     0
+    ],
+    "impcol_a": [
+     1324,
+     0
+    ],
+    "nnc1374": [
+     0,
+     0
+    ],
+    "olm1000": [
+     1984,
+     0
+    ],
+    "olm500": [
+     1984,
+     0
+    ],
+    "rajat19": [
+     640,
+     0
+    ],
+    "tumorAntiAngiogenesis_2": [
+     768,
+     0
+    ],
+    "west0067": [
+     2158,
+     0
+    ],
+    "west0497": [
+     896,
+     0
+    ],
+    "airfoil_scaled": [
+     744,
+     0
+    ],
+    "bar": [
+     2048,
+     0
+    ],
+    "bar_scaled": [
+     0,
+     0
+    ],
+    "g20_scaled": [
+     736,
+     0
+    ],
+    "knot": [
+     2232,
+     0
+    ],
+    "knot_scaled": [
+     0,
+     0
+    ],
+    "local_galerkin": [
+     2048,
+     0
+    ],
+    "local_galerkin_scaled": [
+     0,
+     0
+    ],
+    "recirc_flow": [
+     3008,
+     0
+    ],
+    "recirc_flow_scaled": [
+     0,
+     0
+    ],
+    "unit_cube_scaled": [
+     828,
+     0
+    ],
+    "unit_square": [
+     0,
+     0
+    ],
+    "unit_square_scaled": [
+     0,
+     0
+    ],
+    "arc130": [
+     1348,
+     0
+    ],
+    "arc130_scaled": [
+     0,
+     0
+    ],
+    "convection_scaled": [
+     662,
+     0
+    ],
+    "diffusion": [
+     2048,
+     0
+    ],
+    "diffusion_scaled": [
+     0,
+     0
+    ],
+    "elasticity_scaled": [
+     0,
+     0
+    ],
+    "fs_183_1": [
+     0,
+     0
+    ],
+    "fs_183_1_scaled": [
+     0,
+     0
+    ],
+    "fs_183_6": [
+     0,
+     0
+    ],
+    "fs_183_6_scaled": [
+     0,
+     0
+    ],
+    "west0479": [
+     896,
+     0
+    ],
+    "west0479_scaled": [
+     0,
+     0
+    ]
+   }
+  },
+  "random settings, single options and pairs": {
+   "confirmed": 0.724269978908018,
+   "wrong": 0.08539671448263014,
+   "mistakes": 26.55,
+   "mistakes_inaccurate_default": 5.05,
+   "choices": [
+    {
+     "confirmed": 0.7175171745462082,
+     "wrong": 0.08970809790854553,
+     "mistakes": 28,
+     "mistakes_inaccurate_default": 6,
+     "accepted": {
+      "494_bus": [
+       1940,
+       80
+      ],
+      "adder_dcop_05": [
+       232,
+       9
+      ],
+      "bfwa62": [
+       2654,
+       351
+      ],
+      "bcsstk13": [
+       1106,
+       95
+      ],
+      "cryg2500": [
+       896,
+       8
+      ],
+      "hangGlider_2": [
+       233,
+       11
+      ],
+      "impcol_a": [
+       1220,
+       159
+      ],
+      "nnc1374": [
+       0,
+       1
+      ],
+      "olm1000": [
+       1946,
+       178
+      ],
+      "olm500": [
+       1950,
+       293
+      ],
+      "rajat19": [
+       493,
+       31
+      ],
+      "tumorAntiAngiogenesis_2": [
+       627,
+       158
+      ],
+      "west0067": [
+       1744,
+       209
+      ],
+      "west0497": [
+       700,
+       64
+      ],
+      "airfoil_scaled": [
+       361,
+       1
+      ],
+      "bar": [
+       2048,
+       145
+      ],
+      "bar_scaled": [
+       46,
+       80
+      ],
+      "g20_scaled": [
+       347,
+       1
+      ],
+      "knot": [
+       2159,
+       468
+      ],
+      "knot_scaled": [
+       258,
+       0
+      ],
+      "local_galerkin": [
+       1961,
+       511
+      ],
+      "local_galerkin_scaled": [
+       249,
+       0
+      ],
+      "recirc_flow": [
+       2602,
+       379
+      ],
+      "recirc_flow_scaled": [
+       300,
+       1
+      ],
+      "unit_cube_scaled": [
+       570,
+       24
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1244,
+       63
+      ],
+      "arc130_scaled": [
+       0,
+       30
+      ],
+      "convection_scaled": [
+       318,
+       3
+      ],
+      "diffusion": [
+       2048,
+       610
+      ],
+      "diffusion_scaled": [
+       301,
+       0
+      ],
+      "elasticity_scaled": [
+       340,
+       1
+      ],
+      "fs_183_1": [
+       70,
+       116
+      ],
+      "fs_183_1_scaled": [
+       0,
+       1
+      ],
+      "fs_183_6": [
+       870,
+       35
+      ],
+      "fs_183_6_scaled": [
+       0,
+       1
+      ],
+      "west0479": [
+       689,
+       71
+      ],
+      "west0479_scaled": [
+       0,
+       24
+      ]
+     }
+    },
+    {
+     "confirmed": 0.7213488492933682,
+     "wrong": 0.08923879949732232,
+     "mistakes": 24,
+     "mistakes_inaccurate_default": 6,
+     "accepted": {
+      "494_bus": [
+       1973,
+       44
+      ],
+      "adder_dcop_05": [
+       214,
+       13
+      ],
+      "bfwa62": [
+       2674,
+       329
+      ],
+      "bcsstk13": [
+       1100,
+       124
+      ],
+      "cryg2500": [
+       934,
+       10
+      ],
+      "hangGlider_2": [
+       235,
+       23
+      ],
+      "impcol_a": [
+       1211,
+       134
+      ],
+      "nnc1374": [
+       0,
+       0
+      ],
+      "olm1000": [
+       1982,
+       143
+      ],
+      "olm500": [
+       1980,
+       274
+      ],
+      "rajat19": [
+       511,
+       23
+      ],
+      "tumorAntiAngiogenesis_2": [
+       656,
+       160
+      ],
+      "west0067": [
+       1797,
+       199
+      ],
+      "west0497": [
+       672,
+       78
+      ],
+      "airfoil_scaled": [
+       370,
+       0
+      ],
+      "bar": [
+       2048,
+       84
+      ],
+      "bar_scaled": [
+       63,
+       55
+      ],
+      "g20_scaled": [
+       365,
+       0
+      ],
+      "knot": [
+       2124,
+       471
+      ],
+      "knot_scaled": [
+       288,
+       0
+      ],
+      "local_galerkin": [
+       1960,
+       579
+      ],
+      "local_galerkin_scaled": [
+       276,
+       1
+      ],
+      "recirc_flow": [
+       2613,
+       409
+      ],
+      "recirc_flow_scaled": [
+       315,
+       0
+      ],
+      "unit_cube_scaled": [
+       519,
+       21
+      ],
+      "unit_square": [
+       0,
+       1
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1218,
+       70
+      ],
+      "arc130_scaled": [
+       0,
+       36
+      ],
+      "convection_scaled": [
+       322,
+       0
+      ],
+      "diffusion": [
+       2048,
+       603
+      ],
+      "diffusion_scaled": [
+       315,
+       0
+      ],
+      "elasticity_scaled": [
+       351,
+       0
+      ],
+      "fs_183_1": [
+       65,
+       99
+      ],
+      "fs_183_1_scaled": [
+       0,
+       1
+      ],
+      "fs_183_6": [
+       850,
+       25
+      ],
+      "fs_183_6_scaled": [
+       0,
+       1
+      ],
+      "west0479": [
+       668,
+       78
+      ],
+      "west0479_scaled": [
+       0,
+       31
+      ]
+     }
+    },
+    {
+     "confirmed": 0.7482544660449689,
+     "wrong": 0.08121432069568306,
+     "mistakes": 25,
+     "mistakes_inaccurate_default": 6,
+     "accepted": {
+      "494_bus": [
+       1922,
+       29
+      ],
+      "adder_dcop_05": [
+       232,
+       19
+      ],
+      "bfwa62": [
+       2667,
+       328
+      ],
+      "bcsstk13": [
+       1118,
+       52
+      ],
+      "cryg2500": [
+       870,
+       15
+      ],
+      "hangGlider_2": [
+       264,
+       16
+      ],
+      "impcol_a": [
+       1205,
+       113
+      ],
+      "nnc1374": [
+       0,
+       1
+      ],
+      "olm1000": [
+       1927,
+       92
+      ],
+      "olm500": [
+       1934,
+       201
+      ],
+      "rajat19": [
+       501,
+       51
+      ],
+      "tumorAntiAngiogenesis_2": [
+       684,
+       119
+      ],
+      "west0067": [
+       1788,
+       223
+      ],
+      "west0497": [
+       652,
+       37
+      ],
+      "airfoil_scaled": [
+       444,
+       0
+      ],
+      "bar": [
+       2048,
+       84
+      ],
+      "bar_scaled": [
+       61,
+       87
+      ],
+      "g20_scaled": [
+       444,
+       0
+      ],
+      "knot": [
+       2159,
+       443
+      ],
+      "knot_scaled": [
+       326,
+       4
+      ],
+      "local_galerkin": [
+       1948,
+       420
+      ],
+      "local_galerkin_scaled": [
+       299,
+       4
+      ],
+      "recirc_flow": [
+       2629,
+       394
+      ],
+      "recirc_flow_scaled": [
+       364,
+       0
+      ],
+      "unit_cube_scaled": [
+       623,
+       9
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1250,
+       46
+      ],
+      "arc130_scaled": [
+       0,
+       61
+      ],
+      "convection_scaled": [
+       401,
+       0
+      ],
+      "diffusion": [
+       2048,
+       570
+      ],
+      "diffusion_scaled": [
+       358,
+       0
+      ],
+      "elasticity_scaled": [
+       423,
+       0
+      ],
+      "fs_183_1": [
+       84,
+       171
+      ],
+      "fs_183_1_scaled": [
+       0,
+       9
+      ],
+      "fs_183_6": [
+       822,
+       27
+      ],
+      "fs_183_6_scaled": [
+       0,
+       3
+      ],
+      "west0479": [
+       642,
+       38
+      ],
+      "west0479_scaled": [
+       0,
+       29
+      ]
+     }
+    },
+    {
+     "confirmed": 0.744747229974902,
+     "wrong": 0.0977620538737755,
+     "mistakes": 30,
+     "mistakes_inaccurate_default": 3,
+     "accepted": {
+      "494_bus": [
+       1974,
+       61
+      ],
+      "adder_dcop_05": [
+       244,
+       14
+      ],
+      "bfwa62": [
+       2665,
+       358
+      ],
+      "bcsstk13": [
+       1113,
+       102
+      ],
+      "cryg2500": [
+       877,
+       5
+      ],
+      "hangGlider_2": [
+       266,
+       30
+      ],
+      "impcol_a": [
+       1226,
+       176
+      ],
+      "nnc1374": [
+       0,
+       0
+      ],
+      "olm1000": [
+       1983,
+       206
+      ],
+      "olm500": [
+       1982,
+       316
+      ],
+      "rajat19": [
+       517,
+       39
+      ],
+      "tumorAntiAngiogenesis_2": [
+       629,
+       183
+      ],
+      "west0067": [
+       1768,
+       240
+      ],
+      "west0497": [
+       696,
+       63
+      ],
+      "airfoil_scaled": [
+       437,
+       5
+      ],
+      "bar": [
+       2048,
+       193
+      ],
+      "bar_scaled": [
+       63,
+       82
+      ],
+      "g20_scaled": [
+       425,
+       4
+      ],
+      "knot": [
+       2149,
+       529
+      ],
+      "knot_scaled": [
+       316,
+       1
+      ],
+      "local_galerkin": [
+       1971,
+       621
+      ],
+      "local_galerkin_scaled": [
+       298,
+       1
+      ],
+      "recirc_flow": [
+       2619,
+       382
+      ],
+      "recirc_flow_scaled": [
+       362,
+       1
+      ],
+      "unit_cube_scaled": [
+       608,
+       20
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1224,
+       57
+      ],
+      "arc130_scaled": [
+       0,
+       22
+      ],
+      "convection_scaled": [
+       386,
+       7
+      ],
+      "diffusion": [
+       2048,
+       642
+      ],
+      "diffusion_scaled": [
+       357,
+       0
+      ],
+      "elasticity_scaled": [
+       413,
+       1
+      ],
+      "fs_183_1": [
+       50,
+       95
+      ],
+      "fs_183_1_scaled": [
+       0,
+       0
+      ],
+      "fs_183_6": [
+       874,
+       16
+      ],
+      "fs_183_6_scaled": [
+       0,
+       0
+      ],
+      "west0479": [
+       673,
+       69
+      ],
+      "west0479_scaled": [
+       0,
+       27
+      ]
+     }
+    },
+    {
+     "confirmed": 0.7189508486993917,
+     "wrong": 0.08115851376108937,
+     "mistakes": 28,
+     "mistakes_inaccurate_default": 5,
+     "accepted": {
+      "494_bus": [
+       1920,
+       39
+      ],
+      "adder_dcop_05": [
+       199,
+       8
+      ],
+      "bfwa62": [
+       2684,
+       362
+      ],
+      "bcsstk13": [
+       1138,
+       60
+      ],
+      "cryg2500": [
+       891,
+       15
+      ],
+      "hangGlider_2": [
+       219,
+       9
+      ],
+      "impcol_a": [
+       1201,
+       126
+      ],
+      "nnc1374": [
+       0,
+       0
+      ],
+      "olm1000": [
+       1946,
+       114
+      ],
+      "olm500": [
+       1945,
+       237
+      ],
+      "rajat19": [
+       500,
+       19
+      ],
+      "tumorAntiAngiogenesis_2": [
+       653,
+       168
+      ],
+      "west0067": [
+       1714,
+       200
+      ],
+      "west0497": [
+       656,
+       49
+      ],
+      "airfoil_scaled": [
+       388,
+       2
+      ],
+      "bar": [
+       2048,
+       42
+      ],
+      "bar_scaled": [
+       27,
+       45
+      ],
+      "g20_scaled": [
+       387,
+       3
+      ],
+      "knot": [
+       2112,
+       442
+      ],
+      "knot_scaled": [
+       282,
+       3
+      ],
+      "local_galerkin": [
+       2003,
+       485
+      ],
+      "local_galerkin_scaled": [
+       264,
+       1
+      ],
+      "recirc_flow": [
+       2593,
+       439
+      ],
+      "recirc_flow_scaled": [
+       297,
+       0
+      ],
+      "unit_cube_scaled": [
+       569,
+       11
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1262,
+       76
+      ],
+      "arc130_scaled": [
+       0,
+       31
+      ],
+      "convection_scaled": [
+       292,
+       2
+      ],
+      "diffusion": [
+       2048,
+       610
+      ],
+      "diffusion_scaled": [
+       304,
+       0
+      ],
+      "elasticity_scaled": [
+       351,
+       0
+      ],
+      "fs_183_1": [
+       77,
+       122
+      ],
+      "fs_183_1_scaled": [
+       0,
+       3
+      ],
+      "fs_183_6": [
+       918,
+       13
+      ],
+      "fs_183_6_scaled": [
+       0,
+       2
+      ],
+      "west0479": [
+       652,
+       41
+      ],
+      "west0479_scaled": [
+       0,
+       8
+      ]
+     }
+    },
+    {
+     "confirmed": 0.7396435204740863,
+     "wrong": 0.09202634694121424,
+     "mistakes": 26,
+     "mistakes_inaccurate_default": 5,
+     "accepted": {
+      "494_bus": [
+       1968,
+       80
+      ],
+      "adder_dcop_05": [
+       186,
+       13
+      ],
+      "bfwa62": [
+       2676,
+       387
+      ],
+      "bcsstk13": [
+       1097,
+       114
+      ],
+      "cryg2500": [
+       799,
+       5
+      ],
+      "hangGlider_2": [
+       223,
+       8
+      ],
+      "impcol_a": [
+       1208,
+       165
+      ],
+      "nnc1374": [
+       0,
+       0
+      ],
+      "olm1000": [
+       1980,
+       156
+      ],
+      "olm500": [
+       1978,
+       285
+      ],
+      "rajat19": [
+       471,
+       22
+      ],
+      "tumorAntiAngiogenesis_2": [
+       623,
+       168
+      ],
+      "west0067": [
+       1744,
+       225
+      ],
+      "west0497": [
+       695,
+       58
+      ],
+      "airfoil_scaled": [
+       465,
+       0
+      ],
+      "bar": [
+       2048,
+       205
+      ],
+      "bar_scaled": [
+       56,
+       74
+      ],
+      "g20_scaled": [
+       456,
+       0
+      ],
+      "knot": [
+       2126,
+       526
+      ],
+      "knot_scaled": [
+       295,
+       4
+      ],
+      "local_galerkin": [
+       1975,
+       466
+      ],
+      "local_galerkin_scaled": [
+       296,
+       4
+      ],
+      "recirc_flow": [
+       2611,
+       377
+      ],
+      "recirc_flow_scaled": [
+       355,
+       1
+      ],
+      "unit_cube_scaled": [
+       645,
+       26
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1248,
+       71
+      ],
+      "arc130_scaled": [
+       0,
+       46
+      ],
+      "convection_scaled": [
+       387,
+       0
+      ],
+      "diffusion": [
+       2048,
+       650
+      ],
+      "diffusion_scaled": [
+       360,
+       0
+      ],
+      "elasticity_scaled": [
+       447,
+       0
+      ],
+      "fs_183_1": [
+       73,
+       118
+      ],
+      "fs_183_1_scaled": [
+       0,
+       2
+      ],
+      "fs_183_6": [
+       870,
+       46
+      ],
+      "fs_183_6_scaled": [
+       0,
+       2
+      ],
+      "west0479": [
+       670,
+       60
+      ],
+      "west0479_scaled": [
+       0,
+       15
+      ]
+     }
+    },
+    {
+     "confirmed": 0.708861643786963,
+     "wrong": 0.0871262757804934,
+     "mistakes": 24,
+     "mistakes_inaccurate_default": 6,
+     "accepted": {
+      "494_bus": [
+       1930,
+       31
+      ],
+      "adder_dcop_05": [
+       186,
+       22
+      ],
+      "bfwa62": [
+       2663,
+       398
+      ],
+      "bcsstk13": [
+       1076,
+       83
+      ],
+      "cryg2500": [
+       873,
+       15
+      ],
+      "hangGlider_2": [
+       203,
+       19
+      ],
+      "impcol_a": [
+       1240,
+       114
+      ],
+      "nnc1374": [
+       0,
+       1
+      ],
+      "olm1000": [
+       1945,
+       115
+      ],
+      "olm500": [
+       1952,
+       216
+      ],
+      "rajat19": [
+       505,
+       65
+      ],
+      "tumorAntiAngiogenesis_2": [
+       644,
+       178
+      ],
+      "west0067": [
+       1739,
+       204
+      ],
+      "west0497": [
+       612,
+       49
+      ],
+      "airfoil_scaled": [
+       381,
+       0
+      ],
+      "bar": [
+       2048,
+       80
+      ],
+      "bar_scaled": [
+       48,
+       76
+      ],
+      "g20_scaled": [
+       358,
+       0
+      ],
+      "knot": [
+       2133,
+       427
+      ],
+      "knot_scaled": [
+       268,
+       2
+      ],
+      "local_galerkin": [
+       1941,
+       480
+      ],
+      "local_galerkin_scaled": [
+       268,
+       0
+      ],
+      "recirc_flow": [
+       2607,
+       390
+      ],
+      "recirc_flow_scaled": [
+       321,
+       0
+      ],
+      "unit_cube_scaled": [
+       537,
+       0
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1238,
+       63
+      ],
+      "arc130_scaled": [
+       0,
+       43
+      ],
+      "convection_scaled": [
+       309,
+       4
+      ],
+      "diffusion": [
+       2048,
+       597
+      ],
+      "diffusion_scaled": [
+       314,
+       0
+      ],
+      "elasticity_scaled": [
+       353,
+       0
+      ],
+      "fs_183_1": [
+       84,
+       103
+      ],
+      "fs_183_1_scaled": [
+       0,
+       2
+      ],
+      "fs_183_6": [
+       808,
+       71
+      ],
+      "fs_183_6_scaled": [
+       0,
+       2
+      ],
+      "west0479": [
+       597,
+       43
+      ],
+      "west0479_scaled": [
+       0,
+       26
+      ]
+     }
+    },
+    {
+     "confirmed": 0.7286003672426241,
+     "wrong": 0.08137582291819426,
+     "mistakes": 29,
+     "mistakes_inaccurate_default": 5,
+     "accepted": {
+      "494_bus": [
+       1959,
+       27
+      ],
+      "adder_dcop_05": [
+       205,
+       7
+      ],
+      "bfwa62": [
+       2684,
+       324
+      ],
+      "bcsstk13": [
+       1113,
+       92
+      ],
+      "cryg2500": [
+       839,
+       6
+      ],
+      "hangGlider_2": [
+       257,
+       16
+      ],
+      "impcol_a": [
+       1200,
+       80
+      ],
+      "nnc1374": [
+       0,
+       0
+      ],
+      "olm1000": [
+       1966,
+       120
+      ],
+      "olm500": [
+       1961,
+       223
+      ],
+      "rajat19": [
+       484,
+       21
+      ],
+      "tumorAntiAngiogenesis_2": [
+       624,
+       119
+      ],
+      "west0067": [
+       1706,
+       184
+      ],
+      "west0497": [
+       637,
+       49
+      ],
+      "airfoil_scaled": [
+       423,
+       7
+      ],
+      "bar": [
+       2048,
+       53
+      ],
+      "bar_scaled": [
+       51,
+       72
+      ],
+      "g20_scaled": [
+       422,
+       5
+      ],
+      "knot": [
+       2118,
+       403
+      ],
+      "knot_scaled": [
+       324,
+       3
+      ],
+      "local_galerkin": [
+       1967,
+       486
+      ],
+      "local_galerkin_scaled": [
+       311,
+       3
+      ],
+      "recirc_flow": [
+       2633,
+       394
+      ],
+      "recirc_flow_scaled": [
+       366,
+       0
+      ],
+      "unit_cube_scaled": [
+       615,
+       13
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1226,
+       48
+      ],
+      "arc130_scaled": [
+       0,
+       67
+      ],
+      "convection_scaled": [
+       333,
+       7
+      ],
+      "diffusion": [
+       2048,
+       544
+      ],
+      "diffusion_scaled": [
+       340,
+       0
+      ],
+      "elasticity_scaled": [
+       397,
+       2
+      ],
+      "fs_183_1": [
+       63,
+       133
+      ],
+      "fs_183_1_scaled": [
+       0,
+       3
+      ],
+      "fs_183_6": [
+       781,
+       23
+      ],
+      "fs_183_6_scaled": [
+       0,
+       2
+      ],
+      "west0479": [
+       627,
+       49
+      ],
+      "west0479_scaled": [
+       0,
+       28
+      ]
+     }
+    },
+    {
+     "confirmed": 0.7153201698233079,
+     "wrong": 0.07547757935214214,
+     "mistakes": 25,
+     "mistakes_inaccurate_default": 4,
+     "accepted": {
+      "494_bus": [
+       1944,
+       25
+      ],
+      "adder_dcop_05": [
+       212,
+       5
+      ],
+      "bfwa62": [
+       2679,
+       364
+      ],
+      "bcsstk13": [
+       1117,
+       73
+      ],
+      "cryg2500": [
+       905,
+       13
+      ],
+      "hangGlider_2": [
+       220,
+       1
+      ],
+      "impcol_a": [
+       1148,
+       95
+      ],
+      "nnc1374": [
+       0,
+       0
+      ],
+      "olm1000": [
+       1950,
+       86
+      ],
+      "olm500": [
+       1961,
+       234
+      ],
+      "rajat19": [
+       476,
+       11
+      ],
+      "tumorAntiAngiogenesis_2": [
+       595,
+       137
+      ],
+      "west0067": [
+       1749,
+       248
+      ],
+      "west0497": [
+       581,
+       22
+      ],
+      "airfoil_scaled": [
+       416,
+       0
+      ],
+      "bar": [
+       2048,
+       53
+      ],
+      "bar_scaled": [
+       36,
+       58
+      ],
+      "g20_scaled": [
+       405,
+       0
+      ],
+      "knot": [
+       2162,
+       477
+      ],
+      "knot_scaled": [
+       279,
+       1
+      ],
+      "local_galerkin": [
+       1935,
+       514
+      ],
+      "local_galerkin_scaled": [
+       265,
+       1
+      ],
+      "recirc_flow": [
+       2594,
+       393
+      ],
+      "recirc_flow_scaled": [
+       343,
+       0
+      ],
+      "unit_cube_scaled": [
+       587,
+       2
+      ],
+      "unit_square": [
+       0,
+       1
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1213,
+       49
+      ],
+      "arc130_scaled": [
+       0,
+       4
+      ],
+      "convection_scaled": [
+       334,
+       0
+      ],
+      "diffusion": [
+       2048,
+       559
+      ],
+      "diffusion_scaled": [
+       350,
+       0
+      ],
+      "elasticity_scaled": [
+       398,
+       0
+      ],
+      "fs_183_1": [
+       52,
+       92
+      ],
+      "fs_183_1_scaled": [
+       0,
+       0
+      ],
+      "fs_183_6": [
+       912,
+       20
+      ],
+      "fs_183_6_scaled": [
+       0,
+       0
+      ],
+      "west0479": [
+       573,
+       22
+      ],
+      "west0479_scaled": [
+       0,
+       14
+      ]
+     }
+    },
+    {
+     "confirmed": 0.7065086286583326,
+     "wrong": 0.0835651034891761,
+     "mistakes": 25,
+     "mistakes_inaccurate_default": 7,
+     "accepted": {
+      "494_bus": [
+       1972,
+       82
+      ],
+      "adder_dcop_05": [
+       196,
+       7
+      ],
+      "bfwa62": [
+       2691,
+       352
+      ],
+      "bcsstk13": [
+       1071,
+       99
+      ],
+      "cryg2500": [
+       804,
+       4
+      ],
+      "hangGlider_2": [
+       233,
+       10
+      ],
+      "impcol_a": [
+       1227,
+       132
+      ],
+      "nnc1374": [
+       0,
+       1
+      ],
+      "olm1000": [
+       1979,
+       157
+      ],
+      "olm500": [
+       1981,
+       298
+      ],
+      "rajat19": [
+       446,
+       14
+      ],
+      "tumorAntiAngiogenesis_2": [
+       626,
+       140
+      ],
+      "west0067": [
+       1758,
+       187
+      ],
+      "west0497": [
+       636,
+       50
+      ],
+      "airfoil_scaled": [
+       367,
+       0
+      ],
+      "bar": [
+       2048,
+       136
+      ],
+      "bar_scaled": [
+       46,
+       79
+      ],
+      "g20_scaled": [
+       359,
+       0
+      ],
+      "knot": [
+       2130,
+       449
+      ],
+      "knot_scaled": [
+       266,
+       2
+      ],
+      "local_galerkin": [
+       2013,
+       560
+      ],
+      "local_galerkin_scaled": [
+       246,
+       2
+      ],
+      "recirc_flow": [
+       2591,
+       399
+      ],
+      "recirc_flow_scaled": [
+       306,
+       0
+      ],
+      "unit_cube_scaled": [
+       564,
+       11
+      ],
+      "unit_square": [
+       0,
+       1
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1200,
+       57
+      ],
+      "arc130_scaled": [
+       0,
+       31
+      ],
+      "convection_scaled": [
+       291,
+       0
+      ],
+      "diffusion": [
+       2048,
+       636
+      ],
+      "diffusion_scaled": [
+       300,
+       0
+      ],
+      "elasticity_scaled": [
+       338,
+       0
+      ],
+      "fs_183_1": [
+       83,
+       119
+      ],
+      "fs_183_1_scaled": [
+       0,
+       1
+      ],
+      "fs_183_6": [
+       827,
+       28
+      ],
+      "fs_183_6_scaled": [
+       0,
+       1
+      ],
+      "west0479": [
+       613,
+       39
+      ],
+      "west0479_scaled": [
+       0,
+       21
+      ]
+     }
+    },
+    {
+     "confirmed": 0.694879666113125,
+     "wrong": 0.07878733404558533,
+     "mistakes": 29,
+     "mistakes_inaccurate_default": 3,
+     "accepted": {
+      "494_bus": [
+       1948,
+       47
+      ],
+      "adder_dcop_05": [
+       109,
+       12
+      ],
+      "bfwa62": [
+       2636,
+       366
+      ],
+      "bcsstk13": [
+       1073,
+       99
+      ],
+      "cryg2500": [
+       831,
+       12
+      ],
+      "hangGlider_2": [
+       118,
+       0
+      ],
+      "impcol_a": [
+       1190,
+       92
+      ],
+      "nnc1374": [
+       0,
+       0
+      ],
+      "olm1000": [
+       1957,
+       89
+      ],
+      "olm500": [
+       1958,
+       214
+      ],
+      "rajat19": [
+       412,
+       14
+      ],
+      "tumorAntiAngiogenesis_2": [
+       620,
+       108
+      ],
+      "west0067": [
+       1763,
+       245
+      ],
+      "west0497": [
+       619,
+       42
+      ],
+      "airfoil_scaled": [
+       402,
+       7
+      ],
+      "bar": [
+       2048,
+       34
+      ],
+      "bar_scaled": [
+       52,
+       76
+      ],
+      "g20_scaled": [
+       391,
+       7
+      ],
+      "knot": [
+       2147,
+       446
+      ],
+      "knot_scaled": [
+       296,
+       1
+      ],
+      "local_galerkin": [
+       1941,
+       459
+      ],
+      "local_galerkin_scaled": [
+       276,
+       1
+      ],
+      "recirc_flow": [
+       2573,
+       358
+      ],
+      "recirc_flow_scaled": [
+       348,
+       1
+      ],
+      "unit_cube_scaled": [
+       566,
+       20
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1207,
+       60
+      ],
+      "arc130_scaled": [
+       0,
+       14
+      ],
+      "convection_scaled": [
+       341,
+       3
+      ],
+      "diffusion": [
+       2048,
+       567
+      ],
+      "diffusion_scaled": [
+       345,
+       0
+      ],
+      "elasticity_scaled": [
+       389,
+       5
+      ],
+      "fs_183_1": [
+       46,
+       63
+      ],
+      "fs_183_1_scaled": [
+       0,
+       0
+      ],
+      "fs_183_6": [
+       846,
+       8
+      ],
+      "fs_183_6_scaled": [
+       0,
+       0
+      ],
+      "west0479": [
+       617,
+       43
+      ],
+      "west0479_scaled": [
+       0,
+       18
+      ]
+     }
+    },
+    {
+     "confirmed": 0.7342986598857029,
+     "wrong": 0.08997652065983645,
+     "mistakes": 30,
+     "mistakes_inaccurate_default": 6,
+     "accepted": {
+      "494_bus": [
+       1896,
+       72
+      ],
+      "adder_dcop_05": [
+       224,
+       3
+      ],
+      "bfwa62": [
+       2670,
+       380
+      ],
+      "bcsstk13": [
+       1027,
+       93
+      ],
+      "cryg2500": [
+       952,
+       8
+      ],
+      "hangGlider_2": [
+       236,
+       18
+      ],
+      "impcol_a": [
+       1197,
+       167
+      ],
+      "nnc1374": [
+       0,
+       1
+      ],
+      "olm1000": [
+       1905,
+       154
+      ],
+      "olm500": [
+       1910,
+       259
+      ],
+      "rajat19": [
+       521,
+       19
+      ],
+      "tumorAntiAngiogenesis_2": [
+       619,
+       156
+      ],
+      "west0067": [
+       1715,
+       235
+      ],
+      "west0497": [
+       621,
+       71
+      ],
+      "airfoil_scaled": [
+       438,
+       3
+      ],
+      "bar": [
+       2048,
+       91
+      ],
+      "bar_scaled": [
+       63,
+       96
+      ],
+      "g20_scaled": [
+       427,
+       3
+      ],
+      "knot": [
+       2149,
+       497
+      ],
+      "knot_scaled": [
+       323,
+       1
+      ],
+      "local_galerkin": [
+       1987,
+       512
+      ],
+      "local_galerkin_scaled": [
+       324,
+       2
+      ],
+      "recirc_flow": [
+       2612,
+       422
+      ],
+      "recirc_flow_scaled": [
+       368,
+       1
+      ],
+      "unit_cube_scaled": [
+       600,
+       18
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1168,
+       18
+      ],
+      "arc130_scaled": [
+       0,
+       24
+      ],
+      "convection_scaled": [
+       368,
+       10
+      ],
+      "diffusion": [
+       2048,
+       656
+      ],
+      "diffusion_scaled": [
+       368,
+       0
+      ],
+      "elasticity_scaled": [
+       412,
+       1
+      ],
+      "fs_183_1": [
+       83,
+       136
+      ],
+      "fs_183_1_scaled": [
+       0,
+       6
+      ],
+      "fs_183_6": [
+       804,
+       33
+      ],
+      "fs_183_6_scaled": [
+       0,
+       2
+      ],
+      "west0479": [
+       611,
+       68
+      ],
+      "west0479_scaled": [
+       0,
+       26
+      ]
+     }
+    },
+    {
+     "confirmed": 0.7310377218128966,
+     "wrong": 0.08340677695395149,
+     "mistakes": 25,
+     "mistakes_inaccurate_default": 6,
+     "accepted": {
+      "494_bus": [
+       1933,
+       31
+      ],
+      "adder_dcop_05": [
+       220,
+       14
+      ],
+      "bfwa62": [
+       2634,
+       361
+      ],
+      "bcsstk13": [
+       1145,
+       98
+      ],
+      "cryg2500": [
+       940,
+       8
+      ],
+      "hangGlider_2": [
+       234,
+       18
+      ],
+      "impcol_a": [
+       1216,
+       100
+      ],
+      "nnc1374": [
+       0,
+       1
+      ],
+      "olm1000": [
+       1943,
+       83
+      ],
+      "olm500": [
+       1945,
+       183
+      ],
+      "rajat19": [
+       460,
+       36
+      ],
+      "tumorAntiAngiogenesis_2": [
+       586,
+       156
+      ],
+      "west0067": [
+       1808,
+       208
+      ],
+      "west0497": [
+       711,
+       50
+      ],
+      "airfoil_scaled": [
+       423,
+       0
+      ],
+      "bar": [
+       2048,
+       64
+      ],
+      "bar_scaled": [
+       39,
+       67
+      ],
+      "g20_scaled": [
+       393,
+       0
+      ],
+      "knot": [
+       2130,
+       445
+      ],
+      "knot_scaled": [
+       292,
+       2
+      ],
+      "local_galerkin": [
+       1940,
+       452
+      ],
+      "local_galerkin_scaled": [
+       277,
+       0
+      ],
+      "recirc_flow": [
+       2593,
+       384
+      ],
+      "recirc_flow_scaled": [
+       345,
+       0
+      ],
+      "unit_cube_scaled": [
+       604,
+       12
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1237,
+       54
+      ],
+      "arc130_scaled": [
+       0,
+       40
+      ],
+      "convection_scaled": [
+       343,
+       5
+      ],
+      "diffusion": [
+       2048,
+       586
+      ],
+      "diffusion_scaled": [
+       333,
+       0
+      ],
+      "elasticity_scaled": [
+       392,
+       0
+      ],
+      "fs_183_1": [
+       70,
+       121
+      ],
+      "fs_183_1_scaled": [
+       0,
+       2
+      ],
+      "fs_183_6": [
+       855,
+       39
+      ],
+      "fs_183_6_scaled": [
+       0,
+       2
+      ],
+      "west0479": [
+       699,
+       55
+      ],
+      "west0479_scaled": [
+       0,
+       10
+      ]
+     }
+    },
+    {
+     "confirmed": 0.7457586554836619,
+     "wrong": 0.08665021118564843,
+     "mistakes": 28,
+     "mistakes_inaccurate_default": 6,
+     "accepted": {
+      "494_bus": [
+       1955,
+       29
+      ],
+      "adder_dcop_05": [
+       200,
+       12
+      ],
+      "bfwa62": [
+       2695,
+       385
+      ],
+      "bcsstk13": [
+       1091,
+       73
+      ],
+      "cryg2500": [
+       838,
+       5
+      ],
+      "hangGlider_2": [
+       223,
+       7
+      ],
+      "impcol_a": [
+       1202,
+       120
+      ],
+      "nnc1374": [
+       0,
+       1
+      ],
+      "olm1000": [
+       1958,
+       86
+      ],
+      "olm500": [
+       1957,
+       216
+      ],
+      "rajat19": [
+       508,
+       24
+      ],
+      "tumorAntiAngiogenesis_2": [
+       637,
+       109
+      ],
+      "west0067": [
+       1776,
+       223
+      ],
+      "west0497": [
+       680,
+       73
+      ],
+      "airfoil_scaled": [
+       437,
+       1
+      ],
+      "bar": [
+       2048,
+       111
+      ],
+      "bar_scaled": [
+       74,
+       91
+      ],
+      "g20_scaled": [
+       447,
+       3
+      ],
+      "knot": [
+       2118,
+       505
+      ],
+      "knot_scaled": [
+       350,
+       3
+      ],
+      "local_galerkin": [
+       1956,
+       555
+      ],
+      "local_galerkin_scaled": [
+       346,
+       1
+      ],
+      "recirc_flow": [
+       2598,
+       437
+      ],
+      "recirc_flow_scaled": [
+       362,
+       0
+      ],
+      "unit_cube_scaled": [
+       631,
+       11
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1231,
+       43
+      ],
+      "arc130_scaled": [
+       0,
+       69
+      ],
+      "convection_scaled": [
+       361,
+       0
+      ],
+      "diffusion": [
+       2048,
+       674
+      ],
+      "diffusion_scaled": [
+       363,
+       0
+      ],
+      "elasticity_scaled": [
+       414,
+       1
+      ],
+      "fs_183_1": [
+       95,
+       214
+      ],
+      "fs_183_1_scaled": [
+       0,
+       21
+      ],
+      "fs_183_6": [
+       849,
+       47
+      ],
+      "fs_183_6_scaled": [
+       0,
+       3
+      ],
+      "west0479": [
+       668,
+       61
+      ],
+      "west0479_scaled": [
+       0,
+       38
+      ]
+     }
+    },
+    {
+     "confirmed": 0.7283516317164074,
+     "wrong": 0.08394750736065473,
+     "mistakes": 25,
+     "mistakes_inaccurate_default": 6,
+     "accepted": {
+      "494_bus": [
+       1932,
+       22
+      ],
+      "adder_dcop_05": [
+       268,
+       16
+      ],
+      "bfwa62": [
+       2668,
+       358
+      ],
+      "bcsstk13": [
+       1109,
+       106
+      ],
+      "cryg2500": [
+       851,
+       6
+      ],
+      "hangGlider_2": [
+       275,
+       16
+      ],
+      "impcol_a": [
+       1234,
+       104
+      ],
+      "nnc1374": [
+       0,
+       1
+      ],
+      "olm1000": [
+       1942,
+       64
+      ],
+      "olm500": [
+       1942,
+       207
+      ],
+      "rajat19": [
+       500,
+       31
+      ],
+      "tumorAntiAngiogenesis_2": [
+       633,
+       136
+      ],
+      "west0067": [
+       1709,
+       194
+      ],
+      "west0497": [
+       698,
+       43
+      ],
+      "airfoil_scaled": [
+       392,
+       0
+      ],
+      "bar": [
+       2048,
+       26
+      ],
+      "bar_scaled": [
+       70,
+       90
+      ],
+      "g20_scaled": [
+       386,
+       0
+      ],
+      "knot": [
+       2151,
+       468
+      ],
+      "knot_scaled": [
+       309,
+       0
+      ],
+      "local_galerkin": [
+       1935,
+       491
+      ],
+      "local_galerkin_scaled": [
+       282,
+       1
+      ],
+      "recirc_flow": [
+       2579,
+       432
+      ],
+      "recirc_flow_scaled": [
+       333,
+       0
+      ],
+      "unit_cube_scaled": [
+       601,
+       6
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1239,
+       54
+      ],
+      "arc130_scaled": [
+       0,
+       40
+      ],
+      "convection_scaled": [
+       340,
+       3
+      ],
+      "diffusion": [
+       2048,
+       644
+      ],
+      "diffusion_scaled": [
+       331,
+       0
+      ],
+      "elasticity_scaled": [
+       371,
+       0
+      ],
+      "fs_183_1": [
+       44,
+       129
+      ],
+      "fs_183_1_scaled": [
+       0,
+       1
+      ],
+      "fs_183_6": [
+       795,
+       15
+      ],
+      "fs_183_6_scaled": [
+       0,
+       1
+      ],
+      "west0479": [
+       685,
+       45
+      ],
+      "west0479_scaled": [
+       0,
+       21
+      ]
+     }
+    },
+    {
+     "confirmed": 0.7146532854965136,
+     "wrong": 0.0828676671225924,
+     "mistakes": 24,
+     "mistakes_inaccurate_default": 4,
+     "accepted": {
+      "494_bus": [
+       1932,
+       39
+      ],
+      "adder_dcop_05": [
+       175,
+       13
+      ],
+      "bfwa62": [
+       2705,
+       373
+      ],
+      "bcsstk13": [
+       1102,
+       64
+      ],
+      "cryg2500": [
+       890,
+       8
+      ],
+      "hangGlider_2": [
+       186,
+       0
+      ],
+      "impcol_a": [
+       1232,
+       150
+      ],
+      "nnc1374": [
+       0,
+       0
+      ],
+      "olm1000": [
+       1953,
+       132
+      ],
+      "olm500": [
+       1946,
+       242
+      ],
+      "rajat19": [
+       489,
+       23
+      ],
+      "tumorAntiAngiogenesis_2": [
+       647,
+       105
+      ],
+      "west0067": [
+       1770,
+       221
+      ],
+      "west0497": [
+       726,
+       49
+      ],
+      "airfoil_scaled": [
+       393,
+       0
+      ],
+      "bar": [
+       2048,
+       79
+      ],
+      "bar_scaled": [
+       51,
+       58
+      ],
+      "g20_scaled": [
+       378,
+       0
+      ],
+      "knot": [
+       2139,
+       488
+      ],
+      "knot_scaled": [
+       269,
+       2
+      ],
+      "local_galerkin": [
+       1944,
+       534
+      ],
+      "local_galerkin_scaled": [
+       245,
+       1
+      ],
+      "recirc_flow": [
+       2586,
+       418
+      ],
+      "recirc_flow_scaled": [
+       313,
+       0
+      ],
+      "unit_cube_scaled": [
+       605,
+       6
+      ],
+      "unit_square": [
+       0,
+       1
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1249,
+       44
+      ],
+      "arc130_scaled": [
+       0,
+       22
+      ],
+      "convection_scaled": [
+       332,
+       0
+      ],
+      "diffusion": [
+       2048,
+       637
+      ],
+      "diffusion_scaled": [
+       313,
+       0
+      ],
+      "elasticity_scaled": [
+       357,
+       0
+      ],
+      "fs_183_1": [
+       46,
+       98
+      ],
+      "fs_183_1_scaled": [
+       0,
+       0
+      ],
+      "fs_183_6": [
+       844,
+       34
+      ],
+      "fs_183_6_scaled": [
+       0,
+       0
+      ],
+      "west0479": [
+       712,
+       49
+      ],
+      "west0479_scaled": [
+       0,
+       14
+      ]
+     }
+    },
+    {
+     "confirmed": 0.7313494516114991,
+     "wrong": 0.08935971361325658,
+     "mistakes": 27,
+     "mistakes_inaccurate_default": 6,
+     "accepted": {
+      "494_bus": [
+       1954,
+       63
+      ],
+      "adder_dcop_05": [
+       220,
+       16
+      ],
+      "bfwa62": [
+       2685,
+       404
+      ],
+      "bcsstk13": [
+       1117,
+       79
+      ],
+      "cryg2500": [
+       797,
+       11
+      ],
+      "hangGlider_2": [
+       229,
+       13
+      ],
+      "impcol_a": [
+       1254,
+       119
+      ],
+      "nnc1374": [
+       0,
+       1
+      ],
+      "olm1000": [
+       1967,
+       178
+      ],
+      "olm500": [
+       1969,
+       312
+      ],
+      "rajat19": [
+       475,
+       37
+      ],
+      "tumorAntiAngiogenesis_2": [
+       647,
+       145
+      ],
+      "west0067": [
+       1769,
+       207
+      ],
+      "west0497": [
+       691,
+       52
+      ],
+      "airfoil_scaled": [
+       408,
+       0
+      ],
+      "bar": [
+       2048,
+       143
+      ],
+      "bar_scaled": [
+       44,
+       87
+      ],
+      "g20_scaled": [
+       392,
+       0
+      ],
+      "knot": [
+       2148,
+       491
+      ],
+      "knot_scaled": [
+       305,
+       2
+      ],
+      "local_galerkin": [
+       1985,
+       546
+      ],
+      "local_galerkin_scaled": [
+       285,
+       3
+      ],
+      "recirc_flow": [
+       2620,
+       430
+      ],
+      "recirc_flow_scaled": [
+       348,
+       2
+      ],
+      "unit_cube_scaled": [
+       583,
+       14
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1258,
+       64
+      ],
+      "arc130_scaled": [
+       0,
+       41
+      ],
+      "convection_scaled": [
+       345,
+       1
+      ],
+      "diffusion": [
+       2048,
+       739
+      ],
+      "diffusion_scaled": [
+       346,
+       0
+      ],
+      "elasticity_scaled": [
+       382,
+       0
+      ],
+      "fs_183_1": [
+       66,
+       98
+      ],
+      "fs_183_1_scaled": [
+       0,
+       1
+      ],
+      "fs_183_6": [
+       866,
+       23
+      ],
+      "fs_183_6_scaled": [
+       0,
+       1
+      ],
+      "west0479": [
+       677,
+       56
+      ],
+      "west0479_scaled": [
+       0,
+       12
+      ]
+     }
+    },
+    {
+     "confirmed": 0.7250925212064316,
+     "wrong": 0.08552915669215998,
+     "mistakes": 28,
+     "mistakes_inaccurate_default": 3,
+     "accepted": {
+      "494_bus": [
+       1918,
+       26
+      ],
+      "adder_dcop_05": [
+       214,
+       31
+      ],
+      "bfwa62": [
+       2674,
+       397
+      ],
+      "bcsstk13": [
+       1134,
+       87
+      ],
+      "cryg2500": [
+       904,
+       12
+      ],
+      "hangGlider_2": [
+       226,
+       18
+      ],
+      "impcol_a": [
+       1248,
+       89
+      ],
+      "nnc1374": [
+       0,
+       0
+      ],
+      "olm1000": [
+       1925,
+       81
+      ],
+      "olm500": [
+       1928,
+       201
+      ],
+      "rajat19": [
+       498,
+       47
+      ],
+      "tumorAntiAngiogenesis_2": [
+       642,
+       169
+      ],
+      "west0067": [
+       1742,
+       225
+      ],
+      "west0497": [
+       684,
+       27
+      ],
+      "airfoil_scaled": [
+       406,
+       2
+      ],
+      "bar": [
+       2048,
+       40
+      ],
+      "bar_scaled": [
+       45,
+       66
+      ],
+      "g20_scaled": [
+       391,
+       0
+      ],
+      "knot": [
+       2140,
+       466
+      ],
+      "knot_scaled": [
+       294,
+       3
+      ],
+      "local_galerkin": [
+       1928,
+       518
+      ],
+      "local_galerkin_scaled": [
+       266,
+       1
+      ],
+      "recirc_flow": [
+       2590,
+       425
+      ],
+      "recirc_flow_scaled": [
+       343,
+       2
+      ],
+      "unit_cube_scaled": [
+       616,
+       11
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1241,
+       49
+      ],
+      "arc130_scaled": [
+       0,
+       11
+      ],
+      "convection_scaled": [
+       357,
+       7
+      ],
+      "diffusion": [
+       2048,
+       665
+      ],
+      "diffusion_scaled": [
+       331,
+       0
+      ],
+      "elasticity_scaled": [
+       387,
+       0
+      ],
+      "fs_183_1": [
+       43,
+       68
+      ],
+      "fs_183_1_scaled": [
+       0,
+       0
+      ],
+      "fs_183_6": [
+       832,
+       22
+      ],
+      "fs_183_6_scaled": [
+       0,
+       0
+      ],
+      "west0479": [
+       680,
+       30
+      ],
+      "west0479_scaled": [
+       0,
+       11
+      ]
+     }
+    },
+    {
+     "confirmed": 0.6994436106927265,
+     "wrong": 0.08528414704411663,
+     "mistakes": 26,
+     "mistakes_inaccurate_default": 3,
+     "accepted": {
+      "494_bus": [
+       1922,
+       44
+      ],
+      "adder_dcop_05": [
+       150,
+       14
+      ],
+      "bfwa62": [
+       2683,
+       315
+      ],
+      "bcsstk13": [
+       1026,
+       96
+      ],
+      "cryg2500": [
+       809,
+       6
+      ],
+      "hangGlider_2": [
+       163,
+       7
+      ],
+      "impcol_a": [
+       1246,
+       109
+      ],
+      "nnc1374": [
+       0,
+       0
+      ],
+      "olm1000": [
+       1926,
+       150
+      ],
+      "olm500": [
+       1933,
+       249
+      ],
+      "rajat19": [
+       442,
+       30
+      ],
+      "tumorAntiAngiogenesis_2": [
+       634,
+       119
+      ],
+      "west0067": [
+       1764,
+       212
+      ],
+      "west0497": [
+       659,
+       41
+      ],
+      "airfoil_scaled": [
+       408,
+       1
+      ],
+      "bar": [
+       2048,
+       132
+      ],
+      "bar_scaled": [
+       59,
+       60
+      ],
+      "g20_scaled": [
+       387,
+       0
+      ],
+      "knot": [
+       2152,
+       451
+      ],
+      "knot_scaled": [
+       274,
+       0
+      ],
+      "local_galerkin": [
+       1929,
+       493
+      ],
+      "local_galerkin_scaled": [
+       266,
+       1
+      ],
+      "recirc_flow": [
+       2622,
+       379
+      ],
+      "recirc_flow_scaled": [
+       333,
+       0
+      ],
+      "unit_cube_scaled": [
+       572,
+       11
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1195,
+       53
+      ],
+      "arc130_scaled": [
+       0,
+       12
+      ],
+      "convection_scaled": [
+       331,
+       2
+      ],
+      "diffusion": [
+       2048,
+       606
+      ],
+      "diffusion_scaled": [
+       335,
+       0
+      ],
+      "elasticity_scaled": [
+       375,
+       0
+      ],
+      "fs_183_1": [
+       49,
+       87
+      ],
+      "fs_183_1_scaled": [
+       0,
+       0
+      ],
+      "fs_183_6": [
+       746,
+       54
+      ],
+      "fs_183_6_scaled": [
+       0,
+       0
+      ],
+      "west0479": [
+       652,
+       49
+      ],
+      "west0479_scaled": [
+       0,
+       14
+      ]
+     }
+    },
+    {
+     "confirmed": 0.7307814755972426,
+     "wrong": 0.08347234075716507,
+     "mistakes": 25,
+     "mistakes_inaccurate_default": 5,
+     "accepted": {
+      "494_bus": [
+       1968,
+       35
+      ],
+      "adder_dcop_05": [
+       224,
+       11
+      ],
+      "bfwa62": [
+       2691,
+       380
+      ],
+      "bcsstk13": [
+       1155,
+       88
+      ],
+      "cryg2500": [
+       806,
+       6
+      ],
+      "hangGlider_2": [
+       238,
+       7
+      ],
+      "impcol_a": [
+       1245,
+       119
+      ],
+      "nnc1374": [
+       0,
+       0
+      ],
+      "olm1000": [
+       1975,
+       94
+      ],
+      "olm500": [
+       1979,
+       231
+      ],
+      "rajat19": [
+       479,
+       25
+      ],
+      "tumorAntiAngiogenesis_2": [
+       644,
+       107
+      ],
+      "west0067": [
+       1747,
+       202
+      ],
+      "west0497": [
+       670,
+       65
+      ],
+      "airfoil_scaled": [
+       381,
+       2
+      ],
+      "bar": [
+       2048,
+       101
+      ],
+      "bar_scaled": [
+       80,
+       81
+      ],
+      "g20_scaled": [
+       366,
+       0
+      ],
+      "knot": [
+       2128,
+       482
+      ],
+      "knot_scaled": [
+       299,
+       0
+      ],
+      "local_galerkin": [
+       1941,
+       535
+      ],
+      "local_galerkin_scaled": [
+       296,
+       0
+      ],
+      "recirc_flow": [
+       2612,
+       439
+      ],
+      "recirc_flow_scaled": [
+       332,
+       0
+      ],
+      "unit_cube_scaled": [
+       595,
+       20
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1269,
+       74
+      ],
+      "arc130_scaled": [
+       0,
+       41
+      ],
+      "convection_scaled": [
+       331,
+       1
+      ],
+      "diffusion": [
+       2048,
+       605
+      ],
+      "diffusion_scaled": [
+       328,
+       0
+      ],
+      "elasticity_scaled": [
+       370,
+       0
+      ],
+      "fs_183_1": [
+       75,
+       137
+      ],
+      "fs_183_1_scaled": [
+       0,
+       4
+      ],
+      "fs_183_6": [
+       934,
+       43
+      ],
+      "fs_183_6_scaled": [
+       0,
+       2
+      ],
+      "west0479": [
+       668,
+       47
+      ],
+      "west0479_scaled": [
+       0,
+       12
+      ]
+     }
+    }
+   ]
+  },
+  "random settings, Gaussian process": {
+   "confirmed": 0.9461058459051117,
+   "wrong": 0.03530753597929682,
+   "mistakes": 21.6,
+   "mistakes_inaccurate_default": 5.2,
+   "choices": [
+    {
+     "confirmed": 0.9428831464591289,
+     "wrong": 0.034438188099446584,
+     "mistakes": 22,
+     "mistakes_inaccurate_default": 6,
+     "accepted": {
+      "494_bus": [
+       1976,
+       8
+      ],
+      "adder_dcop_05": [
+       422,
+       12
+      ],
+      "bfwa62": [
+       2977,
+       162
+      ],
+      "bcsstk13": [
+       1216,
+       16
+      ],
+      "cryg2500": [
+       1116,
+       24
+      ],
+      "hangGlider_2": [
+       396,
+       0
+      ],
+      "impcol_a": [
+       1282,
+       20
+      ],
+      "nnc1374": [
+       0,
+       16
+      ],
+      "olm1000": [
+       1984,
+       0
+      ],
+      "olm500": [
+       1984,
+       0
+      ],
+      "rajat19": [
+       640,
+       0
+      ],
+      "tumorAntiAngiogenesis_2": [
+       764,
+       32
+      ],
+      "west0067": [
+       1974,
+       110
+      ],
+      "west0497": [
+       840,
+       24
+      ],
+      "airfoil_scaled": [
+       700,
+       4
+      ],
+      "bar": [
+       2048,
+       0
+      ],
+      "bar_scaled": [
+       120,
+       186
+      ],
+      "g20_scaled": [
+       702,
+       2
+      ],
+      "knot": [
+       2216,
+       32
+      ],
+      "knot_scaled": [
+       624,
+       36
+      ],
+      "local_galerkin": [
+       2048,
+       0
+      ],
+      "local_galerkin_scaled": [
+       608,
+       19
+      ],
+      "recirc_flow": [
+       2960,
+       88
+      ],
+      "recirc_flow_scaled": [
+       661,
+       20
+      ],
+      "unit_cube_scaled": [
+       744,
+       34
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1322,
+       4
+      ],
+      "arc130_scaled": [
+       0,
+       56
+      ],
+      "convection_scaled": [
+       608,
+       0
+      ],
+      "diffusion": [
+       2048,
+       0
+      ],
+      "diffusion_scaled": [
+       687,
+       0
+      ],
+      "elasticity_scaled": [
+       702,
+       2
+      ],
+      "fs_183_1": [
+       113,
+       154
+      ],
+      "fs_183_1_scaled": [
+       0,
+       20
+      ],
+      "fs_183_6": [
+       1163,
+       4
+      ],
+      "fs_183_6_scaled": [
+       0,
+       32
+      ],
+      "west0479": [
+       848,
+       16
+      ],
+      "west0479_scaled": [
+       0,
+       74
+      ]
+     }
+    },
+    {
+     "confirmed": 0.93853712501315,
+     "wrong": 0.03070915013132012,
+     "mistakes": 22,
+     "mistakes_inaccurate_default": 6,
+     "accepted": {
+      "494_bus": [
+       1940,
+       4
+      ],
+      "adder_dcop_05": [
+       444,
+       0
+      ],
+      "bfwa62": [
+       2882,
+       125
+      ],
+      "bcsstk13": [
+       1218,
+       24
+      ],
+      "cryg2500": [
+       1236,
+       12
+      ],
+      "hangGlider_2": [
+       408,
+       18
+      ],
+      "impcol_a": [
+       1284,
+       28
+      ],
+      "nnc1374": [
+       0,
+       0
+      ],
+      "olm1000": [
+       1984,
+       0
+      ],
+      "olm500": [
+       1984,
+       0
+      ],
+      "rajat19": [
+       640,
+       0
+      ],
+      "tumorAntiAngiogenesis_2": [
+       768,
+       16
+      ],
+      "west0067": [
+       1970,
+       118
+      ],
+      "west0497": [
+       846,
+       12
+      ],
+      "airfoil_scaled": [
+       712,
+       8
+      ],
+      "bar": [
+       2048,
+       0
+      ],
+      "bar_scaled": [
+       118,
+       179
+      ],
+      "g20_scaled": [
+       706,
+       7
+      ],
+      "knot": [
+       2184,
+       32
+      ],
+      "knot_scaled": [
+       543,
+       6
+      ],
+      "local_galerkin": [
+       2048,
+       0
+      ],
+      "local_galerkin_scaled": [
+       526,
+       9
+      ],
+      "recirc_flow": [
+       2858,
+       218
+      ],
+      "recirc_flow_scaled": [
+       666,
+       13
+      ],
+      "unit_cube_scaled": [
+       768,
+       18
+      ],
+      "unit_square": [
+       0,
+       16
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1327,
+       12
+      ],
+      "arc130_scaled": [
+       0,
+       32
+      ],
+      "convection_scaled": [
+       632,
+       0
+      ],
+      "diffusion": [
+       2048,
+       0
+      ],
+      "diffusion_scaled": [
+       682,
+       0
+      ],
+      "elasticity_scaled": [
+       700,
+       4
+      ],
+      "fs_183_1": [
+       93,
+       89
+      ],
+      "fs_183_1_scaled": [
+       0,
+       50
+      ],
+      "fs_183_6": [
+       1195,
+       33
+      ],
+      "fs_183_6_scaled": [
+       0,
+       64
+      ],
+      "west0479": [
+       856,
+       16
+      ],
+      "west0479_scaled": [
+       0,
+       91
+      ]
+     }
+    },
+    {
+     "confirmed": 0.9414507112471552,
+     "wrong": 0.03337188215212886,
+     "mistakes": 20,
+     "mistakes_inaccurate_default": 6,
+     "accepted": {
+      "494_bus": [
+       1976,
+       8
+      ],
+      "adder_dcop_05": [
+       432,
+       0
+      ],
+      "bfwa62": [
+       2901,
+       102
+      ],
+      "bcsstk13": [
+       1216,
+       8
+      ],
+      "cryg2500": [
+       1182,
+       10
+      ],
+      "hangGlider_2": [
+       413,
+       3
+      ],
+      "impcol_a": [
+       1270,
+       20
+      ],
+      "nnc1374": [
+       0,
+       16
+      ],
+      "olm1000": [
+       1984,
+       0
+      ],
+      "olm500": [
+       1984,
+       0
+      ],
+      "rajat19": [
+       638,
+       0
+      ],
+      "tumorAntiAngiogenesis_2": [
+       768,
+       12
+      ],
+      "west0067": [
+       1932,
+       103
+      ],
+      "west0497": [
+       828,
+       0
+      ],
+      "airfoil_scaled": [
+       694,
+       8
+      ],
+      "bar": [
+       2048,
+       0
+      ],
+      "bar_scaled": [
+       96,
+       132
+      ],
+      "g20_scaled": [
+       747,
+       9
+      ],
+      "knot": [
+       2232,
+       32
+      ],
+      "knot_scaled": [
+       640,
+       42
+      ],
+      "local_galerkin": [
+       2048,
+       0
+      ],
+      "local_galerkin_scaled": [
+       614,
+       17
+      ],
+      "recirc_flow": [
+       2858,
+       259
+      ],
+      "recirc_flow_scaled": [
+       641,
+       18
+      ],
+      "unit_cube_scaled": [
+       762,
+       20
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1303,
+       12
+      ],
+      "arc130_scaled": [
+       0,
+       53
+      ],
+      "convection_scaled": [
+       613,
+       38
+      ],
+      "diffusion": [
+       2048,
+       0
+      ],
+      "diffusion_scaled": [
+       654,
+       0
+      ],
+      "elasticity_scaled": [
+       693,
+       11
+      ],
+      "fs_183_1": [
+       104,
+       126
+      ],
+      "fs_183_1_scaled": [
+       0,
+       16
+      ],
+      "fs_183_6": [
+       1156,
+       0
+      ],
+      "fs_183_6_scaled": [
+       0,
+       32
+      ],
+      "west0479": [
+       824,
+       0
+      ],
+      "west0479_scaled": [
+       0,
+       105
+      ]
+     }
+    },
+    {
+     "confirmed": 0.9556808855017161,
+     "wrong": 0.036018681503893445,
+     "mistakes": 23,
+     "mistakes_inaccurate_default": 3,
+     "accepted": {
+      "494_bus": [
+       1976,
+       8
+      ],
+      "adder_dcop_05": [
+       448,
+       0
+      ],
+      "bfwa62": [
+       2927,
+       104
+      ],
+      "bcsstk13": [
+       1246,
+       2
+      ],
+      "cryg2500": [
+       1178,
+       6
+      ],
+      "hangGlider_2": [
+       409,
+       0
+      ],
+      "impcol_a": [
+       1256,
+       120
+      ],
+      "nnc1374": [
+       0,
+       0
+      ],
+      "olm1000": [
+       1984,
+       16
+      ],
+      "olm500": [
+       1984,
+       16
+      ],
+      "rajat19": [
+       640,
+       0
+      ],
+      "tumorAntiAngiogenesis_2": [
+       768,
+       68
+      ],
+      "west0067": [
+       1884,
+       154
+      ],
+      "west0497": [
+       864,
+       4
+      ],
+      "airfoil_scaled": [
+       744,
+       8
+      ],
+      "bar": [
+       2048,
+       0
+      ],
+      "bar_scaled": [
+       159,
+       182
+      ],
+      "g20_scaled": [
+       739,
+       6
+      ],
+      "knot": [
+       2140,
+       51
+      ],
+      "knot_scaled": [
+       670,
+       39
+      ],
+      "local_galerkin": [
+       2048,
+       0
+      ],
+      "local_galerkin_scaled": [
+       641,
+       18
+      ],
+      "recirc_flow": [
+       2973,
+       163
+      ],
+      "recirc_flow_scaled": [
+       677,
+       17
+      ],
+      "unit_cube_scaled": [
+       808,
+       4
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1344,
+       0
+      ],
+      "arc130_scaled": [
+       0,
+       28
+      ],
+      "convection_scaled": [
+       620,
+       2
+      ],
+      "diffusion": [
+       2048,
+       0
+      ],
+      "diffusion_scaled": [
+       704,
+       0
+      ],
+      "elasticity_scaled": [
+       725,
+       4
+      ],
+      "fs_183_1": [
+       85,
+       113
+      ],
+      "fs_183_1_scaled": [
+       0,
+       0
+      ],
+      "fs_183_6": [
+       1206,
+       21
+      ],
+      "fs_183_6_scaled": [
+       0,
+       0
+      ],
+      "west0479": [
+       860,
+       4
+      ],
+      "west0479_scaled": [
+       0,
+       60
+      ]
+     }
+    },
+    {
+     "confirmed": 0.951977361304408,
+     "wrong": 0.04199977800969507,
+     "mistakes": 21,
+     "mistakes_inaccurate_default": 5,
+     "accepted": {
+      "494_bus": [
+       1968,
+       0
+      ],
+      "adder_dcop_05": [
+       444,
+       0
+      ],
+      "bfwa62": [
+       2984,
+       171
+      ],
+      "bcsstk13": [
+       1228,
+       29
+      ],
+      "cryg2500": [
+       1256,
+       8
+      ],
+      "hangGlider_2": [
+       398,
+       8
+      ],
+      "impcol_a": [
+       1286,
+       28
+      ],
+      "nnc1374": [
+       0,
+       0
+      ],
+      "olm1000": [
+       1976,
+       0
+      ],
+      "olm500": [
+       1984,
+       0
+      ],
+      "rajat19": [
+       620,
+       4
+      ],
+      "tumorAntiAngiogenesis_2": [
+       760,
+       0
+      ],
+      "west0067": [
+       1941,
+       133
+      ],
+      "west0497": [
+       872,
+       8
+      ],
+      "airfoil_scaled": [
+       723,
+       17
+      ],
+      "bar": [
+       2048,
+       0
+      ],
+      "bar_scaled": [
+       90,
+       164
+      ],
+      "g20_scaled": [
+       721,
+       19
+      ],
+      "knot": [
+       2200,
+       16
+      ],
+      "knot_scaled": [
+       608,
+       47
+      ],
+      "local_galerkin": [
+       2048,
+       0
+      ],
+      "local_galerkin_scaled": [
+       605,
+       55
+      ],
+      "recirc_flow": [
+       2976,
+       72
+      ],
+      "recirc_flow_scaled": [
+       687,
+       18
+      ],
+      "unit_cube_scaled": [
+       778,
+       50
+      ],
+      "unit_square": [
+       0,
+       0
+      ],
+      "unit_square_scaled": [
+       0,
+       0
+      ],
+      "arc130": [
+       1330,
+       24
+      ],
+      "arc130_scaled": [
+       0,
+       64
+      ],
+      "convection_scaled": [
+       624,
+       30
+      ],
+      "diffusion": [
+       2048,
+       0
+      ],
+      "diffusion_scaled": [
+       706,
+       0
+      ],
+      "elasticity_scaled": [
+       727,
+       6
+      ],
+      "fs_183_1": [
+       97,
+       177
+      ],
+      "fs_183_1_scaled": [
+       0,
+       64
+      ],
+      "fs_183_6": [
+       1170,
+       74
+      ],
+      "fs_183_6_scaled": [
+       0,
+       16
+      ],
+      "west0479": [
+       860,
+       0
+      ],
+      "west0479_scaled": [
+       0,
+       85
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "other_solutions": {
+  "accepted": 219220,
+  "wrong": 5757,
+  "systems": [
+   "airfoil_scaled",
+   "arc130",
+   "bfwa62",
+   "convection_scaled",
+   "elasticity",
+   "g20",
+   "impcol_a",
+   "knot",
+   "recirc_flow",
+   "west0067"
+  ],
+  "largest_error": 7.803283551766071e-06,
+  "estimates_below_1": 321160,
+  "exceeded": 0,
+  "largest_ratio": 0.5854488991162496,
+  "confirmed_by_estimate": 137728
+ }
+}

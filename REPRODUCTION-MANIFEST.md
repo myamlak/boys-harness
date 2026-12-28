@@ -570,9 +570,9 @@ the errors of complete integrals. A rerun gives other times.
 ## Errors of combined options from calculation steps
 
 Records: `step-errors/` (results only). `sha256sum -c SHA256SUMS` in the folder
-checks the files. The boys records are for boys v6.0.2 (v6.0.1 gives the same
-numbers); the bounds follow from `tools/fit_bounds.py` and
-`tools/function_table.py` of boys at tag `v6.0.2`. MUMPS 5.6.2 and PySCF 2.15.1
+checks the files. The boys records are for boys v6.0.3 (v6.0.1 and v6.0.2 give
+the same numbers); the bounds follow from `tools/fit_bounds.py` and
+`tools/function_table.py` of boys at tag `v6.0.3`. MUMPS 5.6.2 and PySCF 2.15.1
 give the solver and molecular-energy records. `step-errors/README.md` describes
 the files.
 
@@ -581,9 +581,9 @@ Reproduced and re-serialised:
 - Delivered as measured: the result files are the recorded outputs. The boys
   measured errors are summaries over the 26,038 arguments described in the
   article and Supplement; the deposit carries the argument list but not the
-  measurement program or the seed. The finite-difference and timing values
-  quoted in the article and the random sample of Fig. 2 are not deposited.
-  The bounds can be checked with the two boys programs at tag `v6.0.2`.
+  measurement program or the seed. The timing values quoted in the
+  article and the random sample of Fig. 3 are not deposited.
+  The bounds can be checked with the two boys programs at tag `v6.0.3`.
 
 Missing artifacts:
 

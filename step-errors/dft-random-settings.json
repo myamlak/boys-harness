@@ -1,0 +1,110 @@
+{
+ "ammonia": {
+  "fit": [
+   81,
+   2,
+   87
+  ],
+  "gaussian_process": [
+   86,
+   3,
+   87
+  ]
+ },
+ "chlorine-fluoride": {
+  "fit": [
+   21,
+   10,
+   42
+  ],
+  "gaussian_process": [
+   21,
+   14,
+   42
+  ]
+ },
+ "ethene": {
+  "fit": [
+   60,
+   11,
+   72
+  ],
+  "gaussian_process": [
+   67,
+   1,
+   72
+  ]
+ },
+ "formaldehyde": {
+  "fit": [
+   83,
+   3,
+   87
+  ],
+  "gaussian_process": [
+   87,
+   3,
+   87
+  ]
+ },
+ "hydrogen-sulfide": {
+  "fit": [
+   44,
+   12,
+   58
+  ],
+  "gaussian_process": [
+   49,
+   11,
+   58
+  ]
+ },
+ "lithium-fluoride": {
+  "fit": [
+   6,
+   7,
+   62
+  ],
+  "gaussian_process": [
+   24,
+   7,
+   62
+  ]
+ },
+ "nitrogen": {
+  "fit": [
+   90,
+   1,
+   91
+  ],
+  "gaussian_process": [
+   90,
+   0,
+   91
+  ]
+ },
+ "water-dimer": {
+  "fit": [
+   54,
+   8,
+   69
+  ],
+  "gaussian_process": [
+   68,
+   0,
+   69
+  ]
+ },
+ "water": {
+  "fit": [
+   79,
+   8,
+   92
+  ],
+  "gaussian_process": [
+   90,
+   10,
+   92
+  ]
+ }
+}
