@@ -85,7 +85,7 @@ has the results of the author.
 
 | Name in the report | What it is | Highest order |
 | --- | --- | --- |
-| boys, … | boys: the function table, and the fits with the default settings | 32 |
+| boys, … | boys: the function table, and the fits with the default settings. From version 6.1.0 on, on CUDA devices also the function table with its other settings: the fine grid, rows for large x, and both | 32 |
 | FABO | [FABO](https://github.com/LXYan2333/fabo) ([Yan, Wu, Su, 2026](https://arxiv.org/abs/2611.32943)), on the CPU and on CUDA devices | 24 |
 | Vikhamar-Sandberg | the method of Vikhamar-Sandberg and Repisky, [J. Chem. Phys. 164, 154111 (2026)](https://doi.org/10.1063/5.0316073), as written by the authors of FABO | 24 on the CPU, 12 on CUDA |
 | Laikov | the method of Laikov, [J. Chem. Phys. 163, 024104 (2025)](https://doi.org/10.1063/5.0275063), as written by the authors of FABO | 24 |

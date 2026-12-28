@@ -4,6 +4,11 @@
 
 #include <algorithm>
 #include <boys/cuda.hpp>
+#if __has_include(<boys/device_tables.hpp>)
+#include <boys/device_tables/fp64_even_large.hpp>
+#include <boys/device_tables/fp64_fine.hpp>
+#include <boys/device_tables/fp64_fine_large.hpp>
+#endif
 #include <boys/every_option.hpp>
 #include <boys/fit_tables/fp64_narrow_powers.hpp>
 #include <boys/fit_tables/fp64_uniform_powers.hpp>
@@ -65,6 +70,17 @@ __global__ void UseKernel(boys::device::Tables<double, Method> tables,
 namespace {
 
 using Clock = std::chrono::steady_clock;
+
+// The settings of the function table for a device came with boys 6.1.0.
+#if __has_include(<boys/device_tables.hpp>)
+using Settings = boys::Methods<
+    boys::WithLargeArguments<boys::LargeArguments::kTable>,
+    boys::WithGrid<boys::Grid::kFine>,
+    boys::WithLargeArguments<boys::LargeArguments::kTable, boys::WithGrid<boys::Grid::kFine>>>;
+#else
+using Settings = boys::Methods<>;
+#endif
+
 using Own = boys::Methods<boys::FunctionTable,
                           boys::Option<boys::Route::kChebyshev>,
                           boys::Option<boys::Route::kChebyshev,
@@ -210,7 +226,11 @@ void AtOrder(const std::string& range,
              const Array& x,
              const Array& out,
              double seconds) {
-    Own::ForEach([&]<typename Method>() { One<kOrder, Method>(range, expected, x, out, seconds); });
+    const auto add = [&]<typename Method>() {
+        One<kOrder, Method>(range, expected, x, out, seconds);
+    };
+    Own::ForEach(add);
+    Settings::ForEach(add);
     compare::Others<kOrder>::ForEach([&]<typename Method>() {
         if constexpr (HighestOrder<Method>() >= kOrder)
         {
@@ -251,6 +271,7 @@ void OfProgram(const std::string& name,
         }
     };
     Own::ForEach(add);
+    Settings::ForEach(add);
     compare::Others<kOrder>::ForEach(add);
 }
 
