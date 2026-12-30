@@ -1,0 +1,769 @@
+turn,calls,other_kib,order,method,ns_per_argument,change_percent,ns_of_other_data
+0,mixed-000-random,0,0,"boys, function table",0.6371,0.0,0
+0,mixed-000-random,0,0,"boys, uniform horner orders",1.0004,0.7,0
+0,mixed-000-random,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.5616,0.9,0
+0,mixed-000-random,0,0,"boys, function table, table for large x",0.6293,1.6,0
+0,mixed-000-random,0,0,"boys, function table, fine grid",0.4243,5.2,0
+0,mixed-000-random,0,0,"boys, function table, fine grid, table for large x",0.4448,4.4,0
+0,mixed-000-random,0,0,FABO,0.4897,0.3,0
+0,mixed-000-random,0,0,Vikhamar-Sandberg,1.7593,2.5,0
+0,mixed-000-random,0,2,"boys, function table",0.9858,0.4,0
+0,mixed-000-random,0,2,"boys, uniform horner orders",1.7554,0.6,0
+0,mixed-000-random,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.1032,0.6,0
+0,mixed-000-random,0,2,"boys, function table, table for large x",0.9554,0.3,0
+0,mixed-000-random,0,2,"boys, function table, fine grid",0.6899,3.4,0
+0,mixed-000-random,0,2,"boys, function table, fine grid, table for large x",0.6849,0.4,0
+0,mixed-000-random,0,2,FABO,0.7586,1.7,0
+0,mixed-000-random,0,2,Vikhamar-Sandberg,4.1533,0.1,0
+0,mixed-000-random,0,4,"boys, function table",1.3458,1.0,0
+0,mixed-000-random,0,4,"boys, uniform horner orders",2.4870,0.1,0
+0,mixed-000-random,0,4,"boys, narrow horner arguments reciprocal fast-exp",2.6469,0.0,0
+0,mixed-000-random,0,4,"boys, function table, table for large x",1.3107,1.2,0
+0,mixed-000-random,0,4,"boys, function table, fine grid",0.9603,3.0,0
+0,mixed-000-random,0,4,"boys, function table, fine grid, table for large x",0.9429,2.3,0
+0,mixed-000-random,0,4,FABO,1.1630,0.0,0
+0,mixed-000-random,0,4,Vikhamar-Sandberg,5.7129,0.5,0
+0,mixed-000-random,0,8,"boys, function table",2.0625,0.6,0
+0,mixed-000-random,0,8,"boys, uniform horner orders",3.9438,0.0,0
+0,mixed-000-random,0,8,"boys, narrow horner arguments reciprocal fast-exp",3.7166,0.6,0
+0,mixed-000-random,0,8,"boys, function table, table for large x",2.0244,0.3,0
+0,mixed-000-random,0,8,"boys, function table, fine grid",1.4829,1.7,0
+0,mixed-000-random,0,8,"boys, function table, fine grid, table for large x",1.4310,1.6,0
+0,mixed-000-random,0,8,FABO,1.9230,1.9,0
+0,mixed-000-random,0,8,Vikhamar-Sandberg,8.6232,0.0,0
+0,mixed-000-apart,0,0,"boys, function table",0.6374,1.5,0
+0,mixed-000-apart,0,0,"boys, uniform horner orders",0.9995,1.1,0
+0,mixed-000-apart,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.5664,0.2,0
+0,mixed-000-apart,0,0,"boys, function table, table for large x",0.6427,3.0,0
+0,mixed-000-apart,0,0,"boys, function table, fine grid",0.4304,8.2,0
+0,mixed-000-apart,0,0,"boys, function table, fine grid, table for large x",0.4545,1.9,0
+0,mixed-000-apart,0,0,FABO,0.4864,0.6,0
+0,mixed-000-apart,0,0,Vikhamar-Sandberg,1.7639,1.9,0
+0,mixed-000-apart,0,2,"boys, function table",0.9809,0.4,0
+0,mixed-000-apart,0,2,"boys, uniform horner orders",1.7601,0.8,0
+0,mixed-000-apart,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.1015,0.1,0
+0,mixed-000-apart,0,2,"boys, function table, table for large x",0.9593,0.1,0
+0,mixed-000-apart,0,2,"boys, function table, fine grid",0.6865,5.1,0
+0,mixed-000-apart,0,2,"boys, function table, fine grid, table for large x",0.7078,0.4,0
+0,mixed-000-apart,0,2,FABO,0.7655,0.8,0
+0,mixed-000-apart,0,2,Vikhamar-Sandberg,4.1256,0.0,0
+0,mixed-000-apart,0,4,"boys, function table",1.3514,0.4,0
+0,mixed-000-apart,0,4,"boys, uniform horner orders",2.4973,0.0,0
+0,mixed-000-apart,0,4,"boys, narrow horner arguments reciprocal fast-exp",2.6225,0.9,0
+0,mixed-000-apart,0,4,"boys, function table, table for large x",1.3142,0.1,0
+0,mixed-000-apart,0,4,"boys, function table, fine grid",0.9589,1.8,0
+0,mixed-000-apart,0,4,"boys, function table, fine grid, table for large x",0.9633,0.5,0
+0,mixed-000-apart,0,4,FABO,1.1715,0.6,0
+0,mixed-000-apart,0,4,Vikhamar-Sandberg,5.7570,0.1,0
+0,mixed-000-apart,0,8,"boys, function table",2.0694,0.1,0
+0,mixed-000-apart,0,8,"boys, uniform horner orders",3.9618,0.0,0
+0,mixed-000-apart,0,8,"boys, narrow horner arguments reciprocal fast-exp",3.7435,0.0,0
+0,mixed-000-apart,0,8,"boys, function table, table for large x",2.0228,0.4,0
+0,mixed-000-apart,0,8,"boys, function table, fine grid",1.4686,1.7,0
+0,mixed-000-apart,0,8,"boys, function table, fine grid, table for large x",1.4549,0.1,0
+0,mixed-000-apart,0,8,FABO,1.9403,0.6,0
+0,mixed-000-apart,0,8,Vikhamar-Sandberg,8.6548,0.1,0
+0,mixed-002-random,0,0,"boys, function table",0.7032,0.0,0
+0,mixed-002-random,0,0,"boys, uniform horner orders",1.1332,0.1,0
+0,mixed-002-random,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.6870,0.5,0
+0,mixed-002-random,0,0,"boys, function table, table for large x",0.6431,3.0,0
+0,mixed-002-random,0,0,"boys, function table, fine grid",0.5533,2.2,0
+0,mixed-002-random,0,0,"boys, function table, fine grid, table for large x",0.4228,14.8,0
+0,mixed-002-random,0,0,FABO,0.4944,0.5,0
+0,mixed-002-random,0,0,Vikhamar-Sandberg,1.7784,2.5,0
+0,mixed-002-random,0,2,"boys, function table",1.1786,1.2,0
+0,mixed-002-random,0,2,"boys, uniform horner orders",1.9470,0.6,0
+0,mixed-002-random,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.3207,0.1,0
+0,mixed-002-random,0,2,"boys, function table, table for large x",0.9647,0.4,0
+0,mixed-002-random,0,2,"boys, function table, fine grid",0.8837,0.7,0
+0,mixed-002-random,0,2,"boys, function table, fine grid, table for large x",0.6576,12.3,0
+0,mixed-002-random,0,2,FABO,0.7856,1.0,0
+0,mixed-002-random,0,2,Vikhamar-Sandberg,4.1455,1.0,0
+0,mixed-002-random,0,4,"boys, function table",1.6056,1.4,0
+0,mixed-002-random,0,4,"boys, uniform horner orders",2.7573,1.0,0
+0,mixed-002-random,0,4,"boys, narrow horner arguments reciprocal fast-exp",2.9181,0.3,0
+0,mixed-002-random,0,4,"boys, function table, table for large x",1.3025,0.6,0
+0,mixed-002-random,0,4,"boys, function table, fine grid",1.2400,0.0,0
+0,mixed-002-random,0,4,"boys, function table, fine grid, table for large x",0.9489,3.4,0
+0,mixed-002-random,0,4,FABO,1.2034,1.3,0
+0,mixed-002-random,0,4,Vikhamar-Sandberg,5.7266,1.4,0
+0,mixed-002-random,0,8,"boys, function table",2.4387,0.7,0
+0,mixed-002-random,0,8,"boys, uniform horner orders",4.3404,0.0,0
+0,mixed-002-random,0,8,"boys, narrow horner arguments reciprocal fast-exp",4.1114,0.2,0
+0,mixed-002-random,0,8,"boys, function table, table for large x",2.0486,0.2,0
+0,mixed-002-random,0,8,"boys, function table, fine grid",1.8499,0.1,0
+0,mixed-002-random,0,8,"boys, function table, fine grid, table for large x",1.4834,0.6,0
+0,mixed-002-random,0,8,FABO,1.9384,0.3,0
+0,mixed-002-random,0,8,Vikhamar-Sandberg,8.6264,0.0,0
+0,mixed-002-apart,0,0,"boys, function table",0.6243,4.4,0
+0,mixed-002-apart,0,0,"boys, uniform horner orders",0.9881,0.8,0
+0,mixed-002-apart,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.5552,0.3,0
+0,mixed-002-apart,0,0,"boys, function table, table for large x",0.6362,2.4,0
+0,mixed-002-apart,0,0,"boys, function table, fine grid",0.4254,13.4,0
+0,mixed-002-apart,0,0,"boys, function table, fine grid, table for large x",0.4700,3.5,0
+0,mixed-002-apart,0,0,FABO,0.4982,0.9,0
+0,mixed-002-apart,0,0,Vikhamar-Sandberg,1.7483,0.3,0
+0,mixed-002-apart,0,2,"boys, function table",0.9762,0.6,0
+0,mixed-002-apart,0,2,"boys, uniform horner orders",1.7514,0.1,0
+0,mixed-002-apart,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.0826,0.1,0
+0,mixed-002-apart,0,2,"boys, function table, table for large x",0.9369,2.4,0
+0,mixed-002-apart,0,2,"boys, function table, fine grid",0.6895,6.3,0
+0,mixed-002-apart,0,2,"boys, function table, fine grid, table for large x",0.6990,2.5,0
+0,mixed-002-apart,0,2,FABO,0.7653,2.5,0
+0,mixed-002-apart,0,2,Vikhamar-Sandberg,4.0485,1.9,0
+0,mixed-002-apart,0,4,"boys, function table",1.3400,0.3,0
+0,mixed-002-apart,0,4,"boys, uniform horner orders",2.4640,0.0,0
+0,mixed-002-apart,0,4,"boys, narrow horner arguments reciprocal fast-exp",2.6050,0.1,0
+0,mixed-002-apart,0,4,"boys, function table, table for large x",1.3110,0.0,0
+0,mixed-002-apart,0,4,"boys, function table, fine grid",0.9747,0.5,0
+0,mixed-002-apart,0,4,"boys, function table, fine grid, table for large x",0.9803,1.3,0
+0,mixed-002-apart,0,4,FABO,1.1916,0.3,0
+0,mixed-002-apart,0,4,Vikhamar-Sandberg,5.6513,0.6,0
+0,mixed-002-apart,0,8,"boys, function table",2.0548,1.2,0
+0,mixed-002-apart,0,8,"boys, uniform horner orders",3.9059,0.2,0
+0,mixed-002-apart,0,8,"boys, narrow horner arguments reciprocal fast-exp",3.6789,0.1,0
+0,mixed-002-apart,0,8,"boys, function table, table for large x",2.0310,0.4,0
+0,mixed-002-apart,0,8,"boys, function table, fine grid",1.4780,0.1,0
+0,mixed-002-apart,0,8,"boys, function table, fine grid, table for large x",1.4676,0.1,0
+0,mixed-002-apart,0,8,FABO,1.9242,0.9,0
+0,mixed-002-apart,0,8,Vikhamar-Sandberg,8.5352,0.0,0
+0,mixed-010-random,0,0,"boys, function table",0.8300,0.7,0
+0,mixed-010-random,0,0,"boys, uniform horner orders",1.2511,0.3,0
+0,mixed-010-random,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.8170,0.1,0
+0,mixed-010-random,0,0,"boys, function table, table for large x",0.6526,1.3,0
+0,mixed-010-random,0,0,"boys, function table, fine grid",0.6639,0.3,0
+0,mixed-010-random,0,0,"boys, function table, fine grid, table for large x",0.3894,31.7,0
+0,mixed-010-random,0,0,FABO,0.4953,1.1,0
+0,mixed-010-random,0,0,Vikhamar-Sandberg,1.7790,0.3,0
+0,mixed-010-random,0,2,"boys, function table",1.3983,0.7,0
+0,mixed-010-random,0,2,"boys, uniform horner orders",2.1539,0.1,0
+0,mixed-010-random,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.5235,1.0,0
+0,mixed-010-random,0,2,"boys, function table, table for large x",0.9657,0.5,0
+0,mixed-010-random,0,2,"boys, function table, fine grid",1.1206,1.0,0
+0,mixed-010-random,0,2,"boys, function table, fine grid, table for large x",0.6559,18.2,0
+0,mixed-010-random,0,2,FABO,0.8043,0.4,0
+0,mixed-010-random,0,2,Vikhamar-Sandberg,4.1657,0.9,0
+0,mixed-010-random,0,4,"boys, function table",1.8682,0.2,0
+0,mixed-010-random,0,4,"boys, uniform horner orders",3.0094,0.9,0
+0,mixed-010-random,0,4,"boys, narrow horner arguments reciprocal fast-exp",3.1705,1.3,0
+0,mixed-010-random,0,4,"boys, function table, table for large x",1.3182,0.5,0
+0,mixed-010-random,0,4,"boys, function table, fine grid",1.4869,0.1,0
+0,mixed-010-random,0,4,"boys, function table, fine grid, table for large x",0.9681,6.8,0
+0,mixed-010-random,0,4,FABO,1.2465,0.0,0
+0,mixed-010-random,0,4,Vikhamar-Sandberg,5.7380,0.7,0
+0,mixed-010-random,0,8,"boys, function table",2.8080,0.1,0
+0,mixed-010-random,0,8,"boys, uniform horner orders",4.7142,0.2,0
+0,mixed-010-random,0,8,"boys, narrow horner arguments reciprocal fast-exp",4.4752,0.4,0
+0,mixed-010-random,0,8,"boys, function table, table for large x",2.0309,0.4,0
+0,mixed-010-random,0,8,"boys, function table, fine grid",2.2188,0.5,0
+0,mixed-010-random,0,8,"boys, function table, fine grid, table for large x",1.4902,3.9,0
+0,mixed-010-random,0,8,FABO,1.9396,1.0,0
+0,mixed-010-random,0,8,Vikhamar-Sandberg,8.6449,0.0,0
+0,mixed-010-apart,0,0,"boys, function table",0.6042,1.4,0
+0,mixed-010-apart,0,0,"boys, uniform horner orders",0.9473,1.1,0
+0,mixed-010-apart,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.4528,2.3,0
+0,mixed-010-apart,0,0,"boys, function table, table for large x",0.6569,1.6,0
+0,mixed-010-apart,0,0,"boys, function table, fine grid",0.4262,12.1,0
+0,mixed-010-apart,0,0,"boys, function table, fine grid, table for large x",0.4718,3.8,0
+0,mixed-010-apart,0,0,FABO,0.5023,0.1,0
+0,mixed-010-apart,0,0,Vikhamar-Sandberg,1.6476,2.3,0
+0,mixed-010-apart,0,2,"boys, function table",0.9459,0.9,0
+0,mixed-010-apart,0,2,"boys, uniform horner orders",1.6595,0.2,0
+0,mixed-010-apart,0,2,"boys, narrow horner arguments reciprocal fast-exp",1.9632,0.1,0
+0,mixed-010-apart,0,2,"boys, function table, table for large x",0.9670,0.4,0
+0,mixed-010-apart,0,2,"boys, function table, fine grid",0.6682,7.2,0
+0,mixed-010-apart,0,2,"boys, function table, fine grid, table for large x",0.6894,6.6,0
+0,mixed-010-apart,0,2,FABO,0.7887,1.3,0
+0,mixed-010-apart,0,2,Vikhamar-Sandberg,3.8673,0.8,0
+0,mixed-010-apart,0,4,"boys, function table",1.2952,0.4,0
+0,mixed-010-apart,0,4,"boys, uniform horner orders",2.3333,0.1,0
+0,mixed-010-apart,0,4,"boys, narrow horner arguments reciprocal fast-exp",2.4574,0.5,0
+0,mixed-010-apart,0,4,"boys, function table, table for large x",1.3164,0.6,0
+0,mixed-010-apart,0,4,"boys, function table, fine grid",0.9688,0.1,0
+0,mixed-010-apart,0,4,"boys, function table, fine grid, table for large x",0.9742,1.8,0
+0,mixed-010-apart,0,4,FABO,1.2023,1.8,0
+0,mixed-010-apart,0,4,Vikhamar-Sandberg,5.3158,0.3,0
+0,mixed-010-apart,0,8,"boys, function table",1.9798,0.2,0
+0,mixed-010-apart,0,8,"boys, uniform horner orders",3.6779,0.1,0
+0,mixed-010-apart,0,8,"boys, narrow horner arguments reciprocal fast-exp",3.4750,0.8,0
+0,mixed-010-apart,0,8,"boys, function table, table for large x",2.0176,1.3,0
+0,mixed-010-apart,0,8,"boys, function table, fine grid",1.4496,0.3,0
+0,mixed-010-apart,0,8,"boys, function table, fine grid, table for large x",1.4919,0.2,0
+0,mixed-010-apart,0,8,FABO,1.9360,0.8,0
+0,mixed-010-apart,0,8,Vikhamar-Sandberg,8.0570,0.1,0
+0,mixed-025-random,0,0,"boys, function table",0.8327,1.8,0
+0,mixed-025-random,0,0,"boys, uniform horner orders",1.2626,1.2,0
+0,mixed-025-random,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.8234,0.8,0
+0,mixed-025-random,0,0,"boys, function table, table for large x",0.6413,5.4,0
+0,mixed-025-random,0,0,"boys, function table, fine grid",0.6625,1.6,0
+0,mixed-025-random,0,0,"boys, function table, fine grid, table for large x",0.3957,35.9,0
+0,mixed-025-random,0,0,FABO,0.4980,1.7,0
+0,mixed-025-random,0,0,Vikhamar-Sandberg,1.7636,1.8,0
+0,mixed-025-random,0,2,"boys, function table",1.3963,0.4,0
+0,mixed-025-random,0,2,"boys, uniform horner orders",2.1760,0.2,0
+0,mixed-025-random,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.5223,1.3,0
+0,mixed-025-random,0,2,"boys, function table, table for large x",0.9344,2.3,0
+0,mixed-025-random,0,2,"boys, function table, fine grid",1.1279,0.3,0
+0,mixed-025-random,0,2,"boys, function table, fine grid, table for large x",0.6674,18.9,0
+0,mixed-025-random,0,2,FABO,0.8097,1.2,0
+0,mixed-025-random,0,2,Vikhamar-Sandberg,4.1403,1.4,0
+0,mixed-025-random,0,4,"boys, function table",1.8822,0.1,0
+0,mixed-025-random,0,4,"boys, uniform horner orders",3.0402,0.4,0
+0,mixed-025-random,0,4,"boys, narrow horner arguments reciprocal fast-exp",3.1960,0.7,0
+0,mixed-025-random,0,4,"boys, function table, table for large x",1.3082,1.2,0
+0,mixed-025-random,0,4,"boys, function table, fine grid",1.5110,1.3,0
+0,mixed-025-random,0,4,"boys, function table, fine grid, table for large x",0.9749,10.4,0
+0,mixed-025-random,0,4,FABO,1.2621,0.9,0
+0,mixed-025-random,0,4,Vikhamar-Sandberg,5.7322,0.5,0
+0,mixed-025-random,0,8,"boys, function table",2.8241,0.9,0
+0,mixed-025-random,0,8,"boys, uniform horner orders",4.7192,0.2,0
+0,mixed-025-random,0,8,"boys, narrow horner arguments reciprocal fast-exp",4.5028,0.5,0
+0,mixed-025-random,0,8,"boys, function table, table for large x",2.0290,0.8,0
+0,mixed-025-random,0,8,"boys, function table, fine grid",2.2447,0.8,0
+0,mixed-025-random,0,8,"boys, function table, fine grid, table for large x",1.4901,5.0,0
+0,mixed-025-random,0,8,FABO,1.9687,0.4,0
+0,mixed-025-random,0,8,Vikhamar-Sandberg,8.6099,0.1,0
+0,mixed-025-apart,0,0,"boys, function table",0.5762,0.6,0
+0,mixed-025-apart,0,0,"boys, uniform horner orders",0.8440,0.6,0
+0,mixed-025-apart,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.2884,0.5,0
+0,mixed-025-apart,0,0,"boys, function table, table for large x",0.6701,2.9,0
+0,mixed-025-apart,0,0,"boys, function table, fine grid",0.4167,11.2,0
+0,mixed-025-apart,0,0,"boys, function table, fine grid, table for large x",0.4659,7.2,0
+0,mixed-025-apart,0,0,FABO,0.4989,0.9,0
+0,mixed-025-apart,0,0,Vikhamar-Sandberg,1.5011,1.2,0
+0,mixed-025-apart,0,2,"boys, function table",0.8698,0.3,0
+0,mixed-025-apart,0,2,"boys, uniform horner orders",1.4832,0.2,0
+0,mixed-025-apart,0,2,"boys, narrow horner arguments reciprocal fast-exp",1.7396,1.6,0
+0,mixed-025-apart,0,2,"boys, function table, table for large x",0.9589,1.8,0
+0,mixed-025-apart,0,2,"boys, function table, fine grid",0.6740,2.2,0
+0,mixed-025-apart,0,2,"boys, function table, fine grid, table for large x",0.7114,4.8,0
+0,mixed-025-apart,0,2,FABO,0.8006,0.4,0
+0,mixed-025-apart,0,2,Vikhamar-Sandberg,3.3921,1.8,0
+0,mixed-025-apart,0,4,"boys, function table",1.2084,0.3,0
+0,mixed-025-apart,0,4,"boys, uniform horner orders",2.0602,1.7,0
+0,mixed-025-apart,0,4,"boys, narrow horner arguments reciprocal fast-exp",2.1693,2.0,0
+0,mixed-025-apart,0,4,"boys, function table, table for large x",1.3122,1.0,0
+0,mixed-025-apart,0,4,"boys, function table, fine grid",0.9315,2.5,0
+0,mixed-025-apart,0,4,"boys, function table, fine grid, table for large x",0.9721,1.3,0
+0,mixed-025-apart,0,4,FABO,1.2020,0.9,0
+0,mixed-025-apart,0,4,Vikhamar-Sandberg,4.7129,0.7,0
+0,mixed-025-apart,0,8,"boys, function table",1.8363,1.1,0
+0,mixed-025-apart,0,8,"boys, uniform horner orders",3.2568,0.4,0
+0,mixed-025-apart,0,8,"boys, narrow horner arguments reciprocal fast-exp",3.0958,0.3,0
+0,mixed-025-apart,0,8,"boys, function table, table for large x",2.0304,0.1,0
+0,mixed-025-apart,0,8,"boys, function table, fine grid",1.4091,0.6,0
+0,mixed-025-apart,0,8,"boys, function table, fine grid, table for large x",1.4704,0.5,0
+0,mixed-025-apart,0,8,FABO,1.9424,1.0,0
+0,mixed-025-apart,0,8,Vikhamar-Sandberg,7.1924,0.1,0
+0,mixed-050-random,0,0,"boys, function table",0.8360,0.1,0
+0,mixed-050-random,0,0,"boys, uniform horner orders",1.2592,0.1,0
+0,mixed-050-random,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.8305,1.3,0
+0,mixed-050-random,0,0,"boys, function table, table for large x",0.6757,1.0,0
+0,mixed-050-random,0,0,"boys, function table, fine grid",0.6674,0.0,0
+0,mixed-050-random,0,0,"boys, function table, fine grid, table for large x",0.3918,35.1,0
+0,mixed-050-random,0,0,FABO,0.5081,0.4,0
+0,mixed-050-random,0,0,Vikhamar-Sandberg,1.7559,1.6,0
+0,mixed-050-random,0,2,"boys, function table",1.3938,2.1,0
+0,mixed-050-random,0,2,"boys, uniform horner orders",2.1648,0.8,0
+0,mixed-050-random,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.5270,0.4,0
+0,mixed-050-random,0,2,"boys, function table, table for large x",0.9603,2.8,0
+0,mixed-050-random,0,2,"boys, function table, fine grid",1.1291,0.2,0
+0,mixed-050-random,0,2,"boys, function table, fine grid, table for large x",0.6691,18.8,0
+0,mixed-050-random,0,2,FABO,0.7981,1.6,0
+0,mixed-050-random,0,2,Vikhamar-Sandberg,4.0701,2.9,0
+0,mixed-050-random,0,4,"boys, function table",1.8841,0.6,0
+0,mixed-050-random,0,4,"boys, uniform horner orders",3.0223,0.0,0
+0,mixed-050-random,0,4,"boys, narrow horner arguments reciprocal fast-exp",3.1794,0.4,0
+0,mixed-050-random,0,4,"boys, function table, table for large x",1.3306,1.5,0
+0,mixed-050-random,0,4,"boys, function table, fine grid",1.5062,0.2,0
+0,mixed-050-random,0,4,"boys, function table, fine grid, table for large x",0.9772,9.9,0
+0,mixed-050-random,0,4,FABO,1.2643,0.3,0
+0,mixed-050-random,0,4,Vikhamar-Sandberg,5.6857,0.7,0
+0,mixed-050-random,0,8,"boys, function table",2.8490,0.7,0
+0,mixed-050-random,0,8,"boys, uniform horner orders",4.7009,0.4,0
+0,mixed-050-random,0,8,"boys, narrow horner arguments reciprocal fast-exp",4.4827,0.2,0
+0,mixed-050-random,0,8,"boys, function table, table for large x",2.0335,0.5,0
+0,mixed-050-random,0,8,"boys, function table, fine grid",2.2564,0.1,0
+0,mixed-050-random,0,8,"boys, function table, fine grid, table for large x",1.4968,5.8,0
+0,mixed-050-random,0,8,FABO,1.9663,0.6,0
+0,mixed-050-random,0,8,Vikhamar-Sandberg,8.5018,0.1,0
+0,mixed-050-apart,0,0,"boys, function table",0.4929,0.3,0
+0,mixed-050-apart,0,0,"boys, uniform horner orders",0.6885,0.4,0
+0,mixed-050-apart,0,0,"boys, narrow horner arguments reciprocal fast-exp",0.9624,2.1,0
+0,mixed-050-apart,0,0,"boys, function table, table for large x",0.6924,2.9,0
+0,mixed-050-apart,0,0,"boys, function table, fine grid",0.3982,5.3,0
+0,mixed-050-apart,0,0,"boys, function table, fine grid, table for large x",0.4554,10.7,0
+0,mixed-050-apart,0,0,FABO,0.5066,0.8,0
+0,mixed-050-apart,0,0,Vikhamar-Sandberg,1.1800,0.5,0
+0,mixed-050-apart,0,2,"boys, function table",0.7704,0.3,0
+0,mixed-050-apart,0,2,"boys, uniform horner orders",1.1962,1.1,0
+0,mixed-050-apart,0,2,"boys, narrow horner arguments reciprocal fast-exp",1.3681,0.9,0
+0,mixed-050-apart,0,2,"boys, function table, table for large x",0.9518,1.0,0
+0,mixed-050-apart,0,2,"boys, function table, fine grid",0.6329,0.8,0
+0,mixed-050-apart,0,2,"boys, function table, fine grid, table for large x",0.6874,5.9,0
+0,mixed-050-apart,0,2,FABO,0.7990,0.5,0
+0,mixed-050-apart,0,2,Vikhamar-Sandberg,2.6353,0.8,0
+0,mixed-050-apart,0,4,"boys, function table",1.0664,0.1,0
+0,mixed-050-apart,0,4,"boys, uniform horner orders",1.6665,0.9,0
+0,mixed-050-apart,0,4,"boys, narrow horner arguments reciprocal fast-exp",1.7290,1.6,0
+0,mixed-050-apart,0,4,"boys, function table, table for large x",1.3135,0.5,0
+0,mixed-050-apart,0,4,"boys, function table, fine grid",0.8466,1.3,0
+0,mixed-050-apart,0,4,"boys, function table, fine grid, table for large x",0.9788,1.7,0
+0,mixed-050-apart,0,4,FABO,1.1927,1.8,0
+0,mixed-050-apart,0,4,Vikhamar-Sandberg,3.7051,0.6,0
+0,mixed-050-apart,0,8,"boys, function table",1.6013,0.5,0
+0,mixed-050-apart,0,8,"boys, uniform horner orders",2.5587,1.1,0
+0,mixed-050-apart,0,8,"boys, narrow horner arguments reciprocal fast-exp",2.4407,0.5,0
+0,mixed-050-apart,0,8,"boys, function table, table for large x",2.0306,1.4,0
+0,mixed-050-apart,0,8,"boys, function table, fine grid",1.3029,0.6,0
+0,mixed-050-apart,0,8,"boys, function table, fine grid, table for large x",1.4922,0.6,0
+0,mixed-050-apart,0,8,FABO,1.9518,0.4,0
+0,mixed-050-apart,0,8,Vikhamar-Sandberg,5.6834,0.1,0
+0,mixed-100-random,0,0,"boys, function table",0.3325,0.3,0
+0,mixed-100-random,0,0,"boys, uniform horner orders",0.3623,0.2,0
+0,mixed-100-random,0,0,"boys, narrow horner arguments reciprocal fast-exp",0.3612,0.5,0
+0,mixed-100-random,0,0,"boys, function table, table for large x",0.7395,1.4,0
+0,mixed-100-random,0,0,"boys, function table, fine grid",0.3309,0.2,0
+0,mixed-100-random,0,0,"boys, function table, fine grid, table for large x",0.3843,20.6,0
+0,mixed-100-random,0,0,FABO,0.4856,0.4,0
+0,mixed-100-random,0,0,Vikhamar-Sandberg,0.5698,1.9,0
+0,mixed-100-random,0,2,"boys, function table",0.5719,0.1,0
+0,mixed-100-random,0,2,"boys, uniform horner orders",0.5992,0.3,0
+0,mixed-100-random,0,2,"boys, narrow horner arguments reciprocal fast-exp",0.6007,3.2,0
+0,mixed-100-random,0,2,"boys, function table, table for large x",0.9541,2.5,0
+0,mixed-100-random,0,2,"boys, function table, fine grid",0.5603,0.1,0
+0,mixed-100-random,0,2,"boys, function table, fine grid, table for large x",0.6638,4.3,0
+0,mixed-100-random,0,2,FABO,0.7638,0.1,0
+0,mixed-100-random,0,2,Vikhamar-Sandberg,1.1470,0.2,0
+0,mixed-100-random,0,4,"boys, function table",0.7417,0.9,0
+0,mixed-100-random,0,4,"boys, uniform horner orders",0.7699,0.8,0
+0,mixed-100-random,0,4,"boys, narrow horner arguments reciprocal fast-exp",0.7689,1.3,0
+0,mixed-100-random,0,4,"boys, function table, table for large x",1.3242,0.4,0
+0,mixed-100-random,0,4,"boys, function table, fine grid",0.7439,0.2,0
+0,mixed-100-random,0,4,"boys, function table, fine grid, table for large x",0.9565,0.4,0
+0,mixed-100-random,0,4,FABO,1.1553,0.1,0
+0,mixed-100-random,0,4,Vikhamar-Sandberg,1.7011,0.5,0
+0,mixed-100-random,0,8,"boys, function table",1.1236,0.2,0
+0,mixed-100-random,0,8,"boys, uniform horner orders",1.1489,0.4,0
+0,mixed-100-random,0,8,"boys, narrow horner arguments reciprocal fast-exp",1.1362,0.8,0
+0,mixed-100-random,0,8,"boys, function table, table for large x",2.0258,0.4,0
+0,mixed-100-random,0,8,"boys, function table, fine grid",1.1149,2.0,0
+0,mixed-100-random,0,8,"boys, function table, fine grid, table for large x",1.4516,0.6,0
+0,mixed-100-random,0,8,FABO,1.9149,1.0,0
+0,mixed-100-random,0,8,Vikhamar-Sandberg,2.7864,0.3,0
+0,mixed-100-apart,0,0,"boys, function table",0.3306,1.1,0
+0,mixed-100-apart,0,0,"boys, uniform horner orders",0.3598,1.2,0
+0,mixed-100-apart,0,0,"boys, narrow horner arguments reciprocal fast-exp",0.3563,0.7,0
+0,mixed-100-apart,0,0,"boys, function table, table for large x",0.7381,0.5,0
+0,mixed-100-apart,0,0,"boys, function table, fine grid",0.3320,0.6,0
+0,mixed-100-apart,0,0,"boys, function table, fine grid, table for large x",0.3765,20.4,0
+0,mixed-100-apart,0,0,FABO,0.4843,0.7,0
+0,mixed-100-apart,0,0,Vikhamar-Sandberg,0.5679,0.2,0
+0,mixed-100-apart,0,2,"boys, function table",0.5739,0.6,0
+0,mixed-100-apart,0,2,"boys, uniform horner orders",0.6121,1.1,0
+0,mixed-100-apart,0,2,"boys, narrow horner arguments reciprocal fast-exp",0.6088,0.2,0
+0,mixed-100-apart,0,2,"boys, function table, table for large x",0.9594,1.3,0
+0,mixed-100-apart,0,2,"boys, function table, fine grid",0.5760,0.2,0
+0,mixed-100-apart,0,2,"boys, function table, fine grid, table for large x",0.6683,5.8,0
+0,mixed-100-apart,0,2,FABO,0.7680,0.4,0
+0,mixed-100-apart,0,2,Vikhamar-Sandberg,1.1444,1.8,0
+0,mixed-100-apart,0,4,"boys, function table",0.7492,1.0,0
+0,mixed-100-apart,0,4,"boys, uniform horner orders",0.7800,0.2,0
+0,mixed-100-apart,0,4,"boys, narrow horner arguments reciprocal fast-exp",0.7751,1.2,0
+0,mixed-100-apart,0,4,"boys, function table, table for large x",1.3264,0.6,0
+0,mixed-100-apart,0,4,"boys, function table, fine grid",0.7483,0.7,0
+0,mixed-100-apart,0,4,"boys, function table, fine grid, table for large x",0.9436,2.5,0
+0,mixed-100-apart,0,4,FABO,1.1714,0.4,0
+0,mixed-100-apart,0,4,Vikhamar-Sandberg,1.6847,0.1,0
+0,mixed-100-apart,0,8,"boys, function table",1.1222,2.3,0
+0,mixed-100-apart,0,8,"boys, uniform horner orders",1.1615,0.7,0
+0,mixed-100-apart,0,8,"boys, narrow horner arguments reciprocal fast-exp",1.1461,0.9,0
+0,mixed-100-apart,0,8,"boys, function table, table for large x",2.0433,0.4,0
+0,mixed-100-apart,0,8,"boys, function table, fine grid",1.1197,0.7,0
+0,mixed-100-apart,0,8,"boys, function table, fine grid, table for large x",1.4651,0.8,0
+0,mixed-100-apart,0,8,FABO,1.9332,0.9,0
+0,mixed-100-apart,0,8,Vikhamar-Sandberg,2.7649,0.4,0
+1,mixed-100-apart,0,0,"boys, function table",0.3313,0.1,0
+1,mixed-100-apart,0,0,"boys, uniform horner orders",0.3603,0.2,0
+1,mixed-100-apart,0,0,"boys, narrow horner arguments reciprocal fast-exp",0.3612,0.6,0
+1,mixed-100-apart,0,0,"boys, function table, table for large x",0.7330,0.6,0
+1,mixed-100-apart,0,0,"boys, function table, fine grid",0.3308,1.2,0
+1,mixed-100-apart,0,0,"boys, function table, fine grid, table for large x",0.3784,21.8,0
+1,mixed-100-apart,0,0,FABO,0.4821,2.5,0
+1,mixed-100-apart,0,0,Vikhamar-Sandberg,0.5617,2.2,0
+1,mixed-100-apart,0,2,"boys, function table",0.5658,1.3,0
+1,mixed-100-apart,0,2,"boys, uniform horner orders",0.6066,0.0,0
+1,mixed-100-apart,0,2,"boys, narrow horner arguments reciprocal fast-exp",0.6082,0.8,0
+1,mixed-100-apart,0,2,"boys, function table, table for large x",0.9430,3.0,0
+1,mixed-100-apart,0,2,"boys, function table, fine grid",0.5633,0.1,0
+1,mixed-100-apart,0,2,"boys, function table, fine grid, table for large x",0.6657,4.1,0
+1,mixed-100-apart,0,2,FABO,0.7545,0.9,0
+1,mixed-100-apart,0,2,Vikhamar-Sandberg,1.1393,1.3,0
+1,mixed-100-apart,0,4,"boys, function table",0.7469,0.5,0
+1,mixed-100-apart,0,4,"boys, uniform horner orders",0.7768,0.6,0
+1,mixed-100-apart,0,4,"boys, narrow horner arguments reciprocal fast-exp",0.7697,1.5,0
+1,mixed-100-apart,0,4,"boys, function table, table for large x",1.3206,0.2,0
+1,mixed-100-apart,0,4,"boys, function table, fine grid",0.7514,0.3,0
+1,mixed-100-apart,0,4,"boys, function table, fine grid, table for large x",0.9606,0.7,0
+1,mixed-100-apart,0,4,FABO,1.1518,0.0,0
+1,mixed-100-apart,0,4,Vikhamar-Sandberg,1.6755,0.3,0
+1,mixed-100-apart,0,8,"boys, function table",1.1230,0.6,0
+1,mixed-100-apart,0,8,"boys, uniform horner orders",1.1620,0.1,0
+1,mixed-100-apart,0,8,"boys, narrow horner arguments reciprocal fast-exp",1.1417,0.8,0
+1,mixed-100-apart,0,8,"boys, function table, table for large x",2.0270,1.8,0
+1,mixed-100-apart,0,8,"boys, function table, fine grid",1.1193,1.1,0
+1,mixed-100-apart,0,8,"boys, function table, fine grid, table for large x",1.4607,0.5,0
+1,mixed-100-apart,0,8,FABO,1.9350,0.2,0
+1,mixed-100-apart,0,8,Vikhamar-Sandberg,2.7737,0.4,0
+1,mixed-100-random,0,0,"boys, function table",0.3298,0.2,0
+1,mixed-100-random,0,0,"boys, uniform horner orders",0.3593,0.8,0
+1,mixed-100-random,0,0,"boys, narrow horner arguments reciprocal fast-exp",0.3606,0.6,0
+1,mixed-100-random,0,0,"boys, function table, table for large x",0.7388,0.4,0
+1,mixed-100-random,0,0,"boys, function table, fine grid",0.3308,1.2,0
+1,mixed-100-random,0,0,"boys, function table, fine grid, table for large x",0.3779,21.9,0
+1,mixed-100-random,0,0,FABO,0.4912,0.1,0
+1,mixed-100-random,0,0,Vikhamar-Sandberg,0.5804,0.1,0
+1,mixed-100-random,0,2,"boys, function table",0.5682,1.9,0
+1,mixed-100-random,0,2,"boys, uniform horner orders",0.6085,1.4,0
+1,mixed-100-random,0,2,"boys, narrow horner arguments reciprocal fast-exp",0.6001,0.7,0
+1,mixed-100-random,0,2,"boys, function table, table for large x",0.9584,0.3,0
+1,mixed-100-random,0,2,"boys, function table, fine grid",0.5746,0.2,0
+1,mixed-100-random,0,2,"boys, function table, fine grid, table for large x",0.6614,5.0,0
+1,mixed-100-random,0,2,FABO,0.7457,2.3,0
+1,mixed-100-random,0,2,Vikhamar-Sandberg,1.1475,1.0,0
+1,mixed-100-random,0,4,"boys, function table",0.7463,0.4,0
+1,mixed-100-random,0,4,"boys, uniform horner orders",0.7762,0.4,0
+1,mixed-100-random,0,4,"boys, narrow horner arguments reciprocal fast-exp",0.7738,0.7,0
+1,mixed-100-random,0,4,"boys, function table, table for large x",1.3264,0.2,0
+1,mixed-100-random,0,4,"boys, function table, fine grid",0.7508,0.6,0
+1,mixed-100-random,0,4,"boys, function table, fine grid, table for large x",0.9490,0.3,0
+1,mixed-100-random,0,4,FABO,1.1602,0.6,0
+1,mixed-100-random,0,4,Vikhamar-Sandberg,1.6814,0.5,0
+1,mixed-100-random,0,8,"boys, function table",1.1185,2.0,0
+1,mixed-100-random,0,8,"boys, uniform horner orders",1.1540,0.3,0
+1,mixed-100-random,0,8,"boys, narrow horner arguments reciprocal fast-exp",1.1386,0.6,0
+1,mixed-100-random,0,8,"boys, function table, table for large x",2.0326,0.0,0
+1,mixed-100-random,0,8,"boys, function table, fine grid",1.1225,1.2,0
+1,mixed-100-random,0,8,"boys, function table, fine grid, table for large x",1.4582,0.5,0
+1,mixed-100-random,0,8,FABO,1.9202,0.7,0
+1,mixed-100-random,0,8,Vikhamar-Sandberg,2.7714,0.1,0
+1,mixed-050-apart,0,0,"boys, function table",0.4870,1.1,0
+1,mixed-050-apart,0,0,"boys, uniform horner orders",0.6842,2.0,0
+1,mixed-050-apart,0,0,"boys, narrow horner arguments reciprocal fast-exp",0.9884,0.4,0
+1,mixed-050-apart,0,0,"boys, function table, table for large x",0.7045,0.0,0
+1,mixed-050-apart,0,0,"boys, function table, fine grid",0.4115,3.9,0
+1,mixed-050-apart,0,0,"boys, function table, fine grid, table for large x",0.4538,11.7,0
+1,mixed-050-apart,0,0,FABO,0.4977,0.3,0
+1,mixed-050-apart,0,0,Vikhamar-Sandberg,1.1842,0.7,0
+1,mixed-050-apart,0,2,"boys, function table",0.7692,0.6,0
+1,mixed-050-apart,0,2,"boys, uniform horner orders",1.2012,1.0,0
+1,mixed-050-apart,0,2,"boys, narrow horner arguments reciprocal fast-exp",1.3648,1.1,0
+1,mixed-050-apart,0,2,"boys, function table, table for large x",0.9521,0.4,0
+1,mixed-050-apart,0,2,"boys, function table, fine grid",0.6468,0.4,0
+1,mixed-050-apart,0,2,"boys, function table, fine grid, table for large x",0.6803,9.1,0
+1,mixed-050-apart,0,2,FABO,0.8016,0.3,0
+1,mixed-050-apart,0,2,Vikhamar-Sandberg,2.6306,1.2,0
+1,mixed-050-apart,0,4,"boys, function table",1.0621,0.4,0
+1,mixed-050-apart,0,4,"boys, uniform horner orders",1.6504,0.3,0
+1,mixed-050-apart,0,4,"boys, narrow horner arguments reciprocal fast-exp",1.7257,1.2,0
+1,mixed-050-apart,0,4,"boys, function table, table for large x",1.3105,1.2,0
+1,mixed-050-apart,0,4,"boys, function table, fine grid",0.8511,1.0,0
+1,mixed-050-apart,0,4,"boys, function table, fine grid, table for large x",0.9629,3.2,0
+1,mixed-050-apart,0,4,FABO,1.2033,0.1,0
+1,mixed-050-apart,0,4,Vikhamar-Sandberg,3.7113,0.6,0
+1,mixed-050-apart,0,8,"boys, function table",1.5993,1.3,0
+1,mixed-050-apart,0,8,"boys, uniform horner orders",2.5481,1.5,0
+1,mixed-050-apart,0,8,"boys, narrow horner arguments reciprocal fast-exp",2.4549,0.3,0
+1,mixed-050-apart,0,8,"boys, function table, table for large x",2.0287,0.4,0
+1,mixed-050-apart,0,8,"boys, function table, fine grid",1.3101,1.3,0
+1,mixed-050-apart,0,8,"boys, function table, fine grid, table for large x",1.4834,0.5,0
+1,mixed-050-apart,0,8,FABO,1.9293,2.0,0
+1,mixed-050-apart,0,8,Vikhamar-Sandberg,5.6899,0.5,0
+1,mixed-050-random,0,0,"boys, function table",0.8375,0.1,0
+1,mixed-050-random,0,0,"boys, uniform horner orders",1.2644,0.1,0
+1,mixed-050-random,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.8174,0.5,0
+1,mixed-050-random,0,0,"boys, function table, table for large x",0.6669,3.1,0
+1,mixed-050-random,0,0,"boys, function table, fine grid",0.6610,0.1,0
+1,mixed-050-random,0,0,"boys, function table, fine grid, table for large x",0.3970,32.5,0
+1,mixed-050-random,0,0,FABO,0.5002,1.1,0
+1,mixed-050-random,0,0,Vikhamar-Sandberg,1.7348,3.1,0
+1,mixed-050-random,0,2,"boys, function table",1.4088,1.3,0
+1,mixed-050-random,0,2,"boys, uniform horner orders",2.1781,0.3,0
+1,mixed-050-random,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.5238,0.4,0
+1,mixed-050-random,0,2,"boys, function table, table for large x",0.9564,2.7,0
+1,mixed-050-random,0,2,"boys, function table, fine grid",1.1166,0.6,0
+1,mixed-050-random,0,2,"boys, function table, fine grid, table for large x",0.6403,24.4,0
+1,mixed-050-random,0,2,FABO,0.8075,0.5,0
+1,mixed-050-random,0,2,Vikhamar-Sandberg,4.0826,0.9,0
+1,mixed-050-random,0,4,"boys, function table",1.8828,0.2,0
+1,mixed-050-random,0,4,"boys, uniform horner orders",3.0178,0.6,0
+1,mixed-050-random,0,4,"boys, narrow horner arguments reciprocal fast-exp",3.1865,0.8,0
+1,mixed-050-random,0,4,"boys, function table, table for large x",1.3102,0.7,0
+1,mixed-050-random,0,4,"boys, function table, fine grid",1.4863,1.1,0
+1,mixed-050-random,0,4,"boys, function table, fine grid, table for large x",0.9770,9.0,0
+1,mixed-050-random,0,4,FABO,1.2678,0.1,0
+1,mixed-050-random,0,4,Vikhamar-Sandberg,5.6764,1.2,0
+1,mixed-050-random,0,8,"boys, function table",2.8489,0.7,0
+1,mixed-050-random,0,8,"boys, uniform horner orders",4.7193,0.4,0
+1,mixed-050-random,0,8,"boys, narrow horner arguments reciprocal fast-exp",4.4785,0.3,0
+1,mixed-050-random,0,8,"boys, function table, table for large x",2.0419,1.0,0
+1,mixed-050-random,0,8,"boys, function table, fine grid",2.2412,0.6,0
+1,mixed-050-random,0,8,"boys, function table, fine grid, table for large x",1.4951,6.9,0
+1,mixed-050-random,0,8,FABO,1.9567,0.7,0
+1,mixed-050-random,0,8,Vikhamar-Sandberg,8.5196,0.0,0
+1,mixed-025-apart,0,0,"boys, function table",0.5786,0.3,0
+1,mixed-025-apart,0,0,"boys, uniform horner orders",0.8434,0.6,0
+1,mixed-025-apart,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.2778,1.3,0
+1,mixed-025-apart,0,0,"boys, function table, table for large x",0.6773,1.1,0
+1,mixed-025-apart,0,0,"boys, function table, fine grid",0.4128,11.5,0
+1,mixed-025-apart,0,0,"boys, function table, fine grid, table for large x",0.4802,5.0,0
+1,mixed-025-apart,0,0,FABO,0.5002,0.0,0
+1,mixed-025-apart,0,0,Vikhamar-Sandberg,1.4580,4.9,0
+1,mixed-025-apart,0,2,"boys, function table",0.8648,0.6,0
+1,mixed-025-apart,0,2,"boys, uniform horner orders",1.4990,0.0,0
+1,mixed-025-apart,0,2,"boys, narrow horner arguments reciprocal fast-exp",1.7534,0.1,0
+1,mixed-025-apart,0,2,"boys, function table, table for large x",0.9551,1.2,0
+1,mixed-025-apart,0,2,"boys, function table, fine grid",0.6789,2.2,0
+1,mixed-025-apart,0,2,"boys, function table, fine grid, table for large x",0.6979,5.5,0
+1,mixed-025-apart,0,2,FABO,0.7918,1.2,0
+1,mixed-025-apart,0,2,Vikhamar-Sandberg,3.4130,0.3,0
+1,mixed-025-apart,0,4,"boys, function table",1.1922,1.3,0
+1,mixed-025-apart,0,4,"boys, uniform horner orders",2.0669,0.7,0
+1,mixed-025-apart,0,4,"boys, narrow horner arguments reciprocal fast-exp",2.1840,0.2,0
+1,mixed-025-apart,0,4,"boys, function table, table for large x",1.3057,1.0,0
+1,mixed-025-apart,0,4,"boys, function table, fine grid",0.9240,0.3,0
+1,mixed-025-apart,0,4,"boys, function table, fine grid, table for large x",0.9867,1.5,0
+1,mixed-025-apart,0,4,FABO,1.2125,0.3,0
+1,mixed-025-apart,0,4,Vikhamar-Sandberg,4.7194,0.9,0
+1,mixed-025-apart,0,8,"boys, function table",1.8380,0.2,0
+1,mixed-025-apart,0,8,"boys, uniform horner orders",3.2635,0.5,0
+1,mixed-025-apart,0,8,"boys, narrow horner arguments reciprocal fast-exp",3.1010,0.2,0
+1,mixed-025-apart,0,8,"boys, function table, table for large x",2.0303,0.4,0
+1,mixed-025-apart,0,8,"boys, function table, fine grid",1.3914,1.4,0
+1,mixed-025-apart,0,8,"boys, function table, fine grid, table for large x",1.4670,0.8,0
+1,mixed-025-apart,0,8,FABO,1.9379,0.4,0
+1,mixed-025-apart,0,8,Vikhamar-Sandberg,7.1888,0.1,0
+1,mixed-025-random,0,0,"boys, function table",0.8335,0.1,0
+1,mixed-025-random,0,0,"boys, uniform horner orders",1.2665,1.0,0
+1,mixed-025-random,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.8326,1.0,0
+1,mixed-025-random,0,0,"boys, function table, table for large x",0.6533,4.0,0
+1,mixed-025-random,0,0,"boys, function table, fine grid",0.6662,0.4,0
+1,mixed-025-random,0,0,"boys, function table, fine grid, table for large x",0.3937,37.2,0
+1,mixed-025-random,0,0,FABO,0.5039,1.0,0
+1,mixed-025-random,0,0,Vikhamar-Sandberg,1.7773,1.8,0
+1,mixed-025-random,0,2,"boys, function table",1.3916,1.1,0
+1,mixed-025-random,0,2,"boys, uniform horner orders",2.1637,0.5,0
+1,mixed-025-random,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.5324,0.1,0
+1,mixed-025-random,0,2,"boys, function table, table for large x",0.9663,0.3,0
+1,mixed-025-random,0,2,"boys, function table, fine grid",1.1310,1.0,0
+1,mixed-025-random,0,2,"boys, function table, fine grid, table for large x",0.6613,20.8,0
+1,mixed-025-random,0,2,FABO,0.8103,2.6,0
+1,mixed-025-random,0,2,Vikhamar-Sandberg,4.1203,1.8,0
+1,mixed-025-random,0,4,"boys, function table",1.8857,1.1,0
+1,mixed-025-random,0,4,"boys, uniform horner orders",3.0206,0.6,0
+1,mixed-025-random,0,4,"boys, narrow horner arguments reciprocal fast-exp",3.1911,0.1,0
+1,mixed-025-random,0,4,"boys, function table, table for large x",1.3226,2.4,0
+1,mixed-025-random,0,4,"boys, function table, fine grid",1.4863,1.3,0
+1,mixed-025-random,0,4,"boys, function table, fine grid, table for large x",0.9805,9.6,0
+1,mixed-025-random,0,4,FABO,1.2778,0.1,0
+1,mixed-025-random,0,4,Vikhamar-Sandberg,5.7313,1.4,0
+1,mixed-025-random,0,8,"boys, function table",2.8137,0.5,0
+1,mixed-025-random,0,8,"boys, uniform horner orders",4.7106,0.3,0
+1,mixed-025-random,0,8,"boys, narrow horner arguments reciprocal fast-exp",4.5094,0.3,0
+1,mixed-025-random,0,8,"boys, function table, table for large x",2.0282,0.7,0
+1,mixed-025-random,0,8,"boys, function table, fine grid",2.2508,0.2,0
+1,mixed-025-random,0,8,"boys, function table, fine grid, table for large x",1.4929,5.5,0
+1,mixed-025-random,0,8,FABO,1.9541,1.3,0
+1,mixed-025-random,0,8,Vikhamar-Sandberg,8.6316,0.0,0
+1,mixed-010-apart,0,0,"boys, function table",0.5994,3.5,0
+1,mixed-010-apart,0,0,"boys, uniform horner orders",0.9533,1.2,0
+1,mixed-010-apart,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.4246,2.2,0
+1,mixed-010-apart,0,0,"boys, function table, table for large x",0.6518,3.4,0
+1,mixed-010-apart,0,0,"boys, function table, fine grid",0.4267,10.6,0
+1,mixed-010-apart,0,0,"boys, function table, fine grid, table for large x",0.4503,11.1,0
+1,mixed-010-apart,0,0,FABO,0.5090,1.7,0
+1,mixed-010-apart,0,0,Vikhamar-Sandberg,1.6429,0.7,0
+1,mixed-010-apart,0,2,"boys, function table",0.9583,0.5,0
+1,mixed-010-apart,0,2,"boys, uniform horner orders",1.6555,0.5,0
+1,mixed-010-apart,0,2,"boys, narrow horner arguments reciprocal fast-exp",1.9645,1.2,0
+1,mixed-010-apart,0,2,"boys, function table, table for large x",0.9647,0.3,0
+1,mixed-010-apart,0,2,"boys, function table, fine grid",0.6808,7.5,0
+1,mixed-010-apart,0,2,"boys, function table, fine grid, table for large x",0.7132,4.9,0
+1,mixed-010-apart,0,2,FABO,0.7987,0.6,0
+1,mixed-010-apart,0,2,Vikhamar-Sandberg,3.8655,0.1,0
+1,mixed-010-apart,0,4,"boys, function table",1.2912,0.0,0
+1,mixed-010-apart,0,4,"boys, uniform horner orders",2.3108,0.6,0
+1,mixed-010-apart,0,4,"boys, narrow horner arguments reciprocal fast-exp",2.4641,0.1,0
+1,mixed-010-apart,0,4,"boys, function table, table for large x",1.3158,0.8,0
+1,mixed-010-apart,0,4,"boys, function table, fine grid",0.9616,0.4,0
+1,mixed-010-apart,0,4,"boys, function table, fine grid, table for large x",0.9832,1.8,0
+1,mixed-010-apart,0,4,FABO,1.1905,2.1,0
+1,mixed-010-apart,0,4,Vikhamar-Sandberg,5.3248,0.7,0
+1,mixed-010-apart,0,8,"boys, function table",1.9840,1.4,0
+1,mixed-010-apart,0,8,"boys, uniform horner orders",3.6788,0.1,0
+1,mixed-010-apart,0,8,"boys, narrow horner arguments reciprocal fast-exp",3.4765,0.8,0
+1,mixed-010-apart,0,8,"boys, function table, table for large x",2.0311,1.3,0
+1,mixed-010-apart,0,8,"boys, function table, fine grid",1.4599,1.3,0
+1,mixed-010-apart,0,8,"boys, function table, fine grid, table for large x",1.4942,0.2,0
+1,mixed-010-apart,0,8,FABO,1.9478,0.8,0
+1,mixed-010-apart,0,8,Vikhamar-Sandberg,8.0607,0.0,0
+1,mixed-010-random,0,0,"boys, function table",0.8199,1.0,0
+1,mixed-010-random,0,0,"boys, uniform horner orders",1.2584,0.5,0
+1,mixed-010-random,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.8274,0.0,0
+1,mixed-010-random,0,0,"boys, function table, table for large x",0.6518,1.6,0
+1,mixed-010-random,0,0,"boys, function table, fine grid",0.6630,0.5,0
+1,mixed-010-random,0,0,"boys, function table, fine grid, table for large x",0.3994,28.2,0
+1,mixed-010-random,0,0,FABO,0.5009,0.6,0
+1,mixed-010-random,0,0,Vikhamar-Sandberg,1.7844,2.0,0
+1,mixed-010-random,0,2,"boys, function table",1.3832,1.1,0
+1,mixed-010-random,0,2,"boys, uniform horner orders",2.1553,0.2,0
+1,mixed-010-random,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.5449,0.4,0
+1,mixed-010-random,0,2,"boys, function table, table for large x",0.9545,1.5,0
+1,mixed-010-random,0,2,"boys, function table, fine grid",1.1232,0.9,0
+1,mixed-010-random,0,2,"boys, function table, fine grid, table for large x",0.6572,17.5,0
+1,mixed-010-random,0,2,FABO,0.8134,1.6,0
+1,mixed-010-random,0,2,Vikhamar-Sandberg,4.1427,1.1,0
+1,mixed-010-random,0,4,"boys, function table",1.8641,0.5,0
+1,mixed-010-random,0,4,"boys, uniform horner orders",3.0335,0.2,0
+1,mixed-010-random,0,4,"boys, narrow horner arguments reciprocal fast-exp",3.1820,0.3,0
+1,mixed-010-random,0,4,"boys, function table, table for large x",1.3161,1.5,0
+1,mixed-010-random,0,4,"boys, function table, fine grid",1.4932,0.0,0
+1,mixed-010-random,0,4,"boys, function table, fine grid, table for large x",0.9553,11.8,0
+1,mixed-010-random,0,4,FABO,1.2432,0.3,0
+1,mixed-010-random,0,4,Vikhamar-Sandberg,5.7399,0.6,0
+1,mixed-010-random,0,8,"boys, function table",2.8230,0.2,0
+1,mixed-010-random,0,8,"boys, uniform horner orders",4.6736,0.2,0
+1,mixed-010-random,0,8,"boys, narrow horner arguments reciprocal fast-exp",4.4751,0.8,0
+1,mixed-010-random,0,8,"boys, function table, table for large x",2.0301,0.0,0
+1,mixed-010-random,0,8,"boys, function table, fine grid",2.2293,0.6,0
+1,mixed-010-random,0,8,"boys, function table, fine grid, table for large x",1.4921,4.7,0
+1,mixed-010-random,0,8,FABO,1.9370,3.3,0
+1,mixed-010-random,0,8,Vikhamar-Sandberg,8.6523,0.4,0
+1,mixed-002-apart,0,0,"boys, function table",0.6082,6.1,0
+1,mixed-002-apart,0,0,"boys, uniform horner orders",0.9880,1.9,0
+1,mixed-002-apart,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.5558,0.0,0
+1,mixed-002-apart,0,0,"boys, function table, table for large x",0.6367,3.7,0
+1,mixed-002-apart,0,0,"boys, function table, fine grid",0.4302,13.6,0
+1,mixed-002-apart,0,0,"boys, function table, fine grid, table for large x",0.4717,4.1,0
+1,mixed-002-apart,0,0,FABO,0.5048,0.9,0
+1,mixed-002-apart,0,0,Vikhamar-Sandberg,1.7527,2.1,0
+1,mixed-002-apart,0,2,"boys, function table",0.9841,0.0,0
+1,mixed-002-apart,0,2,"boys, uniform horner orders",1.7425,0.5,0
+1,mixed-002-apart,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.0807,0.1,0
+1,mixed-002-apart,0,2,"boys, function table, table for large x",0.9603,0.5,0
+1,mixed-002-apart,0,2,"boys, function table, fine grid",0.6983,5.0,0
+1,mixed-002-apart,0,2,"boys, function table, fine grid, table for large x",0.7122,3.2,0
+1,mixed-002-apart,0,2,FABO,0.7826,0.6,0
+1,mixed-002-apart,0,2,Vikhamar-Sandberg,4.1092,0.2,0
+1,mixed-002-apart,0,4,"boys, function table",1.3497,1.1,0
+1,mixed-002-apart,0,4,"boys, uniform horner orders",2.4588,0.3,0
+1,mixed-002-apart,0,4,"boys, narrow horner arguments reciprocal fast-exp",2.6126,0.5,0
+1,mixed-002-apart,0,4,"boys, function table, table for large x",1.3118,0.8,0
+1,mixed-002-apart,0,4,"boys, function table, fine grid",0.9624,4.7,0
+1,mixed-002-apart,0,4,"boys, function table, fine grid, table for large x",0.9855,0.6,0
+1,mixed-002-apart,0,4,FABO,1.2012,0.8,0
+1,mixed-002-apart,0,4,Vikhamar-Sandberg,5.6612,0.4,0
+1,mixed-002-apart,0,8,"boys, function table",2.0675,0.5,0
+1,mixed-002-apart,0,8,"boys, uniform horner orders",3.9069,0.3,0
+1,mixed-002-apart,0,8,"boys, narrow horner arguments reciprocal fast-exp",3.6779,0.3,0
+1,mixed-002-apart,0,8,"boys, function table, table for large x",2.0218,0.3,0
+1,mixed-002-apart,0,8,"boys, function table, fine grid",1.4815,0.8,0
+1,mixed-002-apart,0,8,"boys, function table, fine grid, table for large x",1.4641,1.3,0
+1,mixed-002-apart,0,8,FABO,1.9338,0.9,0
+1,mixed-002-apart,0,8,Vikhamar-Sandberg,8.5006,0.2,0
+1,mixed-002-random,0,0,"boys, function table",0.6995,0.6,0
+1,mixed-002-random,0,0,"boys, uniform horner orders",1.1353,0.9,0
+1,mixed-002-random,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.6972,0.6,0
+1,mixed-002-random,0,0,"boys, function table, table for large x",0.6465,3.5,0
+1,mixed-002-random,0,0,"boys, function table, fine grid",0.5690,1.4,0
+1,mixed-002-random,0,0,"boys, function table, fine grid, table for large x",0.4261,15.9,0
+1,mixed-002-random,0,0,FABO,0.5074,3.2,0
+1,mixed-002-random,0,0,Vikhamar-Sandberg,1.7762,0.9,0
+1,mixed-002-random,0,2,"boys, function table",1.1845,0.3,0
+1,mixed-002-random,0,2,"boys, uniform horner orders",1.9622,0.3,0
+1,mixed-002-random,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.3313,0.2,0
+1,mixed-002-random,0,2,"boys, function table, table for large x",0.9299,3.4,0
+1,mixed-002-random,0,2,"boys, function table, fine grid",0.9174,1.1,0
+1,mixed-002-random,0,2,"boys, function table, fine grid, table for large x",0.6751,9.0,0
+1,mixed-002-random,0,2,FABO,0.7838,0.0,0
+1,mixed-002-random,0,2,Vikhamar-Sandberg,4.1368,1.0,0
+1,mixed-002-random,0,4,"boys, function table",1.6110,0.0,0
+1,mixed-002-random,0,4,"boys, uniform horner orders",2.7472,1.0,0
+1,mixed-002-random,0,4,"boys, narrow horner arguments reciprocal fast-exp",2.9332,0.1,0
+1,mixed-002-random,0,4,"boys, function table, table for large x",1.3324,0.8,0
+1,mixed-002-random,0,4,"boys, function table, fine grid",1.2259,0.7,0
+1,mixed-002-random,0,4,"boys, function table, fine grid, table for large x",0.9376,7.8,0
+1,mixed-002-random,0,4,FABO,1.2125,1.3,0
+1,mixed-002-random,0,4,Vikhamar-Sandberg,5.7491,0.4,0
+1,mixed-002-random,0,8,"boys, function table",2.4101,1.0,0
+1,mixed-002-random,0,8,"boys, uniform horner orders",4.3385,0.0,0
+1,mixed-002-random,0,8,"boys, narrow horner arguments reciprocal fast-exp",4.1181,0.0,0
+1,mixed-002-random,0,8,"boys, function table, table for large x",2.0084,2.5,0
+1,mixed-002-random,0,8,"boys, function table, fine grid",1.8496,0.2,0
+1,mixed-002-random,0,8,"boys, function table, fine grid, table for large x",1.4638,2.6,0
+1,mixed-002-random,0,8,FABO,1.9655,0.3,0
+1,mixed-002-random,0,8,Vikhamar-Sandberg,8.6280,0.1,0
+1,mixed-000-apart,0,0,"boys, function table",0.6402,1.4,0
+1,mixed-000-apart,0,0,"boys, uniform horner orders",1.0090,0.6,0
+1,mixed-000-apart,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.5780,1.1,0
+1,mixed-000-apart,0,0,"boys, function table, table for large x",0.6363,3.7,0
+1,mixed-000-apart,0,0,"boys, function table, fine grid",0.4348,13.5,0
+1,mixed-000-apart,0,0,"boys, function table, fine grid, table for large x",0.4704,2.9,0
+1,mixed-000-apart,0,0,FABO,0.5013,0.5,0
+1,mixed-000-apart,0,0,Vikhamar-Sandberg,1.7665,3.3,0
+1,mixed-000-apart,0,2,"boys, function table",0.9878,1.5,0
+1,mixed-000-apart,0,2,"boys, uniform horner orders",1.7664,0.6,0
+1,mixed-000-apart,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.1243,0.5,0
+1,mixed-000-apart,0,2,"boys, function table, table for large x",0.9643,1.2,0
+1,mixed-000-apart,0,2,"boys, function table, fine grid",0.7124,2.6,0
+1,mixed-000-apart,0,2,"boys, function table, fine grid, table for large x",0.7143,0.9,0
+1,mixed-000-apart,0,2,FABO,0.7743,1.4,0
+1,mixed-000-apart,0,2,Vikhamar-Sandberg,4.1626,0.4,0
+1,mixed-000-apart,0,4,"boys, function table",1.3507,0.6,0
+1,mixed-000-apart,0,4,"boys, uniform horner orders",2.4851,0.9,0
+1,mixed-000-apart,0,4,"boys, narrow horner arguments reciprocal fast-exp",2.6439,0.7,0
+1,mixed-000-apart,0,4,"boys, function table, table for large x",1.3077,0.4,0
+1,mixed-000-apart,0,4,"boys, function table, fine grid",0.9503,3.5,0
+1,mixed-000-apart,0,4,"boys, function table, fine grid, table for large x",0.9730,0.8,0
+1,mixed-000-apart,0,4,FABO,1.1721,0.7,0
+1,mixed-000-apart,0,4,Vikhamar-Sandberg,5.7343,0.5,0
+1,mixed-000-apart,0,8,"boys, function table",2.0717,0.0,0
+1,mixed-000-apart,0,8,"boys, uniform horner orders",3.9598,0.5,0
+1,mixed-000-apart,0,8,"boys, narrow horner arguments reciprocal fast-exp",3.7165,0.3,0
+1,mixed-000-apart,0,8,"boys, function table, table for large x",2.0244,0.4,0
+1,mixed-000-apart,0,8,"boys, function table, fine grid",1.4810,0.2,0
+1,mixed-000-apart,0,8,"boys, function table, fine grid, table for large x",1.4454,0.7,0
+1,mixed-000-apart,0,8,FABO,1.9365,0.2,0
+1,mixed-000-apart,0,8,Vikhamar-Sandberg,8.6308,0.1,0
+1,mixed-000-random,0,0,"boys, function table",0.6373,3.1,0
+1,mixed-000-random,0,0,"boys, uniform horner orders",1.0085,0.5,0
+1,mixed-000-random,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.5816,0.7,0
+1,mixed-000-random,0,0,"boys, function table, table for large x",0.6490,2.6,0
+1,mixed-000-random,0,0,"boys, function table, fine grid",0.4237,15.5,0
+1,mixed-000-random,0,0,"boys, function table, fine grid, table for large x",0.4584,5.7,0
+1,mixed-000-random,0,0,FABO,0.4880,3.4,0
+1,mixed-000-random,0,0,Vikhamar-Sandberg,1.7778,2.1,0
+1,mixed-000-random,0,2,"boys, function table",0.9741,2.3,0
+1,mixed-000-random,0,2,"boys, uniform horner orders",1.7742,0.4,0
+1,mixed-000-random,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.0997,0.5,0
+1,mixed-000-random,0,2,"boys, function table, table for large x",0.9544,1.2,0
+1,mixed-000-random,0,2,"boys, function table, fine grid",0.6936,3.6,0
+1,mixed-000-random,0,2,"boys, function table, fine grid, table for large x",0.7122,1.7,0
+1,mixed-000-random,0,2,FABO,0.7709,1.1,0
+1,mixed-000-random,0,2,Vikhamar-Sandberg,4.1605,0.5,0
+1,mixed-000-random,0,4,"boys, function table",1.3484,0.0,0
+1,mixed-000-random,0,4,"boys, uniform horner orders",2.5034,0.1,0
+1,mixed-000-random,0,4,"boys, narrow horner arguments reciprocal fast-exp",2.6458,0.2,0
+1,mixed-000-random,0,4,"boys, function table, table for large x",1.3171,0.5,0
+1,mixed-000-random,0,4,"boys, function table, fine grid",0.9745,1.0,0
+1,mixed-000-random,0,4,"boys, function table, fine grid, table for large x",0.9709,0.4,0
+1,mixed-000-random,0,4,FABO,1.1875,0.4,0
+1,mixed-000-random,0,4,Vikhamar-Sandberg,5.7550,0.1,0
+1,mixed-000-random,0,8,"boys, function table",2.0646,0.1,0
+1,mixed-000-random,0,8,"boys, uniform horner orders",3.9611,0.6,0
+1,mixed-000-random,0,8,"boys, narrow horner arguments reciprocal fast-exp",3.7357,0.3,0
+1,mixed-000-random,0,8,"boys, function table, table for large x",2.0173,0.8,0
+1,mixed-000-random,0,8,"boys, function table, fine grid",1.4834,0.3,0
+1,mixed-000-random,0,8,"boys, function table, fine grid, table for large x",1.4433,1.0,0
+1,mixed-000-random,0,8,FABO,1.9399,1.0,0
+1,mixed-000-random,0,8,Vikhamar-Sandberg,8.6522,0.1,0
