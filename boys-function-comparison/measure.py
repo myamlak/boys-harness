@@ -5,8 +5,8 @@
     python3 measure.py ~/boys --only cpu            without the GPU
     python3 measure.py ~/boys --quick               a trial with short times, to see that everything works
 
-It needs Linux on x86-64, or WSL. ~/boys is a checkout of boys at the tag v6.0.1. Nothing is written into it: builds and results go
-into the folder boys-measurements beside it. Steps that are finished are skipped if the script is started again.
+It needs Linux on x86-64, or WSL. ~/boys is a checkout of boys, version 6.0.1 or newer. Nothing is written into it: builds and results go
+into a folder beside it that is named after the version, such as boys-measurements-6.1.0. Steps that are finished are skipped if the script is started again.
 README.md explains the steps.
 """
 
@@ -14,6 +14,7 @@ import argparse
 import os
 import pathlib
 import platform
+import re
 import shutil
 import subprocess
 import sys
@@ -46,8 +47,9 @@ def main():
     if platform.system() != "Linux" or platform.machine() != "x86_64":
         parser.error("this needs Linux on x86-64; on Windows use WSL")
     version = repo / "include" / "boys" / "version.hpp"
-    if not version.is_file() or "6.0.1" not in version.read_text(encoding="utf-8"):
-        parser.error(f"{repo} is not a checkout of boys 6.0.1. Check out the tag v6.0.1 first.")
+    found = re.search(r'kVersion = "(\d+)\.(\d+)\.(\d+)"', version.read_text(encoding="utf-8")) if version.is_file() else None
+    if not found or tuple(map(int, found.groups())) < (6, 0, 1):
+        parser.error(f"{repo} is not a checkout of boys 6.0.1 or newer")
     if arguments.cpu not in os.sched_getaffinity(0):
         parser.error(f"there is no processor core {arguments.cpu}; choose another one with --cpu")
     gpu = arguments.only != "cpu"
@@ -59,7 +61,8 @@ def main():
         if not shutil.which(tool):
             parser.error(f"there is no {tool}")
 
-    work = repo.parent / ("boys-measurements-quick" if arguments.quick else "boys-measurements")
+    name = "boys-measurements-" + ".".join(found.groups())
+    work = repo.parent / (name + "-quick" if arguments.quick else name)
     results = work / "results"
     finished = work / "finished"
     results.mkdir(parents=True, exist_ok=True)
@@ -145,6 +148,17 @@ def main():
         step("4-price", ["g++", "-std=c++20", "-O3", "-DNDEBUG", "-march=native", "-I", repo / "include",
                          HERE / "price_of_accuracy.cpp", "-o", program],
              [*pinned, program, calls["dimer-quartets"], calls["dimer-collected"], seconds(60)], output="price.txt")
+
+    # 5. The options in a kernel whose highest order is known to the compiler, with the test programs of boys.
+    if gpu:
+        tests = work / "build-tests"
+        programs = [f"cuda_{family}" for family in range(3)]
+        step("5-build-gpu-order-known",
+             ["cmake", "-S", repo, "-B", tests, "-DCMAKE_BUILD_TYPE=Release", "-DBOYS_BUILD_TESTS=ON", "-DBOYS_BUILD_EXAMPLES=OFF",
+              "-DBOYS_BUILD_CUDA=ON", "-DCMAKE_CUDA_ARCHITECTURES=native", f"-DCMAKE_CUDA_COMPILER={shutil.which(nvcc)}"],
+             ["cmake", "--build", tests, "--parallel", "3", "--target", *programs])
+        step("5-gpu-order-known", ["bash", "-c", 'set -e; for program in "$@"; do "$program"; done', "bash",
+                                   *(tests / "tests" / program for program in programs)], output="gpu-order-known.txt")
 
     logs = sorted(work.glob("log-*.txt"))
     packed = work / f"{work.name}.zip"

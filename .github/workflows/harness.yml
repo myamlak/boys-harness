@@ -14,106 +14,71 @@ concurrency:
 permissions:
   contents: read
 
-jobs:
-  python:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v7.0.1
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: pip install mpmath
-      - name: Check out the library beside the harness
-        run: git clone --depth 1 --branch v5.3.2 https://github.com/myamlak/boys.git ../boys
-      - name: Compile every Python script
-        run: |
-          python -m py_compile coefficient-count-sweep/*.py
-          python -m py_compile amplification-sweeps/*/*.py
-          python -m py_compile boys-crossover/*/*.py
-          python -m py_compile composition-audit/fresh-grid-2026-12-06/analyse_fresh.py
-          python -m py_compile accuracy-claim-audit/headline_numbers.py
-          python -m py_compile accuracy-claim-audit/boost_accuracy_rows/tools/*.py
-          python -m py_compile accuracy-claim-audit/claim-audit-crlibm/work/*.py
-      - name: Read the shipped counts and print the plan
-        working-directory: coefficient-count-sweep
-        run: |
-          python count_sweep.py --plan > plan.json
-          python count_sweep.py --static --out static_counts.json
-      - name: Build a reference for a few arguments
-        working-directory: amplification-sweeps/product-amplification
-        run: |
-          python grid.py --out data/grid.csv
-          python ../common/reference.py --grid data/grid.csv --out data/reference.csv --max-arguments 4
-      - name: A subset sweep keeps the other rows
-        working-directory: coefficient-count-sweep
-        run: |
-          python count_sweep.py --sweep --out-dir "$RUNNER_TEMP/subset" --widths 2^-7 --targets rel:1e-13
-          python count_sweep.py --sweep --out-dir "$RUNNER_TEMP/subset" --widths 2^-6 --targets rel:1e-13
-          python - <<'PY'
-          import json, os
-          path = os.path.join(os.environ["RUNNER_TEMP"], "subset", "sweep_all.json")
-          names = sorted(r["width_name"] for r in json.load(open(path))["rows"])
-          assert names == ["2^-6", "2^-7"], names
-          print("both rows kept:", names)
-          PY
+env:
+  # The current version of boys. README.md and REPRODUCTION-MANIFEST.md have to name the same one.
+  BOYS_VERSION: v6.1.0
 
-  cpp:
+jobs:
+  records:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install mpmath
-      - name: Check out the library beside the harness
-        run: git clone --depth 1 --branch v5.3.2 https://github.com/myamlak/boys.git ../boys
-      - name: Build the sweep drivers
+      - run: pip install mpmath numpy
+      - name: The documents name the version of boys that is tested here
         run: |
-          g++ -std=c++23 -O2 -I../boys/include amplification-sweeps/product-amplification/sweep1.cpp -o "$RUNNER_TEMP/sweep1"
-          g++ -std=c++23 -O2 -I../boys/include amplification-sweeps/amplification-form/sweep2.cpp -o "$RUNNER_TEMP/sweep2"
-      - name: Run the first sweep on a few arguments
-        working-directory: amplification-sweeps/product-amplification
+          grep -qF "The current version of boys is $BOYS_VERSION." README.md
+          grep -qF -- "--branch $BOYS_VERSION " REPRODUCTION-MANIFEST.md
+          grep -qF -- "--branch $BOYS_VERSION " boys-function-comparison/README.md
+      - name: Compile every Python script
+        run: git ls-files -z '*.py' | xargs -0 python -m py_compile
+      - name: Check the checksums of the results
         run: |
-          python3 grid.py --out data/grid.csv
-          "$RUNNER_TEMP/sweep1" --max-arguments 8
-          test -s results/cells.csv
-      - name: Build the composition driver
+          for folder in boys-function-timings fit-lengths integral-error option-errors step-errors; do
+            (cd "$folder" && sha256sum -c --quiet SHA256SUMS)
+          done
+      - name: The tables of the option errors follow from the results
+        working-directory: option-errors
         run: |
-          cmake -S composition-audit -B build -DCMAKE_BUILD_TYPE=Release
-          cmake --build build --target measure-interaction -j 4
-      - name: The run-time grid reproduces the shipped arguments
+          python collect.py out
+          python tables.py out/all.json "$RUNNER_TEMP"
+          python solver/least.py out/all.json
+          python example/smooth.py
+          sha256sum -c --quiet SHA256SUMS
+      - name: Print the numbers of the accuracy claims
+        run: python accuracy-claim-audit/headline_numbers.py
+
+  comparison:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check out boys beside this repository
+        run: git clone --depth 1 --branch "$BOYS_VERSION" https://github.com/myamlak/boys.git ../boys
+      - name: Compare the implementations for two orders
+        working-directory: boys-function-comparison
+        run: python compare_libraries.py --boys ../../boys --into "$RUNNER_TEMP/comparison" --orders 4,16 --seconds 10
+      - name: boys keeps its guaranteed error
         run: |
-          python3 - <<'PY'
+          python - <<'PY'
           import csv, os
-          seen = []
-          names = set()
-          with open("composition-audit/records/arguments.csv", newline="") as f:
-              for row in csv.DictReader(f):
-                  if row["lane"] == "fp64" and row["x_nominal"] not in names:
-                      names.add(row["x_nominal"])
-                      seen.append((row["x_nominal"], row["kind"]))
-          path = os.path.join(os.environ["RUNNER_TEMP"], "old-grid.csv")
-          with open(path, "w", newline="") as f:
-              w = csv.writer(f)
-              w.writerow(["x_nominal", "kind"])
-              w.writerows(seen)
-          print("old grid:", len(seen), "arguments")
+          path = os.path.join(os.environ["RUNNER_TEMP"], "comparison", "errors.csv")
+          with open(path, newline="") as f:
+              errors = [float(row["relative"]) for row in csv.DictReader(f) if row["method"].startswith("boys,")]
+          print(len(errors), "errors, the largest is", max(errors))
+          assert max(errors) <= 1e-14
           PY
-          build/measure-interaction --emit-arguments "$RUNNER_TEMP/args-grid.csv" --grid "$RUNNER_TEMP/old-grid.csv"
-          cmp "$RUNNER_TEMP/args-grid.csv" composition-audit/records/arguments.csv
-          build/measure-interaction --emit-arguments "$RUNNER_TEMP/args-default.csv"
-          cmp "$RUNNER_TEMP/args-default.csv" composition-audit/records/arguments.csv
-          build/measure-interaction --emit-arguments "$RUNNER_TEMP/args-fresh.csv" --grid composition-audit/fresh-grid-2026-12-06/arguments-plan.csv
-          test -s "$RUNNER_TEMP/args-fresh.csv"
-      - name: Run the composition smoke test
+      - name: Compute the errors of complete integrals
         run: |
-          build/measure-interaction --emit-arguments "$RUNNER_TEMP/args.csv" --smoke
-          python3 composition-audit/gen_reference.py --arguments "$RUNNER_TEMP/args.csv" --out "$RUNNER_TEMP/ref.csv"
-          build/measure-interaction --arguments "$RUNNER_TEMP/args.csv" --reference "$RUNNER_TEMP/ref.csv" --out "$RUNNER_TEMP/cells.csv" --smoke
-          test -s "$RUNNER_TEMP/cells.csv"
-      - name: Check the shell and PowerShell scripts
+          bash boys-function-comparison/complete_integrals/run.sh ../boys "$RUNNER_TEMP/comparison"
+          for file in boys-function-comparison/complete_integrals/out/*.txt; do grep -q "boys, default option" "$file"; done
+      - name: Measure the default and shorter sums
         run: |
-          bash -n composition-audit/run_measurement.sh
-          pwsh -NoProfile -Command "\$e=\$null;\$t=\$null;[System.Management.Automation.Language.Parser]::ParseFile('composition-audit/run_measurement.ps1',[ref]\$t,[ref]\$e)|Out-Null; if(\$e.Count){exit 1}"
+          g++ -std=c++20 -O3 -DNDEBUG -march=native -I ../boys/include boys-function-comparison/price_of_accuracy.cpp -o "$RUNNER_TEMP/price"
+          "$RUNNER_TEMP/price" "$RUNNER_TEMP/comparison/calls/quartets.txt" "$RUNNER_TEMP/comparison/calls/collected.txt" 5

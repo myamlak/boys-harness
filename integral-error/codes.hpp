@@ -6,8 +6,9 @@
 //                 libint2_table.py: 819 intervals, 41 orders, 8 coefficients, raw doubles
 #pragma once
 
-#include <boys/boys_all.hpp>
-#include <boys/boys_transform.hpp>
+#include <boys/boys.hpp>
+#include <boys/fit_tables/fp64_coarsest_chebyshev.hpp>
+#include <boys/fit_tables/fp64_narrow_powers.hpp>
 
 #include <algorithm>
 #include <cmath>
@@ -17,9 +18,6 @@
 #include <quadmath.h>
 
 using Q = __float128;
-
-inline constexpr double kSeparateFitsMiddle = 5.949924076054242; // the two intervals of the
-inline constexpr double kSeparateFitsEnd = 11.899848152108484;   // separate fits of boys
 
 inline double gLibint2[819][41][8];
 inline void (*gLibcint)(double*, double, int);
@@ -103,10 +101,22 @@ inline void Libint2(double x, double* f) {
     }
 }
 
-// All 33 orders from the fits of boys that are separate for each order.
-inline void SeparateFits(double x, double* f) {
-    boys::BoysRegionAProduct<boys::ProductMode::kFp64>(
-        x >= kSeparateFitsMiddle ? boys::RegionABand::kA2 : boys::RegionABand::kA1, 32, &x, f, 1);
+// Three methods of boys: the default, a fit for the highest order with the recursion to the lower
+// ones, and a separate fit for every order.
+inline void FunctionTable(int highest, double x, double* f) {
+    boys::AllOrders<boys::FunctionTable>(highest, x, f);
+}
+
+inline void Recurrence(int highest, double x, double* f) {
+    using Option = boys::Option<boys::Route::kChebyshev, boys::Partition::kNarrow,
+                                boys::Scheme::kHorner, boys::Pack::kArguments>;
+    boys::AllN<Option>(highest, &x, f, 1, boys::ByOrder{});
+}
+
+inline void SeparateFits(int highest, double x, double* f) {
+    using Option = boys::Option<boys::Route::kChebyshev, boys::Partition::kCoarsest,
+                                boys::Scheme::kSplitClenshaw, boys::Pack::kOrders>;
+    boys::AllOrders<Option>(highest, x, f);
 }
 
 inline Q PowerOf(Q base, int exponent) {
@@ -126,8 +136,7 @@ inline Q SumCoefficient(int L, int k) {
     return c;
 }
 
-// The formula without the exponential below the point where the boys library switches to it. The
-// limit 28.98934 is that of a published method for orders up to 32 and an absolute error of 5e-14.
+// The formula without the exponential. boys uses it only from x = 106 on. The limit 28.98934 is that of a published method for orders up to 32 and an absolute error of 5e-14.
 constexpr double kPublishedLimit = 28.98934;
 inline void WithoutExponential(int highest, double x, double* y) {
     y[0] = 0.5 * std::sqrt(M_PI / x);

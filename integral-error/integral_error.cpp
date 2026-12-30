@@ -50,15 +50,14 @@ int main(int argc, char** argv) {
         {"libcint-moved-limit", 0, inf,
          [](int n, double x, const Q*, double* f) { LibcintWithLimit(n, x, n + 0.5, f); }},
         {"libint2", 0, inf, [](int, double x, const Q*, double* f) { Libint2(x, f); }},
+        {"boys-function-table", 0, inf,
+         [](int n, double x, const Q*, double* f) { FunctionTable(n, x, f); }},
         {"boys-recurrence", 0, inf,
-         [](int n, double x, const Q*, double* f) { boys::BoysAllOrders(n, x, f); }},
-        {"boys-separate-fits", 0, kSeparateFitsEnd,
-         [](int, double x, const Q*, double* f) { SeparateFits(x, f); }},
-        {"boys-no-exponential", 31, inf,
-         [](int n, double x, const Q*, double* f) {
-             boys::BoysAllOrdersWithFarRepresentation<
-                 boys::FarRepresentation::kAsymptoticRecurrence>(n, x, f);
-         }},
+         [](int n, double x, const Q*, double* f) { Recurrence(n, x, f); }},
+        {"boys-separate-fits", 0, inf,
+         [](int n, double x, const Q*, double* f) { SeparateFits(n, x, f); }},
+        {"no-exponential", 31, inf,
+         [](int n, double x, const Q*, double* f) { WithoutExponential(n, x, f); }},
         {"exact-rounded", 0, inf,
          [](int n, double, const Q* F, double* f) {
              for (int i = 0; i <= n; ++i) f[i] = double(F[i]);

@@ -1,0 +1,181 @@
+call,order,x,method,ns_per_argument,change_percent,own_version
+"one order, one x",4,0-32,"boys, function table",3.124,0.1,yes
+"all orders, one x",4,0-32,"boys, function table",5.896,0.1,yes
+"one order, many x",4,0-32,"boys, function table",1.563,0.1,yes
+"all orders, many x",4,0-32,"boys, function table",3.462,0.1,yes
+"one order, one x",4,0-32,"boys, uniform horner orders",2.963,0.1,yes
+"all orders, one x",4,0-32,"boys, uniform horner orders",6.048,0.0,yes
+"one order, many x",4,0-32,"boys, uniform horner orders",2.779,0.1,yes
+"all orders, many x",4,0-32,"boys, uniform horner orders",7.439,0.0,yes
+"one order, one x",4,0-32,FABO,3.754,0.0,yes
+"all orders, one x",4,0-32,FABO,12.219,2.2,yes
+"one order, many x",4,0-32,FABO,2.186,0.1,yes
+"all orders, many x",4,0-32,FABO,4.248,0.1,yes
+"one order, one x",4,0-32,Vikhamar-Sandberg,7.848,0.0,no
+"all orders, one x",4,0-32,Vikhamar-Sandberg,10.432,0.1,yes
+"one order, many x",4,0-32,Vikhamar-Sandberg,7.817,0.7,no
+"all orders, many x",4,0-32,Vikhamar-Sandberg,7.326,0.0,yes
+"one order, one x",4,0-32,Laikov,20.835,0.5,no
+"all orders, one x",4,0-32,Laikov,20.756,0.3,yes
+"one order, many x",4,0-32,Laikov,20.890,0.1,no
+"all orders, many x",4,0-32,Laikov,5.303,0.2,yes
+"one order, one x",4,0-32,Libint 2,5.062,0.0,no
+"all orders, one x",4,0-32,Libint 2,8.091,0.0,yes
+"one order, many x",4,0-32,Libint 2,4.755,0.0,no
+"all orders, many x",4,0-32,Libint 2,8.552,0.2,no
+"one order, one x",4,0-32,"Libint 2, Taylor",5.802,0.1,no
+"all orders, one x",4,0-32,"Libint 2, Taylor",12.312,0.1,yes
+"one order, many x",4,0-32,"Libint 2, Taylor",5.853,0.0,no
+"all orders, many x",4,0-32,"Libint 2, Taylor",13.152,10.2,no
+"one order, one x",4,0-32,libcint,29.980,0.1,no
+"all orders, one x",4,0-32,libcint,29.783,0.7,yes
+"one order, many x",4,0-32,libcint,29.008,0.1,no
+"all orders, many x",4,0-32,libcint,31.494,0.3,no
+"one order, one x",4,0-32,LibintX,3.342,0.0,no
+"all orders, one x",4,0-32,LibintX,8.528,0.0,yes
+"one order, many x",4,0-32,LibintX,3.172,0.0,no
+"all orders, many x",4,0-32,LibintX,6.067,0.2,yes
+"one order, one x",4,32-106,"boys, function table",3.229,0.0,yes
+"all orders, one x",4,32-106,"boys, function table",6.354,0.1,yes
+"one order, many x",4,32-106,"boys, function table",1.620,0.2,yes
+"all orders, many x",4,32-106,"boys, function table",3.598,0.7,yes
+"one order, one x",4,32-106,"boys, uniform horner orders",3.291,0.4,yes
+"all orders, one x",4,32-106,"boys, uniform horner orders",6.466,0.2,yes
+"one order, many x",4,32-106,"boys, uniform horner orders",4.225,0.1,yes
+"all orders, many x",4,32-106,"boys, uniform horner orders",6.163,0.1,yes
+"one order, one x",4,32-106,FABO,3.884,0.0,yes
+"all orders, one x",4,32-106,FABO,13.593,0.7,yes
+"one order, many x",4,32-106,FABO,2.112,0.0,yes
+"all orders, many x",4,32-106,FABO,4.179,0.1,yes
+"one order, one x",4,32-106,Vikhamar-Sandberg,4.403,0.3,no
+"all orders, one x",4,32-106,Vikhamar-Sandberg,4.467,0.0,yes
+"one order, many x",4,32-106,Vikhamar-Sandberg,4.394,0.1,no
+"all orders, many x",4,32-106,Vikhamar-Sandberg,2.066,0.0,yes
+"one order, one x",4,32-106,Laikov,9.303,0.1,no
+"all orders, one x",4,32-106,Laikov,9.229,0.1,yes
+"one order, many x",4,32-106,Laikov,9.293,0.6,no
+"all orders, many x",4,32-106,Laikov,5.745,0.1,yes
+"one order, one x",4,32-106,Libint 2,5.064,0.1,no
+"all orders, one x",4,32-106,Libint 2,8.268,9.5,yes
+"one order, many x",4,32-106,Libint 2,4.764,0.0,no
+"all orders, many x",4,32-106,Libint 2,8.623,0.5,no
+"one order, one x",4,32-106,"Libint 2, Taylor",3.289,0.0,no
+"all orders, one x",4,32-106,"Libint 2, Taylor",3.323,0.1,yes
+"one order, many x",4,32-106,"Libint 2, Taylor",3.281,0.0,no
+"all orders, many x",4,32-106,"Libint 2, Taylor",4.137,0.0,no
+"one order, one x",4,32-106,libcint,12.562,0.2,no
+"all orders, one x",4,32-106,libcint,13.194,0.9,yes
+"one order, many x",4,32-106,libcint,12.694,0.0,no
+"all orders, many x",4,32-106,libcint,13.950,0.9,no
+"one order, one x",4,32-106,LibintX,4.682,0.0,no
+"all orders, one x",4,32-106,LibintX,5.074,0.0,yes
+"one order, many x",4,32-106,LibintX,4.640,0.2,no
+"all orders, many x",4,32-106,LibintX,2.578,0.0,yes
+"one order, one x",4,106-1000,"boys, function table",2.985,0.4,yes
+"all orders, one x",4,106-1000,"boys, function table",3.235,0.0,yes
+"one order, many x",4,106-1000,"boys, function table",0.530,0.1,yes
+"all orders, many x",4,106-1000,"boys, function table",1.130,0.6,yes
+"one order, one x",4,106-1000,"boys, uniform horner orders",2.953,1.5,yes
+"all orders, one x",4,106-1000,"boys, uniform horner orders",3.230,0.0,yes
+"one order, many x",4,106-1000,"boys, uniform horner orders",0.541,0.1,yes
+"all orders, many x",4,106-1000,"boys, uniform horner orders",1.301,0.4,yes
+"one order, one x",4,106-1000,FABO,4.023,0.2,yes
+"all orders, one x",4,106-1000,FABO,12.708,1.4,yes
+"one order, many x",4,106-1000,FABO,2.129,0.0,yes
+"all orders, many x",4,106-1000,FABO,4.196,0.2,yes
+"one order, one x",4,106-1000,Vikhamar-Sandberg,4.401,0.2,no
+"all orders, one x",4,106-1000,Vikhamar-Sandberg,4.465,0.0,yes
+"one order, many x",4,106-1000,Vikhamar-Sandberg,4.399,0.1,no
+"all orders, many x",4,106-1000,Vikhamar-Sandberg,2.066,0.0,yes
+"one order, one x",4,106-1000,Laikov,3.359,0.1,no
+"all orders, one x",4,106-1000,Laikov,3.336,0.0,yes
+"one order, many x",4,106-1000,Laikov,3.355,0.1,no
+"all orders, many x",4,106-1000,Laikov,1.483,0.0,yes
+"one order, one x",4,106-1000,Libint 2,3.228,0.1,no
+"all orders, one x",4,106-1000,Libint 2,3.288,0.1,yes
+"one order, many x",4,106-1000,Libint 2,3.230,0.0,no
+"all orders, many x",4,106-1000,Libint 2,3.641,0.0,no
+"one order, one x",4,106-1000,"Libint 2, Taylor",3.271,0.0,no
+"all orders, one x",4,106-1000,"Libint 2, Taylor",3.275,0.1,yes
+"one order, many x",4,106-1000,"Libint 2, Taylor",3.268,0.1,no
+"all orders, many x",4,106-1000,"Libint 2, Taylor",3.923,0.2,no
+"one order, one x",4,106-1000,libcint,29.499,0.8,no
+"all orders, one x",4,106-1000,libcint,29.598,0.3,yes
+"one order, many x",4,106-1000,libcint,29.691,0.6,no
+"all orders, many x",4,106-1000,libcint,32.425,0.1,no
+"one order, one x",4,106-1000,LibintX,4.606,0.0,no
+"all orders, one x",4,106-1000,LibintX,4.546,0.0,yes
+"one order, many x",4,106-1000,LibintX,4.522,0.3,no
+"all orders, many x",4,106-1000,LibintX,2.075,0.0,yes
+"all orders, one x",-1,dimer-quartets,"boys, function table",7.781,0.6,yes
+"all orders, many x",-1,dimer-quartets,"boys, function table",11.977,0.5,yes
+"all orders, one x",-1,dimer-quartets,"boys, uniform horner orders",8.765,0.2,yes
+"all orders, many x",-1,dimer-quartets,"boys, uniform horner orders",15.379,1.0,yes
+"all orders, one x",-1,dimer-quartets,FABO,28.501,3.2,yes
+"all orders, many x",-1,dimer-quartets,FABO,26.323,1.5,yes
+"all orders, one x",-1,dimer-quartets,Vikhamar-Sandberg,16.149,0.5,yes
+"all orders, many x",-1,dimer-quartets,Vikhamar-Sandberg,18.941,0.3,yes
+"all orders, one x",-1,dimer-quartets,Laikov,21.929,0.0,yes
+"all orders, many x",-1,dimer-quartets,Laikov,21.467,0.1,yes
+"all orders, one x",-1,dimer-quartets,Libint 2,14.302,1.5,yes
+"all orders, many x",-1,dimer-quartets,Libint 2,15.641,1.3,no
+"all orders, one x",-1,dimer-quartets,"Libint 2, Taylor",14.638,0.1,yes
+"all orders, many x",-1,dimer-quartets,"Libint 2, Taylor",16.561,0.1,no
+"all orders, one x",-1,dimer-quartets,libcint,32.506,0.1,yes
+"all orders, many x",-1,dimer-quartets,libcint,35.986,0.3,no
+"all orders, one x",-1,dimer-quartets,LibintX,16.037,0.5,yes
+"all orders, many x",-1,dimer-quartets,LibintX,32.486,0.7,yes
+"all orders, one x",-1,dimer-collected,"boys, function table",6.621,0.6,yes
+"all orders, many x",-1,dimer-collected,"boys, function table",5.576,1.5,yes
+"all orders, one x",-1,dimer-collected,"boys, uniform horner orders",7.135,1.0,yes
+"all orders, many x",-1,dimer-collected,"boys, uniform horner orders",11.386,0.2,yes
+"all orders, one x",-1,dimer-collected,FABO,25.003,2.5,yes
+"all orders, many x",-1,dimer-collected,FABO,8.689,11.4,yes
+"all orders, one x",-1,dimer-collected,Vikhamar-Sandberg,13.112,0.3,yes
+"all orders, many x",-1,dimer-collected,Vikhamar-Sandberg,6.644,0.1,yes
+"all orders, one x",-1,dimer-collected,Laikov,20.055,0.1,yes
+"all orders, many x",-1,dimer-collected,Laikov,5.950,0.3,yes
+"all orders, one x",-1,dimer-collected,Libint 2,9.942,0.7,yes
+"all orders, many x",-1,dimer-collected,Libint 2,9.798,0.1,no
+"all orders, one x",-1,dimer-collected,"Libint 2, Taylor",12.037,0.0,yes
+"all orders, many x",-1,dimer-collected,"Libint 2, Taylor",12.877,0.1,no
+"all orders, one x",-1,dimer-collected,libcint,29.468,0.1,yes
+"all orders, many x",-1,dimer-collected,libcint,32.688,0.1,no
+"all orders, one x",-1,dimer-collected,LibintX,12.756,1.5,yes
+"all orders, many x",-1,dimer-collected,LibintX,8.034,1.5,yes
+"all orders, one x",-1,benzene-quartets,"boys, function table",5.775,1.7,yes
+"all orders, many x",-1,benzene-quartets,"boys, function table",5.733,1.1,yes
+"all orders, one x",-1,benzene-quartets,"boys, uniform horner orders",6.573,0.2,yes
+"all orders, many x",-1,benzene-quartets,"boys, uniform horner orders",10.019,0.2,yes
+"all orders, one x",-1,benzene-quartets,FABO,12.197,1.9,yes
+"all orders, many x",-1,benzene-quartets,FABO,5.796,0.7,yes
+"all orders, one x",-1,benzene-quartets,Vikhamar-Sandberg,8.961,1.6,yes
+"all orders, many x",-1,benzene-quartets,Vikhamar-Sandberg,4.258,1.1,yes
+"all orders, one x",-1,benzene-quartets,Laikov,12.622,0.2,yes
+"all orders, many x",-1,benzene-quartets,Laikov,5.045,0.7,yes
+"all orders, one x",-1,benzene-quartets,Libint 2,7.697,0.6,yes
+"all orders, many x",-1,benzene-quartets,Libint 2,7.681,0.8,no
+"all orders, one x",-1,benzene-quartets,"Libint 2, Taylor",8.001,1.5,yes
+"all orders, many x",-1,benzene-quartets,"Libint 2, Taylor",8.988,0.2,no
+"all orders, one x",-1,benzene-quartets,libcint,23.424,0.2,yes
+"all orders, many x",-1,benzene-quartets,libcint,25.742,0.0,no
+"all orders, one x",-1,benzene-quartets,LibintX,7.808,1.1,yes
+"all orders, many x",-1,benzene-quartets,LibintX,6.708,0.8,yes
+"all orders, one x",-1,benzene-collected,"boys, function table",5.801,0.8,yes
+"all orders, many x",-1,benzene-collected,"boys, function table",4.824,0.0,yes
+"all orders, one x",-1,benzene-collected,"boys, uniform horner orders",6.457,1.2,yes
+"all orders, many x",-1,benzene-collected,"boys, uniform horner orders",9.264,0.8,yes
+"all orders, one x",-1,benzene-collected,FABO,11.751,1.5,yes
+"all orders, many x",-1,benzene-collected,FABO,4.254,2.5,yes
+"all orders, one x",-1,benzene-collected,Vikhamar-Sandberg,8.868,0.2,yes
+"all orders, many x",-1,benzene-collected,Vikhamar-Sandberg,3.760,1.0,yes
+"all orders, one x",-1,benzene-collected,Laikov,12.505,0.3,yes
+"all orders, many x",-1,benzene-collected,Laikov,4.239,0.3,yes
+"all orders, one x",-1,benzene-collected,Libint 2,7.342,0.2,yes
+"all orders, many x",-1,benzene-collected,Libint 2,6.952,1.8,no
+"all orders, one x",-1,benzene-collected,"Libint 2, Taylor",7.911,0.1,yes
+"all orders, many x",-1,benzene-collected,"Libint 2, Taylor",8.430,1.1,no
+"all orders, one x",-1,benzene-collected,libcint,23.251,0.1,yes
+"all orders, many x",-1,benzene-collected,libcint,25.426,0.3,no
+"all orders, one x",-1,benzene-collected,LibintX,7.518,0.5,yes
+"all orders, many x",-1,benzene-collected,LibintX,5.258,0.1,yes

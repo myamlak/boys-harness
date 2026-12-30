@@ -1,4 +1,4 @@
-// The function table of boys 6.0.1 with three, four or five corrections instead of six, as methods of a user.
+// The function table of boys with three, four or five corrections instead of six, as methods of a user.
 // They show what the accuracy of the default costs, and price_of_accuracy.cpp measures it.
 #pragma once
 

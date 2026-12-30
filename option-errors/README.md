@@ -1,9 +1,9 @@
 # When do the errors of options in numerical software add up?
 
-Every program tested here has options that trade accuracy for speed. The tests run all combinations of six options, of ten for a second test of GCC,
-or of twelve for the solver MUMPS, and compare the true errors with the sum of the errors measured one option at a time, with the sums of
-other short tests, and with the best sums that are possible at all. They also test a simpler rule: some options keep their base values and
-all others are free.
+Every program tested here has options that trade accuracy for speed. The tests run all combinations of six options, of
+seven for the library boys, of ten for a second test of GCC, or of twelve for the solver MUMPS, and compare the true errors
+with the sum of the errors measured one option at a time, with the sums of other short tests, and with the best sums that
+are possible at all. They also test a simpler rule: some options keep their base values and all others are free.
 
 | folder or file | contents |
 | --- | --- |
@@ -16,7 +16,7 @@ all others are free.
 | `solver/together.py` | one short list of protective options for many matrices, size of the remaining errors, and a final check with random settings |
 | `solver/least.py` | the bound that needs the smallest number of runs |
 | `chemistry/` | options of PySCF for the energies of small molecules |
-| `boys/` | options of the library boys, version 5.5.0 |
+| `boys/` | options of the library boys, version 6.1.0 |
 | `example/smooth.py` | computed example with smooth options |
 | `analyse.py` | the rules: which settings each test runs, the sums, and the number of options that trigger an effect |
 | `protective.py` | choice of the protective options, limit and optimum |
@@ -76,7 +76,7 @@ Quantum chemistry. Each molecule takes several minutes.
 
     OMP_NUM_THREADS=1 python3 chemistry/run.py out/chem-1.json water
 
-Library boys. BOYS is a checkout of boys at version 5.5.0.
+Library boys. BOYS is a checkout of boys at version 6.1.0. The program has all 432 settings, and compiling it takes about six minutes.
 
     g++ -std=c++23 -O2 -mavx2 -mfma -ffp-contract=off -IBOYS/include boys/factorial.cpp -o /tmp/factorial
     python3 boys/run.py /tmp/factorial out/boys.json

@@ -26,17 +26,10 @@ against an independent MPFR reference.
   test, plants a drift inside the lane accuracy bound, and prints the before
   and after verdicts. `run.log` and `taxonomy_demo.json` are the captured
   output, and `provenance.json` records the command and the digests.
-- `records/` — the captured cell summary `summarize_cells.txt`, the per-row
-  judged and degenerate cell counts behind the audit's sixth headline number,
-  and `documented-claims-v531.tsv`, the coverage enumeration of the five prose
-  documents that state the Boys kernel's accuracy at tag `v5.3.1` (the readme, the manual
-  page, the contract page, the consumer page and the contributing guide),
-  together with the source comments in `src/boys_simd.cpp` and the claim in
-  the shipped public header `include/boys/boys_decl.hpp`: one documented
-  claim per line, with the document, location, figure, scope and the gate
-  row or book that registers it (or none). The earlier enumerations are kept
-  in `records/archive/` as provenance; each front page states the revision it
-  records.
+- `records/summarize_cells.txt` — the judged and degenerate cell counts of each
+  row, which the last headline number is read from.
+- `recount/`, `replay/` and `witness-rerun/` — an independent recount, a complete
+  second run, and a repetition of the two measured false statements.
 
 ## Headline numbers
 
