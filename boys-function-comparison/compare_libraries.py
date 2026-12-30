@@ -334,8 +334,10 @@ def report(arguments, libraries, lines, into, files):
     text += ["", "Times are nanoseconds for one argument x with all the orders the call computes, the shortest of "
              f"many. The first and the second half of the runs differ by up to {unrest:.0f} %.", ""]
     if arguments.other_data:
-        text += [f"In the calls of a program, {arguments.other_data} KiB of other data are read before each group of calls "
-                 f"with {arguments.other_data_every} arguments or more. The time for reading them does not count.", ""]
+        where = (f"In the calls of a program, every thread also reads four numbers out of {arguments.other_data} KiB of other data."
+                 if arguments.cuda else f"In the calls of a program, {arguments.other_data} KiB of other data are read before "
+                 f"each group of calls with {arguments.other_data_every} arguments or more.")
+        text += [where + " The time for reading them does not count.", ""]
     if derived:
         text += ["\\* The method has no version for this call. It is made from its call for all orders at one "
                  "x, so one order costs as much as all, and many x as much as a loop over them.", ""]
@@ -413,7 +415,7 @@ def order_list(text):
 
 # What only the CPU's part of the comparison uses, with the defaults.
 CPU_ONLY = {"count": 1000, "cc": "gcc", "cxx": "g++", "flags": "-O3 -march=native",
-            "link": "", "jobs": None, "cpu": None, "other_data": 0, "other_data_every": 64}
+            "link": "", "jobs": None, "cpu": None, "other_data_every": 64}
 # What only the CUDA part of the comparison uses, with the defaults.
 CUDA_ONLY = {"nvcc": "nvcc", "cuda_flags": "-arch=native"}
 
@@ -433,8 +435,9 @@ def main():
     add("--calls-file", type=pathlib.Path, action="append", default=[], help="the calls of a program, a line \"order x\" "
         "for each argument and an empty line after each call; on the CPU also several times, for several files "
         "(default: those of a water dimer from tools/molecule_calls.py of boys)")
-    add("--other-data", type=whole(0), help="CPU: KiB of other data that are read between groups of calls, in the calls "
-        "of a program only. They push the tables of the libraries out of the first caches (default 0)")
+    add("--other-data", type=whole(0), help="KiB of other data, in the calls of a program only. They are read between groups "
+        "of calls on the CPU, and in the kernels on a CUDA device, where the number is rounded up to a power of two. They "
+        "compete with the tables of the libraries for the caches (default 0)")
     add("--other-data-every", type=whole(1), help="CPU: the fewest arguments of such a group; with 1 the data are read "
         "before every call (default 64)")
     add("--seconds", type=positive, help="measuring time: of all together on the CPU (default 120), of each kernel "

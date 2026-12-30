@@ -17,10 +17,10 @@ welcome as an issue.
 
 ## Usage
 
-The script needs Linux or WSL on x86-64, Python 3, git, GCC, and the repository of boys, version 6.0.1 or newer. Version 6.0.2 has the same calculations:
+The script needs Linux or WSL on x86-64, Python 3, git, GCC, and the repository of boys, version 6.0.1 or newer:
 
 ```
-git clone --branch v6.0.2 https://github.com/myamlak/boys.git ~/boys
+git clone --branch v6.1.0 https://github.com/myamlak/boys.git ~/boys
 python3 compare_libraries.py --boys ~/boys --into ~/comparison
 ```
 
@@ -57,7 +57,7 @@ python3 measure.py ~/boys
 ```
 
 The second command measures for about 30 minutes and compiles before that, which can take as long. The results go into
-`boys-measurements/` beside the checkout. A laptop should be connected to its power supply, and no other program should run.
+`boys-measurements-6.1.0/` beside the checkout, with the version of boys in the name. A laptop should be connected to its power supply, and no other program should run.
 
 | Step | What |
 | --- | --- |
@@ -65,6 +65,7 @@ The second command measures for about 30 minutes and compiles before that, which
 | 2 | boys and the other implementations with these calls, and for seven highest orders in three ranges of x |
 | 3 | all options of boys, with the option probe |
 | 4 | the default of boys and shorter sums |
+| 5 | on the CUDA device: the options in a kernel whose highest order is known to the compiler |
 
 `--only cpu` leaves the CUDA device out, `--nvcc PATH` names the compiler for it, and `--cpu N` chooses the processor core. It
 also needs CMake 3.25 and `taskset`.
@@ -85,7 +86,7 @@ has the results of the author.
 
 | Name in the report | What it is | Highest order |
 | --- | --- | --- |
-| boys, … | boys: the function table, and the fits with the default settings | 32 |
+| boys, … | boys: the function table, and the fits with the default settings. From version 6.1.0 on, on CUDA devices also the function table with its other settings: the fine grid, rows for large x, and both | 32 |
 | FABO | [FABO](https://github.com/LXYan2333/fabo) ([Yan, Wu, Su, 2026](https://arxiv.org/abs/2611.32943)), on the CPU and on CUDA devices | 24 |
 | Vikhamar-Sandberg | the method of Vikhamar-Sandberg and Repisky, [J. Chem. Phys. 164, 154111 (2026)](https://doi.org/10.1063/5.0316073), as written by the authors of FABO | 24 on the CPU, 12 on CUDA |
 | Laikov | the method of Laikov, [J. Chem. Phys. 163, 024104 (2025)](https://doi.org/10.1063/5.0275063), as written by the authors of FABO | 24 |
@@ -132,6 +133,7 @@ of all these licenses. The reports and tables have no such conditions.
 | more reliable times | `--seconds 600`, and `--cpu 2` to stay on one core |
 | CPU: other numbers of x in one call | `--count 64` |
 | CPU: a program that needs the caches for other data | `--other-data 2048` reads 2 MB between groups of 64 arguments, in the calls of a file only; `--other-data-every 1` reads them before every call |
+| CUDA: a kernel that needs the cache for other data | `--other-data 512`: in the calls of a file, every thread also reads four numbers at places all over 512 KiB |
 | the calls of another molecule or program | `--calls-file calls.txt`, on the CPU also several times for several files |
 | CPU: another compiler, other options | `--cxx g++-14 --cc gcc-14 --flags "-O3 -march=x86-64-v3 -maes -mpclmul"` |
 | CUDA: another compiler, other options | `--nvcc /path/to/nvcc --cuda-flags=-arch=sm_90` |

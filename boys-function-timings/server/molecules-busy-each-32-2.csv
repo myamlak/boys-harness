@@ -1,19 +1,19 @@
 call,calls,method,ns_per_argument,change_percent,own_version
-"all orders, one x",dimer-quartets,"boys, function table",12.994,0.8,yes
-"all orders, many x",dimer-quartets,"boys, function table",16.502,0.2,yes
-"all orders, one x",dimer-quartets,"boys, uniform horner orders",14.274,0.7,yes
-"all orders, many x",dimer-quartets,"boys, uniform horner orders",22.689,0.8,yes
-"all orders, one x",dimer-quartets,FABO,51.253,1.1,yes
-"all orders, many x",dimer-quartets,FABO,46.498,6.1,yes
-"all orders, one x",dimer-quartets,Vikhamar-Sandberg,25.847,1.0,yes
-"all orders, many x",dimer-quartets,Vikhamar-Sandberg,34.616,1.9,yes
-"all orders, one x",dimer-quartets,Laikov,35.835,0.9,yes
-"all orders, many x",dimer-quartets,Laikov,41.251,0.5,yes
-"all orders, one x",dimer-quartets,Libint 2,16.214,5.6,yes
-"all orders, many x",dimer-quartets,Libint 2,17.461,6.0,no
-"all orders, one x",dimer-quartets,"Libint 2, Taylor",15.643,0.3,yes
-"all orders, many x",dimer-quartets,"Libint 2, Taylor",18.694,3.8,no
-"all orders, one x",dimer-quartets,libcint,33.222,0.3,yes
-"all orders, many x",dimer-quartets,libcint,36.887,0.3,no
-"all orders, one x",dimer-quartets,LibintX,20.422,0.2,yes
-"all orders, many x",dimer-quartets,LibintX,39.537,0.8,yes
+"all orders, one x",dimer-quartets,"boys, function table",15.902,1.6,yes
+"all orders, many x",dimer-quartets,"boys, function table",16.832,16.2,yes
+"all orders, one x",dimer-quartets,"boys, uniform horner orders",17.580,5.7,yes
+"all orders, many x",dimer-quartets,"boys, uniform horner orders",25.402,1.2,yes
+"all orders, one x",dimer-quartets,FABO,62.048,4.4,yes
+"all orders, many x",dimer-quartets,FABO,61.189,1.6,yes
+"all orders, one x",dimer-quartets,Vikhamar-Sandberg,28.018,3.2,yes
+"all orders, many x",dimer-quartets,Vikhamar-Sandberg,37.984,1.7,yes
+"all orders, one x",dimer-quartets,Laikov,36.527,10.3,yes
+"all orders, many x",dimer-quartets,Laikov,46.171,1.5,yes
+"all orders, one x",dimer-quartets,Libint 2,18.441,12.4,yes
+"all orders, many x",dimer-quartets,Libint 2,20.824,5.6,no
+"all orders, one x",dimer-quartets,"Libint 2, Taylor",17.802,3.9,yes
+"all orders, many x",dimer-quartets,"Libint 2, Taylor",19.845,7.1,no
+"all orders, one x",dimer-quartets,libcint,35.380,2.8,yes
+"all orders, many x",dimer-quartets,libcint,40.742,2.5,no
+"all orders, one x",dimer-quartets,LibintX,24.571,3.9,yes
+"all orders, many x",dimer-quartets,LibintX,44.355,9.8,yes

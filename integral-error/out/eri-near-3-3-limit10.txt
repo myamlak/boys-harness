@@ -4,7 +4,8 @@ highest-order-factor largest 0.468
 mismatch-factor largest 22.6
 libcint absolute 1.51e-16 relative 1.52e-15 typical 8.64e-17 count 2000
 libint2 absolute 4.79e-16 relative 9.15e-16 typical 1.02e-16 count 2000
-boys-recurrence absolute 7.66e-16 relative 1.15e-14 typical 4.73e-16 count 2000
-boys-separate-fits absolute 3.58e-15 relative 2.6e-14 typical 1.65e-16 count 2000
+boys-function-table absolute 2.31e-16 relative 8e-16 typical 7.05e-17 count 2000
+boys-recurrence absolute 2.74e-16 relative 1.1e-15 typical 1.99e-16 count 2000
+boys-separate-fits absolute 2.81e-16 relative 9.29e-16 typical 1.11e-16 count 2000
 exact-rounded absolute 1.51e-16 relative 5.39e-16 typical 5.04e-17 count 2000
 libcint-random-signs absolute 1.13e-15 relative 2.02e-14 typical 1.28e-16 count 2000

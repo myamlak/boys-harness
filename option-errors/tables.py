@@ -77,8 +77,8 @@ for sw in ("PARDISO", "MUMPS"):
     for m in ("backward", "forward"):
         table("Results for the solver %s, %s error. Base and Largest: error of the base setting and largest error of all settings. @CAP" % (sw, m), "tab:%s%s" % (sw, m), "Matrix", S[sw, m], lambda c: c["name"].replace("_", r"\_"), True)
 table("Results for PySCF. Base and Largest: error of the base setting, which is zero by definition, and largest error of all settings, in hartree. @CAP", "tab:pyscf", "Molecule", S["PySCF", ""], lambda c: c["name"])
-table("Results for the library \\emph{boys}. Base and Largest: error of the base setting and largest error of all settings, relative to \\(F_0(x)\\). @CAP", "tab:boysall", "Precision and range", S["boys", ""],
-      lambda c: c["name"].replace("x < 11.9", r"\(x<11.9\)").replace("11.9 <= x < 31", r"\(11.9\le x<31\)"))
+table("Results for the library \\emph{boys}. Base and Largest: error of the base setting and largest error of all settings, relative to \\(F_n(x)\\). @CAP", "tab:boysall", "Precision and range", S["boys", ""],
+      lambda c: c["name"].replace("32 <= x < 200", r"\(32\le x<200\)").replace("x < 32", r"\(x<32\)"))
 open(D + "/tables-supp.tex", "w").write("\n".join(out).replace("@CAP", "Other columns: largest ratio of an error to its sum for each test."))
 out = []
 for k, L in N.items():

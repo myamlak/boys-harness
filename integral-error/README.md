@@ -3,7 +3,7 @@
 A Coulomb integral over Gaussian functions combines many orders n of the Boys
 function F_n(x). These programs measure how errors of single orders act on the
 integral. They compare the Boys function values of libcint 6.2.0, Libint2
-2.13.1 and boys v5.5.0 with exact values.
+2.13.1 and boys v6.1.0 with exact values.
 
 Two quantities decide the error of the integral: the relative error of the
 highest order, and the relative mismatch of neighbouring orders, which is the
@@ -42,9 +42,12 @@ amount by which the values violate 2x F_n = (2n-1) F_(n-1) - exp(-x).
 | `check-nuclear.txt` | `check_nuclear.py` |
 | `energy-*`, `fitting-*`, `check-energy.txt`, `check-fitting.txt` | `run_energy.sh`. The last part of the name is the argument above which the exponential is left out |
 
-The row `boys-no-exponential` is the asymptotic formula used from x = 31 on, in
+The results have three rows for boys: `boys-function-table` is the default, `boys-recurrence` computes the highest order
+from a fit and the lower ones from it, and `boys-separate-fits` has a fit for every order.
+
+The row `no-exponential` is the asymptotic formula, used here from x = 31 on, in
 the `*-limit-*` files from 28.98934 on. Its results in the `mid` files cover only
-arguments above 28.98934.
+arguments above 28.98934. boys itself uses this formula only from x = 106 on, where the exponential is negligible.
 
 `integrals` and `nuclear` also print two factors for the complete integrals. The error of an integral, relative to the
 largest one of its combination of shells, is at most the highest-order factor times the relative error of the highest
@@ -60,9 +63,9 @@ The energies also need PySCF 2.15.1 and SciPy.
     export LIBCINT_SO=$PWD/wheel/pyscf/lib/deps/lib/libcint.so
     python3 libint2_table.py <libint 2.13.1>/include/libint2/boys_cheb7_v2.h table.bin
     export LIBINT2_TABLE=$PWD/table.bin
-    export BOYS=<boys v5.5.0>
+    export BOYS=<boys v6.1.0>
     for p in integral_error integrals nuclear working_precision integrals_working_precision nuclear_working_precision; do
-      g++ -std=gnu++20 -O3 -mavx2 -ffp-contract=off -I$BOYS/include $p.cpp $BOYS/src/boys_defaults.cpp -o $p -lquadmath -ldl
+      g++ -std=gnu++20 -O3 -mavx2 -mfma -ffp-contract=off -I$BOYS/include $p.cpp -o $p -lquadmath -ldl
     done
     g++ -std=c++20 -O3 -mavx2 -mfma -fopenmp -shared -fPIC energy.cpp -o libenergy.so
     ./run_errors.sh; ./run_integrals.sh; ./run_nuclear.sh; ./run_more.sh; ./run_screening.sh; ./run_working.sh; ./run_energy.sh

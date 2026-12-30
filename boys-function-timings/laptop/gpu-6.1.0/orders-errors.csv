@@ -1,0 +1,185 @@
+order,x,method,relative,absolute,worst_n,worst_x
+0,0-32,"boys, function table",2.262e-16,1.280e-16,0,2.7439382890803721
+0,0-32,"boys, uniform horner orders",2.065e-16,1.082e-16,0,12.361729729712035
+0,0-32,"boys, narrow horner arguments reciprocal fast-exp",2.089e-16,1.097e-16,0,2.9889183560745418
+0,0-32,"boys, function table, table for large x",2.262e-16,1.280e-16,0,2.7439382890803721
+0,0-32,"boys, function table, fine grid",3.434e-16,3.262e-16,0,0.15793068801328733
+0,0-32,"boys, function table, fine grid, table for large x",3.434e-16,3.262e-16,0,0.15793068801328733
+0,0-32,FABO,1.288e-16,6.861e-17,0,12.257753875316343
+0,0-32,Vikhamar-Sandberg,5.871e-14,1.532e-14,0,11.678560175814658
+2,0-32,"boys, function table",2.622e-16,1.280e-16,2,13.430010020034175
+2,0-32,"boys, uniform horner orders",2.114e-16,1.082e-16,2,13.437390932504895
+2,0-32,"boys, narrow horner arguments reciprocal fast-exp",4.379e-16,2.085e-16,0,30.815992713765844
+2,0-32,"boys, function table, table for large x",2.622e-16,1.280e-16,2,13.430010020034175
+2,0-32,"boys, function table, fine grid",5.861e-16,3.262e-16,2,0.5408487573777454
+2,0-32,"boys, function table, fine grid, table for large x",5.861e-16,3.262e-16,2,0.5408487573777454
+2,0-32,FABO,1.378e-16,5.566e-17,2,2.8555216801468015
+2,0-32,Vikhamar-Sandberg,3.171e-11,4.370e-14,2,28.991521370539004
+4,0-32,"boys, function table",2.654e-16,1.280e-16,4,20.243188457687527
+4,0-32,"boys, uniform horner orders",2.181e-16,1.082e-16,4,20.22497151181215
+4,0-32,"boys, narrow horner arguments reciprocal fast-exp",5.662e-16,1.912e-16,0,8.2679361744633084
+4,0-32,"boys, function table, table for large x",2.654e-16,1.280e-16,4,20.243188457687527
+4,0-32,"boys, function table, fine grid",6.291e-16,3.262e-16,4,0.63803309165443056
+4,0-32,"boys, function table, fine grid, table for large x",6.291e-16,3.262e-16,4,0.63803309165443056
+4,0-32,FABO,1.378e-16,5.566e-17,2,2.8555216801468015
+4,0-32,Vikhamar-Sandberg,3.275e-09,1.294e-14,4,28.991521370539004
+8,0-32,"boys, function table",2.785e-16,1.280e-16,8,20.04565442388407
+8,0-32,"boys, uniform horner orders",2.366e-16,1.082e-16,8,2.9959463116172511
+8,0-32,"boys, narrow horner arguments reciprocal fast-exp",7.949e-16,2.107e-16,0,30.059373813301494
+8,0-32,"boys, function table, table for large x",2.785e-16,1.280e-16,8,20.04565442388407
+8,0-32,"boys, function table, fine grid",6.381e-16,3.262e-16,7,0.67833023148604055
+8,0-32,"boys, function table, fine grid, table for large x",6.381e-16,3.262e-16,7,0.67833023148604055
+8,0-32,FABO,1.303e-16,6.134e-17,8,29.864142575271575
+8,0-32,Vikhamar-Sandberg,2.253e-06,2.948e-14,8,28.991521370539004
+16,0-32,"boys, function table",2.829e-16,1.280e-16,15,19.102144123873479
+16,0-32,"boys, uniform horner orders",2.587e-16,1.082e-16,13,0.91428650109102727
+16,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.218e-15,2.266e-16,1,24.463252495618583
+16,0-32,"boys, function table, table for large x",2.829e-16,1.280e-16,15,19.102144123873479
+16,0-32,"boys, function table, fine grid",2.829e-16,1.280e-16,15,19.102144123873479
+16,0-32,"boys, function table, fine grid, table for large x",2.829e-16,1.280e-16,15,19.102144123873479
+16,0-32,FABO,1.380e-16,5.566e-17,4,5.4218755769044726
+24,0-32,"boys, function table",2.872e-16,1.280e-16,19,5.6499087683547833
+24,0-32,"boys, uniform horner orders",2.740e-16,1.082e-16,22,3.2469620744402219
+24,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.226e-15,2.182e-16,8,30.210026910259995
+24,0-32,"boys, function table, table for large x",2.872e-16,1.280e-16,19,5.6499087683547833
+24,0-32,"boys, function table, fine grid",2.872e-16,1.280e-16,19,5.6499087683547833
+24,0-32,"boys, function table, fine grid, table for large x",2.872e-16,1.280e-16,19,5.6499087683547833
+24,0-32,FABO,1.731e-16,7.209e-17,1,8.3124130961265497
+0,32-60,"boys, function table",2.146e-16,2.850e-17,0,46.94167431844761
+0,32-60,"boys, uniform horner orders",2.146e-16,2.850e-17,0,46.94167431844761
+0,32-60,"boys, narrow horner arguments reciprocal fast-exp",2.146e-16,2.850e-17,0,46.94167431844761
+0,32-60,"boys, function table, table for large x",2.146e-16,2.850e-17,0,46.94167431844761
+0,32-60,"boys, function table, fine grid",2.558e-16,3.672e-17,0,50.164320304781754
+0,32-60,"boys, function table, fine grid, table for large x",2.558e-16,3.672e-17,0,50.164320304781754
+0,32-60,FABO,1.752e-16,2.640e-17,0,34.615824673324575
+0,32-60,Vikhamar-Sandberg,1.438e-15,2.253e-16,0,32.000420279931056
+2,32-60,"boys, function table",2.314e-16,2.850e-17,2,40.625927598656908
+2,32-60,"boys, uniform horner orders",2.314e-16,2.850e-17,2,40.625927598656908
+2,32-60,"boys, narrow horner arguments reciprocal fast-exp",2.314e-16,2.850e-17,2,40.625927598656908
+2,32-60,"boys, function table, table for large x",2.314e-16,2.850e-17,2,40.625927598656908
+2,32-60,"boys, function table, fine grid",4.284e-16,3.672e-17,2,41.086099011909262
+2,32-60,"boys, function table, fine grid, table for large x",4.284e-16,3.672e-17,2,41.086099011909262
+2,32-60,FABO,1.173e-16,1.395e-17,2,42.765518055441817
+2,32-60,Vikhamar-Sandberg,1.806e-12,2.253e-16,2,32.000316951180181
+4,32-60,"boys, function table",2.449e-16,2.850e-17,3,49.754621451253186
+4,32-60,"boys, uniform horner orders",2.449e-16,2.850e-17,3,49.754621451253186
+4,32-60,"boys, narrow horner arguments reciprocal fast-exp",2.449e-16,2.850e-17,3,49.754621451253186
+4,32-60,"boys, function table, table for large x",2.449e-16,2.850e-17,3,49.754621451253186
+4,32-60,"boys, function table, fine grid",5.455e-16,3.672e-17,4,36.881115971801435
+4,32-60,"boys, function table, fine grid, table for large x",5.455e-16,3.672e-17,4,36.881115971801435
+4,32-60,FABO,1.670e-16,1.394e-17,4,48.228801248764071
+4,32-60,Vikhamar-Sandberg,2.256e-10,2.253e-16,4,32.000316951180181
+8,32-60,"boys, function table",2.742e-16,2.850e-17,8,41.749871707466035
+8,32-60,"boys, uniform horner orders",2.742e-16,2.850e-17,8,41.749871707466035
+8,32-60,"boys, narrow horner arguments reciprocal fast-exp",2.742e-16,2.850e-17,8,41.749871707466035
+8,32-60,"boys, function table, table for large x",2.742e-16,2.850e-17,8,41.749871707466035
+8,32-60,"boys, function table, fine grid",6.007e-16,3.672e-17,8,53.352769442743529
+8,32-60,"boys, function table, fine grid, table for large x",6.007e-16,3.672e-17,8,53.352769442743529
+8,32-60,FABO,1.222e-16,1.427e-17,8,35.334117501196992
+8,32-60,Vikhamar-Sandberg,2.265e-07,2.555e-16,8,32.000316951180181
+16,32-60,"boys, function table",2.781e-16,2.850e-17,13,46.119001872401384
+16,32-60,"boys, uniform horner orders",2.781e-16,2.850e-17,13,46.119001872401384
+16,32-60,"boys, narrow horner arguments reciprocal fast-exp",2.781e-16,2.850e-17,13,46.119001872401384
+16,32-60,"boys, function table, table for large x",2.781e-16,2.850e-17,13,46.119001872401384
+16,32-60,"boys, function table, fine grid",2.781e-16,2.850e-17,13,46.119001872401384
+16,32-60,"boys, function table, fine grid, table for large x",2.781e-16,2.850e-17,13,46.119001872401384
+16,32-60,FABO,1.111e-16,1.396e-17,3,33.447435902467589
+24,32-60,"boys, function table",2.781e-16,2.850e-17,13,46.119001872401384
+24,32-60,"boys, uniform horner orders",2.781e-16,2.850e-17,13,46.119001872401384
+24,32-60,"boys, narrow horner arguments reciprocal fast-exp",2.781e-16,2.850e-17,13,46.119001872401384
+24,32-60,"boys, function table, table for large x",2.781e-16,2.850e-17,13,46.119001872401384
+24,32-60,"boys, function table, fine grid",2.781e-16,2.850e-17,13,46.119001872401384
+24,32-60,"boys, function table, fine grid, table for large x",2.781e-16,2.850e-17,13,46.119001872401384
+24,32-60,FABO,1.123e-16,1.397e-17,21,32.74949081804229
+0,60-106,"boys, function table",1.539e-16,1.396e-17,0,99.253492562904569
+0,60-106,"boys, uniform horner orders",1.539e-16,1.396e-17,0,99.253492562904569
+0,60-106,"boys, narrow horner arguments reciprocal fast-exp",1.539e-16,1.396e-17,0,99.253492562904569
+0,60-106,"boys, function table, table for large x",1.539e-16,1.396e-17,0,99.253492562904569
+0,60-106,"boys, function table, fine grid",2.081e-16,2.328e-17,0,62.907665493864755
+0,60-106,"boys, function table, fine grid, table for large x",1.890e-16,2.016e-17,0,79.703873427984092
+0,60-106,FABO,8.036e-17,7.411e-18,0,105.94730308785904
+0,60-106,Vikhamar-Sandberg,2.138e-16,2.333e-17,0,65.962072412152722
+2,60-106,"boys, function table",2.137e-16,1.396e-17,1,91.861701024828307
+2,60-106,"boys, uniform horner orders",2.137e-16,1.396e-17,1,91.861701024828307
+2,60-106,"boys, narrow horner arguments reciprocal fast-exp",2.137e-16,1.396e-17,1,91.861701024828307
+2,60-106,"boys, function table, table for large x",2.137e-16,1.396e-17,1,91.861701024828307
+2,60-106,"boys, function table, fine grid",5.064e-16,2.328e-17,2,61.232694982470861
+2,60-106,"boys, function table, fine grid, table for large x",4.555e-16,2.016e-17,2,71.110789625288433
+2,60-106,FABO,1.106e-16,6.986e-18,2,71.593204876791901
+2,60-106,Vikhamar-Sandberg,4.373e-16,2.333e-17,2,70.236009407472608
+4,60-106,"boys, function table",2.292e-16,1.396e-17,4,80.875046703310616
+4,60-106,"boys, uniform horner orders",2.292e-16,1.396e-17,4,80.875046703310616
+4,60-106,"boys, narrow horner arguments reciprocal fast-exp",2.292e-16,1.396e-17,4,80.875046703310616
+4,60-106,"boys, function table, table for large x",2.292e-16,1.396e-17,4,80.875046703310616
+4,60-106,"boys, function table, fine grid",7.757e-16,2.328e-17,4,61.232694982470861
+4,60-106,"boys, function table, fine grid, table for large x",5.663e-16,2.016e-17,4,69.453935057024324
+4,60-106,FABO,1.106e-16,6.986e-18,2,71.593204876791901
+4,60-106,Vikhamar-Sandberg,5.511e-16,2.333e-17,4,97.920864904018629
+8,60-106,"boys, function table",2.589e-16,1.396e-17,8,62.559312502563046
+8,60-106,"boys, uniform horner orders",2.589e-16,1.396e-17,8,62.559312502563046
+8,60-106,"boys, narrow horner arguments reciprocal fast-exp",2.589e-16,1.396e-17,8,62.559312502563046
+8,60-106,"boys, function table, table for large x",2.589e-16,1.396e-17,8,62.559312502563046
+8,60-106,"boys, function table, fine grid",1.244e-15,2.328e-17,8,63.761715757738607
+8,60-106,"boys, function table, fine grid, table for large x",6.011e-16,2.016e-17,8,102.0201544473728
+8,60-106,FABO,1.170e-16,7.411e-18,8,68.092168493727783
+8,60-106,Vikhamar-Sandberg,7.663e-16,2.333e-17,7,67.177079272430802
+16,60-106,"boys, function table",2.714e-16,1.396e-17,15,67.743394283722708
+16,60-106,"boys, uniform horner orders",2.714e-16,1.396e-17,15,67.743394283722708
+16,60-106,"boys, narrow horner arguments reciprocal fast-exp",2.714e-16,1.396e-17,15,67.743394283722708
+16,60-106,"boys, function table, table for large x",2.714e-16,1.396e-17,15,67.743394283722708
+16,60-106,"boys, function table, fine grid",2.714e-16,1.396e-17,15,67.743394283722708
+16,60-106,"boys, function table, fine grid, table for large x",2.714e-16,1.396e-17,15,67.743394283722708
+16,60-106,FABO,1.597e-16,6.986e-18,16,74.88547789193872
+24,60-106,"boys, function table",2.803e-16,1.396e-17,22,88.926897467103217
+24,60-106,"boys, uniform horner orders",2.803e-16,1.396e-17,22,88.926897467103217
+24,60-106,"boys, narrow horner arguments reciprocal fast-exp",2.803e-16,1.396e-17,22,88.926897467103217
+24,60-106,"boys, function table, table for large x",2.803e-16,1.396e-17,22,88.926897467103217
+24,60-106,"boys, function table, fine grid",2.803e-16,1.396e-17,22,88.926897467103217
+24,60-106,"boys, function table, fine grid, table for large x",2.803e-16,1.396e-17,22,88.926897467103217
+24,60-106,FABO,1.369e-16,6.986e-18,24,90.1608098070501
+0,106-1000,"boys, function table",2.477e-16,1.650e-17,0,788.81225494925889
+0,106-1000,"boys, uniform horner orders",2.477e-16,1.650e-17,0,788.81225494925889
+0,106-1000,"boys, narrow horner arguments reciprocal fast-exp",2.477e-16,1.650e-17,0,788.81225494925889
+0,106-1000,"boys, function table, table for large x",2.158e-16,1.402e-17,0,774.27016747935841
+0,106-1000,"boys, function table, fine grid",2.477e-16,1.650e-17,0,788.81225494925889
+0,106-1000,"boys, function table, fine grid, table for large x",2.488e-16,1.935e-17,0,785.84458808752083
+0,106-1000,FABO,1.108e-16,6.954e-18,0,199.58069121053487
+0,106-1000,Vikhamar-Sandberg,2.095e-16,1.650e-17,0,298.09835877973944
+2,106-1000,"boys, function table",4.816e-16,1.650e-17,2,997.7808465351178
+2,106-1000,"boys, uniform horner orders",4.816e-16,1.650e-17,2,997.7808465351178
+2,106-1000,"boys, narrow horner arguments reciprocal fast-exp",4.816e-16,1.650e-17,2,997.7808465351178
+2,106-1000,"boys, function table, table for large x",2.363e-16,1.402e-17,2,653.05402626085913
+2,106-1000,"boys, function table, fine grid",4.816e-16,1.650e-17,2,997.7808465351178
+2,106-1000,"boys, function table, fine grid, table for large x",4.659e-16,1.935e-17,2,284.93479534552114
+2,106-1000,FABO,1.108e-16,6.962e-18,0,199.58069121053487
+2,106-1000,Vikhamar-Sandberg,4.237e-16,1.650e-17,2,737.83014865466566
+4,106-1000,"boys, function table",8.054e-16,1.650e-17,4,508.4923398572393
+4,106-1000,"boys, uniform horner orders",8.054e-16,1.650e-17,4,508.4923398572393
+4,106-1000,"boys, narrow horner arguments reciprocal fast-exp",8.054e-16,1.650e-17,4,508.4923398572393
+4,106-1000,"boys, function table, table for large x",2.510e-16,1.402e-17,4,437.02171331391503
+4,106-1000,"boys, function table, fine grid",8.054e-16,1.650e-17,4,508.4923398572393
+4,106-1000,"boys, function table, fine grid, table for large x",5.525e-16,1.935e-17,4,938.8159922951603
+4,106-1000,FABO,1.108e-16,6.962e-18,0,199.58069121053487
+4,106-1000,Vikhamar-Sandberg,5.663e-16,1.650e-17,4,114.82066999322731
+8,106-1000,"boys, function table",1.250e-15,1.650e-17,8,994.36800507026544
+8,106-1000,"boys, uniform horner orders",1.250e-15,1.650e-17,8,994.36800507026544
+8,106-1000,"boys, narrow horner arguments reciprocal fast-exp",1.250e-15,1.650e-17,8,994.36800507026544
+8,106-1000,"boys, function table, table for large x",2.737e-16,1.402e-17,8,196.50769143747112
+8,106-1000,"boys, function table, fine grid",1.250e-15,1.650e-17,8,994.36800507026544
+8,106-1000,"boys, function table, fine grid, table for large x",5.974e-16,1.935e-17,7,921.10685191644598
+8,106-1000,FABO,1.147e-16,6.954e-18,8,140.68597283793201
+8,106-1000,Vikhamar-Sandberg,8.204e-16,1.650e-17,8,989.96243931478239
+16,106-1000,"boys, function table",2.138e-15,1.650e-17,16,928.44215395908088
+16,106-1000,"boys, uniform horner orders",2.138e-15,1.650e-17,16,928.44215395908088
+16,106-1000,"boys, narrow horner arguments reciprocal fast-exp",2.138e-15,1.650e-17,16,928.44215395908088
+16,106-1000,"boys, function table, table for large x",2.750e-16,1.402e-17,15,989.90151138898261
+16,106-1000,"boys, function table, fine grid",2.138e-15,1.650e-17,16,928.44215395908088
+16,106-1000,"boys, function table, fine grid, table for large x",2.138e-15,1.650e-17,16,928.44215395908088
+16,106-1000,FABO,1.113e-16,6.954e-18,14,863.15755200533806
+24,106-1000,"boys, function table",3.208e-15,1.650e-17,24,995.89752796886603
+24,106-1000,"boys, uniform horner orders",3.208e-15,1.650e-17,24,995.89752796886603
+24,106-1000,"boys, narrow horner arguments reciprocal fast-exp",3.208e-15,1.650e-17,24,995.89752796886603
+24,106-1000,"boys, function table, table for large x",1.137e-15,1.402e-17,24,424.00591073254736
+24,106-1000,"boys, function table, fine grid",3.208e-15,1.650e-17,24,995.89752796886603
+24,106-1000,"boys, function table, fine grid, table for large x",3.208e-15,1.650e-17,24,995.89752796886603
+24,106-1000,FABO,1.343e-16,6.949e-18,13,263.75317024565686

@@ -1,280 +1,466 @@
 call,order,x,method,ns_per_argument,change_percent,own_version
-"all orders, used in the kernel",0,water dimer,"boys, function table",0.6811,1.1,yes
-"all orders, used in the kernel",0,water dimer,"boys, uniform horner orders",0.8588,1.3,yes
-"all orders, used in the kernel",0,water dimer,"boys, narrow horner arguments reciprocal fast-exp",1.4125,0.5,yes
-"all orders, used in the kernel",0,water dimer,FABO,0.3986,5.7,yes
-"all orders, used in the kernel",0,water dimer,Vikhamar-Sandberg,1.2307,3.1,yes
-"all orders, used in the kernel",1,water dimer,"boys, function table",0.8729,0.4,yes
-"all orders, used in the kernel",1,water dimer,"boys, uniform horner orders",1.2222,1.0,yes
-"all orders, used in the kernel",1,water dimer,"boys, narrow horner arguments reciprocal fast-exp",1.5979,0.1,yes
-"all orders, used in the kernel",1,water dimer,FABO,0.5582,4.1,yes
-"all orders, used in the kernel",1,water dimer,Vikhamar-Sandberg,2.3627,1.7,yes
-"all orders, used in the kernel",2,water dimer,"boys, function table",1.1097,0.4,yes
-"all orders, used in the kernel",2,water dimer,"boys, uniform horner orders",1.6042,1.8,yes
-"all orders, used in the kernel",2,water dimer,"boys, narrow horner arguments reciprocal fast-exp",1.9053,1.7,yes
-"all orders, used in the kernel",2,water dimer,FABO,0.7217,1.9,yes
-"all orders, used in the kernel",2,water dimer,Vikhamar-Sandberg,3.1582,0.0,yes
-"all orders, used in the kernel",3,water dimer,"boys, function table",1.3422,1.3,yes
-"all orders, used in the kernel",3,water dimer,"boys, uniform horner orders",1.9933,0.7,yes
-"all orders, used in the kernel",3,water dimer,"boys, narrow horner arguments reciprocal fast-exp",2.2038,0.5,yes
-"all orders, used in the kernel",3,water dimer,FABO,0.8850,2.2,yes
-"all orders, used in the kernel",3,water dimer,Vikhamar-Sandberg,3.8883,1.1,yes
-"all orders, used in the kernel",4,water dimer,"boys, function table",1.5826,2.6,yes
-"all orders, used in the kernel",4,water dimer,"boys, uniform horner orders",2.5021,0.3,yes
-"all orders, used in the kernel",4,water dimer,"boys, narrow horner arguments reciprocal fast-exp",2.6527,0.1,yes
-"all orders, used in the kernel",4,water dimer,FABO,1.1767,0.8,yes
-"all orders, used in the kernel",4,water dimer,Vikhamar-Sandberg,5.0056,0.2,yes
-"all orders, used in the kernel",5,water dimer,"boys, function table",1.8214,0.1,yes
-"all orders, used in the kernel",5,water dimer,"boys, uniform horner orders",2.9809,0.3,yes
-"all orders, used in the kernel",5,water dimer,"boys, narrow horner arguments reciprocal fast-exp",3.0386,0.8,yes
-"all orders, used in the kernel",5,water dimer,FABO,1.3426,0.8,yes
-"all orders, used in the kernel",5,water dimer,Vikhamar-Sandberg,5.8383,0.4,yes
-"all orders, used in the kernel",6,water dimer,"boys, function table",2.0238,0.2,yes
-"all orders, used in the kernel",6,water dimer,"boys, uniform horner orders",3.4076,0.4,yes
-"all orders, used in the kernel",6,water dimer,"boys, narrow horner arguments reciprocal fast-exp",3.3784,0.1,yes
-"all orders, used in the kernel",6,water dimer,FABO,1.5366,1.0,yes
-"all orders, used in the kernel",6,water dimer,Vikhamar-Sandberg,6.7739,0.2,yes
-"all orders, used in the kernel",7,water dimer,"boys, function table",2.2025,0.2,yes
-"all orders, used in the kernel",7,water dimer,"boys, uniform horner orders",3.8042,0.1,yes
-"all orders, used in the kernel",7,water dimer,"boys, narrow horner arguments reciprocal fast-exp",3.6555,0.8,yes
-"all orders, used in the kernel",7,water dimer,FABO,1.7426,0.9,yes
-"all orders, used in the kernel",7,water dimer,Vikhamar-Sandberg,7.5090,0.1,yes
-"all orders, used in the kernel",8,water dimer,"boys, function table",2.4508,1.1,yes
-"all orders, used in the kernel",8,water dimer,"boys, uniform horner orders",4.2577,0.7,yes
-"all orders, used in the kernel",8,water dimer,"boys, narrow horner arguments reciprocal fast-exp",4.0396,0.4,yes
-"all orders, used in the kernel",8,water dimer,FABO,1.9112,0.8,yes
-"all orders, used in the kernel",8,water dimer,Vikhamar-Sandberg,8.3373,0.5,yes
-"all orders, used in the kernel",9,water dimer,"boys, function table",2.6479,0.0,yes
-"all orders, used in the kernel",9,water dimer,"boys, uniform horner orders",4.6932,0.6,yes
-"all orders, used in the kernel",9,water dimer,"boys, narrow horner arguments reciprocal fast-exp",4.3783,0.1,yes
-"all orders, used in the kernel",9,water dimer,FABO,2.1099,0.2,yes
-"all orders, used in the kernel",9,water dimer,Vikhamar-Sandberg,9.2383,0.1,yes
-"all orders, used in the kernel",10,water dimer,"boys, function table",2.8459,3.7,yes
-"all orders, used in the kernel",10,water dimer,"boys, uniform horner orders",5.6707,12.0,yes
-"all orders, used in the kernel",10,water dimer,"boys, narrow horner arguments reciprocal fast-exp",4.7109,1.4,yes
-"all orders, used in the kernel",10,water dimer,FABO,2.3738,0.3,yes
-"all orders, used in the kernel",10,water dimer,Vikhamar-Sandberg,10.0780,0.5,yes
-"all orders, used in the kernel",11,water dimer,"boys, function table",2.9146,3.5,yes
-"all orders, used in the kernel",11,water dimer,"boys, uniform horner orders",5.7069,15.4,yes
-"all orders, used in the kernel",11,water dimer,"boys, narrow horner arguments reciprocal fast-exp",4.8476,1.8,yes
-"all orders, used in the kernel",11,water dimer,FABO,2.5478,0.8,yes
-"all orders, used in the kernel",11,water dimer,Vikhamar-Sandberg,10.8412,0.2,yes
-"all orders, used in the kernel",12,water dimer,"boys, function table",3.1807,4.3,yes
-"all orders, used in the kernel",12,water dimer,"boys, uniform horner orders",6.7440,12.7,yes
-"all orders, used in the kernel",12,water dimer,"boys, narrow horner arguments reciprocal fast-exp",5.1904,1.3,yes
-"all orders, used in the kernel",12,water dimer,FABO,2.7906,0.6,yes
-"all orders, used in the kernel",12,water dimer,Vikhamar-Sandberg,11.6051,0.0,yes
-"all orders, used in the kernel",13,water dimer,"boys, function table",3.5497,3.0,yes
-"all orders, used in the kernel",13,water dimer,"boys, uniform horner orders",6.9344,11.5,yes
-"all orders, used in the kernel",13,water dimer,"boys, narrow horner arguments reciprocal fast-exp",5.6901,0.9,yes
-"all orders, used in the kernel",13,water dimer,FABO,3.0326,0.3,yes
-"all orders, used in the kernel",14,water dimer,"boys, function table",3.5760,2.5,yes
-"all orders, used in the kernel",14,water dimer,"boys, uniform horner orders",7.0090,10.5,yes
-"all orders, used in the kernel",14,water dimer,"boys, narrow horner arguments reciprocal fast-exp",5.8348,0.9,yes
-"all orders, used in the kernel",14,water dimer,FABO,3.2593,0.1,yes
-"all orders, used in the kernel",15,water dimer,"boys, function table",3.3462,2.2,yes
-"all orders, used in the kernel",15,water dimer,"boys, uniform horner orders",7.1429,2.1,yes
-"all orders, used in the kernel",15,water dimer,"boys, narrow horner arguments reciprocal fast-exp",5.6355,0.3,yes
-"all orders, used in the kernel",15,water dimer,FABO,3.4681,0.1,yes
-"all orders, used in the kernel",16,water dimer,"boys, function table",3.4829,0.4,yes
-"all orders, used in the kernel",16,water dimer,"boys, uniform horner orders",6.7785,0.1,yes
-"all orders, used in the kernel",16,water dimer,"boys, narrow horner arguments reciprocal fast-exp",5.9046,0.1,yes
-"all orders, used in the kernel",16,water dimer,FABO,3.7197,0.1,yes
-"all orders, used in the kernel",17,water dimer,"boys, function table",3.6538,0.9,yes
-"all orders, used in the kernel",17,water dimer,"boys, uniform horner orders",7.1360,0.0,yes
-"all orders, used in the kernel",17,water dimer,"boys, narrow horner arguments reciprocal fast-exp",6.3581,0.4,yes
-"all orders, used in the kernel",17,water dimer,FABO,3.9592,0.1,yes
-"all orders, used in the kernel",18,water dimer,"boys, function table",3.8393,0.2,yes
-"all orders, used in the kernel",18,water dimer,"boys, uniform horner orders",4.2621,0.2,yes
-"all orders, used in the kernel",18,water dimer,"boys, narrow horner arguments reciprocal fast-exp",3.3010,0.7,yes
-"all orders, used in the kernel",18,water dimer,FABO,4.1963,0.3,yes
-"all orders, used in the kernel",-1,water dimer,"boys, function table",1.6721,4.3,yes
-"all orders, used in the kernel",-1,water dimer,"boys, uniform horner orders",2.7381,15.4,yes
-"all orders, used in the kernel",-1,water dimer,"boys, narrow horner arguments reciprocal fast-exp",2.8077,1.8,yes
-"all orders, used in the kernel",-1,water dimer,FABO,1.2366,5.7,yes
-"all orders, stored",0,0-32,"boys, function table",0.6009,2.8,yes
-"all orders, used in the kernel",0,0-32,"boys, function table",0.6071,1.4,yes
-"all orders, stored",0,0-32,"boys, uniform horner orders",0.6951,13.2,yes
-"all orders, used in the kernel",0,0-32,"boys, uniform horner orders",0.7889,1.7,yes
-"all orders, stored",0,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.0269,0.1,yes
-"all orders, used in the kernel",0,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.0264,0.8,yes
-"all orders, stored",0,0-32,FABO,0.4379,7.0,yes
-"all orders, used in the kernel",0,0-32,FABO,0.4684,1.1,yes
-"all orders, stored",0,0-32,Vikhamar-Sandberg,1.7183,1.8,yes
-"all orders, used in the kernel",0,0-32,Vikhamar-Sandberg,1.7280,0.8,yes
-"all orders, stored",2,0-32,"boys, function table",0.8793,4.0,yes
-"all orders, used in the kernel",2,0-32,"boys, function table",0.9900,1.4,yes
-"all orders, stored",2,0-32,"boys, uniform horner orders",1.9723,9.1,yes
-"all orders, used in the kernel",2,0-32,"boys, uniform horner orders",1.6122,2.3,yes
-"all orders, stored",2,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.1917,0.3,yes
-"all orders, used in the kernel",2,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.2686,1.5,yes
-"all orders, stored",2,0-32,FABO,0.7178,14.1,yes
-"all orders, used in the kernel",2,0-32,FABO,0.7346,0.4,yes
-"all orders, stored",2,0-32,Vikhamar-Sandberg,4.0157,0.4,yes
-"all orders, used in the kernel",2,0-32,Vikhamar-Sandberg,4.1026,0.3,yes
-"all orders, stored",4,0-32,"boys, function table",1.2440,1.1,yes
-"all orders, used in the kernel",4,0-32,"boys, function table",1.3576,1.1,yes
-"all orders, stored",4,0-32,"boys, uniform horner orders",3.2542,7.7,yes
-"all orders, used in the kernel",4,0-32,"boys, uniform horner orders",2.7767,0.5,yes
-"all orders, stored",4,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.4023,0.3,yes
-"all orders, used in the kernel",4,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.5307,0.7,yes
-"all orders, stored",4,0-32,FABO,1.0104,20.8,yes
-"all orders, used in the kernel",4,0-32,FABO,1.1559,3.9,yes
-"all orders, stored",4,0-32,Vikhamar-Sandberg,5.5466,0.1,yes
-"all orders, used in the kernel",4,0-32,Vikhamar-Sandberg,5.6532,0.4,yes
-"all orders, stored",8,0-32,"boys, function table",1.8504,3.5,yes
-"all orders, used in the kernel",8,0-32,"boys, function table",2.0644,0.8,yes
-"all orders, stored",8,0-32,"boys, uniform horner orders",5.8351,9.4,yes
-"all orders, used in the kernel",8,0-32,"boys, uniform horner orders",5.0858,1.0,yes
-"all orders, stored",8,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.8112,1.0,yes
-"all orders, used in the kernel",8,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.9914,0.7,yes
-"all orders, stored",8,0-32,FABO,1.7652,15.1,yes
-"all orders, used in the kernel",8,0-32,FABO,1.9453,0.4,yes
-"all orders, stored",8,0-32,Vikhamar-Sandberg,8.3121,0.0,yes
-"all orders, used in the kernel",8,0-32,Vikhamar-Sandberg,8.5466,0.1,yes
-"all orders, stored",16,0-32,"boys, function table",3.0956,7.3,yes
-"all orders, used in the kernel",16,0-32,"boys, function table",3.7396,0.9,yes
-"all orders, stored",16,0-32,"boys, uniform horner orders",12.6711,0.2,yes
-"all orders, used in the kernel",16,0-32,"boys, uniform horner orders",11.1030,6.3,yes
-"all orders, stored",16,0-32,"boys, narrow horner arguments reciprocal fast-exp",2.6018,1.8,yes
-"all orders, used in the kernel",16,0-32,"boys, narrow horner arguments reciprocal fast-exp",3.0647,0.3,yes
-"all orders, stored",16,0-32,FABO,3.4402,10.4,yes
-"all orders, used in the kernel",16,0-32,FABO,3.7549,0.8,yes
-"all orders, stored",24,0-32,"boys, function table",4.2488,11.0,yes
-"all orders, used in the kernel",24,0-32,"boys, function table",5.1784,3.2,yes
-"all orders, stored",24,0-32,"boys, uniform horner orders",20.2619,1.3,yes
-"all orders, used in the kernel",24,0-32,"boys, uniform horner orders",18.2750,0.8,yes
-"all orders, stored",24,0-32,"boys, narrow horner arguments reciprocal fast-exp",3.8941,1.8,yes
-"all orders, used in the kernel",24,0-32,"boys, narrow horner arguments reciprocal fast-exp",4.4415,2.2,yes
-"all orders, stored",24,0-32,FABO,5.6258,2.4,yes
-"all orders, used in the kernel",24,0-32,FABO,5.7814,1.4,yes
-"all orders, stored",32,0-32,"boys, function table",5.4214,12.3,yes
-"all orders, used in the kernel",32,0-32,"boys, function table",6.8374,1.3,yes
-"all orders, stored",32,0-32,"boys, uniform horner orders",27.9161,0.0,yes
-"all orders, used in the kernel",32,0-32,"boys, uniform horner orders",25.7942,0.2,yes
-"all orders, stored",32,0-32,"boys, narrow horner arguments reciprocal fast-exp",4.4844,7.8,yes
-"all orders, used in the kernel",32,0-32,"boys, narrow horner arguments reciprocal fast-exp",5.4153,0.5,yes
-"all orders, stored",0,32-106,"boys, function table",0.6348,1.4,yes
-"all orders, used in the kernel",0,32-106,"boys, function table",0.6271,2.4,yes
-"all orders, stored",0,32-106,"boys, uniform horner orders",0.6335,0.4,yes
-"all orders, used in the kernel",0,32-106,"boys, uniform horner orders",0.6321,0.4,yes
-"all orders, stored",0,32-106,"boys, narrow horner arguments reciprocal fast-exp",0.6316,0.9,yes
-"all orders, used in the kernel",0,32-106,"boys, narrow horner arguments reciprocal fast-exp",0.6299,1.2,yes
-"all orders, stored",0,32-106,FABO,0.4429,6.3,yes
-"all orders, used in the kernel",0,32-106,FABO,0.4644,1.1,yes
-"all orders, stored",0,32-106,Vikhamar-Sandberg,0.5333,1.7,yes
-"all orders, used in the kernel",0,32-106,Vikhamar-Sandberg,0.5498,0.4,yes
-"all orders, stored",2,32-106,"boys, function table",0.8894,6.2,yes
-"all orders, used in the kernel",2,32-106,"boys, function table",0.9908,0.2,yes
-"all orders, stored",2,32-106,"boys, uniform horner orders",0.9271,7.3,yes
-"all orders, used in the kernel",2,32-106,"boys, uniform horner orders",0.9942,1.8,yes
-"all orders, stored",2,32-106,"boys, narrow horner arguments reciprocal fast-exp",0.9142,7.7,yes
-"all orders, used in the kernel",2,32-106,"boys, narrow horner arguments reciprocal fast-exp",1.0077,1.5,yes
-"all orders, stored",2,32-106,FABO,0.7213,12.4,yes
-"all orders, used in the kernel",2,32-106,FABO,0.7395,1.6,yes
-"all orders, stored",2,32-106,Vikhamar-Sandberg,1.0444,0.4,yes
-"all orders, used in the kernel",2,32-106,Vikhamar-Sandberg,1.1251,2.5,yes
-"all orders, stored",4,32-106,"boys, function table",1.2227,3.9,yes
-"all orders, used in the kernel",4,32-106,"boys, function table",1.3481,0.8,yes
-"all orders, stored",4,32-106,"boys, uniform horner orders",1.2734,3.6,yes
-"all orders, used in the kernel",4,32-106,"boys, uniform horner orders",1.3621,2.6,yes
-"all orders, stored",4,32-106,"boys, narrow horner arguments reciprocal fast-exp",1.2735,3.7,yes
-"all orders, used in the kernel",4,32-106,"boys, narrow horner arguments reciprocal fast-exp",1.3828,1.5,yes
-"all orders, stored",4,32-106,FABO,1.0220,16.8,yes
-"all orders, used in the kernel",4,32-106,FABO,1.1321,3.4,yes
-"all orders, stored",4,32-106,Vikhamar-Sandberg,1.5283,0.1,yes
-"all orders, used in the kernel",4,32-106,Vikhamar-Sandberg,1.6729,0.0,yes
-"all orders, stored",8,32-106,"boys, function table",1.8527,7.3,yes
-"all orders, used in the kernel",8,32-106,"boys, function table",2.0504,2.1,yes
-"all orders, stored",8,32-106,"boys, uniform horner orders",1.8320,9.6,yes
-"all orders, used in the kernel",8,32-106,"boys, uniform horner orders",2.0867,2.0,yes
-"all orders, stored",8,32-106,"boys, narrow horner arguments reciprocal fast-exp",1.8775,7.1,yes
-"all orders, used in the kernel",8,32-106,"boys, narrow horner arguments reciprocal fast-exp",2.0982,1.5,yes
-"all orders, stored",8,32-106,FABO,1.7881,12.8,yes
-"all orders, used in the kernel",8,32-106,FABO,1.9504,0.7,yes
-"all orders, stored",8,32-106,Vikhamar-Sandberg,2.4977,0.6,yes
-"all orders, used in the kernel",8,32-106,Vikhamar-Sandberg,2.7316,0.5,yes
-"all orders, stored",16,32-106,"boys, function table",3.0464,12.9,yes
-"all orders, used in the kernel",16,32-106,"boys, function table",3.8077,0.9,yes
-"all orders, stored",16,32-106,"boys, uniform horner orders",3.3733,2.9,yes
-"all orders, used in the kernel",16,32-106,"boys, uniform horner orders",3.8418,1.1,yes
-"all orders, stored",16,32-106,"boys, narrow horner arguments reciprocal fast-exp",3.3259,4.3,yes
-"all orders, used in the kernel",16,32-106,"boys, narrow horner arguments reciprocal fast-exp",3.8439,1.1,yes
-"all orders, stored",16,32-106,FABO,3.5172,8.0,yes
-"all orders, used in the kernel",16,32-106,FABO,3.7337,2.1,yes
-"all orders, stored",24,32-106,"boys, function table",4.2459,17.1,yes
-"all orders, used in the kernel",24,32-106,"boys, function table",5.4779,2.3,yes
-"all orders, stored",24,32-106,"boys, uniform horner orders",4.7174,5.0,yes
-"all orders, used in the kernel",24,32-106,"boys, uniform horner orders",5.5052,1.0,yes
-"all orders, stored",24,32-106,"boys, narrow horner arguments reciprocal fast-exp",4.7599,3.9,yes
-"all orders, used in the kernel",24,32-106,"boys, narrow horner arguments reciprocal fast-exp",5.5075,0.4,yes
-"all orders, stored",24,32-106,FABO,5.6065,3.2,yes
-"all orders, used in the kernel",24,32-106,FABO,5.7629,1.8,yes
-"all orders, stored",32,32-106,"boys, function table",5.4701,19.6,yes
-"all orders, used in the kernel",32,32-106,"boys, function table",6.9776,2.5,yes
-"all orders, stored",32,32-106,"boys, uniform horner orders",6.0858,6.3,yes
-"all orders, used in the kernel",32,32-106,"boys, uniform horner orders",7.1490,2.0,yes
-"all orders, stored",32,32-106,"boys, narrow horner arguments reciprocal fast-exp",6.0206,7.6,yes
-"all orders, used in the kernel",32,32-106,"boys, narrow horner arguments reciprocal fast-exp",7.1225,1.2,yes
-"all orders, stored",0,106-1000,"boys, function table",0.2975,3.2,yes
-"all orders, used in the kernel",0,106-1000,"boys, function table",0.3264,0.0,yes
-"all orders, stored",0,106-1000,"boys, uniform horner orders",0.3269,0.4,yes
-"all orders, used in the kernel",0,106-1000,"boys, uniform horner orders",0.3582,0.7,yes
-"all orders, stored",0,106-1000,"boys, narrow horner arguments reciprocal fast-exp",0.3300,0.7,yes
-"all orders, used in the kernel",0,106-1000,"boys, narrow horner arguments reciprocal fast-exp",0.3555,1.3,yes
-"all orders, stored",0,106-1000,FABO,0.4227,11.0,yes
-"all orders, used in the kernel",0,106-1000,FABO,0.4709,0.9,yes
-"all orders, stored",0,106-1000,Vikhamar-Sandberg,0.5293,1.5,yes
-"all orders, used in the kernel",0,106-1000,Vikhamar-Sandberg,0.5536,0.0,yes
-"all orders, stored",2,106-1000,"boys, function table",0.4835,5.2,yes
-"all orders, used in the kernel",2,106-1000,"boys, function table",0.5669,2.7,yes
-"all orders, stored",2,106-1000,"boys, uniform horner orders",0.5154,0.4,yes
-"all orders, used in the kernel",2,106-1000,"boys, uniform horner orders",0.5989,0.2,yes
-"all orders, stored",2,106-1000,"boys, narrow horner arguments reciprocal fast-exp",0.5179,2.3,yes
-"all orders, used in the kernel",2,106-1000,"boys, narrow horner arguments reciprocal fast-exp",0.5916,4.3,yes
-"all orders, stored",2,106-1000,FABO,0.7346,10.2,yes
-"all orders, used in the kernel",2,106-1000,FABO,0.7431,0.3,yes
-"all orders, stored",2,106-1000,Vikhamar-Sandberg,1.0489,0.7,yes
-"all orders, used in the kernel",2,106-1000,Vikhamar-Sandberg,1.1345,2.9,yes
-"all orders, stored",4,106-1000,"boys, function table",0.6067,10.4,yes
-"all orders, used in the kernel",4,106-1000,"boys, function table",0.7453,2.8,yes
-"all orders, stored",4,106-1000,"boys, uniform horner orders",0.6469,6.9,yes
-"all orders, used in the kernel",4,106-1000,"boys, uniform horner orders",0.7730,1.2,yes
-"all orders, stored",4,106-1000,"boys, narrow horner arguments reciprocal fast-exp",0.6477,7.1,yes
-"all orders, used in the kernel",4,106-1000,"boys, narrow horner arguments reciprocal fast-exp",0.7777,0.5,yes
-"all orders, stored",4,106-1000,FABO,1.0405,12.7,yes
-"all orders, used in the kernel",4,106-1000,FABO,1.1585,2.6,yes
-"all orders, stored",4,106-1000,Vikhamar-Sandberg,1.5024,2.0,yes
-"all orders, used in the kernel",4,106-1000,Vikhamar-Sandberg,1.6549,1.2,yes
-"all orders, stored",8,106-1000,"boys, function table",0.8868,13.0,yes
-"all orders, used in the kernel",8,106-1000,"boys, function table",1.1081,0.3,yes
-"all orders, stored",8,106-1000,"boys, uniform horner orders",0.8867,17.3,yes
-"all orders, used in the kernel",8,106-1000,"boys, uniform horner orders",1.1445,1.0,yes
-"all orders, stored",8,106-1000,"boys, narrow horner arguments reciprocal fast-exp",0.8626,20.2,yes
-"all orders, used in the kernel",8,106-1000,"boys, narrow horner arguments reciprocal fast-exp",1.1621,2.8,yes
-"all orders, stored",8,106-1000,FABO,1.7554,15.8,yes
-"all orders, used in the kernel",8,106-1000,FABO,1.9320,3.0,yes
-"all orders, stored",8,106-1000,Vikhamar-Sandberg,2.4922,0.3,yes
-"all orders, used in the kernel",8,106-1000,Vikhamar-Sandberg,2.7578,0.2,yes
-"all orders, stored",16,106-1000,"boys, function table",1.5458,9.6,yes
-"all orders, used in the kernel",16,106-1000,"boys, function table",2.0541,0.7,yes
-"all orders, stored",16,106-1000,"boys, uniform horner orders",1.5440,10.6,yes
-"all orders, used in the kernel",16,106-1000,"boys, uniform horner orders",2.0654,2.2,yes
-"all orders, stored",16,106-1000,"boys, narrow horner arguments reciprocal fast-exp",1.5606,9.2,yes
-"all orders, used in the kernel",16,106-1000,"boys, narrow horner arguments reciprocal fast-exp",2.0942,0.3,yes
-"all orders, stored",16,106-1000,FABO,3.6363,9.0,yes
-"all orders, used in the kernel",16,106-1000,FABO,3.7737,1.0,yes
-"all orders, stored",24,106-1000,"boys, function table",2.2088,8.5,yes
-"all orders, used in the kernel",24,106-1000,"boys, function table",2.9163,1.0,yes
-"all orders, stored",24,106-1000,"boys, uniform horner orders",2.2259,8.2,yes
-"all orders, used in the kernel",24,106-1000,"boys, uniform horner orders",2.9336,1.1,yes
-"all orders, stored",24,106-1000,"boys, narrow horner arguments reciprocal fast-exp",2.2239,8.5,yes
-"all orders, used in the kernel",24,106-1000,"boys, narrow horner arguments reciprocal fast-exp",2.9593,0.0,yes
-"all orders, stored",24,106-1000,FABO,5.6552,1.2,yes
-"all orders, used in the kernel",24,106-1000,FABO,5.7509,1.9,yes
-"all orders, stored",32,106-1000,"boys, function table",2.8381,8.8,yes
-"all orders, used in the kernel",32,106-1000,"boys, function table",3.7687,2.6,yes
-"all orders, stored",32,106-1000,"boys, uniform horner orders",2.8261,8.3,yes
-"all orders, used in the kernel",32,106-1000,"boys, uniform horner orders",3.7930,0.6,yes
-"all orders, stored",32,106-1000,"boys, narrow horner arguments reciprocal fast-exp",2.8590,8.0,yes
-"all orders, used in the kernel",32,106-1000,"boys, narrow horner arguments reciprocal fast-exp",3.7621,2.2,yes
+"all orders, used in the kernel",0,water dimer,"boys, function table",0.6837,0.2,yes
+"all orders, used in the kernel",0,water dimer,"boys, uniform horner orders",0.8863,4.5,yes
+"all orders, used in the kernel",0,water dimer,"boys, narrow horner arguments reciprocal fast-exp",1.4229,3.7,yes
+"all orders, used in the kernel",0,water dimer,"boys, function table, table for large x",0.5438,2.4,yes
+"all orders, used in the kernel",0,water dimer,"boys, function table, fine grid",0.5232,0.5,yes
+"all orders, used in the kernel",0,water dimer,"boys, function table, fine grid, table for large x",0.3728,10.9,yes
+"all orders, used in the kernel",0,water dimer,FABO,0.4336,0.4,yes
+"all orders, used in the kernel",0,water dimer,Vikhamar-Sandberg,1.2474,3.1,yes
+"all orders, used in the kernel",1,water dimer,"boys, function table",0.8664,1.0,yes
+"all orders, used in the kernel",1,water dimer,"boys, uniform horner orders",1.2113,2.6,yes
+"all orders, used in the kernel",1,water dimer,"boys, narrow horner arguments reciprocal fast-exp",1.6067,0.3,yes
+"all orders, used in the kernel",1,water dimer,"boys, function table, table for large x",0.7417,0.3,yes
+"all orders, used in the kernel",1,water dimer,"boys, function table, fine grid",0.7245,1.8,yes
+"all orders, used in the kernel",1,water dimer,"boys, function table, fine grid, table for large x",0.5171,2.5,yes
+"all orders, used in the kernel",1,water dimer,FABO,0.5855,0.3,yes
+"all orders, used in the kernel",1,water dimer,Vikhamar-Sandberg,2.3705,0.5,yes
+"all orders, used in the kernel",2,water dimer,"boys, function table",1.1100,1.9,yes
+"all orders, used in the kernel",2,water dimer,"boys, uniform horner orders",1.6036,1.2,yes
+"all orders, used in the kernel",2,water dimer,"boys, narrow horner arguments reciprocal fast-exp",1.9194,0.4,yes
+"all orders, used in the kernel",2,water dimer,"boys, function table, table for large x",0.9371,2.6,yes
+"all orders, used in the kernel",2,water dimer,"boys, function table, fine grid",0.9365,0.4,yes
+"all orders, used in the kernel",2,water dimer,"boys, function table, fine grid, table for large x",0.6598,3.5,yes
+"all orders, used in the kernel",2,water dimer,FABO,0.7321,0.4,yes
+"all orders, used in the kernel",2,water dimer,Vikhamar-Sandberg,3.1743,0.1,yes
+"all orders, used in the kernel",3,water dimer,"boys, function table",1.3524,1.3,yes
+"all orders, used in the kernel",3,water dimer,"boys, uniform horner orders",1.9656,1.3,yes
+"all orders, used in the kernel",3,water dimer,"boys, narrow horner arguments reciprocal fast-exp",2.2381,0.0,yes
+"all orders, used in the kernel",3,water dimer,"boys, function table, table for large x",1.1254,0.8,yes
+"all orders, used in the kernel",3,water dimer,"boys, function table, fine grid",1.1143,0.6,yes
+"all orders, used in the kernel",3,water dimer,"boys, function table, fine grid, table for large x",0.7830,6.7,yes
+"all orders, used in the kernel",3,water dimer,FABO,0.9329,1.0,yes
+"all orders, used in the kernel",3,water dimer,Vikhamar-Sandberg,3.9131,0.8,yes
+"all orders, used in the kernel",4,water dimer,"boys, function table",1.6124,0.6,yes
+"all orders, used in the kernel",4,water dimer,"boys, uniform horner orders",2.5088,0.3,yes
+"all orders, used in the kernel",4,water dimer,"boys, narrow horner arguments reciprocal fast-exp",2.6671,0.5,yes
+"all orders, used in the kernel",4,water dimer,"boys, function table, table for large x",1.3133,0.1,yes
+"all orders, used in the kernel",4,water dimer,"boys, function table, fine grid",1.3295,1.4,yes
+"all orders, used in the kernel",4,water dimer,"boys, function table, fine grid, table for large x",0.9584,3.5,yes
+"all orders, used in the kernel",4,water dimer,FABO,1.2038,0.1,yes
+"all orders, used in the kernel",4,water dimer,Vikhamar-Sandberg,5.0502,0.2,yes
+"all orders, used in the kernel",5,water dimer,"boys, function table",1.8357,0.2,yes
+"all orders, used in the kernel",5,water dimer,"boys, uniform horner orders",3.0140,0.6,yes
+"all orders, used in the kernel",5,water dimer,"boys, narrow horner arguments reciprocal fast-exp",3.0567,0.5,yes
+"all orders, used in the kernel",5,water dimer,"boys, function table, table for large x",1.4897,0.2,yes
+"all orders, used in the kernel",5,water dimer,"boys, function table, fine grid",1.5603,0.6,yes
+"all orders, used in the kernel",5,water dimer,"boys, function table, fine grid, table for large x",1.1141,1.3,yes
+"all orders, used in the kernel",5,water dimer,FABO,1.3537,1.2,yes
+"all orders, used in the kernel",5,water dimer,Vikhamar-Sandberg,5.8922,0.0,yes
+"all orders, used in the kernel",6,water dimer,"boys, function table",2.0370,0.9,yes
+"all orders, used in the kernel",6,water dimer,"boys, uniform horner orders",3.4383,0.2,yes
+"all orders, used in the kernel",6,water dimer,"boys, narrow horner arguments reciprocal fast-exp",3.3870,0.8,yes
+"all orders, used in the kernel",6,water dimer,"boys, function table, table for large x",1.6670,0.4,yes
+"all orders, used in the kernel",6,water dimer,"boys, function table, fine grid",1.7457,0.0,yes
+"all orders, used in the kernel",6,water dimer,"boys, function table, fine grid, table for large x",1.2210,0.5,yes
+"all orders, used in the kernel",6,water dimer,FABO,1.5475,0.4,yes
+"all orders, used in the kernel",6,water dimer,Vikhamar-Sandberg,6.8298,0.2,yes
+"all orders, used in the kernel",7,water dimer,"boys, function table",2.2292,0.3,yes
+"all orders, used in the kernel",7,water dimer,"boys, uniform horner orders",3.7852,0.2,yes
+"all orders, used in the kernel",7,water dimer,"boys, narrow horner arguments reciprocal fast-exp",3.6640,0.5,yes
+"all orders, used in the kernel",7,water dimer,"boys, function table, table for large x",1.8625,0.7,yes
+"all orders, used in the kernel",7,water dimer,"boys, function table, fine grid",1.9875,0.0,yes
+"all orders, used in the kernel",7,water dimer,"boys, function table, fine grid, table for large x",1.3191,3.0,yes
+"all orders, used in the kernel",7,water dimer,FABO,1.7877,0.4,yes
+"all orders, used in the kernel",7,water dimer,Vikhamar-Sandberg,7.5543,0.3,yes
+"all orders, used in the kernel",8,water dimer,"boys, function table",2.4868,0.7,yes
+"all orders, used in the kernel",8,water dimer,"boys, uniform horner orders",4.2761,0.5,yes
+"all orders, used in the kernel",8,water dimer,"boys, narrow horner arguments reciprocal fast-exp",4.0984,0.0,yes
+"all orders, used in the kernel",8,water dimer,"boys, function table, table for large x",2.0398,0.8,yes
+"all orders, used in the kernel",8,water dimer,"boys, function table, fine grid",2.1842,1.9,yes
+"all orders, used in the kernel",8,water dimer,"boys, function table, fine grid, table for large x",1.4805,0.0,yes
+"all orders, used in the kernel",8,water dimer,FABO,1.9504,0.4,yes
+"all orders, used in the kernel",8,water dimer,Vikhamar-Sandberg,8.3845,0.4,yes
+"all orders, used in the kernel",9,water dimer,"boys, function table",2.6524,0.8,yes
+"all orders, used in the kernel",9,water dimer,"boys, uniform horner orders",4.7240,0.3,yes
+"all orders, used in the kernel",9,water dimer,"boys, narrow horner arguments reciprocal fast-exp",4.4012,0.4,yes
+"all orders, used in the kernel",9,water dimer,"boys, function table, table for large x",2.2118,2.4,yes
+"all orders, used in the kernel",9,water dimer,"boys, function table, fine grid",2.6738,1.3,yes
+"all orders, used in the kernel",9,water dimer,"boys, function table, fine grid, table for large x",2.6711,0.1,yes
+"all orders, used in the kernel",9,water dimer,FABO,2.1302,0.5,yes
+"all orders, used in the kernel",9,water dimer,Vikhamar-Sandberg,9.2866,0.2,yes
+"all orders, used in the kernel",10,water dimer,"boys, function table",2.8919,2.9,yes
+"all orders, used in the kernel",10,water dimer,"boys, uniform horner orders",5.8107,10.5,yes
+"all orders, used in the kernel",10,water dimer,"boys, narrow horner arguments reciprocal fast-exp",4.7123,1.4,yes
+"all orders, used in the kernel",10,water dimer,"boys, function table, table for large x",2.3779,0.9,yes
+"all orders, used in the kernel",10,water dimer,"boys, function table, fine grid",2.8595,4.5,yes
+"all orders, used in the kernel",10,water dimer,"boys, function table, fine grid, table for large x",2.9852,0.5,yes
+"all orders, used in the kernel",10,water dimer,FABO,2.4044,0.8,yes
+"all orders, used in the kernel",10,water dimer,Vikhamar-Sandberg,10.1690,0.0,yes
+"all orders, used in the kernel",11,water dimer,"boys, function table",2.9374,3.1,yes
+"all orders, used in the kernel",11,water dimer,"boys, uniform horner orders",5.8198,16.2,yes
+"all orders, used in the kernel",11,water dimer,"boys, narrow horner arguments reciprocal fast-exp",4.8579,1.4,yes
+"all orders, used in the kernel",11,water dimer,"boys, function table, table for large x",2.5580,1.1,yes
+"all orders, used in the kernel",11,water dimer,"boys, function table, fine grid",2.9292,4.3,yes
+"all orders, used in the kernel",11,water dimer,"boys, function table, fine grid, table for large x",3.0416,1.3,yes
+"all orders, used in the kernel",11,water dimer,FABO,2.5915,0.6,yes
+"all orders, used in the kernel",11,water dimer,Vikhamar-Sandberg,10.9102,0.1,yes
+"all orders, used in the kernel",12,water dimer,"boys, function table",3.1573,6.1,yes
+"all orders, used in the kernel",12,water dimer,"boys, uniform horner orders",7.0258,9.9,yes
+"all orders, used in the kernel",12,water dimer,"boys, narrow horner arguments reciprocal fast-exp",5.2135,0.8,yes
+"all orders, used in the kernel",12,water dimer,"boys, function table, table for large x",2.7473,0.7,yes
+"all orders, used in the kernel",12,water dimer,"boys, function table, fine grid",3.1896,5.2,yes
+"all orders, used in the kernel",12,water dimer,"boys, function table, fine grid, table for large x",3.3176,0.0,yes
+"all orders, used in the kernel",12,water dimer,FABO,2.8206,0.1,yes
+"all orders, used in the kernel",12,water dimer,Vikhamar-Sandberg,11.6590,0.0,yes
+"all orders, used in the kernel",13,water dimer,"boys, function table",3.5643,3.6,yes
+"all orders, used in the kernel",13,water dimer,"boys, uniform horner orders",6.6545,16.7,yes
+"all orders, used in the kernel",13,water dimer,"boys, narrow horner arguments reciprocal fast-exp",5.7413,0.6,yes
+"all orders, used in the kernel",13,water dimer,"boys, function table, table for large x",2.9294,0.2,yes
+"all orders, used in the kernel",13,water dimer,"boys, function table, fine grid",3.5966,2.5,yes
+"all orders, used in the kernel",13,water dimer,"boys, function table, fine grid, table for large x",3.7090,0.2,yes
+"all orders, used in the kernel",13,water dimer,FABO,3.0560,0.2,yes
+"all orders, used in the kernel",14,water dimer,"boys, function table",3.6033,2.8,yes
+"all orders, used in the kernel",14,water dimer,"boys, uniform horner orders",7.0040,11.7,yes
+"all orders, used in the kernel",14,water dimer,"boys, narrow horner arguments reciprocal fast-exp",5.9305,0.2,yes
+"all orders, used in the kernel",14,water dimer,"boys, function table, table for large x",3.1197,0.3,yes
+"all orders, used in the kernel",14,water dimer,"boys, function table, fine grid",3.6128,2.9,yes
+"all orders, used in the kernel",14,water dimer,"boys, function table, fine grid, table for large x",3.7188,0.6,yes
+"all orders, used in the kernel",14,water dimer,FABO,3.2757,0.3,yes
+"all orders, used in the kernel",15,water dimer,"boys, function table",3.3546,1.6,yes
+"all orders, used in the kernel",15,water dimer,"boys, uniform horner orders",6.8496,3.3,yes
+"all orders, used in the kernel",15,water dimer,"boys, narrow horner arguments reciprocal fast-exp",5.6839,0.4,yes
+"all orders, used in the kernel",15,water dimer,"boys, function table, table for large x",3.2793,0.0,yes
+"all orders, used in the kernel",15,water dimer,"boys, function table, fine grid",3.3450,2.0,yes
+"all orders, used in the kernel",15,water dimer,"boys, function table, fine grid, table for large x",3.4042,0.4,yes
+"all orders, used in the kernel",15,water dimer,FABO,3.4958,0.1,yes
+"all orders, used in the kernel",16,water dimer,"boys, function table",3.4867,0.5,yes
+"all orders, used in the kernel",16,water dimer,"boys, uniform horner orders",6.8119,0.2,yes
+"all orders, used in the kernel",16,water dimer,"boys, narrow horner arguments reciprocal fast-exp",5.9431,0.0,yes
+"all orders, used in the kernel",16,water dimer,"boys, function table, table for large x",3.4434,0.2,yes
+"all orders, used in the kernel",16,water dimer,"boys, function table, fine grid",3.4964,0.3,yes
+"all orders, used in the kernel",16,water dimer,"boys, function table, fine grid, table for large x",3.4926,0.3,yes
+"all orders, used in the kernel",16,water dimer,FABO,3.7291,0.3,yes
+"all orders, used in the kernel",17,water dimer,"boys, function table",3.6798,0.0,yes
+"all orders, used in the kernel",17,water dimer,"boys, uniform horner orders",7.1687,0.3,yes
+"all orders, used in the kernel",17,water dimer,"boys, narrow horner arguments reciprocal fast-exp",6.4054,0.2,yes
+"all orders, used in the kernel",17,water dimer,"boys, function table, table for large x",3.6363,0.1,yes
+"all orders, used in the kernel",17,water dimer,"boys, function table, fine grid",3.6809,0.7,yes
+"all orders, used in the kernel",17,water dimer,"boys, function table, fine grid, table for large x",3.6736,0.3,yes
+"all orders, used in the kernel",17,water dimer,FABO,3.9804,0.1,yes
+"all orders, used in the kernel",18,water dimer,"boys, function table",3.8706,0.1,yes
+"all orders, used in the kernel",18,water dimer,"boys, uniform horner orders",4.2892,0.7,yes
+"all orders, used in the kernel",18,water dimer,"boys, narrow horner arguments reciprocal fast-exp",3.3286,0.2,yes
+"all orders, used in the kernel",18,water dimer,"boys, function table, table for large x",3.7803,0.6,yes
+"all orders, used in the kernel",18,water dimer,"boys, function table, fine grid",3.8574,0.5,yes
+"all orders, used in the kernel",18,water dimer,"boys, function table, fine grid, table for large x",3.8404,0.0,yes
+"all orders, used in the kernel",18,water dimer,FABO,4.2030,0.2,yes
+"all orders, used in the kernel",-1,water dimer,"boys, function table",1.6866,6.1,yes
+"all orders, used in the kernel",-1,water dimer,"boys, uniform horner orders",2.7484,16.7,yes
+"all orders, used in the kernel",-1,water dimer,"boys, narrow horner arguments reciprocal fast-exp",2.8265,3.7,yes
+"all orders, used in the kernel",-1,water dimer,"boys, function table, table for large x",1.3939,2.6,yes
+"all orders, used in the kernel",-1,water dimer,"boys, function table, fine grid",1.4640,5.2,yes
+"all orders, used in the kernel",-1,water dimer,"boys, function table, fine grid, table for large x",1.0944,10.9,yes
+"all orders, used in the kernel",-1,water dimer,FABO,1.2635,1.2,yes
+"all orders, stored",0,0-32,"boys, function table",0.6100,1.4,yes
+"all orders, used in the kernel",0,0-32,"boys, function table",0.6039,1.5,yes
+"all orders, stored",0,0-32,"boys, uniform horner orders",0.7063,8.9,yes
+"all orders, used in the kernel",0,0-32,"boys, uniform horner orders",0.7710,0.5,yes
+"all orders, stored",0,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.0276,2.1,yes
+"all orders, used in the kernel",0,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.0466,0.6,yes
+"all orders, stored",0,0-32,"boys, function table, table for large x",0.6049,0.1,yes
+"all orders, used in the kernel",0,0-32,"boys, function table, table for large x",0.6019,1.4,yes
+"all orders, stored",0,0-32,"boys, function table, fine grid",0.3838,12.1,yes
+"all orders, used in the kernel",0,0-32,"boys, function table, fine grid",0.4415,1.1,yes
+"all orders, stored",0,0-32,"boys, function table, fine grid, table for large x",0.4153,4.4,yes
+"all orders, used in the kernel",0,0-32,"boys, function table, fine grid, table for large x",0.4389,0.1,yes
+"all orders, stored",0,0-32,FABO,0.4711,0.7,yes
+"all orders, used in the kernel",0,0-32,FABO,0.4542,3.6,yes
+"all orders, stored",0,0-32,Vikhamar-Sandberg,1.7216,1.5,yes
+"all orders, used in the kernel",0,0-32,Vikhamar-Sandberg,1.7410,1.0,yes
+"all orders, stored",2,0-32,"boys, function table",0.9121,2.0,yes
+"all orders, used in the kernel",2,0-32,"boys, function table",0.9944,0.5,yes
+"all orders, stored",2,0-32,"boys, uniform horner orders",1.9489,9.2,yes
+"all orders, used in the kernel",2,0-32,"boys, uniform horner orders",1.5994,1.4,yes
+"all orders, stored",2,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.2037,0.0,yes
+"all orders, used in the kernel",2,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.2889,0.1,yes
+"all orders, stored",2,0-32,"boys, function table, table for large x",0.8496,5.5,yes
+"all orders, used in the kernel",2,0-32,"boys, function table, table for large x",0.9562,2.0,yes
+"all orders, stored",2,0-32,"boys, function table, fine grid",0.6183,17.5,yes
+"all orders, used in the kernel",2,0-32,"boys, function table, fine grid",0.6873,0.2,yes
+"all orders, stored",2,0-32,"boys, function table, fine grid, table for large x",0.5950,19.1,yes
+"all orders, used in the kernel",2,0-32,"boys, function table, fine grid, table for large x",0.6692,0.9,yes
+"all orders, stored",2,0-32,FABO,0.7522,9.2,yes
+"all orders, used in the kernel",2,0-32,FABO,0.7336,1.2,yes
+"all orders, stored",2,0-32,Vikhamar-Sandberg,4.0407,0.1,yes
+"all orders, used in the kernel",2,0-32,Vikhamar-Sandberg,4.1155,0.1,yes
+"all orders, stored",4,0-32,"boys, function table",1.2321,1.6,yes
+"all orders, used in the kernel",4,0-32,"boys, function table",1.3388,1.9,yes
+"all orders, stored",4,0-32,"boys, uniform horner orders",3.2535,9.8,yes
+"all orders, used in the kernel",4,0-32,"boys, uniform horner orders",2.7811,0.4,yes
+"all orders, stored",4,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.3897,0.5,yes
+"all orders, used in the kernel",4,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.5035,0.8,yes
+"all orders, stored",4,0-32,"boys, function table, table for large x",1.2072,3.0,yes
+"all orders, used in the kernel",4,0-32,"boys, function table, table for large x",1.3112,1.0,yes
+"all orders, stored",4,0-32,"boys, function table, fine grid",0.8134,26.0,yes
+"all orders, used in the kernel",4,0-32,"boys, function table, fine grid",0.9710,1.2,yes
+"all orders, stored",4,0-32,"boys, function table, fine grid, table for large x",0.7855,28.2,yes
+"all orders, used in the kernel",4,0-32,"boys, function table, fine grid, table for large x",0.9459,2.5,yes
+"all orders, stored",4,0-32,FABO,1.0292,18.0,yes
+"all orders, used in the kernel",4,0-32,FABO,1.1537,2.1,yes
+"all orders, stored",4,0-32,Vikhamar-Sandberg,5.5238,0.3,yes
+"all orders, used in the kernel",4,0-32,Vikhamar-Sandberg,5.6496,0.6,yes
+"all orders, stored",8,0-32,"boys, function table",1.8074,7.3,yes
+"all orders, used in the kernel",8,0-32,"boys, function table",2.0638,1.9,yes
+"all orders, stored",8,0-32,"boys, uniform horner orders",5.8357,10.5,yes
+"all orders, used in the kernel",8,0-32,"boys, uniform horner orders",5.0972,0.6,yes
+"all orders, stored",8,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.7881,1.4,yes
+"all orders, used in the kernel",8,0-32,"boys, narrow horner arguments reciprocal fast-exp",1.9763,0.1,yes
+"all orders, stored",8,0-32,"boys, function table, table for large x",1.8368,7.1,yes
+"all orders, used in the kernel",8,0-32,"boys, function table, table for large x",2.0280,2.4,yes
+"all orders, stored",8,0-32,"boys, function table, fine grid",1.2552,30.1,yes
+"all orders, used in the kernel",8,0-32,"boys, function table, fine grid",1.4841,2.0,yes
+"all orders, stored",8,0-32,"boys, function table, fine grid, table for large x",1.2285,32.8,yes
+"all orders, used in the kernel",8,0-32,"boys, function table, fine grid, table for large x",1.4546,1.3,yes
+"all orders, stored",8,0-32,FABO,1.7614,20.1,yes
+"all orders, used in the kernel",8,0-32,FABO,1.9341,1.8,yes
+"all orders, stored",8,0-32,Vikhamar-Sandberg,8.2719,0.1,yes
+"all orders, used in the kernel",8,0-32,Vikhamar-Sandberg,8.5237,0.0,yes
+"all orders, stored",16,0-32,"boys, function table",3.0218,9.7,yes
+"all orders, used in the kernel",16,0-32,"boys, function table",3.7901,0.5,yes
+"all orders, stored",16,0-32,"boys, uniform horner orders",12.3366,2.8,yes
+"all orders, used in the kernel",16,0-32,"boys, uniform horner orders",11.1700,6.2,yes
+"all orders, stored",16,0-32,"boys, narrow horner arguments reciprocal fast-exp",2.6644,0.3,yes
+"all orders, used in the kernel",16,0-32,"boys, narrow horner arguments reciprocal fast-exp",3.0579,0.1,yes
+"all orders, stored",16,0-32,"boys, function table, table for large x",3.1257,8.9,yes
+"all orders, used in the kernel",16,0-32,"boys, function table, table for large x",3.4442,2.2,yes
+"all orders, stored",16,0-32,"boys, function table, fine grid",3.0416,9.2,yes
+"all orders, used in the kernel",16,0-32,"boys, function table, fine grid",3.7232,1.6,yes
+"all orders, stored",16,0-32,"boys, function table, fine grid, table for large x",3.1812,2.4,yes
+"all orders, used in the kernel",16,0-32,"boys, function table, fine grid, table for large x",3.7247,1.0,yes
+"all orders, stored",16,0-32,FABO,3.4806,1.7,yes
+"all orders, used in the kernel",16,0-32,FABO,3.7634,1.6,yes
+"all orders, stored",24,0-32,"boys, function table",4.2690,10.8,yes
+"all orders, used in the kernel",24,0-32,"boys, function table",5.1851,2.7,yes
+"all orders, stored",24,0-32,"boys, uniform horner orders",20.6836,0.4,yes
+"all orders, used in the kernel",24,0-32,"boys, uniform horner orders",18.6980,0.0,yes
+"all orders, stored",24,0-32,"boys, narrow horner arguments reciprocal fast-exp",3.9202,1.5,yes
+"all orders, used in the kernel",24,0-32,"boys, narrow horner arguments reciprocal fast-exp",4.4619,1.8,yes
+"all orders, stored",24,0-32,"boys, function table, table for large x",4.7020,2.4,yes
+"all orders, used in the kernel",24,0-32,"boys, function table, table for large x",4.8808,1.8,yes
+"all orders, stored",24,0-32,"boys, function table, fine grid",4.2180,12.2,yes
+"all orders, used in the kernel",24,0-32,"boys, function table, fine grid",5.3216,0.7,yes
+"all orders, stored",24,0-32,"boys, function table, fine grid, table for large x",4.5327,5.8,yes
+"all orders, used in the kernel",24,0-32,"boys, function table, fine grid, table for large x",5.3285,0.5,yes
+"all orders, stored",24,0-32,FABO,5.5921,4.0,yes
+"all orders, used in the kernel",24,0-32,FABO,5.7734,1.6,yes
+"all orders, stored",32,0-32,"boys, function table",5.4413,13.7,yes
+"all orders, used in the kernel",32,0-32,"boys, function table",6.8818,1.0,yes
+"all orders, stored",32,0-32,"boys, uniform horner orders",27.9682,0.1,yes
+"all orders, used in the kernel",32,0-32,"boys, uniform horner orders",25.8120,0.1,yes
+"all orders, stored",32,0-32,"boys, narrow horner arguments reciprocal fast-exp",4.7789,1.4,yes
+"all orders, used in the kernel",32,0-32,"boys, narrow horner arguments reciprocal fast-exp",5.2932,1.7,yes
+"all orders, stored",32,0-32,"boys, function table, table for large x",5.9337,2.1,yes
+"all orders, used in the kernel",32,0-32,"boys, function table, table for large x",6.9052,0.8,yes
+"all orders, stored",32,0-32,"boys, function table, fine grid",5.8001,4.7,yes
+"all orders, used in the kernel",32,0-32,"boys, function table, fine grid",6.8728,0.3,yes
+"all orders, stored",32,0-32,"boys, function table, fine grid, table for large x",5.8414,5.2,yes
+"all orders, used in the kernel",32,0-32,"boys, function table, fine grid, table for large x",6.8642,1.2,yes
+"all orders, stored",0,32-106,"boys, function table",0.6279,0.3,yes
+"all orders, used in the kernel",0,32-106,"boys, function table",0.6281,1.3,yes
+"all orders, stored",0,32-106,"boys, uniform horner orders",0.6282,0.6,yes
+"all orders, used in the kernel",0,32-106,"boys, uniform horner orders",0.6356,0.5,yes
+"all orders, stored",0,32-106,"boys, narrow horner arguments reciprocal fast-exp",0.6367,0.6,yes
+"all orders, used in the kernel",0,32-106,"boys, narrow horner arguments reciprocal fast-exp",0.6311,1.1,yes
+"all orders, stored",0,32-106,"boys, function table, table for large x",0.6339,0.1,yes
+"all orders, used in the kernel",0,32-106,"boys, function table, table for large x",0.6366,0.5,yes
+"all orders, stored",0,32-106,"boys, function table, fine grid",0.6198,3.6,yes
+"all orders, used in the kernel",0,32-106,"boys, function table, fine grid",0.6621,0.2,yes
+"all orders, stored",0,32-106,"boys, function table, fine grid, table for large x",0.3754,19.0,yes
+"all orders, used in the kernel",0,32-106,"boys, function table, fine grid, table for large x",0.4466,0.6,yes
+"all orders, stored",0,32-106,FABO,0.4649,0.3,yes
+"all orders, used in the kernel",0,32-106,FABO,0.4682,0.1,yes
+"all orders, stored",0,32-106,Vikhamar-Sandberg,0.5422,0.5,yes
+"all orders, used in the kernel",0,32-106,Vikhamar-Sandberg,0.5534,0.3,yes
+"all orders, stored",2,32-106,"boys, function table",0.8890,6.9,yes
+"all orders, used in the kernel",2,32-106,"boys, function table",0.9822,1.7,yes
+"all orders, stored",2,32-106,"boys, uniform horner orders",0.9519,4.2,yes
+"all orders, used in the kernel",2,32-106,"boys, uniform horner orders",1.0121,2.6,yes
+"all orders, stored",2,32-106,"boys, narrow horner arguments reciprocal fast-exp",0.9486,4.4,yes
+"all orders, used in the kernel",2,32-106,"boys, narrow horner arguments reciprocal fast-exp",1.0217,1.1,yes
+"all orders, stored",2,32-106,"boys, function table, table for large x",0.9081,2.2,yes
+"all orders, used in the kernel",2,32-106,"boys, function table, table for large x",0.9537,1.9,yes
+"all orders, stored",2,32-106,"boys, function table, fine grid",1.0223,0.4,yes
+"all orders, used in the kernel",2,32-106,"boys, function table, fine grid",1.1176,0.9,yes
+"all orders, stored",2,32-106,"boys, function table, fine grid, table for large x",0.5670,22.6,yes
+"all orders, used in the kernel",2,32-106,"boys, function table, fine grid, table for large x",0.6792,0.5,yes
+"all orders, stored",2,32-106,FABO,0.7569,8.0,yes
+"all orders, used in the kernel",2,32-106,FABO,0.7499,0.6,yes
+"all orders, stored",2,32-106,Vikhamar-Sandberg,1.0417,2.3,yes
+"all orders, used in the kernel",2,32-106,Vikhamar-Sandberg,1.1378,0.8,yes
+"all orders, stored",4,32-106,"boys, function table",1.2207,6.9,yes
+"all orders, used in the kernel",4,32-106,"boys, function table",1.3610,0.5,yes
+"all orders, stored",4,32-106,"boys, uniform horner orders",1.2654,6.2,yes
+"all orders, used in the kernel",4,32-106,"boys, uniform horner orders",1.3839,1.8,yes
+"all orders, stored",4,32-106,"boys, narrow horner arguments reciprocal fast-exp",1.2744,4.9,yes
+"all orders, used in the kernel",4,32-106,"boys, narrow horner arguments reciprocal fast-exp",1.3677,1.9,yes
+"all orders, stored",4,32-106,"boys, function table, table for large x",1.1889,8.6,yes
+"all orders, used in the kernel",4,32-106,"boys, function table, table for large x",1.3103,2.7,yes
+"all orders, stored",4,32-106,"boys, function table, fine grid",1.3374,0.4,yes
+"all orders, used in the kernel",4,32-106,"boys, function table, fine grid",1.4947,0.7,yes
+"all orders, stored",4,32-106,"boys, function table, fine grid, table for large x",0.7712,30.0,yes
+"all orders, used in the kernel",4,32-106,"boys, function table, fine grid, table for large x",0.9492,1.8,yes
+"all orders, stored",4,32-106,FABO,1.0116,16.5,yes
+"all orders, used in the kernel",4,32-106,FABO,1.1682,1.2,yes
+"all orders, stored",4,32-106,Vikhamar-Sandberg,1.5224,1.5,yes
+"all orders, used in the kernel",4,32-106,Vikhamar-Sandberg,1.6700,0.5,yes
+"all orders, stored",8,32-106,"boys, function table",1.8051,11.2,yes
+"all orders, used in the kernel",8,32-106,"boys, function table",2.0654,2.1,yes
+"all orders, stored",8,32-106,"boys, uniform horner orders",1.8893,7.2,yes
+"all orders, used in the kernel",8,32-106,"boys, uniform horner orders",2.1175,0.1,yes
+"all orders, stored",8,32-106,"boys, narrow horner arguments reciprocal fast-exp",1.8596,9.9,yes
+"all orders, used in the kernel",8,32-106,"boys, narrow horner arguments reciprocal fast-exp",2.0905,2.1,yes
+"all orders, stored",8,32-106,"boys, function table, table for large x",1.8123,8.0,yes
+"all orders, used in the kernel",8,32-106,"boys, function table, table for large x",2.0277,2.6,yes
+"all orders, stored",8,32-106,"boys, function table, fine grid",2.0026,1.0,yes
+"all orders, used in the kernel",8,32-106,"boys, function table, fine grid",2.2477,1.1,yes
+"all orders, stored",8,32-106,"boys, function table, fine grid, table for large x",1.2322,26.8,yes
+"all orders, used in the kernel",8,32-106,"boys, function table, fine grid, table for large x",1.4696,1.6,yes
+"all orders, stored",8,32-106,FABO,1.7544,15.2,yes
+"all orders, used in the kernel",8,32-106,FABO,1.9451,0.9,yes
+"all orders, stored",8,32-106,Vikhamar-Sandberg,2.5084,0.1,yes
+"all orders, used in the kernel",8,32-106,Vikhamar-Sandberg,2.7592,0.2,yes
+"all orders, stored",16,32-106,"boys, function table",3.0054,15.2,yes
+"all orders, used in the kernel",16,32-106,"boys, function table",3.8068,2.7,yes
+"all orders, stored",16,32-106,"boys, uniform horner orders",3.4248,2.2,yes
+"all orders, used in the kernel",16,32-106,"boys, uniform horner orders",3.8666,1.9,yes
+"all orders, stored",16,32-106,"boys, narrow horner arguments reciprocal fast-exp",3.3740,4.4,yes
+"all orders, used in the kernel",16,32-106,"boys, narrow horner arguments reciprocal fast-exp",3.7661,4.3,yes
+"all orders, stored",16,32-106,"boys, function table, table for large x",3.4177,4.2,yes
+"all orders, used in the kernel",16,32-106,"boys, function table, table for large x",3.4499,2.0,yes
+"all orders, stored",16,32-106,"boys, function table, fine grid",3.0442,13.1,yes
+"all orders, used in the kernel",16,32-106,"boys, function table, fine grid",3.8661,0.7,yes
+"all orders, stored",16,32-106,"boys, function table, fine grid, table for large x",3.4187,0.9,yes
+"all orders, used in the kernel",16,32-106,"boys, function table, fine grid, table for large x",3.7903,2.8,yes
+"all orders, stored",16,32-106,FABO,3.7095,4.1,yes
+"all orders, used in the kernel",16,32-106,FABO,3.7354,2.6,yes
+"all orders, stored",24,32-106,"boys, function table",4.2569,18.3,yes
+"all orders, used in the kernel",24,32-106,"boys, function table",5.4679,1.4,yes
+"all orders, stored",24,32-106,"boys, uniform horner orders",4.7449,6.1,yes
+"all orders, used in the kernel",24,32-106,"boys, uniform horner orders",5.4901,3.1,yes
+"all orders, stored",24,32-106,"boys, narrow horner arguments reciprocal fast-exp",4.8834,3.3,yes
+"all orders, used in the kernel",24,32-106,"boys, narrow horner arguments reciprocal fast-exp",5.4414,3.2,yes
+"all orders, stored",24,32-106,"boys, function table, table for large x",4.8144,5.9,yes
+"all orders, used in the kernel",24,32-106,"boys, function table, table for large x",4.8920,1.3,yes
+"all orders, stored",24,32-106,"boys, function table, fine grid",4.2458,17.0,yes
+"all orders, used in the kernel",24,32-106,"boys, function table, fine grid",5.4960,1.3,yes
+"all orders, stored",24,32-106,"boys, function table, fine grid, table for large x",4.6981,7.6,yes
+"all orders, used in the kernel",24,32-106,"boys, function table, fine grid, table for large x",5.4463,3.5,yes
+"all orders, stored",24,32-106,FABO,5.6458,3.1,yes
+"all orders, used in the kernel",24,32-106,FABO,5.7852,1.1,yes
+"all orders, stored",32,32-106,"boys, function table",5.4291,20.6,yes
+"all orders, used in the kernel",32,32-106,"boys, function table",7.2104,2.0,yes
+"all orders, stored",32,32-106,"boys, uniform horner orders",6.2596,5.3,yes
+"all orders, used in the kernel",32,32-106,"boys, uniform horner orders",6.9354,6.1,yes
+"all orders, stored",32,32-106,"boys, narrow horner arguments reciprocal fast-exp",6.2117,6.2,yes
+"all orders, used in the kernel",32,32-106,"boys, narrow horner arguments reciprocal fast-exp",7.2875,1.4,yes
+"all orders, stored",32,32-106,"boys, function table, table for large x",5.9948,9.6,yes
+"all orders, used in the kernel",32,32-106,"boys, function table, table for large x",7.1787,2.5,yes
+"all orders, stored",32,32-106,"boys, function table, fine grid",6.1897,5.4,yes
+"all orders, used in the kernel",32,32-106,"boys, function table, fine grid",7.2079,2.2,yes
+"all orders, stored",32,32-106,"boys, function table, fine grid, table for large x",6.2022,7.3,yes
+"all orders, used in the kernel",32,32-106,"boys, function table, fine grid, table for large x",7.0614,4.3,yes
+"all orders, stored",0,106-1000,"boys, function table",0.3060,0.2,yes
+"all orders, used in the kernel",0,106-1000,"boys, function table",0.3322,0.3,yes
+"all orders, stored",0,106-1000,"boys, uniform horner orders",0.3331,1.8,yes
+"all orders, used in the kernel",0,106-1000,"boys, uniform horner orders",0.3589,0.5,yes
+"all orders, stored",0,106-1000,"boys, narrow horner arguments reciprocal fast-exp",0.3324,0.6,yes
+"all orders, used in the kernel",0,106-1000,"boys, narrow horner arguments reciprocal fast-exp",0.3624,0.2,yes
+"all orders, stored",0,106-1000,"boys, function table, table for large x",0.7375,0.2,yes
+"all orders, used in the kernel",0,106-1000,"boys, function table, table for large x",0.7316,0.6,yes
+"all orders, stored",0,106-1000,"boys, function table, fine grid",0.2979,0.9,yes
+"all orders, used in the kernel",0,106-1000,"boys, function table, fine grid",0.3310,0.9,yes
+"all orders, stored",0,106-1000,"boys, function table, fine grid, table for large x",0.3738,21.4,yes
+"all orders, used in the kernel",0,106-1000,"boys, function table, fine grid, table for large x",0.4470,1.6,yes
+"all orders, stored",0,106-1000,FABO,0.4785,0.8,yes
+"all orders, used in the kernel",0,106-1000,FABO,0.4806,0.8,yes
+"all orders, stored",0,106-1000,Vikhamar-Sandberg,0.5257,0.9,yes
+"all orders, used in the kernel",0,106-1000,Vikhamar-Sandberg,0.5662,0.2,yes
+"all orders, stored",2,106-1000,"boys, function table",0.4904,3.5,yes
+"all orders, used in the kernel",2,106-1000,"boys, function table",0.5651,1.2,yes
+"all orders, stored",2,106-1000,"boys, uniform horner orders",0.5050,3.9,yes
+"all orders, used in the kernel",2,106-1000,"boys, uniform horner orders",0.5969,2.4,yes
+"all orders, stored",2,106-1000,"boys, narrow horner arguments reciprocal fast-exp",0.5114,3.6,yes
+"all orders, used in the kernel",2,106-1000,"boys, narrow horner arguments reciprocal fast-exp",0.5941,1.7,yes
+"all orders, stored",2,106-1000,"boys, function table, table for large x",1.0011,2.0,yes
+"all orders, used in the kernel",2,106-1000,"boys, function table, table for large x",0.9687,1.9,yes
+"all orders, stored",2,106-1000,"boys, function table, fine grid",0.4848,3.1,yes
+"all orders, used in the kernel",2,106-1000,"boys, function table, fine grid",0.5697,1.5,yes
+"all orders, stored",2,106-1000,"boys, function table, fine grid, table for large x",0.5865,23.5,yes
+"all orders, used in the kernel",2,106-1000,"boys, function table, fine grid, table for large x",0.6876,0.5,yes
+"all orders, stored",2,106-1000,FABO,0.7806,5.3,yes
+"all orders, used in the kernel",2,106-1000,FABO,0.7469,0.5,yes
+"all orders, stored",2,106-1000,Vikhamar-Sandberg,1.0502,1.2,yes
+"all orders, used in the kernel",2,106-1000,Vikhamar-Sandberg,1.1333,1.5,yes
+"all orders, stored",4,106-1000,"boys, function table",0.6014,13.6,yes
+"all orders, used in the kernel",4,106-1000,"boys, function table",0.7446,1.5,yes
+"all orders, stored",4,106-1000,"boys, uniform horner orders",0.6453,9.9,yes
+"all orders, used in the kernel",4,106-1000,"boys, uniform horner orders",0.7756,0.3,yes
+"all orders, stored",4,106-1000,"boys, narrow horner arguments reciprocal fast-exp",0.6434,10.6,yes
+"all orders, used in the kernel",4,106-1000,"boys, narrow horner arguments reciprocal fast-exp",0.8084,0.0,yes
+"all orders, stored",4,106-1000,"boys, function table, table for large x",1.1971,10.6,yes
+"all orders, used in the kernel",4,106-1000,"boys, function table, table for large x",1.2996,1.3,yes
+"all orders, stored",4,106-1000,"boys, function table, fine grid",0.5981,13.7,yes
+"all orders, used in the kernel",4,106-1000,"boys, function table, fine grid",0.7441,1.2,yes
+"all orders, stored",4,106-1000,"boys, function table, fine grid, table for large x",0.7638,34.9,yes
+"all orders, used in the kernel",4,106-1000,"boys, function table, fine grid, table for large x",0.9465,1.1,yes
+"all orders, stored",4,106-1000,FABO,1.0430,16.7,yes
+"all orders, used in the kernel",4,106-1000,FABO,1.1568,1.5,yes
+"all orders, stored",4,106-1000,Vikhamar-Sandberg,1.5450,0.3,yes
+"all orders, used in the kernel",4,106-1000,Vikhamar-Sandberg,1.6842,0.9,yes
+"all orders, stored",8,106-1000,"boys, function table",0.8778,16.2,yes
+"all orders, used in the kernel",8,106-1000,"boys, function table",1.1076,1.3,yes
+"all orders, stored",8,106-1000,"boys, uniform horner orders",0.8732,19.0,yes
+"all orders, used in the kernel",8,106-1000,"boys, uniform horner orders",1.1404,2.7,yes
+"all orders, stored",8,106-1000,"boys, narrow horner arguments reciprocal fast-exp",0.8701,20.0,yes
+"all orders, used in the kernel",8,106-1000,"boys, narrow horner arguments reciprocal fast-exp",1.1490,2.0,yes
+"all orders, stored",8,106-1000,"boys, function table, table for large x",1.7979,12.6,yes
+"all orders, used in the kernel",8,106-1000,"boys, function table, table for large x",2.0442,1.4,yes
+"all orders, stored",8,106-1000,"boys, function table, fine grid",0.8724,15.9,yes
+"all orders, used in the kernel",8,106-1000,"boys, function table, fine grid",1.1248,1.3,yes
+"all orders, stored",8,106-1000,"boys, function table, fine grid, table for large x",1.2209,29.0,yes
+"all orders, used in the kernel",8,106-1000,"boys, function table, fine grid, table for large x",1.4647,2.4,yes
+"all orders, stored",8,106-1000,FABO,1.8353,11.2,yes
+"all orders, used in the kernel",8,106-1000,FABO,1.9419,1.9,yes
+"all orders, stored",8,106-1000,Vikhamar-Sandberg,2.5073,0.0,yes
+"all orders, used in the kernel",8,106-1000,Vikhamar-Sandberg,2.7547,1.2,yes
+"all orders, stored",16,106-1000,"boys, function table",1.5783,8.2,yes
+"all orders, used in the kernel",16,106-1000,"boys, function table",2.0823,0.4,yes
+"all orders, stored",16,106-1000,"boys, uniform horner orders",1.5534,11.7,yes
+"all orders, used in the kernel",16,106-1000,"boys, uniform horner orders",2.1114,1.0,yes
+"all orders, stored",16,106-1000,"boys, narrow horner arguments reciprocal fast-exp",1.5311,12.7,yes
+"all orders, used in the kernel",16,106-1000,"boys, narrow horner arguments reciprocal fast-exp",2.0782,2.7,yes
+"all orders, stored",16,106-1000,"boys, function table, table for large x",3.4609,3.6,yes
+"all orders, used in the kernel",16,106-1000,"boys, function table, table for large x",3.5045,1.4,yes
+"all orders, stored",16,106-1000,"boys, function table, fine grid",1.6255,5.5,yes
+"all orders, used in the kernel",16,106-1000,"boys, function table, fine grid",2.1206,0.7,yes
+"all orders, stored",16,106-1000,"boys, function table, fine grid, table for large x",1.5662,9.0,yes
+"all orders, used in the kernel",16,106-1000,"boys, function table, fine grid, table for large x",2.0742,1.6,yes
+"all orders, stored",16,106-1000,FABO,3.7170,6.3,yes
+"all orders, used in the kernel",16,106-1000,FABO,3.7526,1.7,yes
+"all orders, stored",24,106-1000,"boys, function table",2.1986,9.8,yes
+"all orders, used in the kernel",24,106-1000,"boys, function table",2.9626,0.1,yes
+"all orders, stored",24,106-1000,"boys, uniform horner orders",2.2440,7.9,yes
+"all orders, used in the kernel",24,106-1000,"boys, uniform horner orders",2.9386,2.7,yes
+"all orders, stored",24,106-1000,"boys, narrow horner arguments reciprocal fast-exp",2.2333,9.3,yes
+"all orders, used in the kernel",24,106-1000,"boys, narrow horner arguments reciprocal fast-exp",3.0042,0.2,yes
+"all orders, stored",24,106-1000,"boys, function table, table for large x",4.9215,5.3,yes
+"all orders, used in the kernel",24,106-1000,"boys, function table, table for large x",4.9088,1.0,yes
+"all orders, stored",24,106-1000,"boys, function table, fine grid",2.2157,9.9,yes
+"all orders, used in the kernel",24,106-1000,"boys, function table, fine grid",2.9832,0.9,yes
+"all orders, stored",24,106-1000,"boys, function table, fine grid, table for large x",2.2448,8.4,yes
+"all orders, used in the kernel",24,106-1000,"boys, function table, fine grid, table for large x",2.9338,2.6,yes
+"all orders, stored",24,106-1000,FABO,5.8655,0.7,yes
+"all orders, used in the kernel",24,106-1000,FABO,5.8156,1.4,yes
+"all orders, stored",32,106-1000,"boys, function table",2.8518,9.1,yes
+"all orders, used in the kernel",32,106-1000,"boys, function table",3.5686,9.3,yes
+"all orders, stored",32,106-1000,"boys, uniform horner orders",2.9160,6.5,yes
+"all orders, used in the kernel",32,106-1000,"boys, uniform horner orders",3.8222,3.0,yes
+"all orders, stored",32,106-1000,"boys, narrow horner arguments reciprocal fast-exp",2.9028,5.5,yes
+"all orders, used in the kernel",32,106-1000,"boys, narrow horner arguments reciprocal fast-exp",3.7913,3.0,yes
+"all orders, stored",32,106-1000,"boys, function table, table for large x",2.8489,9.4,yes
+"all orders, used in the kernel",32,106-1000,"boys, function table, table for large x",3.7402,4.5,yes
+"all orders, stored",32,106-1000,"boys, function table, fine grid",2.9252,6.6,yes
+"all orders, used in the kernel",32,106-1000,"boys, function table, fine grid",3.7738,4.0,yes
+"all orders, stored",32,106-1000,"boys, function table, fine grid, table for large x",2.8539,10.9,yes
+"all orders, used in the kernel",32,106-1000,"boys, function table, fine grid, table for large x",3.6540,3.8,yes

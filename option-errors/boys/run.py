@@ -5,7 +5,7 @@ import analyse, group
 exe, out = sys.argv[1:3]
 mp.mp.dps = 40
 rng = np.random.default_rng(3)
-x = np.sort(np.float32(rng.uniform(0.01, 31, 1500)).astype(float)); x.tofile("/tmp/oe-bx.bin")
+x = np.sort(np.float32(np.r_[rng.uniform(0.01, 32, 1500), rng.uniform(32, 200, 1500)]).astype(float)); x.tofile("/tmp/oe-bx.bin")
 def ladder(v):
     v = mp.mpf(float(v)); e = mp.exp(-v)
     s = t = mp.mpf(1) / 65; j = 0
@@ -16,18 +16,19 @@ def ladder(v):
 R = [ladder(v) for v in x]
 hi = np.array([[float(f) for f in r] for r in R]); lo = np.array([[float(f - mp.mpf(float(f))) for f in r] for r in R])
 subprocess.run([exe, "/tmp/oe-bx.bin", "/tmp/oe-b64.bin", "/tmp/oe-b32.bin"], check=True)
-lev = (2, 2, 2, 3, 3, 2)
+lev = (3, 2, 2, 3, 3, 2, 2)
 S = list(itertools.product(*map(range, lev)))
-D = np.fromfile("/tmp/oe-b64.bin").reshape(144, len(x), 33); F = np.fromfile("/tmp/oe-b32.bin", np.float32).reshape(144, len(x), 33).astype(float)
-OPT = ["fit family", "summation", "packing", "partition", "division", "exponential"]; res = {}
+D = np.fromfile("/tmp/oe-b64.bin").reshape(432, 33, len(x)).swapaxes(1, 2); F = np.fromfile("/tmp/oe-b32.bin", np.float32).reshape(432, 33, len(x)).swapaxes(1, 2).astype(float)
+OPT = ["route", "summation", "packing", "partition", "division", "exponential", "digits"]; res = {}
 for lane, Y in (("double", D), ("single", F)):
-    err = {s: (((Y[i] - hi) - lo) / hi[:, :1]) for i, s in enumerate(S)}
-    for name, m in (("x < 11.9", x < 11.899848152108484), ("11.9 <= x < 31", x >= 11.899848152108484)):
+    # relative to F_n(x), where it is a normal number of the precision
+    err = {s: np.where(hi >= np.finfo(np.float64 if lane == "double" else np.float32).tiny, ((Y[i] - hi) - lo) / hi, 0) for i, s in enumerate(S)}
+    for name, m in (("x < 32", x < 32), ("32 <= x < 200", x >= 32)):
         cut = {q: e[m].ravel() for q, e in err.items()}
-        s = analyse.summary(cut, lev, 1.1e-14 if lane == "double" else 6e-6); s["one group"] = group.scan(cut, lev); s["errors"] = {"".join(map(str, q)): analyse.norm(e) for q, e in cut.items()}; res[lane + ", " + name] = s; analyse.show(lane + " " + name, s)
+        s = analyse.summary(cut, lev, 2.3e-16 if lane == "double" else 1.2e-7); s["one group"] = group.scan(cut, lev); s["errors"] = {"".join(map(str, q)): analyse.norm(e) for q, e in cut.items()}; res[lane + ", " + name] = s; analyse.show(lane + " " + name, s)
         print("    alone", ["%.1e" % v for v in s["alone"]["figures"].values()]); print("    all  ", ["%.1e" % v for v in s["all"]["figures"].values()])
-        # fit family and partition treated as one option: joint effects over all settings of the others
-        e2, l2 = group.grouped(cut, lev, [(0, 3), (1,), (2,), (4,), (5,)])
+        # route and partition treated as one option: joint effects over all settings of the others
+        e2, l2 = group.grouped(cut, lev, [(0, 3), (1,), (2,), (4,), (5,), (6,)])
         G, _ = analyse.effects(e2, l2)
         s["joint"] = {str(f): v for f, v in analyse.measured(G, analyse.every(l2)).items()}
         s["joint alone"] = {str(f): v for f, v in analyse.measured(G, analyse.base(l2)).items()}

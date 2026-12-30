@@ -1,0 +1,2 @@
+name, driver_version, clocks.current.sm [MHz], clocks.max.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W]
+Quadro T1000, 596.86, 1455 MHz, 1455 MHz, 3500 MHz, 50, 14.09 W

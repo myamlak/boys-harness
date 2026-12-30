@@ -287,12 +287,13 @@ int main(int c, char **v) {
     }
     std::mt19937_64 g(seed), sign(seed + 1000);
     Factors factors;
-    const int W = 7, L = 2 * l + derivatives;
+    const int W = 8, L = 2 * l + derivatives;
     const char *nm[W] = {"libcint",
                          "libint2",
+                         "boys-function-table",
                          "boys-recurrence",
                          "boys-separate-fits",
-                         "boys-no-exponential",
+                         "no-exponential",
                          "exact-rounded",
                          "libcint-random-signs"};
     double ab[W] = {0}, re[W] = {0}, gm[W] = {0}, amplification = 0, logs = 0;
@@ -323,37 +324,28 @@ int main(int c, char **v) {
         std::vector<V> res;
         for (int k = -1; k < W + L + 1; k++) // -1: exact values, from W on: one order alone
         {
-            if ((k == 3 && xd >= kSeparateFitsEnd) || (k == 4 && xd <= kPublishedLimit)) {
+            if (k == 5 && xd <= kPublishedLimit) {
                 res.push_back(V());
                 continue;
             }
             double y[64];
-            if (k == 0 || k == 6) {
+            if (k == 0 || k == 7) {
                 Libcint(L, xd, y);
             }
             if (k == 1) {
                 Libint2(xd, y);
             }
-            if (k == 2) {
-                boys::BoysAllOrders(L, xd, y);
-            }
-            if (k == 3) {
-                SeparateFits(xd, y);
-            }
-            if (k == 4 && xd <= 31) {
-                WithoutExponential(L, xd, y);
-            }
-            if (k == 4 && xd > 31) {
-                boys::BoysAllOrdersWithFarRepresentation<boys::FarRepresentation::kAsymptoticRecurrence>(
-                    L, xd, y);
-            }
+            if (k == 2) FunctionTable(L, xd, y);
+            if (k == 3) Recurrence(L, xd, y);
+            if (k == 4) SeparateFits(L, xd, y);
+            if (k == 5) WithoutExponential(L, xd, y);
             Real G[33];
             for (int i = 0; i <= L; i++) {
-                if (k == 5) {
+                if (k == 6) {
                     y[i] = double(F[i]);
                 }
                 G[i] = Real(k < 0 ? F[i] : k >= W ? (i == k - W ? F[i] : 0) : Q(y[i]) - F[i]);
-                if (k == 6 && (sign() & 1)) {
+                if (k == 7 && (sign() & 1)) {
                     G[i] = -G[i];
                 }
             }

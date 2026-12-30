@@ -1,0 +1,1009 @@
+turn,calls,other_kib,order,method,ns_per_argument,change_percent,ns_of_other_data
+0,benzene,0,0,"boys, function table",0.7706,0.7,0
+0,benzene,0,0,"boys, uniform horner orders",1.1139,0.2,0
+0,benzene,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.6534,0.3,0
+0,benzene,0,0,"boys, function table, table for large x",0.5529,4.0,0
+0,benzene,0,0,"boys, function table, fine grid",0.6179,0.8,0
+0,benzene,0,0,"boys, function table, fine grid, table for large x",0.3738,30.4,0
+0,benzene,0,0,FABO,0.4549,1.5,0
+0,benzene,0,0,Vikhamar-Sandberg,1.4579,1.4,0
+0,benzene,0,1,"boys, function table",1.0511,0.3,0
+0,benzene,0,1,"boys, uniform horner orders",1.5072,0.5,0
+0,benzene,0,1,"boys, narrow horner arguments reciprocal fast-exp",1.9567,0.6,0
+0,benzene,0,1,"boys, function table, table for large x",0.7491,1.0,0
+0,benzene,0,1,"boys, function table, fine grid",0.8310,0.9,0
+0,benzene,0,1,"boys, function table, fine grid, table for large x",0.5206,23.9,0
+0,benzene,0,1,FABO,0.6103,1.0,0
+0,benzene,0,1,Vikhamar-Sandberg,2.8116,0.5,0
+0,benzene,0,2,"boys, function table",1.2543,0.0,0
+0,benzene,0,2,"boys, uniform horner orders",1.8846,0.1,0
+0,benzene,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.2468,0.3,0
+0,benzene,0,2,"boys, function table, table for large x",0.9541,1.1,0
+0,benzene,0,2,"boys, function table, fine grid",1.0243,0.4,0
+0,benzene,0,2,"boys, function table, fine grid, table for large x",0.6552,17.9,0
+0,benzene,0,2,FABO,0.7720,0.0,0
+0,benzene,0,2,Vikhamar-Sandberg,3.6383,1.1,0
+0,benzene,0,3,"boys, function table",1.4524,0.4,0
+0,benzene,0,3,"boys, uniform horner orders",2.2415,0.7,0
+0,benzene,0,3,"boys, narrow horner arguments reciprocal fast-exp",2.5154,0.1,0
+0,benzene,0,3,"boys, function table, table for large x",1.1289,1.0,0
+0,benzene,0,3,"boys, function table, fine grid",1.1728,0.9,0
+0,benzene,0,3,"boys, function table, fine grid, table for large x",0.7972,4.9,0
+0,benzene,0,3,FABO,0.9387,1.0,0
+0,benzene,0,3,Vikhamar-Sandberg,4.5054,0.0,0
+0,benzene,0,4,"boys, function table",1.5258,1.4,0
+0,benzene,0,4,"boys, uniform horner orders",2.4303,0.4,0
+0,benzene,0,4,"boys, narrow horner arguments reciprocal fast-exp",2.5774,0.9,0
+0,benzene,0,4,"boys, function table, table for large x",1.3245,0.0,0
+0,benzene,0,4,"boys, function table, fine grid",1.2626,0.6,0
+0,benzene,0,4,"boys, function table, fine grid, table for large x",0.9539,0.7,0
+0,benzene,0,4,FABO,1.1675,0.8,0
+0,benzene,0,4,Vikhamar-Sandberg,5.3060,0.1,0
+0,benzene,0,5,"boys, function table",1.7043,0.1,0
+0,benzene,0,5,"boys, uniform horner orders",2.6969,4.2,0
+0,benzene,0,5,"boys, narrow horner arguments reciprocal fast-exp",2.6061,0.5,0
+0,benzene,0,5,"boys, function table, table for large x",1.4928,0.4,0
+0,benzene,0,5,"boys, function table, fine grid",1.3924,0.8,0
+0,benzene,0,5,"boys, function table, fine grid, table for large x",1.0692,0.2,0
+0,benzene,0,5,FABO,1.3638,1.7,0
+0,benzene,0,5,Vikhamar-Sandberg,5.9685,0.2,0
+0,benzene,0,6,"boys, function table",1.7061,0.6,0
+0,benzene,0,6,"boys, uniform horner orders",3.0334,3.9,0
+0,benzene,0,6,"boys, narrow horner arguments reciprocal fast-exp",2.0592,0.6,0
+0,benzene,0,6,"boys, function table, table for large x",1.6727,0.3,0
+0,benzene,0,6,"boys, function table, fine grid",1.3299,1.6,0
+0,benzene,0,6,"boys, function table, fine grid, table for large x",1.2076,0.1,0
+0,benzene,0,6,FABO,1.5409,0.6,0
+0,benzene,0,6,Vikhamar-Sandberg,5.4672,0.6,0
+0,benzene,0,7,"boys, function table",1.8862,0.3,0
+0,benzene,0,7,"boys, uniform horner orders",3.0940,1.0,0
+0,benzene,0,7,"boys, narrow horner arguments reciprocal fast-exp",1.8679,0.3,0
+0,benzene,0,7,"boys, function table, table for large x",1.8506,0.3,0
+0,benzene,0,7,"boys, function table, fine grid",1.3526,0.1,0
+0,benzene,0,7,"boys, function table, fine grid, table for large x",1.3213,0.6,0
+0,benzene,0,7,FABO,1.7512,0.1,0
+0,benzene,0,7,Vikhamar-Sandberg,5.7515,0.5,0
+0,benzene,0,8,"boys, function table",2.0182,0.3,0
+0,benzene,0,8,"boys, uniform horner orders",2.1924,0.4,0
+0,benzene,0,8,"boys, narrow horner arguments reciprocal fast-exp",1.9593,1.2,0
+0,benzene,0,8,"boys, function table, table for large x",2.0136,1.3,0
+0,benzene,0,8,"boys, function table, fine grid",1.4629,0.6,0
+0,benzene,0,8,"boys, function table, fine grid, table for large x",1.4479,0.8,0
+0,benzene,0,8,FABO,1.9210,1.2,0
+0,benzene,0,8,Vikhamar-Sandberg,3.2970,0.2,0
+0,benzene,64,0,"boys, function table",0.7636,3.5,0.1425
+0,benzene,64,0,"boys, uniform horner orders",1.0759,1.4,0.1425
+0,benzene,64,0,"boys, narrow horner arguments reciprocal fast-exp",1.6165,0.6,0.1425
+0,benzene,64,0,"boys, function table, table for large x",0.6673,7.6,0.1425
+0,benzene,64,0,"boys, function table, fine grid",0.6306,1.1,0.1425
+0,benzene,64,0,"boys, function table, fine grid, table for large x",0.5293,20.7,0.1425
+0,benzene,64,0,FABO,0.6062,0.2,0.1425
+0,benzene,64,0,Vikhamar-Sandberg,1.4198,1.0,0.1425
+0,benzene,64,1,"boys, function table",1.0243,1.1,0.1425
+0,benzene,64,1,"boys, uniform horner orders",1.4972,0.4,0.1425
+0,benzene,64,1,"boys, narrow horner arguments reciprocal fast-exp",1.9332,0.3,0.1425
+0,benzene,64,1,"boys, function table, table for large x",0.7457,8.9,0.1425
+0,benzene,64,1,"boys, function table, fine grid",0.8558,2.7,0.1425
+0,benzene,64,1,"boys, function table, fine grid, table for large x",0.5996,27.7,0.1425
+0,benzene,64,1,FABO,0.7138,0.7,0.1425
+0,benzene,64,1,Vikhamar-Sandberg,2.7784,1.9,0.1425
+0,benzene,64,2,"boys, function table",1.2280,0.8,0.1425
+0,benzene,64,2,"boys, uniform horner orders",1.8469,0.4,0.1425
+0,benzene,64,2,"boys, narrow horner arguments reciprocal fast-exp",2.2154,0.1,0.1425
+0,benzene,64,2,"boys, function table, table for large x",0.9559,2.4,0.1425
+0,benzene,64,2,"boys, function table, fine grid",1.0023,0.9,0.1425
+0,benzene,64,2,"boys, function table, fine grid, table for large x",0.6744,27.1,0.1425
+0,benzene,64,2,FABO,0.9154,1.4,0.1425
+0,benzene,64,2,Vikhamar-Sandberg,3.6103,1.8,0.1425
+0,benzene,64,3,"boys, function table",1.4131,0.7,0.1425
+0,benzene,64,3,"boys, uniform horner orders",2.2232,0.0,0.1425
+0,benzene,64,3,"boys, narrow horner arguments reciprocal fast-exp",2.4690,0.4,0.1425
+0,benzene,64,3,"boys, function table, table for large x",1.1162,3.0,0.1425
+0,benzene,64,3,"boys, function table, fine grid",1.1495,0.5,0.1425
+0,benzene,64,3,"boys, function table, fine grid, table for large x",0.8035,16.2,0.1425
+0,benzene,64,3,FABO,1.0082,1.5,0.1425
+0,benzene,64,3,Vikhamar-Sandberg,4.4947,0.9,0.1425
+0,benzene,64,4,"boys, function table",1.5154,1.1,0.1425
+0,benzene,64,4,"boys, uniform horner orders",2.4366,3.1,0.1425
+0,benzene,64,4,"boys, narrow horner arguments reciprocal fast-exp",2.5642,1.1,0.1425
+0,benzene,64,4,"boys, function table, table for large x",1.3158,0.2,0.1425
+0,benzene,64,4,"boys, function table, fine grid",1.2421,1.3,0.1425
+0,benzene,64,4,"boys, function table, fine grid, table for large x",0.9507,4.4,0.1425
+0,benzene,64,4,FABO,1.1854,0.1,0.1425
+0,benzene,64,4,Vikhamar-Sandberg,5.2875,0.5,0.1425
+0,benzene,64,5,"boys, function table",1.6743,0.7,0.1425
+0,benzene,64,5,"boys, uniform horner orders",2.7933,6.1,0.1425
+0,benzene,64,5,"boys, narrow horner arguments reciprocal fast-exp",2.6061,0.1,0.1425
+0,benzene,64,5,"boys, function table, table for large x",1.4786,1.3,0.1425
+0,benzene,64,5,"boys, function table, fine grid",1.3712,0.2,0.1425
+0,benzene,64,5,"boys, function table, fine grid, table for large x",1.0799,4.3,0.1425
+0,benzene,64,5,FABO,1.3362,0.6,0.1425
+0,benzene,64,5,Vikhamar-Sandberg,5.9477,0.2,0.1425
+0,benzene,64,6,"boys, function table",1.6746,0.6,0.1425
+0,benzene,64,6,"boys, uniform horner orders",3.1486,3.0,0.1425
+0,benzene,64,6,"boys, narrow horner arguments reciprocal fast-exp",2.0070,1.2,0.1425
+0,benzene,64,6,"boys, function table, table for large x",1.6523,0.3,0.1425
+0,benzene,64,6,"boys, function table, fine grid",1.3307,0.6,0.1425
+0,benzene,64,6,"boys, function table, fine grid, table for large x",1.1913,1.3,0.1425
+0,benzene,64,6,FABO,1.5202,0.0,0.1425
+0,benzene,64,6,Vikhamar-Sandberg,5.4646,0.0,0.1425
+0,benzene,64,7,"boys, function table",1.8628,0.3,0.1425
+0,benzene,64,7,"boys, uniform horner orders",3.2650,0.2,0.1425
+0,benzene,64,7,"boys, narrow horner arguments reciprocal fast-exp",1.8282,0.5,0.1425
+0,benzene,64,7,"boys, function table, table for large x",1.8214,0.0,0.1425
+0,benzene,64,7,"boys, function table, fine grid",1.3257,0.0,0.1425
+0,benzene,64,7,"boys, function table, fine grid, table for large x",1.2916,1.7,0.1425
+0,benzene,64,7,FABO,1.7310,0.2,0.1425
+0,benzene,64,7,Vikhamar-Sandberg,5.7322,0.3,0.1425
+0,benzene,64,8,"boys, function table",2.0100,0.1,0.1425
+0,benzene,64,8,"boys, uniform horner orders",2.1753,0.0,0.1425
+0,benzene,64,8,"boys, narrow horner arguments reciprocal fast-exp",1.9519,0.3,0.1425
+0,benzene,64,8,"boys, function table, table for large x",1.9962,0.0,0.1425
+0,benzene,64,8,"boys, function table, fine grid",1.4367,0.5,0.1425
+0,benzene,64,8,"boys, function table, fine grid, table for large x",1.4176,0.4,0.1425
+0,benzene,64,8,FABO,1.9104,0.4,0.1425
+0,benzene,64,8,Vikhamar-Sandberg,3.2761,0.3,0.1425
+0,benzene,128,0,"boys, function table",0.6769,2.6,0.2225
+0,benzene,128,0,"boys, uniform horner orders",1.0154,0.6,0.2225
+0,benzene,128,0,"boys, narrow horner arguments reciprocal fast-exp",1.5503,1.1,0.2225
+0,benzene,128,0,"boys, function table, table for large x",0.6135,6.9,0.2225
+0,benzene,128,0,"boys, function table, fine grid",0.5788,1.0,0.2225
+0,benzene,128,0,"boys, function table, fine grid, table for large x",0.5275,14.9,0.2225
+0,benzene,128,0,FABO,0.5646,0.4,0.2225
+0,benzene,128,0,Vikhamar-Sandberg,1.3275,1.3,0.2225
+0,benzene,128,1,"boys, function table",0.9405,1.1,0.2225
+0,benzene,128,1,"boys, uniform horner orders",1.4136,0.2,0.2225
+0,benzene,128,1,"boys, narrow horner arguments reciprocal fast-exp",1.8546,0.2,0.2225
+0,benzene,128,1,"boys, function table, table for large x",0.7048,7.9,0.2225
+0,benzene,128,1,"boys, function table, fine grid",0.8214,0.2,0.2225
+0,benzene,128,1,"boys, function table, fine grid, table for large x",0.5839,22.7,0.2225
+0,benzene,128,1,FABO,0.6552,1.4,0.2225
+0,benzene,128,1,Vikhamar-Sandberg,2.7245,0.6,0.2225
+0,benzene,128,2,"boys, function table",1.1437,0.6,0.2225
+0,benzene,128,2,"boys, uniform horner orders",1.7800,0.4,0.2225
+0,benzene,128,2,"boys, narrow horner arguments reciprocal fast-exp",2.1134,0.9,0.2225
+0,benzene,128,2,"boys, function table, table for large x",0.8806,4.5,0.2225
+0,benzene,128,2,"boys, function table, fine grid",0.9609,0.0,0.2225
+0,benzene,128,2,"boys, function table, fine grid, table for large x",0.6532,26.1,0.2225
+0,benzene,128,2,FABO,0.8840,0.3,0.2225
+0,benzene,128,2,Vikhamar-Sandberg,3.5655,0.9,0.2225
+0,benzene,128,3,"boys, function table",1.3227,1.8,0.2225
+0,benzene,128,3,"boys, uniform horner orders",2.1413,0.3,0.2225
+0,benzene,128,3,"boys, narrow horner arguments reciprocal fast-exp",2.3845,0.6,0.2225
+0,benzene,128,3,"boys, function table, table for large x",1.0295,4.1,0.2225
+0,benzene,128,3,"boys, function table, fine grid",1.0791,0.2,0.2225
+0,benzene,128,3,"boys, function table, fine grid, table for large x",0.6770,25.6,0.2225
+0,benzene,128,3,FABO,1.0059,0.2,0.2225
+0,benzene,128,3,Vikhamar-Sandberg,4.3764,2.2,0.2225
+0,benzene,128,4,"boys, function table",1.4434,0.0,0.2225
+0,benzene,128,4,"boys, uniform horner orders",2.3676,3.7,0.2225
+0,benzene,128,4,"boys, narrow horner arguments reciprocal fast-exp",2.4803,0.1,0.2225
+0,benzene,128,4,"boys, function table, table for large x",1.2312,0.3,0.2225
+0,benzene,128,4,"boys, function table, fine grid",1.1549,1.6,0.2225
+0,benzene,128,4,"boys, function table, fine grid, table for large x",0.8515,7.0,0.2225
+0,benzene,128,4,FABO,1.1277,0.2,0.2225
+0,benzene,128,4,Vikhamar-Sandberg,5.2244,0.1,0.2225
+0,benzene,128,5,"boys, function table",1.5972,1.7,0.2225
+0,benzene,128,5,"boys, uniform horner orders",2.7521,6.6,0.2225
+0,benzene,128,5,"boys, narrow horner arguments reciprocal fast-exp",2.5011,0.9,0.2225
+0,benzene,128,5,"boys, function table, table for large x",1.3962,0.2,0.2225
+0,benzene,128,5,"boys, function table, fine grid",1.3028,0.9,0.2225
+0,benzene,128,5,"boys, function table, fine grid, table for large x",1.0128,3.1,0.2225
+0,benzene,128,5,FABO,1.2779,0.7,0.2225
+0,benzene,128,5,Vikhamar-Sandberg,5.8637,0.2,0.2225
+0,benzene,128,6,"boys, function table",1.5976,0.2,0.2225
+0,benzene,128,6,"boys, uniform horner orders",3.0861,3.0,0.2225
+0,benzene,128,6,"boys, narrow horner arguments reciprocal fast-exp",1.9351,1.4,0.2225
+0,benzene,128,6,"boys, function table, table for large x",1.5630,0.5,0.2225
+0,benzene,128,6,"boys, function table, fine grid",1.2348,0.7,0.2225
+0,benzene,128,6,"boys, function table, fine grid, table for large x",1.0959,1.2,0.2225
+0,benzene,128,6,FABO,1.4398,0.2,0.2225
+0,benzene,128,6,Vikhamar-Sandberg,5.3939,0.1,0.2225
+0,benzene,128,7,"boys, function table",1.7756,0.1,0.2225
+0,benzene,128,7,"boys, uniform horner orders",3.1721,0.0,0.2225
+0,benzene,128,7,"boys, narrow horner arguments reciprocal fast-exp",1.7661,0.0,0.2225
+0,benzene,128,7,"boys, function table, table for large x",1.7398,0.1,0.2225
+0,benzene,128,7,"boys, function table, fine grid",1.2310,0.5,0.2225
+0,benzene,128,7,"boys, function table, fine grid, table for large x",1.2176,0.2,0.2225
+0,benzene,128,7,FABO,1.6318,0.8,0.2225
+0,benzene,128,7,Vikhamar-Sandberg,5.6782,0.0,0.2225
+0,benzene,128,8,"boys, function table",1.9338,0.5,0.2225
+0,benzene,128,8,"boys, uniform horner orders",2.0876,0.2,0.2225
+0,benzene,128,8,"boys, narrow horner arguments reciprocal fast-exp",1.8811,1.0,0.2225
+0,benzene,128,8,"boys, function table, table for large x",1.9133,0.2,0.2225
+0,benzene,128,8,"boys, function table, fine grid",1.3660,0.4,0.2225
+0,benzene,128,8,"boys, function table, fine grid, table for large x",1.3323,0.1,0.2225
+0,benzene,128,8,FABO,1.8239,0.2,0.2225
+0,benzene,128,8,Vikhamar-Sandberg,3.1900,0.1,0.2225
+0,benzene,256,0,"boys, function table",0.6785,0.6,0.2615
+0,benzene,256,0,"boys, uniform horner orders",0.9994,0.4,0.2615
+0,benzene,256,0,"boys, narrow horner arguments reciprocal fast-exp",1.5138,2.0,0.2615
+0,benzene,256,0,"boys, function table, table for large x",0.5680,9.0,0.2615
+0,benzene,256,0,"boys, function table, fine grid",0.5700,1.2,0.2615
+0,benzene,256,0,"boys, function table, fine grid, table for large x",0.5415,12.5,0.2615
+0,benzene,256,0,FABO,0.5260,2.5,0.2615
+0,benzene,256,0,Vikhamar-Sandberg,1.2859,1.3,0.2615
+0,benzene,256,1,"boys, function table",0.9091,0.1,0.2615
+0,benzene,256,1,"boys, uniform horner orders",1.3786,0.2,0.2615
+0,benzene,256,1,"boys, narrow horner arguments reciprocal fast-exp",1.8187,0.4,0.2615
+0,benzene,256,1,"boys, function table, table for large x",0.7004,5.4,0.2615
+0,benzene,256,1,"boys, function table, fine grid",0.7873,3.4,0.2615
+0,benzene,256,1,"boys, function table, fine grid, table for large x",0.5970,20.9,0.2615
+0,benzene,256,1,FABO,0.6523,1.1,0.2615
+0,benzene,256,1,Vikhamar-Sandberg,2.6609,1.0,0.2615
+0,benzene,256,2,"boys, function table",1.1197,0.2,0.2615
+0,benzene,256,2,"boys, uniform horner orders",1.7613,0.1,0.2615
+0,benzene,256,2,"boys, narrow horner arguments reciprocal fast-exp",2.0895,0.5,0.2615
+0,benzene,256,2,"boys, function table, table for large x",0.8139,8.4,0.2615
+0,benzene,256,2,"boys, function table, fine grid",0.9564,0.6,0.2615
+0,benzene,256,2,"boys, function table, fine grid, table for large x",0.7288,17.7,0.2615
+0,benzene,256,2,FABO,0.8896,0.3,0.2615
+0,benzene,256,2,Vikhamar-Sandberg,3.5082,0.7,0.2615
+0,benzene,256,3,"boys, function table",1.2965,0.2,0.2615
+0,benzene,256,3,"boys, uniform horner orders",2.1096,0.1,0.2615
+0,benzene,256,3,"boys, narrow horner arguments reciprocal fast-exp",2.3590,1.1,0.2615
+0,benzene,256,3,"boys, function table, table for large x",1.0177,1.3,0.2615
+0,benzene,256,3,"boys, function table, fine grid",1.0720,1.3,0.2615
+0,benzene,256,3,"boys, function table, fine grid, table for large x",0.7389,20.8,0.2615
+0,benzene,256,3,FABO,1.0692,0.5,0.2615
+0,benzene,256,3,Vikhamar-Sandberg,4.3495,1.4,0.2615
+0,benzene,256,4,"boys, function table",1.3976,0.6,0.2615
+0,benzene,256,4,"boys, uniform horner orders",2.3293,7.4,0.2615
+0,benzene,256,4,"boys, narrow horner arguments reciprocal fast-exp",2.4354,1.4,0.2615
+0,benzene,256,4,"boys, function table, table for large x",1.1916,0.6,0.2615
+0,benzene,256,4,"boys, function table, fine grid",1.1257,1.1,0.2615
+0,benzene,256,4,"boys, function table, fine grid, table for large x",0.8377,3.6,0.2615
+0,benzene,256,4,FABO,1.1006,0.1,0.2615
+0,benzene,256,4,Vikhamar-Sandberg,5.1619,0.6,0.2615
+0,benzene,256,5,"boys, function table",1.5474,0.6,0.2615
+0,benzene,256,5,"boys, uniform horner orders",2.6914,7.3,0.2615
+0,benzene,256,5,"boys, narrow horner arguments reciprocal fast-exp",2.4605,1.7,0.2615
+0,benzene,256,5,"boys, function table, table for large x",1.3537,1.4,0.2615
+0,benzene,256,5,"boys, function table, fine grid",1.2577,0.4,0.2615
+0,benzene,256,5,"boys, function table, fine grid, table for large x",0.9578,4.6,0.2615
+0,benzene,256,5,FABO,1.2314,0.5,0.2615
+0,benzene,256,5,Vikhamar-Sandberg,5.8299,0.4,0.2615
+0,benzene,256,6,"boys, function table",1.5623,0.1,0.2615
+0,benzene,256,6,"boys, uniform horner orders",3.0547,2.7,0.2615
+0,benzene,256,6,"boys, narrow horner arguments reciprocal fast-exp",1.8831,1.6,0.2615
+0,benzene,256,6,"boys, function table, table for large x",1.5247,1.4,0.2615
+0,benzene,256,6,"boys, function table, fine grid",1.2101,0.4,0.2615
+0,benzene,256,6,"boys, function table, fine grid, table for large x",1.0720,1.0,0.2615
+0,benzene,256,6,FABO,1.3938,0.7,0.2615
+0,benzene,256,6,Vikhamar-Sandberg,5.3456,0.3,0.2615
+0,benzene,256,7,"boys, function table",1.7405,0.0,0.2615
+0,benzene,256,7,"boys, uniform horner orders",3.1669,0.8,0.2615
+0,benzene,256,7,"boys, narrow horner arguments reciprocal fast-exp",1.7158,0.3,0.2615
+0,benzene,256,7,"boys, function table, table for large x",1.7009,0.4,0.2615
+0,benzene,256,7,"boys, function table, fine grid",1.2012,0.2,0.2615
+0,benzene,256,7,"boys, function table, fine grid, table for large x",1.1743,1.0,0.2615
+0,benzene,256,7,FABO,1.5959,0.8,0.2615
+0,benzene,256,7,Vikhamar-Sandberg,5.6177,0.4,0.2615
+0,benzene,256,8,"boys, function table",1.8912,0.8,0.2615
+0,benzene,256,8,"boys, uniform horner orders",2.0578,0.2,0.2615
+0,benzene,256,8,"boys, narrow horner arguments reciprocal fast-exp",1.8146,0.9,0.2615
+0,benzene,256,8,"boys, function table, table for large x",1.8740,0.3,0.2615
+0,benzene,256,8,"boys, function table, fine grid",1.3246,1.0,0.2615
+0,benzene,256,8,"boys, function table, fine grid, table for large x",1.3078,1.3,0.2615
+0,benzene,256,8,FABO,1.7861,0.4,0.2615
+0,benzene,256,8,Vikhamar-Sandberg,3.1524,0.9,0.2615
+0,benzene,512,0,"boys, function table",0.6417,4.7,0.2674
+0,benzene,512,0,"boys, uniform horner orders",1.0417,5.2,0.2674
+0,benzene,512,0,"boys, narrow horner arguments reciprocal fast-exp",1.5114,1.2,0.2674
+0,benzene,512,0,"boys, function table, table for large x",0.5729,12.5,0.2674
+0,benzene,512,0,"boys, function table, fine grid",0.6079,1.8,0.2674
+0,benzene,512,0,"boys, function table, fine grid, table for large x",0.6877,4.5,0.2674
+0,benzene,512,0,FABO,0.5421,1.1,0.2674
+0,benzene,512,0,Vikhamar-Sandberg,1.2836,2.1,0.2674
+0,benzene,512,1,"boys, function table",0.9068,0.1,0.2674
+0,benzene,512,1,"boys, uniform horner orders",1.4217,7.5,0.2674
+0,benzene,512,1,"boys, narrow horner arguments reciprocal fast-exp",1.7988,2.2,0.2674
+0,benzene,512,1,"boys, function table, table for large x",0.6374,13.2,0.2674
+0,benzene,512,1,"boys, function table, fine grid",0.8192,2.8,0.2674
+0,benzene,512,1,"boys, function table, fine grid, table for large x",0.8078,10.5,0.2674
+0,benzene,512,1,FABO,0.7419,2.2,0.2674
+0,benzene,512,1,Vikhamar-Sandberg,2.6586,1.9,0.2674
+0,benzene,512,2,"boys, function table",1.1104,0.3,0.2674
+0,benzene,512,2,"boys, uniform horner orders",1.7668,10.5,0.2674
+0,benzene,512,2,"boys, narrow horner arguments reciprocal fast-exp",2.0957,1.8,0.2674
+0,benzene,512,2,"boys, function table, table for large x",0.7998,13.8,0.2674
+0,benzene,512,2,"boys, function table, fine grid",0.9623,6.6,0.2674
+0,benzene,512,2,"boys, function table, fine grid, table for large x",0.9325,16.5,0.2674
+0,benzene,512,2,FABO,0.9994,0.4,0.2674
+0,benzene,512,2,Vikhamar-Sandberg,3.4776,2.0,0.2674
+0,benzene,512,3,"boys, function table",1.2913,0.2,0.2674
+0,benzene,512,3,"boys, uniform horner orders",2.1214,10.5,0.2674
+0,benzene,512,3,"boys, narrow horner arguments reciprocal fast-exp",2.3710,1.5,0.2674
+0,benzene,512,3,"boys, function table, table for large x",1.0177,6.4,0.2674
+0,benzene,512,3,"boys, function table, fine grid",1.1432,4.7,0.2674
+0,benzene,512,3,"boys, function table, fine grid, table for large x",1.0116,16.0,0.2674
+0,benzene,512,3,FABO,1.2684,2.4,0.2674
+0,benzene,512,3,Vikhamar-Sandberg,4.3728,1.7,0.2674
+0,benzene,512,4,"boys, function table",1.3883,1.3,0.2674
+0,benzene,512,4,"boys, uniform horner orders",2.3518,24.6,0.2674
+0,benzene,512,4,"boys, narrow horner arguments reciprocal fast-exp",2.4593,1.0,0.2674
+0,benzene,512,4,"boys, function table, table for large x",1.1869,0.0,0.2674
+0,benzene,512,4,"boys, function table, fine grid",1.1610,3.7,0.2674
+0,benzene,512,4,"boys, function table, fine grid, table for large x",0.8974,13.1,0.2674
+0,benzene,512,4,FABO,1.2552,4.2,0.2674
+0,benzene,512,4,Vikhamar-Sandberg,5.1821,1.0,0.2674
+0,benzene,512,5,"boys, function table",1.5717,0.0,0.2674
+0,benzene,512,5,"boys, uniform horner orders",2.6777,17.5,0.2674
+0,benzene,512,5,"boys, narrow horner arguments reciprocal fast-exp",2.4461,1.1,0.2674
+0,benzene,512,5,"boys, function table, table for large x",1.3517,0.0,0.2674
+0,benzene,512,5,"boys, function table, fine grid",1.2409,1.1,0.2674
+0,benzene,512,5,"boys, function table, fine grid, table for large x",0.9541,4.8,0.2674
+0,benzene,512,5,FABO,1.2462,0.4,0.2674
+0,benzene,512,5,Vikhamar-Sandberg,5.8391,0.2,0.2674
+0,benzene,512,6,"boys, function table",1.5572,0.2,0.2674
+0,benzene,512,6,"boys, uniform horner orders",3.0035,3.6,0.2674
+0,benzene,512,6,"boys, narrow horner arguments reciprocal fast-exp",1.8840,1.3,0.2674
+0,benzene,512,6,"boys, function table, table for large x",1.5119,0.6,0.2674
+0,benzene,512,6,"boys, function table, fine grid",1.1897,0.8,0.2674
+0,benzene,512,6,"boys, function table, fine grid, table for large x",1.0613,2.0,0.2674
+0,benzene,512,6,FABO,1.3971,0.3,0.2674
+0,benzene,512,6,Vikhamar-Sandberg,5.3194,0.5,0.2674
+0,benzene,512,7,"boys, function table",1.7113,1.1,0.2674
+0,benzene,512,7,"boys, uniform horner orders",2.9234,0.2,0.2674
+0,benzene,512,7,"boys, narrow horner arguments reciprocal fast-exp",1.7081,0.3,0.2674
+0,benzene,512,7,"boys, function table, table for large x",1.6988,0.8,0.2674
+0,benzene,512,7,"boys, function table, fine grid",1.1913,1.1,0.2674
+0,benzene,512,7,"boys, function table, fine grid, table for large x",1.1575,1.3,0.2674
+0,benzene,512,7,FABO,1.6129,1.0,0.2674
+0,benzene,512,7,Vikhamar-Sandberg,5.5983,0.1,0.2674
+0,benzene,512,8,"boys, function table",1.8831,0.8,0.2674
+0,benzene,512,8,"boys, uniform horner orders",2.0441,0.3,0.2674
+0,benzene,512,8,"boys, narrow horner arguments reciprocal fast-exp",1.8306,0.3,0.2674
+0,benzene,512,8,"boys, function table, table for large x",1.8538,0.6,0.2674
+0,benzene,512,8,"boys, function table, fine grid",1.3196,0.5,0.2674
+0,benzene,512,8,"boys, function table, fine grid, table for large x",1.2957,0.4,0.2674
+0,benzene,512,8,FABO,1.7886,0.8,0.2674
+0,benzene,512,8,Vikhamar-Sandberg,3.1497,1.0,0.2674
+0,benzene,1024,0,"boys, function table",0.5637,20.0,0.5655
+0,benzene,1024,0,"boys, uniform horner orders",1.5852,0.5,0.5655
+0,benzene,1024,0,"boys, narrow horner arguments reciprocal fast-exp",1.5373,0.9,0.5655
+0,benzene,1024,0,"boys, function table, table for large x",0.9870,5.9,0.5655
+0,benzene,1024,0,"boys, function table, fine grid",1.1365,0.1,0.5655
+0,benzene,1024,0,"boys, function table, fine grid, table for large x",1.6632,1.1,0.5655
+0,benzene,1024,0,FABO,0.9589,4.3,0.5655
+0,benzene,1024,0,Vikhamar-Sandberg,1.1051,0.3,0.5655
+0,benzene,1024,1,"boys, function table",0.7009,23.0,0.5655
+0,benzene,1024,1,"boys, uniform horner orders",1.7234,1.3,0.5655
+0,benzene,1024,1,"boys, narrow horner arguments reciprocal fast-exp",1.8291,0.2,0.5655
+0,benzene,1024,1,"boys, function table, table for large x",0.9877,8.4,0.5655
+0,benzene,1024,1,"boys, function table, fine grid",1.4178,0.1,0.5655
+0,benzene,1024,1,"boys, function table, fine grid, table for large x",1.9282,0.0,0.5655
+0,benzene,1024,1,FABO,1.5367,3.3,0.5655
+0,benzene,1024,1,Vikhamar-Sandberg,2.3831,1.3,0.5655
+0,benzene,1024,2,"boys, function table",0.8536,27.9,0.5655
+0,benzene,1024,2,"boys, uniform horner orders",2.0806,1.2,0.5655
+0,benzene,1024,2,"boys, narrow horner arguments reciprocal fast-exp",2.0970,0.5,0.5655
+0,benzene,1024,2,"boys, function table, table for large x",1.1917,9.8,0.5655
+0,benzene,1024,2,"boys, function table, fine grid",1.6046,0.2,0.5655
+0,benzene,1024,2,"boys, function table, fine grid, table for large x",2.1818,1.6,0.5655
+0,benzene,1024,2,FABO,1.6866,5.1,0.5655
+0,benzene,1024,2,Vikhamar-Sandberg,3.1858,1.7,0.5655
+0,benzene,1024,3,"boys, function table",1.0448,28.7,0.5655
+0,benzene,1024,3,"boys, uniform horner orders",2.4743,2.6,0.5655
+0,benzene,1024,3,"boys, narrow horner arguments reciprocal fast-exp",2.3481,0.5,0.5655
+0,benzene,1024,3,"boys, function table, table for large x",1.0646,15.8,0.5655
+0,benzene,1024,3,"boys, function table, fine grid",1.8240,0.3,0.5655
+0,benzene,1024,3,"boys, function table, fine grid, table for large x",2.3758,0.5,0.5655
+0,benzene,1024,3,FABO,2.4118,0.4,0.5655
+0,benzene,1024,3,Vikhamar-Sandberg,4.0767,1.0,0.5655
+0,benzene,1024,4,"boys, function table",1.1245,25.4,0.5655
+0,benzene,1024,4,"boys, uniform horner orders",2.9059,8.6,0.5655
+0,benzene,1024,4,"boys, narrow horner arguments reciprocal fast-exp",2.3759,1.6,0.5655
+0,benzene,1024,4,"boys, function table, table for large x",1.0139,22.0,0.5655
+0,benzene,1024,4,"boys, function table, fine grid",1.6842,0.6,0.5655
+0,benzene,1024,4,"boys, function table, fine grid, table for large x",1.9375,1.1,0.5655
+0,benzene,1024,4,FABO,2.0424,1.6,0.5655
+0,benzene,1024,4,Vikhamar-Sandberg,4.8598,1.5,0.5655
+0,benzene,1024,5,"boys, function table",1.2626,20.3,0.5655
+0,benzene,1024,5,"boys, uniform horner orders",3.2972,9.5,0.5655
+0,benzene,1024,5,"boys, narrow horner arguments reciprocal fast-exp",2.3002,2.5,0.5655
+0,benzene,1024,5,"boys, function table, table for large x",1.2125,14.8,0.5655
+0,benzene,1024,5,"boys, function table, fine grid",1.4215,0.1,0.5655
+0,benzene,1024,5,"boys, function table, fine grid, table for large x",0.9926,9.9,0.5655
+0,benzene,1024,5,FABO,1.4418,0.1,0.5655
+0,benzene,1024,5,Vikhamar-Sandberg,5.5479,0.9,0.5655
+0,benzene,1024,6,"boys, function table",1.2881,11.0,0.5655
+0,benzene,1024,6,"boys, uniform horner orders",3.3238,4.3,0.5655
+0,benzene,1024,6,"boys, narrow horner arguments reciprocal fast-exp",1.7680,1.1,0.5655
+0,benzene,1024,6,"boys, function table, table for large x",1.4325,4.7,0.5655
+0,benzene,1024,6,"boys, function table, fine grid",1.1670,2.1,0.5655
+0,benzene,1024,6,"boys, function table, fine grid, table for large x",1.0766,2.3,0.5655
+0,benzene,1024,6,FABO,1.3165,1.3,0.5655
+0,benzene,1024,6,Vikhamar-Sandberg,5.0637,0.8,0.5655
+0,benzene,1024,7,"boys, function table",1.4654,5.2,0.5655
+0,benzene,1024,7,"boys, uniform horner orders",2.7229,0.8,0.5655
+0,benzene,1024,7,"boys, narrow horner arguments reciprocal fast-exp",1.4785,1.2,0.5655
+0,benzene,1024,7,"boys, function table, table for large x",1.5050,4.0,0.5655
+0,benzene,1024,7,"boys, function table, fine grid",1.0786,3.4,0.5655
+0,benzene,1024,7,"boys, function table, fine grid, table for large x",1.0604,3.3,0.5655
+0,benzene,1024,7,FABO,1.4522,1.5,0.5655
+0,benzene,1024,7,Vikhamar-Sandberg,5.3364,1.2,0.5655
+0,benzene,1024,8,"boys, function table",1.5997,0.1,0.5655
+0,benzene,1024,8,"boys, uniform horner orders",1.7494,0.5,0.5655
+0,benzene,1024,8,"boys, narrow horner arguments reciprocal fast-exp",1.5389,0.3,0.5655
+0,benzene,1024,8,"boys, function table, table for large x",1.5804,0.3,0.5655
+0,benzene,1024,8,"boys, function table, fine grid",1.0666,1.4,0.5655
+0,benzene,1024,8,"boys, function table, fine grid, table for large x",1.0548,2.2,0.5655
+0,benzene,1024,8,FABO,1.4899,1.4,0.5655
+0,benzene,1024,8,Vikhamar-Sandberg,2.8688,0.4,0.5655
+0,benzene,2048,0,"boys, function table",0.6187,0.5,2.0633
+0,benzene,2048,0,"boys, uniform horner orders",1.3573,0.4,2.0633
+0,benzene,2048,0,"boys, narrow horner arguments reciprocal fast-exp",0.5407,0.4,2.0633
+0,benzene,2048,0,"boys, function table, table for large x",0.8969,0.0,2.0633
+0,benzene,2048,0,"boys, function table, fine grid",0.9539,0.0,2.0633
+0,benzene,2048,0,"boys, function table, fine grid, table for large x",1.4557,0.9,2.0633
+0,benzene,2048,0,FABO,0.7794,0.8,2.0633
+0,benzene,2048,0,Vikhamar-Sandberg,0.2089,0.6,2.0633
+0,benzene,2048,1,"boys, function table",0.6595,0.8,2.0633
+0,benzene,2048,1,"boys, uniform horner orders",1.4860,0.2,2.0633
+0,benzene,2048,1,"boys, narrow horner arguments reciprocal fast-exp",0.5770,2.0,2.0633
+0,benzene,2048,1,"boys, function table, table for large x",0.9013,0.2,2.0633
+0,benzene,2048,1,"boys, function table, fine grid",1.1840,0.2,2.0633
+0,benzene,2048,1,"boys, function table, fine grid, table for large x",1.7291,0.2,2.0633
+0,benzene,2048,1,FABO,1.3523,0.7,2.0633
+0,benzene,2048,1,Vikhamar-Sandberg,1.0046,0.4,2.0633
+0,benzene,2048,2,"boys, function table",0.7993,1.8,2.0633
+0,benzene,2048,2,"boys, uniform horner orders",1.6148,0.4,2.0633
+0,benzene,2048,2,"boys, narrow horner arguments reciprocal fast-exp",0.8099,0.2,2.0633
+0,benzene,2048,2,"boys, function table, table for large x",1.0791,0.2,2.0633
+0,benzene,2048,2,"boys, function table, fine grid",1.3371,0.1,2.0633
+0,benzene,2048,2,"boys, function table, fine grid, table for large x",1.9241,0.5,2.0633
+0,benzene,2048,2,FABO,1.5566,0.1,2.0633
+0,benzene,2048,2,Vikhamar-Sandberg,1.6998,1.6,2.0633
+0,benzene,2048,3,"boys, function table",0.8039,0.8,2.0633
+0,benzene,2048,3,"boys, uniform horner orders",1.6094,1.1,2.0633
+0,benzene,2048,3,"boys, narrow horner arguments reciprocal fast-exp",1.0187,0.1,2.0633
+0,benzene,2048,3,"boys, function table, table for large x",1.0083,0.8,2.0633
+0,benzene,2048,3,"boys, function table, fine grid",1.4901,0.6,2.0633
+0,benzene,2048,3,"boys, function table, fine grid, table for large x",2.0541,0.5,2.0633
+0,benzene,2048,3,FABO,2.1425,0.2,2.0633
+0,benzene,2048,3,Vikhamar-Sandberg,2.5756,0.6,2.0633
+0,benzene,2048,4,"boys, function table",0.6651,1.3,2.0633
+0,benzene,2048,4,"boys, uniform horner orders",2.0543,3.2,2.0633
+0,benzene,2048,4,"boys, narrow horner arguments reciprocal fast-exp",1.0600,1.1,2.0633
+0,benzene,2048,4,"boys, function table, table for large x",0.7869,0.7,2.0633
+0,benzene,2048,4,"boys, function table, fine grid",1.4018,0.3,2.0633
+0,benzene,2048,4,"boys, function table, fine grid, table for large x",1.7356,0.1,2.0633
+0,benzene,2048,4,FABO,1.7874,0.0,2.0633
+0,benzene,2048,4,Vikhamar-Sandberg,3.3826,1.0,2.0633
+0,benzene,2048,5,"boys, function table",0.3787,4.6,2.0633
+0,benzene,2048,5,"boys, uniform horner orders",2.1756,5.1,2.0633
+0,benzene,2048,5,"boys, narrow horner arguments reciprocal fast-exp",1.0257,1.0,2.0633
+0,benzene,2048,5,"boys, function table, table for large x",0.3910,2.5,2.0633
+0,benzene,2048,5,"boys, function table, fine grid",0.5939,0.7,2.0633
+0,benzene,2048,5,"boys, function table, fine grid, table for large x",0.4855,2.0,2.0633
+0,benzene,2048,5,FABO,0.6165,1.1,2.0633
+0,benzene,2048,5,Vikhamar-Sandberg,4.0600,1.2,2.0633
+0,benzene,2048,6,"boys, function table",0.2695,7.1,2.0633
+0,benzene,2048,6,"boys, uniform horner orders",2.3465,1.8,2.0633
+0,benzene,2048,6,"boys, narrow horner arguments reciprocal fast-exp",0.5400,0.9,2.0633
+0,benzene,2048,6,"boys, function table, table for large x",0.3030,3.3,2.0633
+0,benzene,2048,6,"boys, function table, fine grid",0.3278,0.6,2.0633
+0,benzene,2048,6,"boys, function table, fine grid, table for large x",0.3184,1.6,2.0633
+0,benzene,2048,6,FABO,0.3591,2.3,2.0633
+0,benzene,2048,6,Vikhamar-Sandberg,3.5669,1.1,2.0633
+0,benzene,2048,7,"boys, function table",0.2239,8.0,2.0633
+0,benzene,2048,7,"boys, uniform horner orders",1.8538,0.5,2.0633
+0,benzene,2048,7,"boys, narrow horner arguments reciprocal fast-exp",0.2407,3.6,2.0633
+0,benzene,2048,7,"boys, function table, table for large x",0.2596,3.3,2.0633
+0,benzene,2048,7,"boys, function table, fine grid",0.2748,0.2,2.0633
+0,benzene,2048,7,"boys, function table, fine grid, table for large x",0.2655,1.0,2.0633
+0,benzene,2048,7,FABO,0.3166,0.9,2.0633
+0,benzene,2048,7,Vikhamar-Sandberg,3.8557,1.0,2.0633
+0,benzene,2048,8,"boys, function table",0.2209,6.0,2.0633
+0,benzene,2048,8,"boys, uniform horner orders",0.5948,0.6,2.0633
+0,benzene,2048,8,"boys, narrow horner arguments reciprocal fast-exp",0.2587,1.3,2.0633
+0,benzene,2048,8,"boys, function table, table for large x",0.3474,1.1,2.0633
+0,benzene,2048,8,"boys, function table, fine grid",0.2218,0.5,2.0633
+0,benzene,2048,8,"boys, function table, fine grid, table for large x",0.2308,0.3,2.0633
+0,benzene,2048,8,FABO,0.2880,0.9,2.0633
+0,benzene,2048,8,Vikhamar-Sandberg,1.3624,1.1,2.0633
+1,benzene,2048,0,"boys, function table",0.6060,0.1,2.0845
+1,benzene,2048,0,"boys, uniform horner orders",1.3377,0.4,2.0845
+1,benzene,2048,0,"boys, narrow horner arguments reciprocal fast-exp",0.5305,0.4,2.0845
+1,benzene,2048,0,"boys, function table, table for large x",0.8695,0.3,2.0845
+1,benzene,2048,0,"boys, function table, fine grid",0.9225,0.3,2.0845
+1,benzene,2048,0,"boys, function table, fine grid, table for large x",1.4391,0.4,2.0845
+1,benzene,2048,0,FABO,0.7644,0.3,2.0845
+1,benzene,2048,0,Vikhamar-Sandberg,0.2071,0.1,2.0845
+1,benzene,2048,1,"boys, function table",0.6379,1.4,2.0845
+1,benzene,2048,1,"boys, uniform horner orders",1.4563,0.7,2.0845
+1,benzene,2048,1,"boys, narrow horner arguments reciprocal fast-exp",0.5663,0.2,2.0845
+1,benzene,2048,1,"boys, function table, table for large x",0.8885,0.3,2.0845
+1,benzene,2048,1,"boys, function table, fine grid",1.1559,0.5,2.0845
+1,benzene,2048,1,"boys, function table, fine grid, table for large x",1.7197,0.4,2.0845
+1,benzene,2048,1,FABO,1.3306,0.6,2.0845
+1,benzene,2048,1,Vikhamar-Sandberg,0.9575,0.1,2.0845
+1,benzene,2048,2,"boys, function table",0.8010,0.1,2.0845
+1,benzene,2048,2,"boys, uniform horner orders",1.5925,0.8,2.0845
+1,benzene,2048,2,"boys, narrow horner arguments reciprocal fast-exp",0.7483,1.2,2.0845
+1,benzene,2048,2,"boys, function table, table for large x",1.0462,0.9,2.0845
+1,benzene,2048,2,"boys, function table, fine grid",1.3187,0.1,2.0845
+1,benzene,2048,2,"boys, function table, fine grid, table for large x",1.9113,0.1,2.0845
+1,benzene,2048,2,FABO,1.5235,0.7,2.0845
+1,benzene,2048,2,Vikhamar-Sandberg,1.6972,1.1,2.0845
+1,benzene,2048,3,"boys, function table",0.7803,0.6,2.0845
+1,benzene,2048,3,"boys, uniform horner orders",1.6090,1.3,2.0845
+1,benzene,2048,3,"boys, narrow horner arguments reciprocal fast-exp",0.9713,1.3,2.0845
+1,benzene,2048,3,"boys, function table, table for large x",0.9998,0.3,2.0845
+1,benzene,2048,3,"boys, function table, fine grid",1.4757,0.6,2.0845
+1,benzene,2048,3,"boys, function table, fine grid, table for large x",2.0402,0.5,2.0845
+1,benzene,2048,3,FABO,2.1306,0.3,2.0845
+1,benzene,2048,3,Vikhamar-Sandberg,2.5547,0.6,2.0845
+1,benzene,2048,4,"boys, function table",0.6477,1.0,2.0845
+1,benzene,2048,4,"boys, uniform horner orders",1.9952,4.4,2.0845
+1,benzene,2048,4,"boys, narrow horner arguments reciprocal fast-exp",1.0219,1.6,2.0845
+1,benzene,2048,4,"boys, function table, table for large x",0.7838,0.4,2.0845
+1,benzene,2048,4,"boys, function table, fine grid",1.3824,0.4,2.0845
+1,benzene,2048,4,"boys, function table, fine grid, table for large x",1.7063,0.1,2.0845
+1,benzene,2048,4,FABO,1.7495,0.3,2.0845
+1,benzene,2048,4,Vikhamar-Sandberg,3.3610,0.8,2.0845
+1,benzene,2048,5,"boys, function table",0.3626,4.5,2.0845
+1,benzene,2048,5,"boys, uniform horner orders",2.1617,4.6,2.0845
+1,benzene,2048,5,"boys, narrow horner arguments reciprocal fast-exp",1.0111,1.3,2.0845
+1,benzene,2048,5,"boys, function table, table for large x",0.3771,3.3,2.0845
+1,benzene,2048,5,"boys, function table, fine grid",0.5877,0.3,2.0845
+1,benzene,2048,5,"boys, function table, fine grid, table for large x",0.4446,2.8,2.0845
+1,benzene,2048,5,FABO,0.6398,0.1,2.0845
+1,benzene,2048,5,Vikhamar-Sandberg,4.0386,1.1,2.0845
+1,benzene,2048,6,"boys, function table",0.2538,7.2,2.0845
+1,benzene,2048,6,"boys, uniform horner orders",2.3730,2.3,2.0845
+1,benzene,2048,6,"boys, narrow horner arguments reciprocal fast-exp",0.5226,0.5,2.0845
+1,benzene,2048,6,"boys, function table, table for large x",0.2633,5.2,2.0845
+1,benzene,2048,6,"boys, function table, fine grid",0.3100,1.9,2.0845
+1,benzene,2048,6,"boys, function table, fine grid, table for large x",0.2572,3.3,2.0845
+1,benzene,2048,6,FABO,0.3639,3.4,2.0845
+1,benzene,2048,6,Vikhamar-Sandberg,3.5169,1.6,2.0845
+1,benzene,2048,7,"boys, function table",0.2099,7.5,2.0845
+1,benzene,2048,7,"boys, uniform horner orders",1.8622,0.7,2.0845
+1,benzene,2048,7,"boys, narrow horner arguments reciprocal fast-exp",0.2375,3.4,2.0845
+1,benzene,2048,7,"boys, function table, table for large x",0.3232,2.5,2.0845
+1,benzene,2048,7,"boys, function table, fine grid",0.2610,0.4,2.0845
+1,benzene,2048,7,"boys, function table, fine grid, table for large x",0.2451,1.8,2.0845
+1,benzene,2048,7,FABO,0.3313,0.3,2.0845
+1,benzene,2048,7,Vikhamar-Sandberg,3.8305,1.0,2.0845
+1,benzene,2048,8,"boys, function table",0.2049,7.4,2.0845
+1,benzene,2048,8,"boys, uniform horner orders",0.5769,1.8,2.0845
+1,benzene,2048,8,"boys, narrow horner arguments reciprocal fast-exp",0.2410,2.5,2.0845
+1,benzene,2048,8,"boys, function table, table for large x",0.2738,3.4,2.0845
+1,benzene,2048,8,"boys, function table, fine grid",0.2264,0.0,2.0845
+1,benzene,2048,8,"boys, function table, fine grid, table for large x",0.1984,1.1,2.0845
+1,benzene,2048,8,FABO,0.3032,0.6,2.0845
+1,benzene,2048,8,Vikhamar-Sandberg,1.3581,1.1,2.0845
+1,benzene,1024,0,"boys, function table",0.5948,17.8,0.5679
+1,benzene,1024,0,"boys, uniform horner orders",1.5925,0.1,0.5679
+1,benzene,1024,0,"boys, narrow horner arguments reciprocal fast-exp",1.5446,1.7,0.5679
+1,benzene,1024,0,"boys, function table, table for large x",1.0391,3.6,0.5679
+1,benzene,1024,0,"boys, function table, fine grid",1.1458,1.9,0.5679
+1,benzene,1024,0,"boys, function table, fine grid, table for large x",1.7016,0.5,0.5679
+1,benzene,1024,0,FABO,1.0183,0.5,0.5679
+1,benzene,1024,0,Vikhamar-Sandberg,1.1067,0.9,0.5679
+1,benzene,1024,1,"boys, function table",0.7162,24.0,0.5679
+1,benzene,1024,1,"boys, uniform horner orders",1.7420,1.7,0.5679
+1,benzene,1024,1,"boys, narrow horner arguments reciprocal fast-exp",1.8607,0.4,0.5679
+1,benzene,1024,1,"boys, function table, table for large x",1.0373,7.5,0.5679
+1,benzene,1024,1,"boys, function table, fine grid",1.4205,0.3,0.5679
+1,benzene,1024,1,"boys, function table, fine grid, table for large x",1.9634,0.5,0.5679
+1,benzene,1024,1,FABO,1.5522,4.3,0.5679
+1,benzene,1024,1,Vikhamar-Sandberg,2.3590,2.0,0.5679
+1,benzene,1024,2,"boys, function table",0.8678,29.1,0.5679
+1,benzene,1024,2,"boys, uniform horner orders",2.1271,0.1,0.5679
+1,benzene,1024,2,"boys, narrow horner arguments reciprocal fast-exp",2.1125,1.5,0.5679
+1,benzene,1024,2,"boys, function table, table for large x",1.1986,11.6,0.5679
+1,benzene,1024,2,"boys, function table, fine grid",1.6310,0.2,0.5679
+1,benzene,1024,2,"boys, function table, fine grid, table for large x",2.2015,1.7,0.5679
+1,benzene,1024,2,FABO,1.7170,3.2,0.5679
+1,benzene,1024,2,Vikhamar-Sandberg,3.2023,1.6,0.5679
+1,benzene,1024,3,"boys, function table",1.0313,26.4,0.5679
+1,benzene,1024,3,"boys, uniform horner orders",2.5274,2.2,0.5679
+1,benzene,1024,3,"boys, narrow horner arguments reciprocal fast-exp",2.3728,0.3,0.5679
+1,benzene,1024,3,"boys, function table, table for large x",1.1184,13.9,0.5679
+1,benzene,1024,3,"boys, function table, fine grid",1.7936,1.2,0.5679
+1,benzene,1024,3,"boys, function table, fine grid, table for large x",2.3646,0.4,0.5679
+1,benzene,1024,3,FABO,2.3748,2.2,0.5679
+1,benzene,1024,3,Vikhamar-Sandberg,4.0834,0.5,0.5679
+1,benzene,1024,4,"boys, function table",1.1368,25.6,0.5679
+1,benzene,1024,4,"boys, uniform horner orders",2.9104,9.1,0.5679
+1,benzene,1024,4,"boys, narrow horner arguments reciprocal fast-exp",2.3912,0.5,0.5679
+1,benzene,1024,4,"boys, function table, table for large x",1.0269,21.6,0.5679
+1,benzene,1024,4,"boys, function table, fine grid",1.6845,0.3,0.5679
+1,benzene,1024,4,"boys, function table, fine grid, table for large x",1.8520,4.6,0.5679
+1,benzene,1024,4,FABO,2.0337,3.7,0.5679
+1,benzene,1024,4,Vikhamar-Sandberg,4.8594,2.1,0.5679
+1,benzene,1024,5,"boys, function table",1.2868,20.1,0.5679
+1,benzene,1024,5,"boys, uniform horner orders",3.3366,9.1,0.5679
+1,benzene,1024,5,"boys, narrow horner arguments reciprocal fast-exp",2.3254,0.5,0.5679
+1,benzene,1024,5,"boys, function table, table for large x",1.2208,15.2,0.5679
+1,benzene,1024,5,"boys, function table, fine grid",1.4076,1.8,0.5679
+1,benzene,1024,5,"boys, function table, fine grid, table for large x",1.0348,7.7,0.5679
+1,benzene,1024,5,FABO,1.4610,0.4,0.5679
+1,benzene,1024,5,Vikhamar-Sandberg,5.5513,1.3,0.5679
+1,benzene,1024,6,"boys, function table",1.2637,14.3,0.5679
+1,benzene,1024,6,"boys, uniform horner orders",3.3563,5.0,0.5679
+1,benzene,1024,6,"boys, narrow horner arguments reciprocal fast-exp",1.8044,1.2,0.5679
+1,benzene,1024,6,"boys, function table, table for large x",1.3984,6.4,0.5679
+1,benzene,1024,6,"boys, function table, fine grid",1.1638,4.1,0.5679
+1,benzene,1024,6,"boys, function table, fine grid, table for large x",1.0731,4.1,0.5679
+1,benzene,1024,6,FABO,1.3216,2.4,0.5679
+1,benzene,1024,6,Vikhamar-Sandberg,5.0407,1.0,0.5679
+1,benzene,1024,7,"boys, function table",1.4620,7.4,0.5679
+1,benzene,1024,7,"boys, uniform horner orders",2.7867,0.1,0.5679
+1,benzene,1024,7,"boys, narrow horner arguments reciprocal fast-exp",1.4916,0.0,0.5679
+1,benzene,1024,7,"boys, function table, table for large x",1.5122,4.9,0.5679
+1,benzene,1024,7,"boys, function table, fine grid",1.0829,3.0,0.5679
+1,benzene,1024,7,"boys, function table, fine grid, table for large x",1.1165,0.6,0.5679
+1,benzene,1024,7,FABO,1.4922,0.1,0.5679
+1,benzene,1024,7,Vikhamar-Sandberg,5.3206,1.0,0.5679
+1,benzene,1024,8,"boys, function table",1.5889,0.1,0.5679
+1,benzene,1024,8,"boys, uniform horner orders",1.7934,0.3,0.5679
+1,benzene,1024,8,"boys, narrow horner arguments reciprocal fast-exp",1.5333,0.4,0.5679
+1,benzene,1024,8,"boys, function table, table for large x",1.5930,0.3,0.5679
+1,benzene,1024,8,"boys, function table, fine grid",1.0522,3.5,0.5679
+1,benzene,1024,8,"boys, function table, fine grid, table for large x",1.0961,2.3,0.5679
+1,benzene,1024,8,FABO,1.4839,2.4,0.5679
+1,benzene,1024,8,Vikhamar-Sandberg,2.8583,0.2,0.5679
+1,benzene,512,0,"boys, function table",0.6184,4.3,0.2855
+1,benzene,512,0,"boys, uniform horner orders",1.0469,5.2,0.2855
+1,benzene,512,0,"boys, narrow horner arguments reciprocal fast-exp",1.4911,2.1,0.2855
+1,benzene,512,0,"boys, function table, table for large x",0.5529,12.0,0.2855
+1,benzene,512,0,"boys, function table, fine grid",0.5585,5.1,0.2855
+1,benzene,512,0,"boys, function table, fine grid, table for large x",0.6549,8.1,0.2855
+1,benzene,512,0,FABO,0.5280,0.5,0.2855
+1,benzene,512,0,Vikhamar-Sandberg,1.2709,1.5,0.2855
+1,benzene,512,1,"boys, function table",0.8850,2.4,0.2855
+1,benzene,512,1,"boys, uniform horner orders",1.4034,9.3,0.2855
+1,benzene,512,1,"boys, narrow horner arguments reciprocal fast-exp",1.7888,0.8,0.2855
+1,benzene,512,1,"boys, function table, table for large x",0.6790,6.7,0.2855
+1,benzene,512,1,"boys, function table, fine grid",0.7823,4.4,0.2855
+1,benzene,512,1,"boys, function table, fine grid, table for large x",0.7668,13.0,0.2855
+1,benzene,512,1,FABO,0.7485,0.4,0.2855
+1,benzene,512,1,Vikhamar-Sandberg,2.6616,1.2,0.2855
+1,benzene,512,2,"boys, function table",1.1016,0.0,0.2855
+1,benzene,512,2,"boys, uniform horner orders",1.7598,11.4,0.2855
+1,benzene,512,2,"boys, narrow horner arguments reciprocal fast-exp",2.0926,0.7,0.2855
+1,benzene,512,2,"boys, function table, table for large x",0.8208,10.2,0.2855
+1,benzene,512,2,"boys, function table, fine grid",1.0298,0.4,0.2855
+1,benzene,512,2,"boys, function table, fine grid, table for large x",0.9392,11.4,0.2855
+1,benzene,512,2,FABO,0.9879,0.0,0.2855
+1,benzene,512,2,Vikhamar-Sandberg,3.4672,1.9,0.2855
+1,benzene,512,3,"boys, function table",1.2744,0.1,0.2855
+1,benzene,512,3,"boys, uniform horner orders",2.1278,9.5,0.2855
+1,benzene,512,3,"boys, narrow horner arguments reciprocal fast-exp",2.3532,1.6,0.2855
+1,benzene,512,3,"boys, function table, table for large x",1.0115,5.5,0.2855
+1,benzene,512,3,"boys, function table, fine grid",1.1551,2.6,0.2855
+1,benzene,512,3,"boys, function table, fine grid, table for large x",1.0028,12.7,0.2855
+1,benzene,512,3,FABO,1.2527,0.0,0.2855
+1,benzene,512,3,Vikhamar-Sandberg,4.3510,2.0,0.2855
+1,benzene,512,4,"boys, function table",1.3819,0.3,0.2855
+1,benzene,512,4,"boys, uniform horner orders",2.3250,24.6,0.2855
+1,benzene,512,4,"boys, narrow horner arguments reciprocal fast-exp",2.4397,0.4,0.2855
+1,benzene,512,4,"boys, function table, table for large x",1.1510,0.3,0.2855
+1,benzene,512,4,"boys, function table, fine grid",1.1128,4.3,0.2855
+1,benzene,512,4,"boys, function table, fine grid, table for large x",0.8786,13.6,0.2855
+1,benzene,512,4,FABO,1.2738,1.5,0.2855
+1,benzene,512,4,Vikhamar-Sandberg,5.1720,1.3,0.2855
+1,benzene,512,5,"boys, function table",1.5304,0.2,0.2855
+1,benzene,512,5,"boys, uniform horner orders",2.7283,12.5,0.2855
+1,benzene,512,5,"boys, narrow horner arguments reciprocal fast-exp",2.4299,2.0,0.2855
+1,benzene,512,5,"boys, function table, table for large x",1.3264,1.2,0.2855
+1,benzene,512,5,"boys, function table, fine grid",1.2355,0.1,0.2855
+1,benzene,512,5,"boys, function table, fine grid, table for large x",0.9363,3.9,0.2855
+1,benzene,512,5,FABO,1.2117,0.8,0.2855
+1,benzene,512,5,Vikhamar-Sandberg,5.7825,0.6,0.2855
+1,benzene,512,6,"boys, function table",1.5318,0.6,0.2855
+1,benzene,512,6,"boys, uniform horner orders",3.0036,3.1,0.2855
+1,benzene,512,6,"boys, narrow horner arguments reciprocal fast-exp",1.8607,0.1,0.2855
+1,benzene,512,6,"boys, function table, table for large x",1.5093,0.5,0.2855
+1,benzene,512,6,"boys, function table, fine grid",1.1585,0.8,0.2855
+1,benzene,512,6,"boys, function table, fine grid, table for large x",1.0569,0.4,0.2855
+1,benzene,512,6,FABO,1.3881,0.5,0.2855
+1,benzene,512,6,Vikhamar-Sandberg,5.2991,0.4,0.2855
+1,benzene,512,7,"boys, function table",1.7071,0.9,0.2855
+1,benzene,512,7,"boys, uniform horner orders",2.9089,0.3,0.2855
+1,benzene,512,7,"boys, narrow horner arguments reciprocal fast-exp",1.6928,0.5,0.2855
+1,benzene,512,7,"boys, function table, table for large x",1.6803,0.1,0.2855
+1,benzene,512,7,"boys, function table, fine grid",1.1755,0.5,0.2855
+1,benzene,512,7,"boys, function table, fine grid, table for large x",1.1511,0.7,0.2855
+1,benzene,512,7,FABO,1.5857,1.3,0.2855
+1,benzene,512,7,Vikhamar-Sandberg,5.5918,0.5,0.2855
+1,benzene,512,8,"boys, function table",1.8676,0.1,0.2855
+1,benzene,512,8,"boys, uniform horner orders",2.0283,0.2,0.2855
+1,benzene,512,8,"boys, narrow horner arguments reciprocal fast-exp",1.8119,0.3,0.2855
+1,benzene,512,8,"boys, function table, table for large x",1.8509,0.3,0.2855
+1,benzene,512,8,"boys, function table, fine grid",1.2767,1.1,0.2855
+1,benzene,512,8,"boys, function table, fine grid, table for large x",1.2774,0.4,0.2855
+1,benzene,512,8,FABO,1.7545,0.5,0.2855
+1,benzene,512,8,Vikhamar-Sandberg,3.1297,0.1,0.2855
+1,benzene,256,0,"boys, function table",0.6757,0.2,0.2602
+1,benzene,256,0,"boys, uniform horner orders",1.0028,0.3,0.2602
+1,benzene,256,0,"boys, narrow horner arguments reciprocal fast-exp",1.5257,0.1,0.2602
+1,benzene,256,0,"boys, function table, table for large x",0.5619,9.5,0.2602
+1,benzene,256,0,"boys, function table, fine grid",0.5636,1.5,0.2602
+1,benzene,256,0,"boys, function table, fine grid, table for large x",0.5396,11.9,0.2602
+1,benzene,256,0,FABO,0.5330,1.2,0.2602
+1,benzene,256,0,Vikhamar-Sandberg,1.2834,3.4,0.2602
+1,benzene,256,1,"boys, function table",0.8981,1.3,0.2602
+1,benzene,256,1,"boys, uniform horner orders",1.3850,0.2,0.2602
+1,benzene,256,1,"boys, narrow horner arguments reciprocal fast-exp",1.8164,1.2,0.2602
+1,benzene,256,1,"boys, function table, table for large x",0.6808,7.1,0.2602
+1,benzene,256,1,"boys, function table, fine grid",0.8106,0.0,0.2602
+1,benzene,256,1,"boys, function table, fine grid, table for large x",0.6017,20.9,0.2602
+1,benzene,256,1,FABO,0.6479,0.3,0.2602
+1,benzene,256,1,Vikhamar-Sandberg,2.6674,0.9,0.2602
+1,benzene,256,2,"boys, function table",1.1109,1.7,0.2602
+1,benzene,256,2,"boys, uniform horner orders",1.7530,0.5,0.2602
+1,benzene,256,2,"boys, narrow horner arguments reciprocal fast-exp",2.1021,0.1,0.2602
+1,benzene,256,2,"boys, function table, table for large x",0.8250,8.1,0.2602
+1,benzene,256,2,"boys, function table, fine grid",0.9560,0.0,0.2602
+1,benzene,256,2,"boys, function table, fine grid, table for large x",0.7227,17.6,0.2602
+1,benzene,256,2,FABO,0.8793,1.7,0.2602
+1,benzene,256,2,Vikhamar-Sandberg,3.5191,0.1,0.2602
+1,benzene,256,3,"boys, function table",1.2978,0.4,0.2602
+1,benzene,256,3,"boys, uniform horner orders",2.1022,1.1,0.2602
+1,benzene,256,3,"boys, narrow horner arguments reciprocal fast-exp",2.3608,0.9,0.2602
+1,benzene,256,3,"boys, function table, table for large x",1.0384,0.2,0.2602
+1,benzene,256,3,"boys, function table, fine grid",1.0673,1.9,0.2602
+1,benzene,256,3,"boys, function table, fine grid, table for large x",0.7302,22.5,0.2602
+1,benzene,256,3,FABO,1.0422,0.9,0.2602
+1,benzene,256,3,Vikhamar-Sandberg,4.3555,1.7,0.2602
+1,benzene,256,4,"boys, function table",1.3977,0.0,0.2602
+1,benzene,256,4,"boys, uniform horner orders",2.3325,8.5,0.2602
+1,benzene,256,4,"boys, narrow horner arguments reciprocal fast-exp",2.4385,1.5,0.2602
+1,benzene,256,4,"boys, function table, table for large x",1.1783,1.3,0.2602
+1,benzene,256,4,"boys, function table, fine grid",1.1397,0.4,0.2602
+1,benzene,256,4,"boys, function table, fine grid, table for large x",0.8189,8.0,0.2602
+1,benzene,256,4,FABO,1.0826,1.6,0.2602
+1,benzene,256,4,Vikhamar-Sandberg,5.1799,0.7,0.2602
+1,benzene,256,5,"boys, function table",1.5538,0.8,0.2602
+1,benzene,256,5,"boys, uniform horner orders",2.7090,6.9,0.2602
+1,benzene,256,5,"boys, narrow horner arguments reciprocal fast-exp",2.4619,2.0,0.2602
+1,benzene,256,5,"boys, function table, table for large x",1.3556,0.3,0.2602
+1,benzene,256,5,"boys, function table, fine grid",1.2664,1.1,0.2602
+1,benzene,256,5,"boys, function table, fine grid, table for large x",0.9818,2.0,0.2602
+1,benzene,256,5,FABO,1.2514,0.1,0.2602
+1,benzene,256,5,Vikhamar-Sandberg,5.8371,0.6,0.2602
+1,benzene,256,6,"boys, function table",1.5470,0.4,0.2602
+1,benzene,256,6,"boys, uniform horner orders",3.0232,4.3,0.2602
+1,benzene,256,6,"boys, narrow horner arguments reciprocal fast-exp",1.9081,1.0,0.2602
+1,benzene,256,6,"boys, function table, table for large x",1.5259,0.4,0.2602
+1,benzene,256,6,"boys, function table, fine grid",1.1994,0.4,0.2602
+1,benzene,256,6,"boys, function table, fine grid, table for large x",1.0592,1.0,0.2602
+1,benzene,256,6,FABO,1.3957,0.1,0.2602
+1,benzene,256,6,Vikhamar-Sandberg,5.3193,0.8,0.2602
+1,benzene,256,7,"boys, function table",1.7160,1.2,0.2602
+1,benzene,256,7,"boys, uniform horner orders",3.1621,0.2,0.2602
+1,benzene,256,7,"boys, narrow horner arguments reciprocal fast-exp",1.7204,0.9,0.2602
+1,benzene,256,7,"boys, function table, table for large x",1.7092,0.1,0.2602
+1,benzene,256,7,"boys, function table, fine grid",1.2032,1.0,0.2602
+1,benzene,256,7,"boys, function table, fine grid, table for large x",1.1860,0.1,0.2602
+1,benzene,256,7,FABO,1.6152,0.3,0.2602
+1,benzene,256,7,Vikhamar-Sandberg,5.6390,0.0,0.2602
+1,benzene,256,8,"boys, function table",1.8880,0.7,0.2602
+1,benzene,256,8,"boys, uniform horner orders",2.0499,0.4,0.2602
+1,benzene,256,8,"boys, narrow horner arguments reciprocal fast-exp",1.8333,0.5,0.2602
+1,benzene,256,8,"boys, function table, table for large x",1.8701,0.8,0.2602
+1,benzene,256,8,"boys, function table, fine grid",1.3335,0.0,0.2602
+1,benzene,256,8,"boys, function table, fine grid, table for large x",1.3186,0.4,0.2602
+1,benzene,256,8,FABO,1.7922,0.0,0.2602
+1,benzene,256,8,Vikhamar-Sandberg,3.1472,0.1,0.2602
+1,benzene,128,0,"boys, function table",0.6673,3.4,0.2214
+1,benzene,128,0,"boys, uniform horner orders",1.0183,0.3,0.2214
+1,benzene,128,0,"boys, narrow horner arguments reciprocal fast-exp",1.5471,0.8,0.2214
+1,benzene,128,0,"boys, function table, table for large x",0.6124,6.6,0.2214
+1,benzene,128,0,"boys, function table, fine grid",0.5817,1.7,0.2214
+1,benzene,128,0,"boys, function table, fine grid, table for large x",0.5250,17.0,0.2214
+1,benzene,128,0,FABO,0.5681,0.2,0.2214
+1,benzene,128,0,Vikhamar-Sandberg,1.3377,2.9,0.2214
+1,benzene,128,1,"boys, function table",0.9396,1.2,0.2214
+1,benzene,128,1,"boys, uniform horner orders",1.4041,0.8,0.2214
+1,benzene,128,1,"boys, narrow horner arguments reciprocal fast-exp",1.8513,0.1,0.2214
+1,benzene,128,1,"boys, function table, table for large x",0.7448,5.2,0.2214
+1,benzene,128,1,"boys, function table, fine grid",0.7900,3.2,0.2214
+1,benzene,128,1,"boys, function table, fine grid, table for large x",0.5860,21.6,0.2214
+1,benzene,128,1,FABO,0.6634,1.0,0.2214
+1,benzene,128,1,Vikhamar-Sandberg,2.7107,1.9,0.2214
+1,benzene,128,2,"boys, function table",1.1478,0.8,0.2214
+1,benzene,128,2,"boys, uniform horner orders",1.7784,0.3,0.2214
+1,benzene,128,2,"boys, narrow horner arguments reciprocal fast-exp",2.1458,0.4,0.2214
+1,benzene,128,2,"boys, function table, table for large x",0.8368,7.7,0.2214
+1,benzene,128,2,"boys, function table, fine grid",0.9620,1.2,0.2214
+1,benzene,128,2,"boys, function table, fine grid, table for large x",0.6473,27.5,0.2214
+1,benzene,128,2,FABO,0.8781,0.4,0.2214
+1,benzene,128,2,Vikhamar-Sandberg,3.5313,1.8,0.2214
+1,benzene,128,3,"boys, function table",1.3379,1.4,0.2214
+1,benzene,128,3,"boys, uniform horner orders",2.1457,0.1,0.2214
+1,benzene,128,3,"boys, narrow horner arguments reciprocal fast-exp",2.4023,0.0,0.2214
+1,benzene,128,3,"boys, function table, table for large x",1.0554,3.2,0.2214
+1,benzene,128,3,"boys, function table, fine grid",1.0794,0.6,0.2214
+1,benzene,128,3,"boys, function table, fine grid, table for large x",0.7071,22.4,0.2214
+1,benzene,128,3,FABO,0.9987,2.7,0.2214
+1,benzene,128,3,Vikhamar-Sandberg,4.4108,1.0,0.2214
+1,benzene,128,4,"boys, function table",1.4338,0.8,0.2214
+1,benzene,128,4,"boys, uniform horner orders",2.3687,4.0,0.2214
+1,benzene,128,4,"boys, narrow horner arguments reciprocal fast-exp",2.4853,1.2,0.2214
+1,benzene,128,4,"boys, function table, table for large x",1.2282,0.9,0.2214
+1,benzene,128,4,"boys, function table, fine grid",1.1820,0.5,0.2214
+1,benzene,128,4,"boys, function table, fine grid, table for large x",0.8711,6.2,0.2214
+1,benzene,128,4,FABO,1.1235,0.7,0.2214
+1,benzene,128,4,Vikhamar-Sandberg,5.2215,0.3,0.2214
+1,benzene,128,5,"boys, function table",1.5889,0.8,0.2214
+1,benzene,128,5,"boys, uniform horner orders",2.7514,6.5,0.2214
+1,benzene,128,5,"boys, narrow horner arguments reciprocal fast-exp",2.5006,1.1,0.2214
+1,benzene,128,5,"boys, function table, table for large x",1.4033,0.8,0.2214
+1,benzene,128,5,"boys, function table, fine grid",1.2948,0.2,0.2214
+1,benzene,128,5,"boys, function table, fine grid, table for large x",0.9963,4.6,0.2214
+1,benzene,128,5,FABO,1.2740,1.6,0.2214
+1,benzene,128,5,Vikhamar-Sandberg,5.8730,0.2,0.2214
+1,benzene,128,6,"boys, function table",1.5956,0.0,0.2214
+1,benzene,128,6,"boys, uniform horner orders",3.0931,1.8,0.2214
+1,benzene,128,6,"boys, narrow horner arguments reciprocal fast-exp",1.9293,1.2,0.2214
+1,benzene,128,6,"boys, function table, table for large x",1.5759,0.8,0.2214
+1,benzene,128,6,"boys, function table, fine grid",1.2542,0.1,0.2214
+1,benzene,128,6,"boys, function table, fine grid, table for large x",1.1125,0.4,0.2214
+1,benzene,128,6,FABO,1.4531,1.2,0.2214
+1,benzene,128,6,Vikhamar-Sandberg,5.3938,0.0,0.2214
+1,benzene,128,7,"boys, function table",1.7777,0.2,0.2214
+1,benzene,128,7,"boys, uniform horner orders",3.1771,0.4,0.2214
+1,benzene,128,7,"boys, narrow horner arguments reciprocal fast-exp",1.7614,0.5,0.2214
+1,benzene,128,7,"boys, function table, table for large x",1.7374,0.2,0.2214
+1,benzene,128,7,"boys, function table, fine grid",1.2435,0.1,0.2214
+1,benzene,128,7,"boys, function table, fine grid, table for large x",1.2176,1.7,0.2214
+1,benzene,128,7,FABO,1.6454,0.4,0.2214
+1,benzene,128,7,Vikhamar-Sandberg,5.6603,0.2,0.2214
+1,benzene,128,8,"boys, function table",1.9132,2.4,0.2214
+1,benzene,128,8,"boys, uniform horner orders",2.0870,0.7,0.2214
+1,benzene,128,8,"boys, narrow horner arguments reciprocal fast-exp",1.8547,0.8,0.2214
+1,benzene,128,8,"boys, function table, table for large x",1.9121,0.9,0.2214
+1,benzene,128,8,"boys, function table, fine grid",1.3618,0.9,0.2214
+1,benzene,128,8,"boys, function table, fine grid, table for large x",1.3426,0.3,0.2214
+1,benzene,128,8,FABO,1.8238,0.1,0.2214
+1,benzene,128,8,Vikhamar-Sandberg,3.1963,0.0,0.2214
+1,benzene,64,0,"boys, function table",0.7492,3.3,0.1325
+1,benzene,64,0,"boys, uniform horner orders",1.1020,0.1,0.1325
+1,benzene,64,0,"boys, narrow horner arguments reciprocal fast-exp",1.6526,0.5,0.1325
+1,benzene,64,0,"boys, function table, table for large x",0.6850,7.0,0.1325
+1,benzene,64,0,"boys, function table, fine grid",0.6450,0.4,0.1325
+1,benzene,64,0,"boys, function table, fine grid, table for large x",0.5700,14.7,0.1325
+1,benzene,64,0,FABO,0.6161,0.8,0.1325
+1,benzene,64,0,Vikhamar-Sandberg,1.4232,1.5,0.1325
+1,benzene,64,1,"boys, function table",1.0377,0.3,0.1325
+1,benzene,64,1,"boys, uniform horner orders",1.4959,0.4,0.1325
+1,benzene,64,1,"boys, narrow horner arguments reciprocal fast-exp",1.9208,1.0,0.1325
+1,benzene,64,1,"boys, function table, table for large x",0.7618,6.8,0.1325
+1,benzene,64,1,"boys, function table, fine grid",0.8646,1.2,0.1325
+1,benzene,64,1,"boys, function table, fine grid, table for large x",0.6197,25.7,0.1325
+1,benzene,64,1,FABO,0.7302,0.6,0.1325
+1,benzene,64,1,Vikhamar-Sandberg,2.7864,1.0,0.1325
+1,benzene,64,2,"boys, function table",1.2337,0.4,0.1325
+1,benzene,64,2,"boys, uniform horner orders",1.8729,0.0,0.1325
+1,benzene,64,2,"boys, narrow horner arguments reciprocal fast-exp",2.2163,0.6,0.1325
+1,benzene,64,2,"boys, function table, table for large x",0.9743,1.6,0.1325
+1,benzene,64,2,"boys, function table, fine grid",1.0354,1.7,0.1325
+1,benzene,64,2,"boys, function table, fine grid, table for large x",0.6789,28.5,0.1325
+1,benzene,64,2,FABO,0.9140,1.9,0.1325
+1,benzene,64,2,Vikhamar-Sandberg,3.6323,0.2,0.1325
+1,benzene,64,3,"boys, function table",1.4268,0.1,0.1325
+1,benzene,64,3,"boys, uniform horner orders",2.2213,0.9,0.1325
+1,benzene,64,3,"boys, narrow horner arguments reciprocal fast-exp",2.4894,0.1,0.1325
+1,benzene,64,3,"boys, function table, table for large x",1.1182,3.8,0.1325
+1,benzene,64,3,"boys, function table, fine grid",1.1697,1.4,0.1325
+1,benzene,64,3,"boys, function table, fine grid, table for large x",0.8287,12.6,0.1325
+1,benzene,64,3,FABO,1.0380,1.4,0.1325
+1,benzene,64,3,Vikhamar-Sandberg,4.4776,1.6,0.1325
+1,benzene,64,4,"boys, function table",1.5052,2.0,0.1325
+1,benzene,64,4,"boys, uniform horner orders",2.4441,2.8,0.1325
+1,benzene,64,4,"boys, narrow horner arguments reciprocal fast-exp",2.5674,1.1,0.1325
+1,benzene,64,4,"boys, function table, table for large x",1.3127,0.6,0.1325
+1,benzene,64,4,"boys, function table, fine grid",1.2437,0.5,0.1325
+1,benzene,64,4,"boys, function table, fine grid, table for large x",0.9485,6.7,0.1325
+1,benzene,64,4,FABO,1.1873,1.2,0.1325
+1,benzene,64,4,Vikhamar-Sandberg,5.3061,0.0,0.1325
+1,benzene,64,5,"boys, function table",1.6818,0.6,0.1325
+1,benzene,64,5,"boys, uniform horner orders",2.7790,7.4,0.1325
+1,benzene,64,5,"boys, narrow horner arguments reciprocal fast-exp",2.5856,1.1,0.1325
+1,benzene,64,5,"boys, function table, table for large x",1.4808,1.7,0.1325
+1,benzene,64,5,"boys, function table, fine grid",1.3738,1.1,0.1325
+1,benzene,64,5,"boys, function table, fine grid, table for large x",1.0927,3.2,0.1325
+1,benzene,64,5,FABO,1.3640,0.7,0.1325
+1,benzene,64,5,Vikhamar-Sandberg,5.9544,0.4,0.1325
+1,benzene,64,6,"boys, function table",1.6858,0.3,0.1325
+1,benzene,64,6,"boys, uniform horner orders",3.1536,3.3,0.1325
+1,benzene,64,6,"boys, narrow horner arguments reciprocal fast-exp",2.0182,1.6,0.1325
+1,benzene,64,6,"boys, function table, table for large x",1.6355,0.5,0.1325
+1,benzene,64,6,"boys, function table, fine grid",1.3197,1.1,0.1325
+1,benzene,64,6,"boys, function table, fine grid, table for large x",1.1913,1.8,0.1325
+1,benzene,64,6,FABO,1.5341,0.8,0.1325
+1,benzene,64,6,Vikhamar-Sandberg,5.4691,0.3,0.1325
+1,benzene,64,7,"boys, function table",1.8924,0.0,0.1325
+1,benzene,64,7,"boys, uniform horner orders",3.2699,0.2,0.1325
+1,benzene,64,7,"boys, narrow horner arguments reciprocal fast-exp",1.8457,0.3,0.1325
+1,benzene,64,7,"boys, function table, table for large x",1.8384,0.3,0.1325
+1,benzene,64,7,"boys, function table, fine grid",1.3300,1.8,0.1325
+1,benzene,64,7,"boys, function table, fine grid, table for large x",1.3056,0.5,0.1325
+1,benzene,64,7,FABO,1.7430,1.1,0.1325
+1,benzene,64,7,Vikhamar-Sandberg,5.7397,0.5,0.1325
+1,benzene,64,8,"boys, function table",2.0062,0.3,0.1325
+1,benzene,64,8,"boys, uniform horner orders",2.1704,0.3,0.1325
+1,benzene,64,8,"boys, narrow horner arguments reciprocal fast-exp",1.9419,1.2,0.1325
+1,benzene,64,8,"boys, function table, table for large x",1.9984,0.0,0.1325
+1,benzene,64,8,"boys, function table, fine grid",1.4554,0.1,0.1325
+1,benzene,64,8,"boys, function table, fine grid, table for large x",1.4249,0.9,0.1325
+1,benzene,64,8,FABO,1.9062,0.0,0.1325
+1,benzene,64,8,Vikhamar-Sandberg,3.2871,0.2,0.1325
+1,benzene,0,0,"boys, function table",0.7752,0.0,0
+1,benzene,0,0,"boys, uniform horner orders",1.1046,0.4,0
+1,benzene,0,0,"boys, narrow horner arguments reciprocal fast-exp",1.6548,0.8,0
+1,benzene,0,0,"boys, function table, table for large x",0.5577,4.6,0
+1,benzene,0,0,"boys, function table, fine grid",0.6115,1.4,0
+1,benzene,0,0,"boys, function table, fine grid, table for large x",0.3770,28.9,0
+1,benzene,0,0,FABO,0.4553,0.6,0
+1,benzene,0,0,Vikhamar-Sandberg,1.4440,0.7,0
+1,benzene,0,1,"boys, function table",1.0550,0.3,0
+1,benzene,0,1,"boys, uniform horner orders",1.5163,0.6,0
+1,benzene,0,1,"boys, narrow horner arguments reciprocal fast-exp",1.9620,0.6,0
+1,benzene,0,1,"boys, function table, table for large x",0.7457,0.4,0
+1,benzene,0,1,"boys, function table, fine grid",0.8330,0.5,0
+1,benzene,0,1,"boys, function table, fine grid, table for large x",0.5185,24.8,0
+1,benzene,0,1,FABO,0.6083,1.7,0
+1,benzene,0,1,Vikhamar-Sandberg,2.8160,1.0,0
+1,benzene,0,2,"boys, function table",1.2488,0.7,0
+1,benzene,0,2,"boys, uniform horner orders",1.8821,1.1,0
+1,benzene,0,2,"boys, narrow horner arguments reciprocal fast-exp",2.2394,0.2,0
+1,benzene,0,2,"boys, function table, table for large x",0.9514,1.4,0
+1,benzene,0,2,"boys, function table, fine grid",1.0278,0.3,0
+1,benzene,0,2,"boys, function table, fine grid, table for large x",0.6664,17.0,0
+1,benzene,0,2,FABO,0.7645,0.8,0
+1,benzene,0,2,Vikhamar-Sandberg,3.6462,0.5,0
+1,benzene,0,3,"boys, function table",1.4438,0.3,0
+1,benzene,0,3,"boys, uniform horner orders",2.2481,0.2,0
+1,benzene,0,3,"boys, narrow horner arguments reciprocal fast-exp",2.5034,0.0,0
+1,benzene,0,3,"boys, function table, table for large x",1.1282,2.1,0
+1,benzene,0,3,"boys, function table, fine grid",1.1692,0.4,0
+1,benzene,0,3,"boys, function table, fine grid, table for large x",0.7884,5.5,0
+1,benzene,0,3,FABO,0.9343,0.8,0
+1,benzene,0,3,Vikhamar-Sandberg,4.4951,0.2,0
+1,benzene,0,4,"boys, function table",1.5437,0.4,0
+1,benzene,0,4,"boys, uniform horner orders",2.4474,0.8,0
+1,benzene,0,4,"boys, narrow horner arguments reciprocal fast-exp",2.5817,0.2,0
+1,benzene,0,4,"boys, function table, table for large x",1.3175,0.2,0
+1,benzene,0,4,"boys, function table, fine grid",1.2580,0.3,0
+1,benzene,0,4,"boys, function table, fine grid, table for large x",0.9440,3.0,0
+1,benzene,0,4,FABO,1.1571,1.2,0
+1,benzene,0,4,Vikhamar-Sandberg,5.3013,0.4,0
+1,benzene,0,5,"boys, function table",1.6970,0.5,0
+1,benzene,0,5,"boys, uniform horner orders",2.6937,4.9,0
+1,benzene,0,5,"boys, narrow horner arguments reciprocal fast-exp",2.5783,2.8,0
+1,benzene,0,5,"boys, function table, table for large x",1.4985,0.3,0
+1,benzene,0,5,"boys, function table, fine grid",1.4011,0.1,0
+1,benzene,0,5,"boys, function table, fine grid, table for large x",1.0715,0.1,0
+1,benzene,0,5,FABO,1.3458,1.8,0
+1,benzene,0,5,Vikhamar-Sandberg,5.9889,0.2,0
+1,benzene,0,6,"boys, function table",1.7044,0.6,0
+1,benzene,0,6,"boys, uniform horner orders",3.0686,2.5,0
+1,benzene,0,6,"boys, narrow horner arguments reciprocal fast-exp",2.0311,0.4,0
+1,benzene,0,6,"boys, function table, table for large x",1.6619,0.6,0
+1,benzene,0,6,"boys, function table, fine grid",1.3388,1.5,0
+1,benzene,0,6,"boys, function table, fine grid, table for large x",1.1973,0.5,0
+1,benzene,0,6,FABO,1.5425,0.0,0
+1,benzene,0,6,Vikhamar-Sandberg,5.4732,0.4,0
+1,benzene,0,7,"boys, function table",1.8778,0.3,0
+1,benzene,0,7,"boys, uniform horner orders",3.0921,0.6,0
+1,benzene,0,7,"boys, narrow horner arguments reciprocal fast-exp",1.8515,0.5,0
+1,benzene,0,7,"boys, function table, table for large x",1.8522,0.1,0
+1,benzene,0,7,"boys, function table, fine grid",1.3514,0.1,0
+1,benzene,0,7,"boys, function table, fine grid, table for large x",1.3197,0.4,0
+1,benzene,0,7,FABO,1.7533,0.3,0
+1,benzene,0,7,Vikhamar-Sandberg,5.7488,0.6,0
+1,benzene,0,8,"boys, function table",2.0176,0.9,0
+1,benzene,0,8,"boys, uniform horner orders",2.1937,0.2,0
+1,benzene,0,8,"boys, narrow horner arguments reciprocal fast-exp",1.9704,1.3,0
+1,benzene,0,8,"boys, function table, table for large x",2.0126,0.4,0
+1,benzene,0,8,"boys, function table, fine grid",1.4588,0.8,0
+1,benzene,0,8,"boys, function table, fine grid, table for large x",1.4367,0.0,0
+1,benzene,0,8,FABO,1.9258,0.3,0
+1,benzene,0,8,Vikhamar-Sandberg,3.2962,0.2,0
