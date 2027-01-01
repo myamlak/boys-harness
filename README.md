@@ -4,9 +4,9 @@ Programs, inputs and results of measurements around the Boys-function library
 [boys](https://github.com/myamlak/boys): its speed and errors, those of other
 implementations, and the effect of errors and options in programs that use them.
 
-The current version of boys is v6.1.0. The programs here are tested with it, and the
-times and errors of boys were measured with it. The bounds in `step-errors/` and the lengths in `fit-lengths/` were
-computed with v6.0 and are the same for v6.1.0.
+The current version of boys is v6.1.1. The programs here are tested with it, and the
+times and errors of boys were measured with it. The bounds in `step-errors/` and the lengths in `fit-lengths/` hold for
+v6.1.1.
 
 `REPRODUCTION-MANIFEST.md` lists the commands that repeat or check the results.
 `VERSION` is the version of this repository.
@@ -36,7 +36,7 @@ The tag [`fit-lengths-2026-12-28`](https://github.com/myamlak/boys-harness/tree/
 
 | Folder at the tag | For boys 6 see |
 | --- | --- |
-| `amplification-sweeps/`, `apriori-bound/`, `boys-crossover/` | the [proved bounds](https://github.com/myamlak/boys/blob/v6.1.0/docs/accuracy.md) of boys, `boys-function-timings/` |
+| `amplification-sweeps/`, `apriori-bound/`, `boys-crossover/` | the [proved bounds](https://github.com/myamlak/boys/blob/v6.1.1/docs/accuracy.md) of boys, `boys-function-timings/` |
 | `coefficient-count-sweep/` | `fit-lengths/` |
 | `composition-audit/` | `step-errors/` |
 | `accuracy-claim-audit/` (parts about boys) | `boys-function-timings/`, and the tests of boys |
