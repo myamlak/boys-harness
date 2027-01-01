@@ -1364,6 +1364,170 @@
     ]
    }
   },
+  "all settings and Theorem 7": {
+   "confirmed": 0.7678151088491803,
+   "wrong": 0.0,
+   "mistakes": 0,
+   "mistakes_inaccurate_default": 0,
+   "accepted": {
+    "494_bus": [
+     1976,
+     0
+    ],
+    "adder_dcop_05": [
+     384,
+     0
+    ],
+    "bfwa62": [
+     3130,
+     0
+    ],
+    "bcsstk13": [
+     1248,
+     0
+    ],
+    "cryg2500": [
+     0,
+     0
+    ],
+    "hangGlider_2": [
+     426,
+     0
+    ],
+    "impcol_a": [
+     1324,
+     0
+    ],
+    "nnc1374": [
+     0,
+     0
+    ],
+    "olm1000": [
+     1984,
+     0
+    ],
+    "olm500": [
+     1984,
+     0
+    ],
+    "rajat19": [
+     640,
+     0
+    ],
+    "tumorAntiAngiogenesis_2": [
+     768,
+     0
+    ],
+    "west0067": [
+     2158,
+     0
+    ],
+    "west0497": [
+     896,
+     0
+    ],
+    "airfoil_scaled": [
+     744,
+     0
+    ],
+    "bar": [
+     2048,
+     0
+    ],
+    "bar_scaled": [
+     0,
+     0
+    ],
+    "g20_scaled": [
+     736,
+     0
+    ],
+    "knot": [
+     2232,
+     0
+    ],
+    "knot_scaled": [
+     0,
+     0
+    ],
+    "local_galerkin": [
+     2048,
+     0
+    ],
+    "local_galerkin_scaled": [
+     0,
+     0
+    ],
+    "recirc_flow": [
+     3008,
+     0
+    ],
+    "recirc_flow_scaled": [
+     0,
+     0
+    ],
+    "unit_cube_scaled": [
+     828,
+     0
+    ],
+    "unit_square": [
+     0,
+     0
+    ],
+    "unit_square_scaled": [
+     0,
+     0
+    ],
+    "arc130": [
+     1348,
+     0
+    ],
+    "arc130_scaled": [
+     0,
+     0
+    ],
+    "convection_scaled": [
+     662,
+     0
+    ],
+    "diffusion": [
+     2048,
+     0
+    ],
+    "diffusion_scaled": [
+     0,
+     0
+    ],
+    "elasticity_scaled": [
+     724,
+     0
+    ],
+    "fs_183_1": [
+     0,
+     0
+    ],
+    "fs_183_1_scaled": [
+     0,
+     0
+    ],
+    "fs_183_6": [
+     0,
+     0
+    ],
+    "fs_183_6_scaled": [
+     0,
+     0
+    ],
+    "west0479": [
+     896,
+     0
+    ],
+    "west0479_scaled": [
+     0,
+     0
+    ]
+   }
+  },
   "random settings, single options and pairs": {
    "confirmed": 0.724269978908018,
    "wrong": 0.08539671448263014,

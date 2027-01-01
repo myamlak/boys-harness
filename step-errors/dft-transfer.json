@@ -1,0 +1,22 @@
+{
+ "bound, moved": {
+  "accepted": 632,
+  "wrong": 59,
+  "largest_error": 0.0003968545001526991
+ },
+ "bound, other molecules": {
+  "accepted": 218,
+  "wrong": 10,
+  "largest_error": 0.0002582250745319925
+ },
+ "usual, moved": {
+  "accepted": 992,
+  "wrong": 498,
+  "largest_error": 0.6932249063758604
+ },
+ "usual, other molecules": {
+  "accepted": 57,
+  "wrong": 5,
+  "largest_error": 0.7913992358430733
+ }
+}
