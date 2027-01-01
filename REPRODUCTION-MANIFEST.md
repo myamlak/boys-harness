@@ -34,9 +34,8 @@ gives other times. The errors stay the same, except in the last digits.
 Records: `step-errors/` (results only). `sha256sum -c SHA256SUMS` in the folder
 checks the files. The boys records are for boys v6.1.1; the bounds follow from
 `tools/fit_bounds.py` and `tools/function_table.py` of boys at tag `v6.1.1`.
-MUMPS 5.6.2 and PySCF 2.15.1
-give the solver and molecular-energy records. `step-errors/README.md` describes
-the files.
+MUMPS 5.6.2 and PySCF 2.15.1 give the solver and molecular-energy records.
+`step-errors/README.md` describes the files.
 
 Reproduced and re-serialised:
 

@@ -5,8 +5,8 @@ Programs, inputs and results of measurements around the Boys-function library
 implementations, and the effect of errors and options in programs that use them.
 
 The current version of boys is v6.1.1. The programs here are tested with it, and the
-times and errors of boys were measured with it. The bounds in `step-errors/` and the lengths in `fit-lengths/` are the
-same for v6.1.1.
+times and errors of boys were measured with it. The bounds in `step-errors/` and the lengths in `fit-lengths/` hold for
+v6.1.1.
 
 `REPRODUCTION-MANIFEST.md` lists the commands that repeat or check the results.
 `VERSION` is the version of this repository.
