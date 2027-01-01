@@ -20,7 +20,7 @@ welcome as an issue.
 The script needs Linux or WSL on x86-64, Python 3, git, GCC, and the repository of boys, version 6.0.1 or newer:
 
 ```
-git clone --branch v6.1.0 https://github.com/myamlak/boys.git ~/boys
+git clone --branch v6.1.1 https://github.com/myamlak/boys.git ~/boys
 python3 compare_libraries.py --boys ~/boys --into ~/comparison
 ```
 

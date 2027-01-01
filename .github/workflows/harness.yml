@@ -16,7 +16,7 @@ permissions:
 
 env:
   # The current version of boys. README.md and REPRODUCTION-MANIFEST.md have to name the same one.
-  BOYS_VERSION: v6.1.0
+  BOYS_VERSION: v6.1.1
 
 jobs:
   records:

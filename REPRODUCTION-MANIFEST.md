@@ -1,14 +1,14 @@
 # Reproduction manifest
 
 This file names the commands that repeat or check the results in this repository, and what the
-repository does not carry. The times and errors of boys were measured with the current version, v6.1.0.
+repository does not carry. The times and errors of boys were measured with the current version, v6.1.1.
 
 Every command runs from the root of this repository unless its section names another folder.
 boys is checked out beside it:
 
 ```sh
 git clone https://github.com/myamlak/boys-harness.git
-git clone --branch v6.1.0 https://github.com/myamlak/boys.git boys
+git clone --branch v6.1.1 https://github.com/myamlak/boys.git boys
 cd boys-harness
 ```
 
@@ -32,9 +32,9 @@ gives other times. The errors stay the same, except in the last digits.
 ## Errors of combined options from calculation steps
 
 Records: `step-errors/` (results only). `sha256sum -c SHA256SUMS` in the folder
-checks the files. The boys records are for boys v6.1.0 (v6.0.1 to v6.0.3 give
-the same numbers); the bounds follow from `tools/fit_bounds.py` and
-`tools/function_table.py` of boys at tag `v6.1.0`. MUMPS 5.6.2 and PySCF 2.15.1
+checks the files. The boys records are for boys v6.1.1; the bounds follow from
+`tools/fit_bounds.py` and `tools/function_table.py` of boys at tag `v6.1.1`.
+MUMPS 5.6.2 and PySCF 2.15.1
 give the solver and molecular-energy records. `step-errors/README.md` describes
 the files.
 
@@ -45,7 +45,7 @@ Reproduced and re-serialised:
   article and Supplement; the deposit carries the argument list but not the
   measurement program or the seed. The timing values quoted in the
   article and the random sample of Fig. 3 are not deposited.
-  The bounds can be checked with the two boys programs at tag `v6.1.0`.
+  The bounds can be checked with the two boys programs at tag `v6.1.1`.
 
 Missing artifacts:
 
@@ -56,7 +56,7 @@ Missing artifacts:
 
 Records: `fit-lengths/` (results only). `sha256sum -c SHA256SUMS` in the folder checks the
 files. The records give the shortest polynomial and quotient fits in the construction of
-`tools/fits.py` at boys v6.0.3 (v6.1.0 has the same fits and tools), their proved bounds and the failing one-shorter candidates,
+`tools/fits.py` at boys v6.1.1, their proved bounds and the failing one-shorter candidates,
 with the scan locating the orders and intervals that set the length. `published-interval/`
 holds the certificates at the interval [11.90,28.99] for absolute error 5e-14 of an
 earlier study. `fit-lengths/README.md` describes the files.
@@ -73,7 +73,7 @@ files on processors with fused multiply-add. The runs in single and double preci
 Records: `option-errors/out/` (all results, with `out/all.json` collected) and
 the test programs and analysis scripts in `option-errors/`. The study runs all
 combinations of the accuracy options of GCC and Clang (six flags each),
-PARDISO, MUMPS (six and twelve options), PySCF (six) and boys v6.1.0 (seven), and
+PARDISO, MUMPS (six and twelve options), PySCF (six) and boys v6.1.1 (seven), and
 compares the true errors with the sums of the errors measured one option at a
 time.
 

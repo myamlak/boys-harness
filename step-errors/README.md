@@ -10,9 +10,9 @@ In all files the *usual estimate* is the error of the default setting plus the s
 
 ## Library boys
 
-Double precision, GCC 13.3.0 with `-std=c++23 -O2 -mavx2 -mfma -ffp-contract=off`. The bounds for version 6.1.0 follow from the programs
-`tools/fit_bounds.py` and `tools/function_table.py` in the source of boys at the tag `v6.1.0`. The measured errors are maxima over the
-arguments in `boys-arguments.txt`, compared with values of 40 digits. Versions 6.0.1 to 6.0.3 give the same bounds and errors.
+Double precision, GCC 13.3.0 with `-std=c++23 -O2 -mavx2 -mfma -ffp-contract=off`. The bounds for version 6.1.1 follow from the programs
+`tools/fit_bounds.py` and `tools/function_table.py` in the source of boys at the tag `v6.1.1`. The measured errors are maxima over the
+arguments in `boys-arguments.txt`, compared with values of 40 digits.
 
 | file | contents |
 | --- | --- |
